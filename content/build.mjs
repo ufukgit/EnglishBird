@@ -192,6 +192,50 @@ const curriculum = buildCurriculum();
 write('curriculum.json', curriculum);
 console.log(`müfredat: ${curriculum.length} gün, ${curriculum.reduce((n, d) => n + d.items.length, 0)} öğe`);
 
+// ---------- Alıştırma temel seti (kelime) ----------
+import { readdirSync } from 'node:fs';
+function buildWordDrills() {
+  const byText = new Map(words.map((w) => [w.text.toLowerCase(), w.id]));
+  const out = {};
+  const files = readdirSync(join(here, 'src')).filter((f) => /^drills\.words\.\d+\.txt$/.test(f)).sort();
+  for (const f of files) {
+    read('src/' + f).split('\n').forEach((raw, i) => {
+      const line = raw.trim();
+      if (!line || line.startsWith('#')) return;
+      const at = `${f}:${i + 1}`;
+      const [head, ...fields] = line.split(' || ').map((x) => x.trim());
+      const id = byText.get(head.toLowerCase());
+      if (!id) return errors.push(`${at} bilinmeyen kelime: ${head}`);
+      if (out[id]) errors.push(`${at} tekrar: ${head}`);
+      const d = { sayIt: [], natural: [], collocation: [], errorHunt: [] };
+      for (const fld of fields) {
+        const [tag, rest] = [fld.slice(0, 2), fld.slice(2).trim()];
+        const parts = rest.split(' ## ').map((x) => x.trim());
+        if (tag === 's:') {
+          const [tr, en] = rest.split(' => ').map((x) => x.trim());
+          if (!en) errors.push(`${at} s: biçimi`);
+          d.sayIt.push({ tr, en });
+        } else if (tag === 'n:') {
+          if (parts.length !== 3) errors.push(`${at} n: 3 parça olmalı`);
+          d.natural.push({ good: parts[0], bad: parts[1], whyTr: parts[2] });
+        } else if (tag === 'c:') {
+          const options = (parts[1] ?? '').split(' / ').map((x) => x.trim());
+          if (parts.length < 3 || !options.includes(parts[2]) || !parts[0].includes('___')) errors.push(`${at} c: biçimi (${parts[2]} seçeneklerde yok ya da ___ yok)`);
+          d.collocation.push({ prompt: parts[0], options, answer: parts[2], whyTr: parts[3] ?? '' });
+        } else if (tag === 'e:') {
+          if (parts.length !== 3) errors.push(`${at} e: 3 parça olmalı`);
+          d.errorHunt.push({ wrong: parts[0], right: parts[1], whyTr: parts[2] });
+        } else errors.push(`${at} bilinmeyen alan ${tag}`);
+      }
+      out[id] = d;
+    });
+  }
+  return out;
+}
+const wordDrills = buildWordDrills();
+write('drills.words.json', wordDrills);
+console.log(`kelime alıştırması: ${Object.keys(wordDrills).length}/${words.length} kelime`);
+
 // ---------- Rapor ----------
 const byDomain = Object.fromEntries(DOMAINS.map((d) => [d, words.filter((w) => w.domains[0] === d).length]));
 const byLevel = Object.fromEntries(CEFR_ORDER.map((l) => [l, words.filter((w) => w.cefr === l).length]));
