@@ -3,6 +3,7 @@ import { getPattern } from '../lib/content';
 import { allItems, allSessions, getMeta } from '../lib/db';
 import { sessionDay } from '../lib/day';
 import { dueItems, getTodayPlan } from '../lib/srs';
+import { ensureDailyDrills } from '../lib/drills';
 import { isStandalone } from '../lib/speech';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
@@ -24,6 +25,8 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
   useEffect(() => {
     void (async () => {
       const plan = await getTodayPlan();
+      // Günün taze alıştırmalarını arka planda hazırla (oturum açılınca beklemesin)
+      void ensureDailyDrills(plan.newIds, plan.patternId);
       const items = await allItems();
       const sessions = await allSessions();
       const done = (await getMeta('doneDays')) ?? [];

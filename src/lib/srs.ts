@@ -11,6 +11,10 @@ const scheduler = fsrs(generatorParameters({ enable_fuzz: true, enable_short_ter
 /** Hangi egzersiz hangi basamağın kanıtıdır */
 const RUNG_OF: Partial<Record<ExerciseKind, Rung>> = {
   recognize: 1,
+  natural: 1,
+  collocation: 1,
+  'error-hunt': 4,
+  'own-life': 4,
   recall: 2,
   catch: 3,
   use: 4,

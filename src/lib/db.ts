@@ -12,7 +12,13 @@ export type ExerciseKind =
   | 'blind' // 6. Kalıcı: habersiz testte hatırladı
   | 'review' // tekrar (ısınma)
   | 'pattern-meaning'
-  | 'pattern-use';
+  | 'pattern-use'
+  | 'natural' // Hangisi doğal? (tanıma kanıtı)
+  | 'collocation' // Eşdizim (tanıma kanıtı)
+  | 'error-hunt' // Hata avı: yanlış cümleyi düzelterek söyle (kullanım kanıtı)
+  | 'own-life' // Kendi hayatından cümle, yapay zekâ değerlendirir (kullanım kanıtı)
+  | 'explain' // Söylemeden anlat (basamak etkisi yok)
+  | 'say-word'; // Telaffuz: kelimeyi duyup söyle (basamak etkisi yok)
 
 export interface Attempt {
   at: string; // ISO
@@ -94,8 +100,15 @@ interface MetaMap {
   blindTests: { day: string; total: number; correct: number }[];
 }
 
+export interface DrillCache {
+  id: string;
+  day: string; // üretildiği gün
+  drills: unknown; // WordDrills | PatternDrills (drills.ts)
+}
+
 interface EBSchema extends DBSchema {
   items: { key: string; value: ItemState };
+  drills: { key: string; value: DrillCache };
   sessions: { key: string; value: SessionRecord; indexes: { day: string } };
   meta: { key: string; value: unknown };
 }
@@ -103,12 +116,16 @@ interface EBSchema extends DBSchema {
 let dbp: Promise<IDBPDatabase<EBSchema>> | null = null;
 
 export function db() {
-  dbp ??= openDB<EBSchema>('englishbird', 1, {
-    upgrade(d) {
-      d.createObjectStore('items', { keyPath: 'id' });
-      const s = d.createObjectStore('sessions', { keyPath: 'id' });
-      s.createIndex('day', 'day');
-      d.createObjectStore('meta');
+  dbp ??= openDB<EBSchema>('englishbird', 2, {
+    upgrade(d, oldVersion) {
+      if (oldVersion < 1) {
+        d.createObjectStore('items', { keyPath: 'id' });
+        const s = d.createObjectStore('sessions', { keyPath: 'id' });
+        s.createIndex('day', 'day');
+        d.createObjectStore('meta');
+      }
+      // v2: yapay zekânın her gün ürettiği alıştırmalar
+      if (oldVersion < 2) d.createObjectStore('drills', { keyPath: 'id' });
     },
   });
   return dbp;
@@ -127,6 +144,8 @@ export async function getSettings(): Promise<Settings> {
 }
 
 export const getItem = async (id: string) => (await db()).get('items', id);
+export const getDrillCache = async (id: string) => (await db()).get('drills', id);
+export const putDrillCache = async (c: DrillCache) => (await db()).put('drills', c);
 export const allItems = async () => (await db()).getAll('items');
 export const putItem = async (item: ItemState) => (await db()).put('items', item);
 export const putSession = async (s: SessionRecord) => (await db()).put('sessions', s);

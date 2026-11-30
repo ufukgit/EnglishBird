@@ -391,3 +391,22 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .chat-log { flex: 1; min-height: 0; overflow-y: auto; padding: 4px 2px; -webkit-overflow-scrolling: touch; }
 .step.chat .footer { margin-top: 0; padding-top: 4px; }
 .step.chat .talk-btn { width: 96px; height: 96px; }
+
+/* ---------- Yeni alıştırmalar ---------- */
+.opt-row { display: flex; gap: 8px; align-items: center; }
+.opt-row .opt { flex: 1; }
+.opt-row.current .opt { border-color: var(--primary); }
+.opt.static {
+  display: block; padding: 10px 16px; border-radius: 18px; border: 2px solid var(--line); border-bottom-width: 5px;
+  background: var(--surface); font-weight: 700; min-height: 52px; line-height: 1.6;
+}
+.opt.static.right { border-color: var(--mint-dark); background: var(--mint-soft); color: var(--mint-dark); }
+.opt.static.wrong { border-color: var(--coral-dark); background: var(--coral-soft); color: var(--coral-dark); }
+.options.grid3 { grid-template-columns: repeat(3, 1fr); }
+.options.grid3 .opt { text-align: center; padding: 8px; }
+.model-line {
+  display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center;
+  background: var(--mint-soft); color: var(--text); border-radius: 18px; padding: 10px 14px; font-weight: 700; font-size: 18px;
+}
+.model-line .label { grid-column: 1 / -1; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mint-dark); font-weight: 800; }
+.round-tag { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: center; }

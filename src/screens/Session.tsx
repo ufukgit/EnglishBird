@@ -3,39 +3,83 @@ import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, allSessions, getSettings, putSession, type ExerciseKind, type ItemState, type SessionRecord, type Settings } from '../lib/db';
 import { formatDuration, sessionDay, shuffle } from '../lib/day';
 import { applyReview, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
-import { notifySessionDone } from '../lib/api';
+import { notifySessionDone, workerConfigured } from '../lib/api';
+import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 import ScenarioPlay, { type ScenarioOutcome } from './ScenarioPlay';
+import { CatchStep, IntroStep, PatternCardStep, PatternSceneStep, RecallStep, RecognizeStep, FixStep, UseStep, type StepResult } from './steps';
 import {
-  CatchStep,
-  IntroStep,
-  PatternCardStep,
-  PatternSceneStep,
-  PatternUseStep,
-  RecallStep,
-  RecognizeStep,
-  FixStep,
-  UseStep,
-  type StepResult,
-} from './steps';
+  CollocationStep,
+  ExplainStep,
+  NaturalStep,
+  OwnLifeStep,
+  PatternErrorHuntStep,
+  PatternGapStep,
+  PatternShadowStep,
+  PatternSituationStep,
+  PatternTranslateStep,
+  WordErrorHuntStep,
+} from './drillSteps';
 
 type Kind = 'quick' | 'deep' | 'extra';
 
-type Step =
-  | { t: 'review'; id: string; as: 'recall' | 'use' }
-  | { t: 'p-scene'; id: string; distractors: string[] }
-  | { t: 'p-card'; id: string }
-  | { t: 'p-use'; id: string; situation: string; n: number }
-  | { t: 'intro'; id: string }
-  | { t: 'recognize'; id: string; distractors: string[] }
-  | { t: 'recall'; id: string }
-  | { t: 'catch'; id: string; distractors: string[] }
-  | { t: 'use'; id: string }
-  | { t: 'fix'; id: string }
-  | { t: 'blind'; id: string }
-  | { t: 'scenario' };
+type StepType =
+  | 'intro'
+  | 'recognize'
+  | 'recall'
+  | 'catch'
+  | 'use'
+  | 'natural'
+  | 'colloc'
+  | 'errhunt'
+  | 'ownlife'
+  | 'explain'
+  | 'blind'
+  | 'fix'
+  | 'p-scene'
+  | 'p-card'
+  | 'p-shadow'
+  | 'p-situation'
+  | 'p-gap'
+  | 'p-translate'
+  | 'p-error'
+  | 'scenario';
+
+interface Step {
+  t: StepType;
+  id: string;
+  variant?: number;
+  review?: boolean; // vadesi gelen tekrar (FSRS güncellenir)
+  retry?: number; // "öğrenene kadar" döngüsünde kaçıncı tekrar
+  distractors?: string[];
+}
+
+/** Hangi adım hangi kanıt türüdür (basamak kuralları srs.ts'de) */
+const LADDER: Partial<Record<StepType, ExerciseKind>> = {
+  intro: 'say-word',
+  recognize: 'recognize',
+  natural: 'natural',
+  colloc: 'collocation',
+  recall: 'recall',
+  catch: 'catch',
+  use: 'use',
+  errhunt: 'error-hunt',
+  ownlife: 'own-life',
+  explain: 'explain',
+  'p-scene': 'recognize',
+  'p-shadow': 'say-word',
+  'p-situation': 'recall',
+  'p-gap': 'catch',
+  'p-translate': 'use',
+  'p-error': 'use',
+};
+
+/** Yanlışta aynı oturumda farklı bir soruyla geri gelen adımlar */
+const RETRYABLE = new Set<StepType>(['recall', 'use', 'errhunt', 'ownlife', 'p-situation', 'p-translate', 'p-gap']);
+const MAX_RETRY = 2;
+const PATTERN_STEPS = new Set<StepType>(['p-scene', 'p-card', 'p-shadow', 'p-situation', 'p-gap', 'p-translate', 'p-error']);
 
 interface Built {
   steps: Step[];
@@ -45,14 +89,37 @@ interface Built {
   todayIds: string[];
 }
 
+/** Öğenin basamağına ve deneme sayısına göre tekrar egzersizi: her seferinde başka bir yönden */
+function reviewSteps(it: ItemState, ai: boolean, pool: (x: string) => string[]): Step[] {
+  const n = it.attempts.length;
+  const id = it.id;
+  if (it.type === 'pattern') {
+    if (it.rung <= 1) return [{ t: 'p-situation', id, variant: n, review: true }];
+    if (it.rung === 2) return [{ t: 'p-gap', id, variant: n, review: true }];
+    const rot: StepType[] = ['p-translate', 'p-error', 'p-situation', 'p-gap'];
+    return [{ t: rot[n % rot.length], id, variant: n, review: true }];
+  }
+  // Takılan basamağın eksik kanıtı önce, ardından seçeneksiz sesli geri çağırma
+  if (it.rung === 0) return [{ t: 'recognize', id, variant: n, distractors: pool(id) }, { t: 'recall', id, variant: n, review: true }];
+  if (it.rung === 1) return [{ t: 'recall', id, variant: n, review: true }];
+  if (it.rung === 2) return [{ t: 'catch', id, variant: n, distractors: pool(id) }, { t: 'use', id, variant: n, review: true }];
+  const spoken: StepType[] = ai ? ['recall', 'errhunt', 'ownlife', 'use', 'explain'] : ['recall', 'errhunt', 'use'];
+  return [{ t: spoken[n % spoken.length], id, variant: n, review: true }];
+}
+
 async function buildSession(kind: Kind): Promise<Built> {
   const plan = await getTodayPlan();
   const deep = kind === 'deep';
+  const ai = await workerConfigured();
   const remaining = plan.newIds.filter((id) => !plan.introduced.includes(id));
   const newIds = remaining.slice(0, deep ? 10 : 4);
   const due = await dueItems();
-  const reviews = due.filter((i) => i.type === 'word').slice(0, deep ? 5 : 3);
+  const reviews = due.filter((i) => i.type === 'word').slice(0, deep ? 6 : 3);
+  const patternReviews = due.filter((i) => i.type === 'pattern').slice(0, deep ? 2 : 1);
   const fixes = due.filter((i) => i.type === 'error' && i.error).slice(0, deep ? 3 : 2);
+
+  // Günün taze alıştırmaları (yapay zekâ); en fazla 6 sn bekle, gerisi temel setten
+  await withTimeout(ensureDailyDrills([...newIds, ...reviews.map((r) => r.id)], plan.patternId), 6000);
 
   const pool = (exclude: string) => {
     const same = plan.newIds.filter((x) => x !== exclude);
@@ -61,53 +128,58 @@ async function buildSession(kind: Kind): Promise<Built> {
   };
 
   const steps: Step[] = [];
-  // 1. Isınma: vadesi gelen öğeler, seçeneksiz sesli geri çağırma. Gün aşırı farklı yönden.
-  // Merdivende takılan öğe (ör. tanıma adımında yanılmış) eksik basamağın egzersizini de alır.
-  for (const r of reviews) {
-    if (r.rung === 0) steps.push({ t: 'recognize', id: r.id, distractors: pool(r.id) });
-    if (r.rung === 2) steps.push({ t: 'catch', id: r.id, distractors: pool(r.id) });
-  }
-  reviews.forEach((r, i) => {
-    // Eksik basamak egzersizinden sonra sıradaki basamağın kanıtı istenir.
-    const nextRung = r.rung === 0 || r.rung === 2 ? r.rung + 1 : r.rung;
-    const as = nextRung === 1 ? 'recall' : nextRung === 3 ? 'use' : (plan.dayNumber + i) % 2 === 0 ? 'recall' : 'use';
-    steps.push({ t: 'review', id: r.id, as });
-  });
-  // Haftalık habersiz test (haftada bir, ısınmanın ardından, ipucusuz)
+  // 1. Isınma: vadesi gelen kelime ve kalıplar, her biri farklı bir yönden
+  for (const r of reviews) steps.push(...reviewSteps(r, ai, pool));
+  for (const r of patternReviews) steps.push(...reviewSteps(r, ai, pool));
+  // Haftalık habersiz test (haftada bir, ipucusuz)
   const blind = kind === 'extra' ? [] : await blindTestItems();
   const reviewIds = new Set(reviews.map((r) => r.id));
   blind.filter((b) => !reviewIds.has(b.id)).forEach((b) => steps.push({ t: 'blind', id: b.id }));
-  // Geçmiş senaryolardaki hatalar: doğru hâlini söyle
+  // Geçmiş senaryolardaki hatalar
   fixes.forEach((f) => steps.push({ t: 'fix', id: f.id }));
 
-  // 2. Günün kalıbı (gün içindeki ilk oturumda tam, sonrakilerde yalnızca bir kullanım)
+  // 2. Günün kalıbı: sahne → kart → dinle-tekrar et → durumlarda kur (değerlendirmeli) → diyalog, çeviri, hata avı
   const p = getPattern(plan.patternId)!;
-  const firstToday = !(await allSessions()).some((s) => s.day === plan.day);
-  if (firstToday || kind === 'deep') {
+  const sessionsToday = (await allSessions()).filter((s) => s.day === plan.day).length;
+  if (sessionsToday === 0 || deep) {
     const others = shuffle([...new Set(PATTERNS.filter((x) => x.function !== p.function).map((x) => x.function))]);
     steps.push({ t: 'p-scene', id: p.id, distractors: others });
     steps.push({ t: 'p-card', id: p.id });
+    steps.push({ t: 'p-shadow', id: p.id });
   }
-  (deep ? p.situations : p.situations.slice(0, 1)).forEach((situation, n) => steps.push({ t: 'p-use', id: p.id, situation, n }));
+  steps.push({ t: 'p-situation', id: p.id, variant: sessionsToday });
+  if (deep) {
+    steps.push({ t: 'p-gap', id: p.id, variant: 0 });
+    steps.push({ t: 'p-translate', id: p.id, variant: 0 });
+    steps.push({ t: 'p-situation', id: p.id, variant: sessionsToday + 1 });
+    steps.push({ t: 'p-error', id: p.id, variant: 0 });
+  }
 
-  // 3. Yeni öğeler: tanıt + tanı, sonra karışık sırayla hatırla; derinde duy ve kullan.
+  // 3. Yeni kelimeler, turlar halinde ve karışık sırayla:
+  //    A tanıt (+ sen söyle) ve tanı → B Türkçeden söyle → C doğal mı / eşdizim / hızlıda yakala
+  //    → D (derin) kullan / hata avı / kendi hayatından / söylemeden anlat
   for (const id of newIds) {
     steps.push({ t: 'intro', id });
     steps.push({ t: 'recognize', id, distractors: pool(id) });
   }
-  shuffle(newIds).forEach((id) => steps.push({ t: 'recall', id }));
+  shuffle(newIds).forEach((id) => steps.push({ t: 'recall', id, variant: 0 }));
+  const roundC: StepType[] = ['natural', 'colloc', 'catch'];
+  shuffle(newIds).forEach((id, i) => steps.push({ t: roundC[i % roundC.length], id, variant: 0, distractors: pool(id) }));
   if (deep) {
-    shuffle(newIds).forEach((id) => steps.push({ t: 'catch', id, distractors: pool(id) }));
-    shuffle(newIds).forEach((id) => steps.push({ t: 'use', id }));
+    const roundD: StepType[] = ai ? ['use', 'errhunt', 'ownlife', 'explain'] : ['use', 'errhunt'];
+    shuffle(newIds).forEach((id, i) => steps.push({ t: roundD[i % roundD.length], id, variant: 1 }));
   }
 
-  // Yeni öğe kalmadıysa (ekstra pratik): bugünün öğelerini yeniden çağır
+  // Ekstra pratik ve yeni öğe kalmadıysa: bugünün kelimelerini başka yönlerden
   if (newIds.length === 0 && kind === 'extra') {
-    shuffle(plan.introduced).slice(0, 6).forEach((id) => steps.push({ t: 'review', id, as: 'recall' }));
+    const rot: StepType[] = ai ? ['recall', 'ownlife', 'errhunt', 'explain', 'natural', 'colloc'] : ['recall', 'errhunt', 'natural', 'colloc'];
+    shuffle(plan.introduced)
+      .slice(0, 8)
+      .forEach((id, i) => steps.push({ t: rot[i % rot.length], id, variant: 2 + i, distractors: pool(id) }));
   }
 
   // 4. Senaryo: bugünün kelimeleriyle aynı alandan
-  steps.push({ t: 'scenario' });
+  steps.push({ t: 'scenario', id: 'scenario' });
   const domains = [...new Set(plan.newIds.flatMap((id) => getWord(id)?.domains ?? []))];
   return { steps, newIds, patternId: p.id, domains, todayIds: plan.newIds };
 }
@@ -120,7 +192,9 @@ interface Stats {
   helpUsed: number;
   answered: number;
   reviewed: number;
-  firstRecall: Record<string, boolean>; // yeni öğe → yardımsız hatırladı mı
+  firstRecall: Record<string, boolean>; // yeni öğe → ilk denemede yardımsız hatırladı mı
+  retried: Set<string>; // oturumda tekrar edilmesi gereken öğeler
+  mastered: Set<string>; // tekrarlardan sonra sonunda doğru söylenenler
   patternUsed: boolean;
   scenario: ScenarioOutcome | null;
   blindTotal: number;
@@ -130,27 +204,46 @@ interface Stats {
 export default function Session({ kind, onExit }: { kind: Kind; onExit: () => void }) {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [built, setBuilt] = useState<Built | null>(null);
+  const [steps, setSteps] = useState<Step[]>([]);
   const [index, setIndex] = useState(0);
   const [report, setReport] = useState<{ lines: string[]; talk: string; recall: string; up: number } | null>(null);
-  const stats = useRef<Stats>({ speakingMs: 0, recallCorrect: 0, recallTotal: 0, rungUps: 0, helpUsed: 0, answered: 0, reviewed: 0, firstRecall: {}, patternUsed: false, scenario: null, blindTotal: 0, blindCorrect: 0 });
+  const stats = useRef<Stats>({
+    speakingMs: 0,
+    recallCorrect: 0,
+    recallTotal: 0,
+    rungUps: 0,
+    helpUsed: 0,
+    answered: 0,
+    reviewed: 0,
+    firstRecall: {},
+    retried: new Set(),
+    mastered: new Set(),
+    patternUsed: false,
+    scenario: null,
+    blindTotal: 0,
+    blindCorrect: 0,
+  });
   const items = useRef(new Map<string, ItemState>());
+  const retries = useRef(new Map<string, number>());
   const startedAt = useRef(new Date().toISOString());
 
   useEffect(() => {
     void (async () => {
       setSettings(await getSettings());
-      setBuilt(await buildSession(kind));
+      const b = await buildSession(kind);
+      setBuilt(b);
+      setSteps(b.steps);
     })();
   }, [kind]);
 
   if (!settings || !built)
     return (
       <main className="session" style={{ justifyContent: 'center', alignItems: 'center' }}>
-        <Bird mood="think" size={120} />
+        <Bird mood="think" size={120} say="Hazırlıyorum…" side="below" />
       </main>
     );
 
-  const step = built.steps[index];
+  const step = steps[index];
 
   async function item(id: string, type: ItemState['type']) {
     const cached = items.current.get(id);
@@ -167,61 +260,67 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     if (r.helped) stats.current.helpUsed++;
   }
 
+  /** "Öğrenene kadar": yanlışta aynı öğe birkaç adım sonra farklı bir soruyla geri gelir */
+  function scheduleRetry(st: Step) {
+    const key = `${st.t}:${st.id}`;
+    const n = retries.current.get(key) ?? 0;
+    if (n >= MAX_RETRY) return;
+    retries.current.set(key, n + 1);
+    stats.current.retried.add(st.id);
+    // Kelimede yeniden deneme hep "Türkçeden söyle" (başka bir durum), kalıpta aynı tür başka varyant
+    const again: Step = { ...st, t: PATTERN_STEPS.has(st.t) ? st.t : 'recall', variant: (st.variant ?? 0) + 1 + n, retry: n + 1, review: false };
+    setSteps((list) => {
+      const copy = [...list];
+      const at = Math.min(index + 3, copy.length - 1); // senaryodan önce
+      copy.splice(at, 0, again);
+      return copy;
+    });
+  }
+
   async function next(r: StepResult) {
     const s = stats.current;
     s.speakingMs += r.speakingMs ?? 0;
-    switch (step.t) {
-      case 'review': {
-        const it = await item(step.id, 'word');
-        applyReview(it, !!r.correct, !!r.helped);
-        await record(step.id, 'word', step.as, r);
-        s.reviewed++;
-        s.recallTotal++;
-        if (r.correct && !r.helped) s.recallCorrect++;
-        break;
-      }
-      case 'p-scene':
-        await record(step.id, 'pattern', 'recognize', r);
-        break;
-      case 'p-use':
-        await record(step.id, 'pattern', step.n === 0 ? 'recall' : 'pattern-use', r);
-        if (r.correct) s.patternUsed = true;
-        break;
-      case 'recognize':
-        await record(step.id, 'word', 'recognize', r);
-        break;
-      case 'recall':
-        await record(step.id, 'word', 'recall', r);
-        s.recallTotal++;
-        if (r.correct && !r.helped) s.recallCorrect++;
-        s.firstRecall[step.id] = !!r.correct && !r.helped;
-        break;
-      case 'catch':
-        await record(step.id, 'word', 'catch', r);
-        break;
-      case 'use':
-        await record(step.id, 'word', 'use', r);
+    const st = step;
+    const isPattern = PATTERN_STEPS.has(st.t);
+    const type: ItemState['type'] = isPattern ? 'pattern' : 'word';
+    switch (st.t) {
+      case 'scenario':
+      case 'p-card':
         break;
       case 'blind': {
-        const it = await item(step.id, 'word');
+        const it = await item(st.id, 'word');
         applyReview(it, !!r.correct, false);
         if (r.correct && isDurableEvidence(it) && recordAttempt(it, { kind: 'blind', correct: true, helped: false })) s.rungUps++;
         s.blindTotal++;
         if (r.correct) s.blindCorrect++;
-        s.speakingMs += 0;
         break;
       }
       case 'fix': {
-        const it = await item(step.id, 'error');
+        const it = await item(st.id, 'error');
         applyReview(it, !!r.correct, !!r.helped);
-        await record(step.id, 'error', 'review', r);
+        await record(st.id, 'error', 'review', r);
         s.reviewed++;
         break;
       }
-      default:
-        break;
+      default: {
+        if (st.review) {
+          const it = await item(st.id, type);
+          applyReview(it, !!r.correct, !!r.helped);
+          s.reviewed++;
+        }
+        const ladder = LADDER[st.t];
+        if (ladder) await record(st.id, type, ladder, r);
+        if (st.t === 'recall' || (st.review && !isPattern)) {
+          s.recallTotal++;
+          if (r.correct && !r.helped) s.recallCorrect++;
+        }
+        if (st.t === 'recall' && !st.retry && !st.review && built!.newIds.includes(st.id)) s.firstRecall[st.id] = !!r.correct && !r.helped;
+        if (st.retry && r.correct) s.mastered.add(st.id);
+        if (isPattern && r.correct && st.t !== 'p-scene' && st.t !== 'p-shadow') s.patternUsed = true;
+        if (RETRYABLE.has(st.t) && r.correct === false) scheduleRetry(st);
+      }
     }
-    if (index + 1 < built!.steps.length) setIndex(index + 1);
+    if (index + 1 < steps.length) setIndex(index + 1);
     else await finish();
   }
 
@@ -256,6 +355,7 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     if (s.blindTotal) lines.push(`Habersiz test: ${s.blindCorrect}/${s.blindTotal} (%${Math.round((s.blindCorrect / s.blindTotal) * 100)}) — gerçek akılda tutma.`);
     lines.push(`Bugün ${formatDuration(todayMs)} konuştun${prevDay ? ` (önceki gün ${formatDuration(prevMs)})` : ''}.`);
     if (s.recallTotal) lines.push(`${s.recallTotal} öğenin ${s.recallCorrect} tanesini yardımsız söyledin.`);
+    if (s.retried.size) lines.push(`Tekrar gereken ${s.retried.size} öğeden ${[...s.retried].filter((x) => s.mastered.has(x)).length} tanesini oturumda oturttun.`);
     if (!sc?.played) lines.push('Bugün konuşmadın: senaryo yapılmadı.');
     else if (sc.spontaneous.length) lines.push(`Senaryoda kendiliğinden: ${sc.spontaneous.slice(0, 3).join(', ')}.`);
     else if (sc.userTurns && sc.helpTurns / sc.userTurns > 0.4) lines.push(`Senaryoda çoğu turda yardım aldın (${sc.helpTurns}/${sc.userTurns}).`);
@@ -339,7 +439,8 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
   }
 
   const common = { micMode: settings.micMode, accent: settings.accent, onDone: (r: StepResult) => void next(r) };
-  const key = `${index}-${step.t}`;
+  const key = `${index}-${step.t}-${step.id}-${step.retry ?? 0}`;
+  const v = step.variant ?? 0;
   return (
     <main className="session">
       <div className="topbar">
@@ -347,22 +448,30 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
           <Icon name="close" size={26} />
         </button>
         <div className="progress">
-          <div style={{ width: `${Math.round((index / built.steps.length) * 100)}%` }} />
+          <div style={{ width: `${Math.round((index / steps.length) * 100)}%` }} />
         </div>
       </div>
       {index === 0 && <p className="muted small center">🔇 Ses yoksa sessiz modu kapat</p>}
-      {step.t === 'review' &&
-        (step.as === 'recall' ? <RecallStep key={key} id={step.id} review {...common} /> : <UseStep key={key} id={step.id} {...common} />)}
-      {step.t === 'p-scene' && <PatternSceneStep key={key} patternId={step.id} distractors={step.distractors} {...common} />}
-      {step.t === 'p-card' && <PatternCardStep key={key} patternId={step.id} {...common} />}
-      {step.t === 'p-use' && <PatternUseStep key={key} patternId={step.id} situation={step.situation} {...common} />}
+      {step.retry ? <p className="round-tag">Tekrar · öğrenene kadar</p> : null}
       {step.t === 'intro' && <IntroStep key={key} id={step.id} {...common} />}
-      {step.t === 'recognize' && <RecognizeStep key={key} id={step.id} distractors={step.distractors} {...common} />}
-      {step.t === 'recall' && <RecallStep key={key} id={step.id} {...common} />}
-      {step.t === 'catch' && <CatchStep key={key} id={step.id} distractors={step.distractors} {...common} />}
-      {step.t === 'use' && <UseStep key={key} id={step.id} {...common} />}
+      {step.t === 'recognize' && <RecognizeStep key={key} id={step.id} distractors={step.distractors ?? []} variant={v} {...common} />}
+      {step.t === 'recall' && <RecallStep key={key} id={step.id} review={step.review || !!step.retry} variant={v} {...common} />}
+      {step.t === 'catch' && <CatchStep key={key} id={step.id} distractors={step.distractors ?? []} variant={v} {...common} />}
+      {step.t === 'use' && <UseStep key={key} id={step.id} variant={v} {...common} />}
+      {step.t === 'natural' && <NaturalStep key={key} id={step.id} variant={v} {...common} />}
+      {step.t === 'colloc' && <CollocationStep key={key} id={step.id} variant={v} {...common} />}
+      {step.t === 'errhunt' && <WordErrorHuntStep key={key} id={step.id} variant={v} {...common} />}
+      {step.t === 'ownlife' && <OwnLifeStep key={key} id={step.id} {...common} />}
+      {step.t === 'explain' && <ExplainStep key={key} id={step.id} {...common} />}
+      {step.t === 'blind' && <RecallStep key={key} id={step.id} blind variant={v + 1} {...common} />}
       {step.t === 'fix' && <FixStep key={key} id={step.id} {...common} />}
-      {step.t === 'blind' && <RecallStep key={key} id={step.id} blind {...common} />}
+      {step.t === 'p-scene' && <PatternSceneStep key={key} patternId={step.id} distractors={step.distractors ?? []} {...common} />}
+      {step.t === 'p-card' && <PatternCardStep key={key} patternId={step.id} {...common} />}
+      {step.t === 'p-shadow' && <PatternShadowStep key={key} patternId={step.id} {...common} />}
+      {step.t === 'p-situation' && <PatternSituationStep key={key} patternId={step.id} variant={v} {...common} />}
+      {step.t === 'p-gap' && <PatternGapStep key={key} patternId={step.id} variant={v} {...common} />}
+      {step.t === 'p-translate' && <PatternTranslateStep key={key} patternId={step.id} variant={v} {...common} />}
+      {step.t === 'p-error' && <PatternErrorHuntStep key={key} patternId={step.id} variant={v} {...common} />}
       {step.t === 'scenario' && (
         <ScenarioPlay
           key={key}

@@ -5,6 +5,7 @@ import Bird, { type BirdMood } from '../components/Bird';
 import Character from '../components/Character';
 import Icon from '../components/Icon';
 import { getPattern, getWord } from '../lib/content';
+import { pick as pickVariant, wordDrills, type WordDrills } from '../lib/drills';
 import { containsTarget, normalize, wordDiff } from '../lib/match';
 import { shuffle } from '../lib/day';
 import { sfx } from '../lib/sfx';
@@ -24,16 +25,16 @@ interface Common {
 }
 
 const ACCENTS: Accent[] = ['en-US', 'en-GB', 'en-AU', 'en-IN'];
-const otherAccent = (a: Accent) => ACCENTS[(ACCENTS.indexOf(a) + 1) % ACCENTS.length];
+export const otherAccent = (a: Accent) => ACCENTS[(ACCENTS.indexOf(a) + 1) % ACCENTS.length];
 
 // ---------------------------------------------------------------------------
 // Ortak parçalar
 
-function Coach({ mood = 'idle', say }: { mood?: BirdMood; say: string }) {
+export function Coach({ mood = 'idle', say }: { mood?: BirdMood; say: string }) {
   return <Bird mood={mood} size={72} say={say} />;
 }
 
-function ListenButtons({ text, accent, rate = 1, auto = true, slow = true }: { text: string; accent: Accent; rate?: number; auto?: boolean; slow?: boolean }) {
+export function ListenButtons({ text, accent, rate = 1, auto = true, slow = true }: { text: string; accent: Accent; rate?: number; auto?: boolean; slow?: boolean }) {
   useEffect(() => {
     if (auto) void speak(text, { accent, rate });
     return () => stopSpeaking();
@@ -52,7 +53,7 @@ function ListenButtons({ text, accent, rate = 1, auto = true, slow = true }: { t
   );
 }
 
-function Continue({ onClick, good }: { onClick: () => void; good?: boolean }) {
+export function Continue({ onClick, good }: { onClick: () => void; good?: boolean }) {
   return (
     <div className="footer">
       <button className={`primary${good === undefined ? '' : good ? ' go' : ' stop'}`} onClick={onClick}>
@@ -62,7 +63,7 @@ function Continue({ onClick, good }: { onClick: () => void; good?: boolean }) {
   );
 }
 
-function Feedback({ good, title, children }: { good: boolean; title: string; children?: React.ReactNode }) {
+export function Feedback({ good, title, children }: { good: boolean; title: string; children?: React.ReactNode }) {
   const played = useRef(false);
   useEffect(() => {
     if (played.current) return;
@@ -80,7 +81,7 @@ function Feedback({ good, title, children }: { good: boolean; title: string; chi
   );
 }
 
-function Diff({ heard, model }: { heard: string; model: string }) {
+export function Diff({ heard, model }: { heard: string; model: string }) {
   return (
     <p className="diff">
       {wordDiff(heard, model).map((w, i) => (
@@ -92,14 +93,14 @@ function Diff({ heard, model }: { heard: string; model: string }) {
   );
 }
 
-function hintOf(answer: string) {
+export function hintOf(answer: string) {
   return answer
     .split(/\s+/)
     .map((w) => w.replace(/[a-zA-Z]/g, (c, i) => (i === 0 ? c : '_')))
     .join(' ');
 }
 
-function useChoice(correctId: string) {
+export function useChoice(correctId: string) {
   const [picked, setPicked] = useState<string | null>(null);
   const pick = (o: string) => {
     setPicked(o);
@@ -111,19 +112,40 @@ function useChoice(correctId: string) {
 }
 
 /** Cümlede kendisi de geçen çeldiricileri ayıkla (aksi halde iki doğru cevap olur) */
-function cleanDistractors(sentence: string, ids: string[]) {
+export function cleanDistractors(sentence: string, ids: string[]) {
   return ids.filter((d) => {
     const t = getWord(d)?.text;
     return t && !containsTarget(sentence, t).ok;
   });
 }
 
+/** Öğenin alıştırma bankası (temel + yapay zekâ); yüklenene kadar null */
+export function useWordDrills(id: string) {
+  const [d, setD] = useState<WordDrills | null>(null);
+  useEffect(() => {
+    let live = true;
+    void wordDrills(id).then((x) => live && setD(x));
+    return () => {
+      live = false;
+    };
+  }, [id]);
+  return d;
+}
+
+/** Hedefi gerçekten içeren cümleler (boşluk doldurma ve dinleme için) */
+export function withTarget(list: string[], target: string) {
+  const f = list.filter((x) => containsTarget(x, target).ok);
+  return f.length ? f : list;
+}
+
 // ---------------------------------------------------------------------------
 // Yeni öğeyi tanıtma
 
-export function IntroStep({ id, accent, onDone }: { id: string } & Common) {
+export function IntroStep({ id, accent, micMode, onDone }: { id: string } & Common) {
   const w = getWord(id)!;
   const [talking, setTalking] = useState(true);
+  const [said, setSaid] = useState<HeardResult | null>(null);
+  const saidOk = said ? containsTarget(said.transcript, w.text).ok : false;
   useEffect(() => {
     void (async () => {
       setTalking(true);
@@ -142,7 +164,17 @@ export function IntroStep({ id, accent, onDone }: { id: string } & Common) {
       </div>
       <p className="example">{w.examples[0]}</p>
       <ListenButtons text={w.examples[0]} accent={accent} auto={false} />
-      <Continue onClick={() => onDone({})} />
+      {!said ? (
+        <>
+          <p className="muted small center">Şimdi sen söyle: “{w.text}”</p>
+          <TalkButton mode={micMode} onResult={setSaid} label="Söyle" />
+        </>
+      ) : (
+        <Feedback good={saidOk} title={saidOk ? 'Güzel telaffuz!' : 'Bir daha dinle'}>
+          <span className="you">Sen: {said.transcript}</span>
+        </Feedback>
+      )}
+      <Continue onClick={() => onDone({ correct: saidOk, speakingMs: said?.durationMs ?? 0 })} />
     </div>
   );
 }
@@ -150,9 +182,10 @@ export function IntroStep({ id, accent, onDone }: { id: string } & Common) {
 // ---------------------------------------------------------------------------
 // 1. Tanıdı: cümleyi dinle, anlamını seç
 
-export function RecognizeStep({ id, distractors, accent, onDone }: { id: string; distractors: string[] } & Common) {
+export function RecognizeStep({ id, distractors, accent, onDone, variant = 0 }: { id: string; distractors: string[]; variant?: number } & Common) {
   const w = getWord(id)!;
-  const sentence = w.examples[1] ?? w.examples[0];
+  const d = useWordDrills(id);
+  const sentence = pickVariant(withTarget(d?.examples ?? w.examples, w.text), variant + 1) ?? w.examples[0];
   const options = useMemo(() => shuffle([id, ...cleanDistractors(sentence, distractors).slice(0, 2)]), [id, distractors, sentence]);
   const { picked, pick, cls } = useChoice(id);
   return (
@@ -175,9 +208,10 @@ export function RecognizeStep({ id, distractors, accent, onDone }: { id: string;
 // ---------------------------------------------------------------------------
 // 2. Hatırladı: Türkçe durumdan İngilizcesini söyle (ısınma tekrarı da bunu kullanır)
 
-export function RecallStep({ id, review, blind, micMode, accent, onDone }: { id: string; review?: boolean; blind?: boolean } & Common) {
+export function RecallStep({ id, review, blind, micMode, accent, onDone, variant = 0 }: { id: string; review?: boolean; blind?: boolean; variant?: number } & Common) {
   const w = getWord(id)!;
-  const task = w.sayIt[0];
+  const d = useWordDrills(id);
+  const task = pickVariant(d?.sayIt ?? w.sayIt, variant) ?? w.sayIt[0];
   const [heard, setHeard] = useState<HeardResult | null>(null);
   const [hint, setHint] = useState(false);
   const [gaveUp, setGaveUp] = useState(false);
@@ -242,9 +276,10 @@ export function RecallStep({ id, review, blind, micMode, accent, onDone }: { id:
 // ---------------------------------------------------------------------------
 // 3. Duydu: hızlı (1.25×) cümlede hangisi geçti
 
-export function CatchStep({ id, distractors, accent, onDone }: { id: string; distractors: string[] } & Common) {
+export function CatchStep({ id, distractors, accent, onDone, variant = 0 }: { id: string; distractors: string[]; variant?: number } & Common) {
   const w = getWord(id)!;
-  const sentence = w.examples[0];
+  const d = useWordDrills(id);
+  const sentence = pickVariant(withTarget(d?.examples ?? w.examples, w.text), variant) ?? w.examples[0];
   const options = useMemo(() => shuffle([id, ...cleanDistractors(sentence, distractors).slice(0, 3)]), [id, distractors, sentence]);
   const { picked, pick, cls } = useChoice(id);
   return (
@@ -275,9 +310,10 @@ function blankOut(sentence: string, target: string) {
   return sentence.replace(re2, '_____');
 }
 
-export function UseStep({ id, micMode, accent, onDone }: { id: string } & Common) {
+export function UseStep({ id, micMode, accent, onDone, variant = 0 }: { id: string; variant?: number } & Common) {
   const w = getWord(id)!;
-  const sentence = w.examples[1] ?? w.examples[0];
+  const d = useWordDrills(id);
+  const sentence = pickVariant(withTarget(d?.examples ?? w.examples, w.text), variant + 2) ?? w.examples[0];
   const blanked = blankOut(sentence, w.text);
   const [heard, setHeard] = useState<HeardResult | null>(null);
   const result = heard ? containsTarget(heard.transcript, w.text) : null;
