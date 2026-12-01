@@ -178,3 +178,32 @@ Anahtarlar sohbete yapıştırılmaz; Worker'a `wrangler secret put` ile eklenir
 | Seslendirme | 4 hedef aksanın hepsi var, kelime sınırı olayları çalışıyor | Dinleme ve etkileşimli transkript planı geçerli |
 | Seslendirme ve sessiz mod | iOS `speechSynthesis` sessiz düğmesi açıkken **ses vermez**; Web Audio ve `<audio>` ise çalar | Uygulama ilk açılışta ve sesli adımlarda "Ses gelmiyorsa sessiz modu kapat" ipucu gösterir. Gerekirse B planı: Workers AI Aura-1 ile sunucuda ses üretip Web Audio ile çalmak (ücretsiz günlük kota) |
 | Kalıcı depolama | `persisted: false` | Uygulama açılışta `navigator.storage.persist()` ister; KV yedeği şart |
+
+## 9. Kelime ve kalıp öğrenme motoru (30.11.2026, kullanıcı geri bildirimi: "yetersiz")
+
+**Sorunlar:** az tekrar, tekdüze sorular, cümle değerlendirmesi yok, kelimenin derinliği yok, kalıplar tekrar kuyruğunda değildi.
+
+**Kelime egzersizleri** (dokümandaki 7 türün hepsi):
+
+| Tür | Basamak kanıtı |
+|---|---|
+| Tanıt + sen de söyle (telaffuz) | — |
+| Dinle, anlamını seç | 1 |
+| Hangisi doğal? | 1 |
+| Eşdizim (hangi kelimeyle) | 1 |
+| Türkçe durumdan söyle (her seferinde başka durum) | 2 |
+| Hızlı konuşmada yakala (1.25×, farklı aksan) | 3 |
+| Boşluklu cümleyi söyle | 4 |
+| Hata avı (yanlış cümleyi düzelterek söyle) | 4 |
+| Kendi hayatından cümle (yapay zekâ değerlendirir) | 4 |
+| Söylemeden anlat (yapay zekâ tahmin eder) | — |
+
+**Derin oturumda yeni kelimeler turlar halinde ve karışık sırayla:** tanıt+tanı → Türkçeden söyle → doğal/eşdizim/hızlı → kullan/hata avı/kendi hayatın/anlat.
+**Öğrenene kadar:** yanlış cevap aynı oturumda 3 adım sonra farklı bir durumla geri gelir (en fazla 2 kez). Kapanışta "tekrar gereken X öğeden Y'sini oturttun".
+**Tekrarlar:** öğenin basamağına ve deneme sayısına göre her seferinde başka bir tür ve başka bir cümle.
+
+**Kalıp:** sahne → kart → dinle-tekrar et (3 varyasyon) → durumda kur (yapay zekâ değerlendirir + örnek cevap) → diyalog boşluğu → Türkçeden çeviri → Türk konuşucu hata avı. Kalıplar tekrar kuyruğunda; basamaklar: sahne 1, durum 2, diyalog 3, çeviri/hata avı 4, senaryoda kendiliğinden 5.
+
+**İçerik (kullanıcı kararı: ikisi birlikte):**
+- Temel set (`content/src/drills.*.txt` → `content/drills.*.json`): 300 kelimenin her biri için ek durum, doğal/doğal olmayan çift, eşdizim, hata avı; 67 kalıbın her biri için örnek cevaplar, 2 çeviri, diyalog, hata avı.
+- Her gün yapay zekâ o günün kelimeleri ve kalıbı için taze malzeme üretir (IndexedDB `drills`), ana ekran açılınca arka planda.

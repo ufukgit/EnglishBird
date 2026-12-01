@@ -94,7 +94,8 @@ export async function patternDrills(id: string): Promise<PatternDrills> {
   const mini = p?.miniScene ?? [];
   const d: PatternDrills = {
     situations: uniqBy(
-      [...(p?.situations ?? []).map((tr) => ({ tr, model: '' })), ...(st.situations ?? []), ...(ai.situations ?? [])],
+      // Örnek cevaplı temel set önce (aynı durumun cevapsız hali elenir)
+      [...(st.situations ?? []), ...(p?.situations ?? []).map((tr) => ({ tr, model: '' })), ...(ai.situations ?? [])],
       (x) => x.tr,
     ),
     translate: uniqBy([...(st.translate ?? []), ...(ai.translate ?? [])], (x) => x.tr),

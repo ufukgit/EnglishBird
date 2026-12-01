@@ -236,6 +236,45 @@ const wordDrills = buildWordDrills();
 write('drills.words.json', wordDrills);
 console.log(`kelime alıştırması: ${Object.keys(wordDrills).length}/${words.length} kelime`);
 
+// ---------- Alıştırma temel seti (kalıp) ----------
+function buildPatternDrills() {
+  const byText = new Map(patterns.map((p) => [p.text, p]));
+  const out = {};
+  const blocks = read('src/drills.patterns.txt').split(/\n(?=@ )/).filter((b) => b.startsWith('@ '));
+  for (const b of blocks) {
+    const lines = b.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
+    const head = lines[0].slice(2).trim();
+    const p = byText.get(head);
+    if (!p) { errors.push(`kalıp alıştırması: bilinmeyen kalıp ${head}`); continue; }
+    const d = { situations: [], translate: [], gap: [], errorHunt: [] };
+    for (const l of lines.slice(1)) {
+      const tag = l.slice(0, 2), rest = l.slice(2).trim();
+      if (tag === 'm:') {
+        const models = rest.split(' / ').map((x) => x.trim());
+        if (models.length !== p.situations.length) errors.push(`kalıp ${head}: ${models.length} örnek, ${p.situations.length} durum`);
+        models.forEach((m, i) => p.situations[i] && d.situations.push({ tr: p.situations[i], model: m }));
+      } else if (tag === 't:') {
+        const [tr, en] = rest.split(' => ').map((x) => x.trim());
+        if (!en) errors.push(`kalıp ${head}: t: biçimi`);
+        d.translate.push({ tr, en });
+      } else if (tag === 'g:') {
+        const [a, bb] = rest.split(' ## ').map((x) => x.trim());
+        if (!bb) errors.push(`kalıp ${head}: g: biçimi`);
+        d.gap.push({ a, b: bb });
+      } else if (tag === 'e:') {
+        const [wrong, right, whyTr] = rest.split(' ## ').map((x) => x.trim());
+        if (!whyTr) errors.push(`kalıp ${head}: e: biçimi`);
+        d.errorHunt.push({ wrong, right, whyTr });
+      } else errors.push(`kalıp ${head}: bilinmeyen alan ${tag}`);
+    }
+    out[p.id] = d;
+  }
+  return out;
+}
+const patternDrillsOut = buildPatternDrills();
+write('drills.patterns.json', patternDrillsOut);
+console.log(`kalıp alıştırması: ${Object.keys(patternDrillsOut).length}/${patterns.length} kalıp`);
+
 // ---------- Rapor ----------
 const byDomain = Object.fromEntries(DOMAINS.map((d) => [d, words.filter((w) => w.domains[0] === d).length]));
 const byLevel = Object.fromEntries(CEFR_ORDER.map((l) => [l, words.filter((w) => w.cefr === l).length]));
