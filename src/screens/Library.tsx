@@ -4,6 +4,7 @@ import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, t
 import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWorker } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
 import { setAsrEngine } from '../lib/asr';
+import { asrLog } from '../lib/recorder';
 import { speak, type Accent } from '../lib/voice';
 import { RUNG_NAMES } from '../lib/types';
 
@@ -80,6 +81,33 @@ function ItemList({ items, accent }: { items: ItemState[]; accent: Accent }) {
           </div>
         );
       })}
+    </div>
+  );
+}
+
+function AsrLogView() {
+  const [open, setOpen] = useState(false);
+  const log = open ? asrLog() : [];
+  return (
+    <div>
+      <button onClick={() => setOpen(!open)}>{open ? 'Gizle' : 'Son denemeleri göster'}</button>
+      {open && (
+        <pre>
+          {log.length === 0
+            ? 'Kayıt yok.'
+            : log
+                .map(
+                  (e) =>
+                    `${new Date(e.at).toLocaleTimeString('tr-TR')} ${e.engine} ${(e.ms / 1000).toFixed(1)}sn` +
+                    (e.bytes !== undefined ? ` ${Math.round(e.bytes / 1024)}KB` : '') +
+                    (e.fresh !== undefined ? (e.fresh ? ' yeni-mik' : ' aynı-mik') : '') +
+                    (e.track ? ` ${e.track}` : '') +
+                    (e.noSpeech !== undefined ? ` sessizlik:${e.noSpeech.toFixed(2)}` : '') +
+                    `\n   → ${e.text ? `"${e.text}"` : '—'}${e.error ? ` (${e.error})` : ''}`,
+                )
+                .join('\n')}
+        </pre>
+      )}
     </div>
   );
 }
@@ -222,6 +250,9 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         </button>
       </div>
       {msg && <p className="card">{msg}</p>}
+
+      <h2>Ses tanıma kaydı</h2>
+      <AsrLogView />
 
       <h2>Diğer</h2>
       <button onClick={() => (location.hash = '#/test')}>iPhone ses testi</button>

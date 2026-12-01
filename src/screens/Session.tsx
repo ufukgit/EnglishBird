@@ -6,6 +6,7 @@ import { applyReview, blindTestItems, dueItems, dueTomorrowCount, ensureItem, is
 import { notifySessionDone, workerConfigured } from '../lib/api';
 import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
+import { releaseMic } from '../lib/recorder';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 import ScenarioPlay, { type ScenarioOutcome } from './ScenarioPlay';
@@ -226,6 +227,9 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
   const items = useRef(new Map<string, ItemState>());
   const retries = useRef(new Map<string, number>());
   const startedAt = useRef(new Date().toISOString());
+
+  // Oturumdan çıkınca mikrofonu kapat
+  useEffect(() => () => releaseMic(), []);
 
   useEffect(() => {
     void (async () => {

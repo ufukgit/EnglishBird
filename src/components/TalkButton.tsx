@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { HeardResult } from '../lib/voice';
 import { asrSupported, createListener, currentAsrEngine, type ListenerLike } from '../lib/asr';
+import { logAsr } from '../lib/recorder';
 import Icon from './Icon';
 
 interface Props {
@@ -42,6 +43,7 @@ export default function TalkButton({ mode, onResult, disabled, label, lang }: Pr
     const r = await listener.current.stop();
     setBusy(false);
     listener.current = null;
+    if (currentAsrEngine() === 'safari') logAsr({ at: new Date().toISOString(), engine: 'safari', ms: r.durationMs, text: r.transcript, error: r.error });
     if (r.error === 'not-allowed' || r.error === 'service-not-allowed') {
       setDenied(true);
       return;

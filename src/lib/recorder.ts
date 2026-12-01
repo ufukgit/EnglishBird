@@ -1,11 +1,15 @@
 // Whisper ile ses tanıma: ses uygulamada kaydedilir (MediaRecorder), Worker üzerinden
 // Whisper'a gönderilir. Safari'nin ses tanıması iOS'ta ses çaldıktan sonra sessiz kalabildiği
 // için asıl yöntem budur.
+//
+// iOS notu: mikrofonu her basışta kapatıp yeniden açmak, ikinci açılışta bazen "sessiz" bir
+// mikrofon veriyor (arada uygulama ses çaldıysa). Bu yüzden mikrofon oturum boyunca açık tutulur,
+// kayıt başına yalnızca yeni bir MediaRecorder açılır; mikrofon susmuş/bitmişse yeniden alınır.
 import { getSettings } from './db';
 import { stopSpeaking, type HeardResult } from './voice';
 
 // Whisper'ın sessizlikte uydurduğu tipik cümleler
-const HALLUCINATIONS = new Set(['thank you.', 'thank you', 'thanks for watching.', 'you', 'bye.', 'bye', '.', 'thank you for watching.']);
+const HALLUCINATIONS = new Set(['thank you.', 'thank you', 'thanks for watching.', 'you', 'bye.', 'bye', '.', 'thank you for watching.', 'thanks.']);
 
 function pickMime(): { mime: string; ext: string } {
   const cands = [
@@ -17,13 +21,90 @@ function pickMime(): { mime: string; ext: string } {
   return { mime: '', ext: 'm4a' };
 }
 
+// ---------------------------------------------------------------------------
+// Paylaşılan mikrofon
+
+let shared: MediaStream | null = null;
+let suspect = false; // son kayıt boş geldiyse bir sonrakinde mikrofonu yenile
+let idleTimer: ReturnType<typeof setTimeout> | null = null;
+const IDLE_MS = 90_000;
+
+function trackOk(s: MediaStream | null) {
+  const t = s?.getAudioTracks()[0];
+  return !!t && t.readyState === 'live' && t.enabled && !t.muted;
+}
+
+async function acquireMic(): Promise<{ stream: MediaStream; fresh: boolean }> {
+  if (idleTimer) clearTimeout(idleTimer);
+  if (shared && trackOk(shared) && !suspect) return { stream: shared, fresh: false };
+  releaseMic();
+  suspect = false;
+  shared = await navigator.mediaDevices.getUserMedia({
+    audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
+  });
+  return { stream: shared, fresh: true };
+}
+
+function scheduleRelease() {
+  if (idleTimer) clearTimeout(idleTimer);
+  idleTimer = setTimeout(releaseMic, IDLE_MS);
+}
+
+/** Mikrofonu kapat (oturumdan çıkınca, uygulama arka plana geçince) */
+export function releaseMic() {
+  if (idleTimer) clearTimeout(idleTimer);
+  idleTimer = null;
+  shared?.getTracks().forEach((t) => t.stop());
+  shared = null;
+}
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') releaseMic();
+  });
+}
+
+// ---------------------------------------------------------------------------
+// Teşhis kaydı (Ayarlar → Ses tanıma kaydı)
+
+export interface AsrLogEntry {
+  at: string;
+  engine: 'whisper' | 'safari';
+  ms: number;
+  bytes?: number;
+  fresh?: boolean;
+  track?: string;
+  text: string;
+  error?: string | null;
+  noSpeech?: number;
+}
+
+const LOG_KEY = 'eb-asr-log';
+export function asrLog(): AsrLogEntry[] {
+  try {
+    return JSON.parse(localStorage.getItem(LOG_KEY) ?? '[]') as AsrLogEntry[];
+  } catch {
+    return [];
+  }
+}
+export function logAsr(e: AsrLogEntry) {
+  try {
+    localStorage.setItem(LOG_KEY, JSON.stringify([e, ...asrLog()].slice(0, 20)));
+  } catch {
+    /* depolama yok */
+  }
+}
+
+// ---------------------------------------------------------------------------
+
 export class WhisperListener {
-  private stream: MediaStream | null = null;
   private recorder: MediaRecorder | null = null;
   private chunks: Blob[] = [];
   private startedAt = 0;
   private starting: Promise<void> | null = null;
   private error: string | null = null;
+  private fresh = false;
+  private trackState = '';
 
   constructor(
     private onInterim: (text: string) => void,
@@ -42,15 +123,18 @@ export class WhisperListener {
     this.onInterim('');
     this.starting = (async () => {
       try {
-        this.stream = await navigator.mediaDevices.getUserMedia({
-          audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true },
-        });
+        const { stream, fresh } = await acquireMic();
+        this.fresh = fresh;
+        const t = stream.getAudioTracks()[0];
+        this.trackState = `${t?.readyState}${t?.muted ? '/muted' : ''}`;
         const { mime } = pickMime();
-        this.recorder = new MediaRecorder(this.stream, mime ? { mimeType: mime } : undefined);
+        this.recorder = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
         this.recorder.ondataavailable = (e) => e.data.size && this.chunks.push(e.data);
-        this.recorder.start(250);
+        // Zaman dilimi vermeden: Safari'de tek parça, eksiksiz dosya
+        this.recorder.start();
       } catch (e) {
         this.error = (e as Error).name === 'NotAllowedError' ? 'not-allowed' : (e as Error).message;
+        releaseMic();
       }
     })();
   }
@@ -60,8 +144,9 @@ export class WhisperListener {
     const durationMs = Math.round(performance.now() - this.startedAt);
     const rec = this.recorder;
     if (!rec) {
-      this.release();
-      return { transcript: '', confidence: null, durationMs, error: this.error ?? 'no-recorder' };
+      const r = { transcript: '', confidence: null, durationMs, error: this.error ?? 'no-recorder' };
+      logAsr({ at: new Date().toISOString(), engine: 'whisper', ms: durationMs, text: '', error: r.error });
+      return r;
     }
     await new Promise<void>((resolve) => {
       rec.onstop = () => resolve();
@@ -72,14 +157,22 @@ export class WhisperListener {
       }
       setTimeout(resolve, 1500);
     });
+    this.recorder = null;
+    scheduleRelease();
     const type = rec.mimeType || pickMime().mime || 'audio/mp4';
-    this.release();
     const blob = new Blob(this.chunks, { type });
-    if (blob.size < 1500 || durationMs < 400) return { transcript: '', confidence: null, durationMs, error: 'too-short' };
-    return this.transcribe(blob, durationMs);
+    if (blob.size < 1500 || durationMs < 400) {
+      suspect = blob.size < 1500 && durationMs >= 400; // uzun bastı ama veri yok: mikrofon bozuk
+      logAsr({ at: new Date().toISOString(), engine: 'whisper', ms: durationMs, bytes: blob.size, fresh: this.fresh, track: this.trackState, text: '', error: 'too-short' });
+      return { transcript: '', confidence: null, durationMs, error: 'too-short' };
+    }
+    const r = await this.transcribe(blob, durationMs);
+    if (!r.transcript) suspect = true; // ses alınamadı: bir dahaki sefere mikrofonu yenile
+    return r;
   }
 
   private async transcribe(blob: Blob, durationMs: number): Promise<HeardResult> {
+    const base: AsrLogEntry = { at: new Date().toISOString(), engine: 'whisper', ms: durationMs, bytes: blob.size, fresh: this.fresh, track: this.trackState, text: '' };
     try {
       const s = await getSettings();
       const form = new FormData();
@@ -91,20 +184,21 @@ export class WhisperListener {
         headers: { authorization: `Bearer ${s.secret}` },
         body: form,
       });
-      if (!res.ok) return { transcript: '', confidence: null, durationMs, error: `transcribe-${res.status}` };
+      if (!res.ok) {
+        logAsr({ ...base, error: `transcribe-${res.status}` });
+        return { transcript: '', confidence: null, durationMs, error: `transcribe-${res.status}` };
+      }
       const j = (await res.json()) as { text?: string; noSpeech?: number };
-      let text = (j.text ?? '').trim();
-      if ((j.noSpeech ?? 0) > 0.7 || HALLUCINATIONS.has(text.toLowerCase())) text = '';
-      return { transcript: text, confidence: j.noSpeech !== undefined ? 1 - j.noSpeech : null, durationMs, error: text ? null : 'no-speech' };
+      const raw = (j.text ?? '').trim();
+      // Sessizlik uydurmasını ayıkla; gerçek ama sessiz konuşmayı atma
+      const noSpeech = j.noSpeech ?? 0;
+      const text = HALLUCINATIONS.has(raw.toLowerCase()) || (noSpeech > 0.85 && raw.split(/\s+/).length < 3) ? '' : raw;
+      logAsr({ ...base, text: raw, noSpeech, error: text ? null : 'no-speech' });
+      return { transcript: text, confidence: 1 - noSpeech, durationMs, error: text ? null : 'no-speech' };
     } catch (e) {
+      logAsr({ ...base, error: (e as Error).message });
       return { transcript: '', confidence: null, durationMs, error: (e as Error).message };
     }
-  }
-
-  private release() {
-    this.stream?.getTracks().forEach((t) => t.stop());
-    this.stream = null;
-    this.recorder = null;
   }
 
   abort() {
@@ -113,6 +207,7 @@ export class WhisperListener {
     } catch {
       /* yok say */
     }
-    this.release();
+    this.recorder = null;
+    scheduleRelease();
   }
 }
