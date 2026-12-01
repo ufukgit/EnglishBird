@@ -410,3 +410,4 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 }
 .model-line .label { grid-column: 1 / -1; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mint-dark); font-weight: 800; }
 .round-tag { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: center; }
+.topbar .skip { min-height: 36px; padding: 4px 12px; font-size: 14px; border-bottom-width: 3px; color: var(--muted); white-space: nowrap; }

@@ -13,6 +13,7 @@ import { speak, stopSpeaking, type Accent } from '../lib/voice';
 import type { HeardResult } from '../lib/voice';
 
 export interface StepResult {
+  skipped?: boolean; // kullanıcı adımı geçti: ne doğru ne yanlış sayılır
   correct?: boolean;
   helped?: boolean;
   speakingMs?: number;

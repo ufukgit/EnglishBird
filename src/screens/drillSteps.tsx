@@ -24,7 +24,7 @@ const Loading = () => <Coach mood="think" say="…" />;
 /** Bu öğe için malzeme yoksa adımı atla (render sırasında değil, efektte) */
 function Skip({ onDone }: { onDone: (r: StepResult) => void }) {
   useEffect(() => {
-    onDone({});
+    onDone({ skipped: true });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
   return null;

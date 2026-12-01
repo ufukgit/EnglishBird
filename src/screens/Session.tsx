@@ -7,6 +7,7 @@ import { notifySessionDone, workerConfigured } from '../lib/api';
 import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
 import { releaseMic } from '../lib/recorder';
+import { stopSpeaking } from '../lib/voice';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 import ScenarioPlay, { type ScenarioOutcome } from './ScenarioPlay';
@@ -200,6 +201,7 @@ interface Stats {
   scenario: ScenarioOutcome | null;
   blindTotal: number;
   blindCorrect: number;
+  skipped: number;
 }
 
 export default function Session({ kind, onExit }: { kind: Kind; onExit: () => void }) {
@@ -223,6 +225,7 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     scenario: null,
     blindTotal: 0,
     blindCorrect: 0,
+    skipped: 0,
   });
   const items = useRef(new Map<string, ItemState>());
   const retries = useRef(new Map<string, number>());
@@ -281,10 +284,27 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     });
   }
 
+  /** Adımı geç: kayıt yok, basamak/tekrar etkisi yok; senaryoda oturumu bitirir */
+  function skip() {
+    stopSpeaking();
+    if (step.t === 'scenario') {
+      stats.current.scenario = null;
+      void finish();
+      return;
+    }
+    void next({ skipped: true });
+  }
+
   async function next(r: StepResult) {
     const s = stats.current;
     s.speakingMs += r.speakingMs ?? 0;
     const st = step;
+    if (r.skipped) {
+      s.skipped++;
+      if (index + 1 < steps.length) setIndex(index + 1);
+      else await finish();
+      return;
+    }
     const isPattern = PATTERN_STEPS.has(st.t);
     const type: ItemState['type'] = isPattern ? 'pattern' : 'word';
     switch (st.t) {
@@ -359,6 +379,7 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     if (s.blindTotal) lines.push(`Habersiz test: ${s.blindCorrect}/${s.blindTotal} (%${Math.round((s.blindCorrect / s.blindTotal) * 100)}) — gerçek akılda tutma.`);
     lines.push(`Bugün ${formatDuration(todayMs)} konuştun${prevDay ? ` (önceki gün ${formatDuration(prevMs)})` : ''}.`);
     if (s.recallTotal) lines.push(`${s.recallTotal} öğenin ${s.recallCorrect} tanesini yardımsız söyledin.`);
+    if (s.skipped >= 3) lines.push(`${s.skipped} adımı geçtin; bunlar sayılmadı.`);
     if (s.retried.size) lines.push(`Tekrar gereken ${s.retried.size} öğeden ${[...s.retried].filter((x) => s.mastered.has(x)).length} tanesini oturumda oturttun.`);
     if (!sc?.played) lines.push('Bugün konuşmadın: senaryo yapılmadı.');
     else if (sc.spontaneous.length) lines.push(`Senaryoda kendiliğinden: ${sc.spontaneous.slice(0, 3).join(', ')}.`);
@@ -454,6 +475,9 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
         <div className="progress">
           <div style={{ width: `${Math.round((index / steps.length) * 100)}%` }} />
         </div>
+        <button className="chip skip" onClick={skip} aria-label="Bu adımı geç">
+          Geç ›
+        </button>
       </div>
       {index === 0 && <p className="muted small center">🔇 Ses yoksa sessiz modu kapat</p>}
       {step.retry ? <p className="round-tag">Tekrar · öğrenene kadar</p> : null}
