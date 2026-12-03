@@ -3,6 +3,7 @@
 // Kalıp: Dinle-tekrar et, Durumda kur (değerlendirmeli), Diyalog boşluğu, Türkçeden çevir, Hata avı.
 import { useEffect, useMemo, useState } from 'react';
 import TalkButton from '../components/TalkButton';
+import { PronunciationBox, SentenceCheck } from '../components/SpeechCheck';
 import Character from '../components/Character';
 import Icon from '../components/Icon';
 import { getPattern, getWord } from '../lib/content';
@@ -178,6 +179,8 @@ export function ErrorHuntStep({ item, micMode, accent, onDone }: { item: ErrorHu
             <span className="you">Sen: {heard.transcript}</span>
             <Diff heard={heard.transcript} model={item.right} />
           </Feedback>
+          <SentenceCheck heard={heard.transcript} model={item.right} />
+          <PronunciationBox audio={heard.audio} target={item.right} accent={accent} />
           <Continue good={ok} onClick={() => onDone({ correct: ok, speakingMs: heard.durationMs })} />
         </>
       )}
@@ -228,6 +231,7 @@ export function OwnLifeStep({ id, micMode, accent, onDone }: { id: string } & Co
             </Feedback>
           )}
           <JudgeBox j={j} accent={accent} />
+          {j !== 'loading' && <PronunciationBox audio={heard.audio} target={heard.transcript} accent={accent} />}
           {j !== 'loading' && <Continue good={!!ok} onClick={() => onDone({ correct: !!ok, speakingMs: heard.durationMs })} />}
         </>
       )}
@@ -318,6 +322,7 @@ export function PatternShadowStep({ patternId, micMode, accent, onDone }: { patt
   const lines = p.variations.map((v) => v.replace(/…/g, ' ').replace(/\s+/g, ' ').trim());
   const [i, setI] = useState(0);
   const [results, setResults] = useState<boolean[]>([]);
+  const [audios, setAudios] = useState<(Blob | undefined)[]>([]);
   const [ms, setMs] = useState(0);
   const done = i >= lines.length;
   useEffect(() => {
@@ -336,6 +341,7 @@ export function PatternShadowStep({ patternId, micMode, accent, onDone }: { patt
           </div>
         ))}
       </div>
+      {i > 0 && <PronunciationBox key={i} audio={audios[i - 1]} target={lines[i - 1]} accent={accent} compact />}
       {!done ? (
         <TalkButton
           mode={micMode}
@@ -345,6 +351,7 @@ export function PatternShadowStep({ patternId, micMode, accent, onDone }: { patt
             if (ok) sfx.correct();
             else sfx.wrong();
             setResults((r) => [...r, ok]);
+            setAudios((a) => [...a, h.audio]);
             setMs((m) => m + h.durationMs);
             setI(i + 1);
           }}
@@ -415,6 +422,7 @@ function PatternSpeakTask({
             </Feedback>
           )}
           <JudgeBox j={j} model={model} accent={accent} />
+          {j !== 'loading' && <PronunciationBox audio={heard.audio} target={heard.transcript} accent={accent} />}
           {j !== 'loading' && j && model && j.better !== model && (
             <div className="model-line">
               <span className="label">Örnek</span>

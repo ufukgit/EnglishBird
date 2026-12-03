@@ -5,6 +5,7 @@ import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWor
 import { setSfxEnabled } from '../lib/sfx';
 import { setAsrEngine } from '../lib/asr';
 import { asrLog, setLivePreview } from '../lib/recorder';
+import { setPronunciationCheck } from '../lib/pronounce';
 import { speak, type Accent } from '../lib/voice';
 import { RUNG_NAMES } from '../lib/types';
 import { CUSTOM_MAX } from '../lib/srs';
@@ -308,6 +309,17 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         </button>
       </div>
       <p className="muted small">Whisper'da konuşurken söylediğin ~2 sn arayla görünür. Kapatırsan yazı yalnızca bırakınca gelir (daha az istek).</p>
+
+      <h2>Telaffuz kontrolü</h2>
+      <div className="segmented">
+        <button aria-pressed={s.pron} onClick={() => { setPronunciationCheck(true); void save({ ...s, pron: true }); }}>
+          Açık
+        </button>
+        <button aria-pressed={!s.pron} onClick={() => { setPronunciationCheck(false); void save({ ...s, pron: false }); }}>
+          Kapalı
+        </button>
+      </div>
+      <p className="muted small">Kaydın sesi dinlenir; yanlış söylediğin kelimeler doğrusuyla gösterilir. Whisper ve Worker gerekir.</p>
 
       <h2>Mikrofon</h2>
       <div className="segmented">

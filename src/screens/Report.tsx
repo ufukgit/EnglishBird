@@ -6,12 +6,15 @@ import { RUNG_NAMES, type Rung } from '../lib/types';
 export default function Report() {
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [rungs, setRungs] = useState<number[]>([]);
+  const [pron, setPron] = useState<{ word: string; count: number; heard: string; correct: string; ipa: string }[]>([]);
   const [gate, setGate] = useState<{ days: number; blind: { day: string; total: number; correct: number }[] }>({ days: 0, blind: [] });
 
   useEffect(() => {
     void (async () => {
       setSessions((await allSessions()).sort((a, b) => b.startedAt.localeCompare(a.startedAt)));
       setGate({ days: ((await getMeta('doneDays')) ?? []).length, blind: (await getMeta('blindTests')) ?? [] });
+      const pi = (await getMeta('pronIssues')) ?? {};
+      setPron(Object.entries(pi).map(([word, v]) => ({ word, ...v })).sort((a, b) => b.count - a.count).slice(0, 6));
       const items = await allItems();
       setRungs([0, 1, 2, 3, 4, 5, 6].map((r) => items.filter((i) => i.type === 'word' && i.rung === r).length));
     })();
@@ -54,6 +57,23 @@ export default function Report() {
           <span className="k">habersiz test</span>
         </div>
       </div>
+
+      {pron.length > 0 && (
+        <>
+          <h2>Telaffuz: en çok zorlandıkların</h2>
+          <div className="card">
+            {pron.map((p) => (
+              <div key={p.word} className="day-row">
+                <b>{p.word}</b>
+                <span>
+                  <span className="bad">{p.heard}</span> → <span className="ok">{p.correct}</span> <span className="muted small">{p.ipa}</span>
+                </span>
+                <span className="muted">{p.count}×</span>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
 
       <h2>Merdiven</h2>
       <div className="card ladder">

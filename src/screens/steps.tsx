@@ -1,6 +1,7 @@
 // Oturum adımları. Her adım tek bir görev gösterir; yönergeyi maskot kısa bir tepkiyle verir.
 import { useEffect, useMemo, useRef, useState } from 'react';
 import TalkButton from '../components/TalkButton';
+import { hasMissing, PronunciationBox, SentenceCheck } from '../components/SpeechCheck';
 import Bird, { type BirdMood } from '../components/Bird';
 import Character from '../components/Character';
 import Icon from '../components/Icon';
@@ -65,7 +66,7 @@ export function Continue({ onClick, good }: { onClick: () => void; good?: boolea
   );
 }
 
-export function Feedback({ good, title, children }: { good: boolean; title: string; children?: React.ReactNode }) {
+export function Feedback({ good, warn, title, children }: { good: boolean; warn?: boolean; title: string; children?: React.ReactNode }) {
   const played = useRef(false);
   useEffect(() => {
     if (played.current) return;
@@ -74,9 +75,9 @@ export function Feedback({ good, title, children }: { good: boolean; title: stri
     else sfx.wrong();
   }, [good]);
   return (
-    <div className={`feedback ${good ? 'good' : 'bad'}`}>
+    <div className={`feedback ${warn ? 'warn' : good ? 'good' : 'bad'}`}>
       <div className="title">
-        <Icon name={good ? 'check' : 'close'} size={26} stroke={3} /> {title}
+        <Icon name={warn ? 'bulb' : good ? 'check' : 'close'} size={26} stroke={3} /> {title}
       </div>
       {children}
     </div>
@@ -172,9 +173,12 @@ export function IntroStep({ id, accent, micMode, onDone }: { id: string } & Comm
           <TalkButton mode={micMode} onResult={setSaid} label="Söyle" />
         </>
       ) : (
-        <Feedback good={saidOk} title={saidOk ? 'Güzel telaffuz!' : 'Bir daha dinle'}>
-          <span className="you">Sen: {said.transcript}</span>
-        </Feedback>
+        <>
+          <Feedback good={saidOk} title={saidOk ? 'Duyuldu!' : 'Bir daha dinle'}>
+            <span className="you">Sen: {said.transcript}</span>
+          </Feedback>
+          <PronunciationBox audio={said.audio} target={w.text} accent={accent} />
+        </>
       )}
       <Continue onClick={() => onDone({ correct: saidOk, speakingMs: said?.durationMs ?? 0 })} />
     </div>
@@ -219,13 +223,14 @@ export function RecallStep({ id, review, blind, micMode, accent, onDone, variant
   const [gaveUp, setGaveUp] = useState(false);
   const [practice, setPractice] = useState<HeardResult | null>(null);
   const result = heard ? containsTarget(heard.transcript, w.text) : null;
+  const almost = !!result?.ok && !!heard && hasMissing(heard.transcript, task.en);
   const finished = gaveUp || !!heard;
 
   useEffect(() => {
     if (finished) void speak(task.en, { accent });
   }, [finished, task.en, accent]);
 
-  const mood: BirdMood = !finished ? 'think' : result?.ok ? 'happy' : 'sad';
+  const mood: BirdMood = !finished ? 'think' : almost ? 'think' : result?.ok ? 'happy' : 'sad';
   return (
     <div className="step">
       <Coach mood={mood} say={blind ? 'Sürpriz test!' : review ? 'Hatırla! İngilizce?' : 'İngilizce söyle!'} />
@@ -248,17 +253,29 @@ export function RecallStep({ id, review, blind, micMode, accent, onDone, variant
       )}
       {finished && (
         <>
-          <Feedback good={!!result?.ok} title={result?.ok ? 'Doğru!' : heard?.transcript ? 'Tam değil' : gaveUp ? 'Şöyle:' : 'Duyamadım'}>
+          <Feedback
+            good={!!result?.ok}
+            warn={almost}
+            title={almost ? 'Neredeyse! Eksik var' : result?.ok ? 'Doğru!' : heard?.transcript ? 'Tam değil' : gaveUp ? 'Şöyle:' : 'Duyamadım'}
+          >
             {heard?.transcript && <span className="you">Sen: {heard.transcript}</span>}
             <Diff heard={heard?.transcript ?? ''} model={task.en} />
           </Feedback>
+          {heard && <SentenceCheck heard={heard.transcript} model={task.en} />}
+          {heard && <PronunciationBox audio={heard.audio} target={task.en} accent={accent} />}
           <div className="row center">
             <button className="round small soft" aria-label="Dinle" onClick={() => void speak(task.en, { accent })}>
               <Icon name="speaker" size={24} />
             </button>
           </div>
-          {!result?.ok && !practice && <TalkButton mode={micMode} onResult={setPractice} label="Tekrar et" />}
-          {practice && <p className="interim">{practice.transcript || '—'}</p>}
+          {(!result?.ok || almost) && !practice && <TalkButton mode={micMode} onResult={setPractice} label="Doğrusunu tekrar et" />}
+          {practice && (
+            <>
+              <p className="interim">{practice.transcript || '—'}</p>
+              <SentenceCheck heard={practice.transcript} model={task.en} />
+              <PronunciationBox audio={practice.audio} target={task.en} accent={accent} compact />
+            </>
+          )}
           <Continue
             good={!!result?.ok}
             onClick={() =>
@@ -328,10 +345,16 @@ export function UseStep({ id, micMode, accent, onDone, variant = 0 }: { id: stri
         <TalkButton mode={micMode} onResult={setHeard} />
       ) : (
         <>
-          <Feedback good={!!result?.ok} title={result?.ok ? 'Harika!' : 'Tam değil'}>
+          <Feedback
+            good={!!result?.ok}
+            warn={!!result?.ok && hasMissing(heard.transcript, sentence)}
+            title={result?.ok ? (hasMissing(heard.transcript, sentence) ? 'Neredeyse! Eksik var' : 'Harika!') : 'Tam değil'}
+          >
             {heard.transcript && <span className="you">Sen: {heard.transcript}</span>}
             <Diff heard={heard.transcript} model={sentence} />
           </Feedback>
+          <SentenceCheck heard={heard.transcript} model={sentence} />
+          <PronunciationBox audio={heard.audio} target={sentence} accent={accent} />
           <div className="row center">
             <button className="round small soft" aria-label="Dinle" onClick={() => void speak(sentence, { accent })}>
               <Icon name="speaker" size={24} />
@@ -502,6 +525,8 @@ export function FixStep({ id, micMode, accent, onDone }: { id: string } & Common
           <Feedback good={ok} title={ok ? 'Düzelttin!' : 'Tam değil'}>
             <span className="you">Sen: {heard.transcript || '—'}</span>
           </Feedback>
+          <SentenceCheck heard={heard.transcript} model={err.better} />
+          <PronunciationBox audio={heard.audio} target={err.better} accent={accent} />
           <div className="row center">
             <button className="round small soft" aria-label="Dinle" onClick={() => void speak(err.better, { accent })}>
               <Icon name="speaker" size={24} />

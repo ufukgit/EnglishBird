@@ -60,6 +60,8 @@ export default {
           return withCors(await chat(env, (await request.json()) as ChatRequest), cors);
         case 'POST /api/transcribe':
           return withCors(await transcribe(env, request), cors);
+        case 'POST /api/pronounce':
+          return withCors(await pronounce(env, request), cors);
         case 'GET /api/backup': {
           const data = await env.STORE.get('backup');
           return new Response(data ?? 'null', { headers: { ...cors, 'content-type': 'application/json' } });
@@ -247,6 +249,65 @@ async function chat(env: Env, req: ChatRequest): Promise<Response> {
 
 // Ses → metin. Önce Groq Whisper, olmazsa Workers AI Whisper. Sade bir JSON döner:
 // { text, words: [{word, start, end}], noSpeech: 0..1, provider }
+// Telaffuz değerlendirmesi: ses + hedef cümle → Gemini (sesi doğrudan dinler).
+// Yazıya dökme (Whisper) yanlış telaffuzu doğru kelimeye çevirdiği için ses gerekir.
+const PRONOUNCE_PROMPT = (target: string, accent: string) => `You are a strict but kind pronunciation coach for a Turkish speaker learning English.
+Listen to the audio. The learner was trying to say exactly: "${target}"
+Compare what you HEAR with standard ${accent} pronunciation, word by word.
+
+Flag only real, audible problems a native listener would notice: wrong vowel, wrong stress, th→t/s/d, w↔v, missing or added final consonant, silent letters pronounced (e.g. the "l" in "walk"), Turkish-style vowel insertion, "-ious/-tion" endings, etc.
+Also list words from the target that were missing or replaced, and extra words that were added.
+
+For each problem give:
+- word: the target word
+- heard: how it actually sounded, written with Turkish letters (e.g. "deliışıs")
+- correct: a Turkish-friendly respelling of the right pronunciation with the stressed syllable in CAPITALS (e.g. "dı-LI-şıs")
+- ipa: standard IPA
+- tipTr: one short practical tip in Turkish (mouth/tongue/stress)
+
+Return ONLY JSON:
+{"score": 0-100, "problems": [{"word": "", "heard": "", "correct": "", "ipa": "", "tipTr": ""}], "missing": ["..."], "extra": ["..."], "summaryTr": "one short Turkish sentence"}
+If the audio is silent or unclear, return {"score": 0, "problems": [], "missing": [], "extra": [], "summaryTr": "Ses anlaşılamadı."}`;
+
+async function pronounce(env: Env, request: Request): Promise<Response> {
+  if (!env.GEMINI_API_KEY) return json({ error: 'GEMINI_API_KEY missing' }, 500);
+  const form = await request.formData();
+  const file = form.get('file') as File | null;
+  const target = String(form.get('target') ?? '').slice(0, 300);
+  const accent = String(form.get('accent') ?? 'American');
+  if (!file || !target) return json({ error: 'file and target required' }, 400);
+  const bytes = new Uint8Array(await file.arrayBuffer());
+  let bin = '';
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  const body = JSON.stringify({
+    contents: [{ parts: [{ inline_data: { mime_type: file.type || 'audio/wav', data: btoa(bin) } }, { text: PRONOUNCE_PROMPT(target, accent) }] }],
+    generationConfig: { responseMimeType: 'application/json', temperature: 0.2 },
+  });
+  const errors: string[] = [];
+  // Önce Flash-Lite (günlük kota yüksek), olmazsa Flash
+  for (const model of [env.GEMINI_LITE_MODEL, env.GEMINI_MODEL]) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${env.GEMINI_API_KEY}`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body,
+    });
+    if (res.ok) {
+      const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+      const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+      try {
+        const start = text.indexOf('{');
+        const out = JSON.parse(text.slice(start, text.lastIndexOf('}') + 1));
+        return json({ ...out, provider: model });
+      } catch {
+        errors.push(`${model}: cevap okunamadı`);
+        continue;
+      }
+    }
+    errors.push(`${model}: ${res.status} ${(await res.text()).slice(0, 150)}`);
+  }
+  return json({ error: 'pronounce failed', details: errors }, 502);
+}
+
 async function transcribe(env: Env, request: Request): Promise<Response> {
   const form = await request.formData();
   const file = form.get('file') as File | null;

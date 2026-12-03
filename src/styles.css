@@ -471,3 +471,25 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .model-line .diff { margin: 0; font-size: 18px; }
 .interim.live { display: flex; gap: 8px; align-items: baseline; justify-content: center; flex-wrap: wrap; max-width: 100%; }
 .rec-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--coral); animation: pulse 1s ease-in-out infinite; flex-shrink: 0; align-self: center; }
+
+/* ---------- Telaffuz ve cümle karşılaştırması ---------- */
+.sent-check { background: var(--surface); border: 2px solid var(--line); border-radius: 16px; padding: 8px 12px; }
+.sent-check p { margin: 4px 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.sent-check .lbl { font-size: 12px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-right: 2px; }
+.tok { font-weight: 800; border-radius: 10px; padding: 2px 8px; font-size: 16px; }
+.tok.miss { background: var(--coral-soft); color: var(--coral-dark); }
+.tok.extra { background: #fff4d6; color: #8a6200; text-decoration: line-through; }
+@media (prefers-color-scheme: dark) { .tok.extra { background: #3a2f12; color: #ffe39a; } }
+.pron { background: var(--surface); border: 2px solid var(--sun); border-radius: 18px; padding: 10px 14px; }
+.pron.ok { border-color: var(--mint); color: var(--mint-dark); font-weight: 600; }
+.pron-head { margin: 0 0 6px; }
+.pron-item { border-top: 2px solid var(--line); padding: 6px 0; }
+.pron-item:first-of-type { border-top: none; }
+.pron-item p { margin: 2px 0; }
+.pron-word { display: flex; align-items: center; justify-content: space-between; font-size: 20px; }
+.pron-word .round.small { width: 36px; height: 36px; border-bottom-width: 3px; }
+.pron .said { color: var(--coral-dark); font-weight: 700; }
+.pron .right { color: var(--mint-dark); font-weight: 800; }
+.pron-loading { margin: 0; }
+.feedback.warn { background: #fff4d6; color: #8a6200; }
+@media (prefers-color-scheme: dark) { .feedback.warn { background: #3a2f12; color: #ffe39a; } }

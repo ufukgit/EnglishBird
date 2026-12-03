@@ -74,13 +74,14 @@ export interface Settings {
   sfx: boolean;
   asr: 'whisper' | 'safari';
   live: boolean; // konuşurken canlı yazı (Whisper'a ara istekler)
+  pron: boolean; // telaffuz değerlendirmesi (Gemini, sesin kendisi)
   micMode: 'hold' | 'tap';
   accent: 'en-US' | 'en-GB' | 'en-AU' | 'en-IN';
   workerUrl: string;
   secret: string;
 }
 
-export const DEFAULT_SETTINGS: Settings = { level: 'A2', sfx: true, asr: 'whisper', live: true, micMode: 'hold', accent: 'en-US', workerUrl: '', secret: '' };
+export const DEFAULT_SETTINGS: Settings = { level: 'A2', sfx: true, asr: 'whisper', live: true, pron: true, micMode: 'hold', accent: 'en-US', workerUrl: '', secret: '' };
 
 export interface DayPlan {
   day: string;
@@ -101,6 +102,7 @@ interface MetaMap {
   scenarioHistory: { id: string; base: string; day: string; success: boolean }[];
   blindTests: { day: string; total: number; correct: number }[];
   customReview: { type: 'word' | 'pattern'; ids: string[] };
+  pronIssues: Record<string, { count: number; heard: string; correct: string; ipa: string; at: string }>;
 }
 
 export interface DrillCache {

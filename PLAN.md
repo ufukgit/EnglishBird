@@ -234,3 +234,10 @@ Görevler dönüşümlü: kendi hayatından serbest cümle / Türkçe durumu bu 
 Yazılanı yapay zekâ değerlendirir (`content/prompts/write-judge.md`): kelimeler doğru kullanıldı mı, dilbilgisi, yazım; doğal hali farkları vurgulanarak ve Türkçe açıklamayla gösterilir.
 Yanlışsa bir kez düzeltip tekrar yazılabilir; ilk denemedeki düzeltme hata kartı olarak tekrar kuyruğuna girer. Doğru yazım 4. basamak kanıtıdır.
 Pratiktir (günü bitirmez). Worker yoksa yalnızca kelimenin geçip geçmediği kontrol edilir ve örnek cümle gösterilir.
+
+## 14. Telaffuz ve eksik kelime geri bildirimi (04.12.2026, kullanıcı geri bildirimi)
+
+Sorun: Whisper yanlış telaffuzu doğru kelimeye çeviriyordu ("deliışıs" → "delicious"); cevap yalnızca hedef kelimeye bakılarak doğru sayılıyordu ("I am full for dessert" → doğru).
+- **Eksik/fazla kelimeler:** cevap örnek cümleyle kelime kelime karşılaştırılır (Eksik / Fazla-farklı). Hedef kelime doğru ama eksik varsa "Neredeyse! Eksik var" ve "Doğrusunu tekrar et".
+- **Telaffuz:** kayıt telefonda 16 kHz WAV'a çevrilir, Worker `/api/pronounce` → Gemini (Flash-Lite, olmazsa Flash) sesi dinler; hatalı kelimeler "sen: … → doğrusu: … /IPA/ + Türkçe ipucu" ve yavaş dinleme ile gösterilir. Kelime tanıtımı, Türkçeden söyle, boşluk, hata avı, düzelt, dinle-tekrar et, kalıpla kur ve kendi cümlende çalışır (senaryoda değil).
+- Rapor: "Telaffuz: en çok zorlandıkların". Ayarlar'dan kapatılabilir.

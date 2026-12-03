@@ -79,6 +79,7 @@ export interface HeardResult {
   confidence: number | null;
   durationMs: number;
   error: string | null;
+  audio?: Blob; // Whisper modunda kaydın kendisi (telaffuz değerlendirmesi için)
 }
 
 export class Listener {

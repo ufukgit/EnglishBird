@@ -243,7 +243,7 @@ export class WhisperListener {
       logAsr({ at: new Date().toISOString(), engine: 'whisper', ms: durationMs, bytes: blob.size, fresh: this.fresh, track: this.trackState, text: '', error: 'too-short' });
       return { transcript: '', confidence: null, durationMs, error: 'too-short' };
     }
-    const r = await this.transcribe(blob, durationMs);
+    const r = { ...(await this.transcribe(blob, durationMs)), audio: blob };
     if (!r.transcript) suspect = true; // ses alınamadı: bir dahaki sefere mikrofonu yenile
     return r;
   }
