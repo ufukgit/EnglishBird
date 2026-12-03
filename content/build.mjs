@@ -126,19 +126,37 @@ console.log(`kalıp: ${patterns.length}`, Object.fromEntries(CEFR_ORDER.map((l) 
 // ---------- Senaryolar ----------
 const TWISTS = ['misunderstanding', 'plan-breaks', 'difficult-person', 'your-mistake', 'cultural-trap', 'saying-no', 'topic-drift', 'vague-answer', 'interruption', 'grey-area', 'emotion', 'unexpected-request', 'none'];
 const DOMAIN_CODE = { food: 'FOD', shopping: 'SHP', transport: 'TRN', travel: 'TRV', health: 'HLT', home: 'HOM', services: 'SRV', work: 'WRK', social: 'SOC', phone: 'PHN', conflict: 'CNF', opinion: 'OPN' };
-function buildScenarios(file, modality) {
+// Birden çok dosya: scenarios.speaking.txt, scenarios.speaking.2.txt, … Temel durum numarası alan başına
+// dosyalar arasında devam eder (mevcut kimlikler değişmez).
+function buildScenarios(files, modality) {
+  const out = [];
+  const baseCount = {};
+  const seenBase = new Set();
+  for (const file of files) out.push(...buildScenarioFile(file, modality, baseCount, seenBase));
+  const ids = new Set();
+  for (const s of out) {
+    if (ids.has(s.id)) errors.push(`senaryo kimliği tekrar: ${s.id}`);
+    ids.add(s.id);
+  }
+  return out;
+}
+function buildScenarioFile(file, modality, baseCount, seenBase) {
   const out = [];
   let domain = null, base = null, baseNo = 0, variant = 0;
   read(file).split('\n').forEach((raw, i) => {
     const line = raw.trim();
     const at = `${file}:${i + 1}`;
     if (!line || line.startsWith('# ')) return;
-    if (line.startsWith('## ')) { domain = line.slice(3).trim(); baseNo = 0; if (!DOMAINS.includes(domain)) errors.push(`${at} alan ${domain}`); return; }
+    if (line.startsWith('## ')) { domain = line.slice(3).trim(); if (!DOMAINS.includes(domain)) errors.push(`${at} alan ${domain}`); return; }
     if (line.startsWith('= ')) {
       const [situation, userRole, aiRole, goal, functions] = line.slice(2).split(' | ').map((s) => s.trim());
       if (!functions) errors.push(`${at} temel durum eksik`);
       base = { situation, userRole, aiRole, goal, functions: functions.split(',').map((s) => s.trim()) };
-      baseNo++; variant = 0;
+      const key = `${domain}|${situation.toLowerCase()}`;
+      if (seenBase.has(key)) errors.push(`${at} aynı temel durum tekrar: ${situation}`);
+      seenBase.add(key);
+      baseCount[domain] = (baseCount[domain] ?? 0) + 1;
+      baseNo = baseCount[domain]; variant = 0;
       return;
     }
     if (line.startsWith('- ')) {
@@ -157,7 +175,8 @@ function buildScenarios(file, modality) {
   });
   return out;
 }
-const speaking = buildScenarios('src/scenarios.speaking.txt', 'speaking');
+const speakingFiles = ['src/scenarios.speaking.txt', ...readdirSync(join(here, 'src')).filter((f) => /^scenarios\.speaking\.\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.split('.')[2]) - parseInt(b.split('.')[2])).map((f) => 'src/' + f)];
+const speaking = buildScenarios(speakingFiles, 'speaking');
 write('scenarios.speaking.json', speaking);
 console.log(`konuşma senaryosu: ${speaking.length}`, Object.fromEntries(CEFR_ORDER.map((l) => [l, speaking.filter((s) => s.cefr === l).length])));
 console.log('  olay:', Object.fromEntries(TWISTS.map((t) => [t, speaking.filter((s) => s.twistType === t).length])));
