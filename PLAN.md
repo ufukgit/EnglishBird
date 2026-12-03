@@ -207,3 +207,9 @@ Anahtarlar sohbete yapıştırılmaz; Worker'a `wrangler secret put` ile eklenir
 **İçerik (kullanıcı kararı: ikisi birlikte):**
 - Temel set (`content/src/drills.*.txt` → `content/drills.*.json`): 300 kelimenin her biri için ek durum, doğal/doğal olmayan çift, eşdizim, hata avı; 67 kalıbın her biri için örnek cevaplar, 2 çeviri, diyalog, hata avı.
 - Her gün yapay zekâ o günün kelimeleri ve kalıbı için taze malzeme üretir (IndexedDB `drills`), ana ekran açılınca arka planda.
+
+## 10. Kelime tekrarı etkinliği (03.12.2026, kullanıcı isteği)
+
+Ana ekranda **Kelime tekrarı** → kaynak seç: Vadesi gelenler / Zorlandıkların (düşük basamak ya da son denemelerde < %60) / Bugün öğrendiklerin / Karışık.
+En fazla 10 kelime, her biri üç turda başka bir yönden: Türkçeden söyle → doğal mı / eşdizim / hızlı dinleme / tanıma → kullan / hata avı / kendi hayatından / söylemeden anlat. Öğrenene kadar döngüsü ve "Geç" geçerli.
+Pratiktir: yalnızca vadesi gelen kelimeler tekrar takvimini günceller; günü "tamam" saymaz, hatırlatmayı durdurmaz.

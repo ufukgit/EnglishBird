@@ -4,6 +4,8 @@ import Home from './screens/Home';
 import Session from './screens/Session';
 import Report from './screens/Report';
 import Library from './screens/Library';
+import ReviewMenu from './screens/ReviewMenu';
+import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
 import { setSfxEnabled } from './lib/sfx';
@@ -35,14 +37,17 @@ export default function App() {
   }, []);
 
   if (hash === '#/test') return <SpeechTest />;
+  if (hash === '#/review') return <ReviewMenu start={(src) => go(`#/session/review/${src}`)} back={() => go('#/')} />;
+  const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed)$/);
+  if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go('#/review')} />;
   const sessionMatch = hash.match(/^#\/session\/(quick|deep|extra)$/);
-  if (sessionMatch) return <Session kind={sessionMatch[1] as 'quick' | 'deep' | 'extra'} onExit={() => go('#/')} />;
+  if (sessionMatch) return <Session key={hash} kind={sessionMatch[1] as 'quick' | 'deep' | 'extra'} onExit={() => go('#/')} />;
 
   const tab = hash === '#/report' ? 'report' : hash === '#/library' ? 'library' : 'home';
   return (
     <>
       <div className="page">
-        {tab === 'home' && <Home start={(k) => go(`#/session/${k}`)} />}
+        {tab === 'home' && <Home start={(k) => go(k === 'review' ? '#/review' : `#/session/${k}`)} />}
         {tab === 'report' && <Report />}
         {tab === 'library' && <Library />}
       </div>

@@ -2,8 +2,8 @@ import { useEffect, useRef, useState } from 'react';
 import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, allSessions, getSettings, putSession, type ExerciseKind, type ItemState, type SessionRecord, type Settings } from '../lib/db';
 import { formatDuration, sessionDay, shuffle } from '../lib/day';
-import { applyReview, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
-import { notifySessionDone, workerConfigured } from '../lib/api';
+import { applyReview, reviewPools, type ReviewSource, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
+import { backupToCloud, notifySessionDone, workerConfigured } from '../lib/api';
 import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
 import { releaseMic } from '../lib/recorder';
@@ -25,7 +25,7 @@ import {
   WordErrorHuntStep,
 } from './drillSteps';
 
-type Kind = 'quick' | 'deep' | 'extra';
+type Kind = 'quick' | 'deep' | 'extra' | 'review';
 
 type StepType =
   | 'intro'
@@ -109,7 +109,29 @@ function reviewSteps(it: ItemState, ai: boolean, pool: (x: string) => string[]):
   return [{ t: spoken[n % spoken.length], id, variant: n, review: true }];
 }
 
-async function buildSession(kind: Kind): Promise<Built> {
+/** Kelime tekrarı: seçilen kelimeler üç turda, her tur başka bir yönden */
+async function buildReview(source: ReviewSource): Promise<Built> {
+  const ai = await workerConfigured();
+  const pools = await reviewPools();
+  const ids = pools[source].slice(0, 10);
+  const dueSet = new Set(pools.due);
+  await withTimeout(ensureDailyDrills(ids, null), 6000);
+  const pool = (exclude: string) => shuffle(WORDS.map((w) => w.id)).filter((x) => x !== exclude).slice(0, 6);
+  const n = async (id: string) => (await ensureItem(id, 'word')).attempts.length;
+  const steps: Step[] = [];
+  // Tur 1: Türkçeden söyle (vadesi gelenler burada tekrar takvimini günceller)
+  for (const id of shuffle(ids)) steps.push({ t: 'recall', id, variant: await n(id), review: dueSet.has(id) });
+  // Tur 2: tanıma ve dinleme yönü
+  const r2: StepType[] = ['natural', 'colloc', 'catch', 'recognize'];
+  for (const [i, id] of shuffle(ids).entries()) steps.push({ t: r2[(i + (await n(id))) % r2.length], id, variant: (await n(id)) + 1, distractors: pool(id) });
+  // Tur 3: üretim yönü
+  const r3: StepType[] = ai ? ['use', 'errhunt', 'ownlife', 'explain'] : ['use', 'errhunt'];
+  for (const [i, id] of shuffle(ids).entries()) steps.push({ t: r3[(i + (await n(id))) % r3.length], id, variant: (await n(id)) + 2 });
+  return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
+}
+
+async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<Built> {
+  if (kind === 'review') return buildReview(source);
   const plan = await getTodayPlan();
   const deep = kind === 'deep';
   const ai = await workerConfigured();
@@ -204,7 +226,7 @@ interface Stats {
   skipped: number;
 }
 
-export default function Session({ kind, onExit }: { kind: Kind; onExit: () => void }) {
+export default function Session({ kind, source, onExit }: { kind: Kind; source?: ReviewSource; onExit: () => void }) {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [built, setBuilt] = useState<Built | null>(null);
   const [steps, setSteps] = useState<Step[]>([]);
@@ -237,11 +259,11 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
   useEffect(() => {
     void (async () => {
       setSettings(await getSettings());
-      const b = await buildSession(kind);
+      const b = await buildSession(kind, source);
       setBuilt(b);
       setSteps(b.steps);
     })();
-  }, [kind]);
+  }, [kind, source]);
 
   if (!settings || !built)
     return (
@@ -355,8 +377,10 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
       const it = await item(id, 'word');
       if (!it.card) scheduleFirstDay(it, s.firstRecall[id] ?? false);
     }
-    const pat = await item(built!.patternId, 'pattern');
-    if (!pat.card) scheduleFirstDay(pat, s.patternUsed);
+    if (built!.patternId) {
+      const pat = await item(built!.patternId, 'pattern');
+      if (!pat.card) scheduleFirstDay(pat, s.patternUsed);
+    }
     for (const it of items.current.values()) await putItem(it);
     // Senaryodan gelen yeni hata kartları ertesi gün tekrar
     for (const e of (await allItems()).filter((x) => x.type === 'error' && !x.card)) {
@@ -381,7 +405,10 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
     if (s.recallTotal) lines.push(`${s.recallTotal} öğenin ${s.recallCorrect} tanesini yardımsız söyledin.`);
     if (s.skipped >= 3) lines.push(`${s.skipped} adımı geçtin; bunlar sayılmadı.`);
     if (s.retried.size) lines.push(`Tekrar gereken ${s.retried.size} öğeden ${[...s.retried].filter((x) => s.mastered.has(x)).length} tanesini oturumda oturttun.`);
-    if (!sc?.played) lines.push('Bugün konuşmadın: senaryo yapılmadı.');
+    if (kind === 'review') {
+      const studied = new Set(steps.map((x) => x.id));
+      lines.push(`${studied.size} kelimeyi üç farklı yönden tekrar ettin.`);
+    } else if (!sc?.played) lines.push('Bugün konuşmadın: senaryo yapılmadı.');
     else if (sc.spontaneous.length) lines.push(`Senaryoda kendiliğinden: ${sc.spontaneous.slice(0, 3).join(', ')}.`);
     else if (sc.userTurns && sc.helpTurns / sc.userTurns > 0.4) lines.push(`Senaryoda çoğu turda yardım aldın (${sc.helpTurns}/${sc.userTurns}).`);
     else lines.push(sc.success ? 'Senaryonun amacına ulaştın.' : 'Senaryonun amacına ulaşamadın.');
@@ -415,8 +442,11 @@ export default function Session({ kind, onExit }: { kind: Kind; onExit: () => vo
       reportLines: lines.slice(0, 5),
     };
     await putSession(rec);
-    await markDayDone();
-    void notifySessionDone(day);
+    // Kelime tekrarı günlük oturumun yerine geçmez: günü bitmiş saymaz, hatırlatmayı durdurmaz
+    if (kind !== 'review') {
+      await markDayDone();
+      void notifySessionDone(day);
+    } else void backupToCloud().catch(() => undefined);
     sfx.finish();
     setReport({
       lines: lines.filter((l) => !l.endsWith('konuştun.') && !/konuştun \(önceki gün/.test(l) && !/öğenin .* yardımsız/.test(l)).slice(0, 3),

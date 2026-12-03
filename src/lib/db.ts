@@ -51,7 +51,7 @@ export interface ItemState {
 export interface SessionRecord {
   id: string;
   day: string;
-  kind: 'quick' | 'deep' | 'extra';
+  kind: 'quick' | 'deep' | 'extra' | 'review';
   startedAt: string;
   endedAt?: string;
   speakingMs: number;

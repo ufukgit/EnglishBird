@@ -167,3 +167,27 @@ export async function saveBlindTest(total: number, correct: number) {
   const tests = (await getMeta('blindTests')) ?? [];
   await setMeta('blindTests', [...tests, { day: sessionDay(), total, correct }].slice(-60));
 }
+
+// ---------------------------------------------------------------------------
+// Kelime tekrarı (ayrı etkinlik): hangi kelimeler?
+
+export type ReviewSource = 'due' | 'weak' | 'today' | 'mixed';
+
+/** Son denemelerdeki doğruluk (0–1); deneme yoksa 0 */
+export function accuracy(it: ItemState, last = 8) {
+  const a = it.attempts.filter((x) => x.kind !== 'say-word' && x.kind !== 'explain').slice(-last);
+  return a.length ? a.filter((x) => x.correct && !x.helped).length / a.length : 0;
+}
+
+export async function reviewPools(): Promise<Record<ReviewSource, string[]>> {
+  const words = (await allItems()).filter((i) => i.type === 'word' && (i.card || i.attempts.length));
+  const due = (await dueItems()).filter((i) => i.type === 'word').map((i) => i.id);
+  const weak = words
+    .filter((i) => i.rung <= 2 || accuracy(i) < 0.6)
+    .sort((a, b) => accuracy(a) - accuracy(b) || a.rung - b.rung)
+    .map((i) => i.id);
+  const plan = await getMeta('plan');
+  const today = plan?.day === sessionDay() ? plan.introduced : [];
+  const mixed = words.map((i) => i.id).sort(() => Math.random() - 0.5);
+  return { due, weak, today, mixed };
+}

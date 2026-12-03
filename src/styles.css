@@ -411,3 +411,15 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .model-line .label { grid-column: 1 / -1; font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--mint-dark); font-weight: 800; }
 .round-tag { font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: center; }
 .topbar .skip { min-height: 36px; padding: 4px 12px; font-size: 14px; border-bottom-width: 3px; color: var(--muted); white-space: nowrap; }
+
+/* ---------- Kelime tekrarı ---------- */
+.review-btn { margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.review-options { display: grid; gap: 10px; }
+.review-opt {
+  display: grid; grid-template-columns: 48px 1fr auto; gap: 12px; align-items: center; text-align: left;
+  min-height: 76px; padding: 10px 14px;
+}
+.review-opt .ic { width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; background: var(--primary-soft); color: var(--primary); }
+.review-opt .txt { display: grid; gap: 2px; }
+.review-opt .txt small { color: var(--muted); font-weight: 600; font-size: 13px; }
+.review-opt .count { font-size: 22px; font-weight: 800; color: var(--primary); min-width: 32px; text-align: right; }
