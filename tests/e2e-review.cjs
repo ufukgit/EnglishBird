@@ -56,6 +56,17 @@ const SHOT = require('os').tmpdir() + '/rv-';
   await p.getByRole('button', { name: /Günün kalıbı/ }).click(); await p.waitForTimeout(800);
   console.log('pattern steps:', (await play(120)).join(' → '));
   console.log('pattern closing:', await p.locator('.report').textContent().catch(() => 'NO'));
+  // Kütüphaneden seç ve tekrar et
+  await p.goto('http://localhost:4173/#/library'); await p.waitForTimeout(600);
+  await p.getByRole('button', { name: /Seç ve tekrar et/ }).click();
+  const itemsEls = p.locator('.list-item');
+  await itemsEls.nth(0).click(); await itemsEls.nth(2).click();
+  await p.screenshot({ path: SHOT + 'select.png' });
+  await p.getByRole('button', { name: /Seçilen 2 kelimeyi tekrar et/ }).click(); await p.waitForTimeout(800);
+  console.log('custom steps:', (await play(80)).join(' → '));
+  console.log('custom closing:', await p.locator('.report').textContent().catch(() => 'NO'));
+  await p.getByRole('button', { name: 'Tamam' }).click().catch(() => {}); await p.waitForTimeout(400);
+  console.log('custom after:', await p.evaluate(() => location.hash));
   console.log('errors:', errs);
   await b.close();
 })();

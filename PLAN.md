@@ -218,3 +218,8 @@ Pratiktir: yalnızca vadesi gelen kelimeler tekrar takvimini günceller; günü 
 
 Ana ekranda **Kalıp tekrarı** → Vadesi gelenler / Zorlandıkların / Günün kalıbı / Karışık. En fazla 5 kalıp, her biri dört turda:
 durumda kur (yapay zekâ değerlendirir) → dinle-tekrar et ya da diyalogda cevap ver → Türkçeden çevir → hata avı ya da başka bir durum. Kelime tekrarıyla aynı kurallar (pratik; yalnızca vadesi gelenler takvimi günceller).
+
+## 12. Kütüphaneden seçerek tekrar (03.12.2026, kullanıcı isteği)
+
+Kütüphane → Kelimeler/Kalıplar → **Seç ve tekrar et** → işaretle (en fazla 15 kelime / 8 kalıp) → **Seçilenleri tekrar et**.
+Seçim kelime/kalıp tekrarıyla aynı turlarla oynanır; bitince Kütüphane'ye dönülür.

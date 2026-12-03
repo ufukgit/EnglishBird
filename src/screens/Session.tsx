@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, allSessions, getSettings, putSession, type ExerciseKind, type ItemState, type SessionRecord, type Settings } from '../lib/db';
 import { formatDuration, sessionDay, shuffle } from '../lib/day';
-import { applyReview, reviewPools, type ReviewSource, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
+import { applyReview, CUSTOM_MAX, reviewPools, type ReviewSource, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
 import { backupToCloud, notifySessionDone, workerConfigured } from '../lib/api';
 import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
@@ -114,7 +114,7 @@ function reviewSteps(it: ItemState, ai: boolean, pool: (x: string) => string[]):
 async function buildReview(source: ReviewSource): Promise<Built> {
   const ai = await workerConfigured();
   const pools = await reviewPools();
-  const ids = pools[source].slice(0, 10);
+  const ids = pools[source].slice(0, source === 'custom' ? CUSTOM_MAX.word : 10);
   const dueSet = new Set(pools.due);
   await withTimeout(ensureDailyDrills(ids, null), 6000);
   const pool = (exclude: string) => shuffle(WORDS.map((w) => w.id)).filter((x) => x !== exclude).slice(0, 6);
@@ -134,7 +134,7 @@ async function buildReview(source: ReviewSource): Promise<Built> {
 /** Kalıp tekrarı: en fazla 5 kalıp, her biri dört farklı yönden */
 async function buildPatternReview(source: ReviewSource): Promise<Built> {
   const pools = await reviewPools('pattern');
-  const ids = pools[source].slice(0, 5);
+  const ids = pools[source].slice(0, source === 'custom' ? CUSTOM_MAX.pattern : 5);
   const dueSet = new Set(pools.due);
   const n = async (id: string) => (await ensureItem(id, 'pattern')).attempts.length;
   const steps: Step[] = [];

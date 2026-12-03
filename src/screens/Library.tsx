@@ -7,6 +7,7 @@ import { setAsrEngine } from '../lib/asr';
 import { asrLog } from '../lib/recorder';
 import { speak, type Accent } from '../lib/voice';
 import { RUNG_NAMES } from '../lib/types';
+import { CUSTOM_MAX } from '../lib/srs';
 
 export default function Library() {
   const [items, setItems] = useState<ItemState[]>([]);
@@ -30,58 +31,116 @@ export default function Library() {
           </button>
         ))}
       </div>
-      {tab !== 'settings' && <ItemList items={items.filter((i) => i.type === tab)} accent={settings?.accent ?? 'en-US'} />}
+      {tab !== 'settings' && <ItemList key={tab} type={tab} items={items.filter((i) => i.type === tab)} accent={settings?.accent ?? 'en-US'} />}
       {tab === 'settings' && settings && <SettingsPanel initial={settings} />}
     </main>
   );
 }
 
-function ItemList({ items, accent }: { items: ItemState[]; accent: Accent }) {
+function ItemList({ items, accent, type }: { items: ItemState[]; accent: Accent; type: 'word' | 'pattern' }) {
   const [open, setOpen] = useState<string | null>(null);
+  const [selecting, setSelecting] = useState(false);
+  const [sel, setSel] = useState<string[]>([]);
+  const max = CUSTOM_MAX[type];
+  const noun = type === 'word' ? 'kelime' : 'kalıp';
   if (!items.length) return <p className="muted">Henüz yok. İlk oturumdan sonra burada görünür.</p>;
+
+  const toggle = (id: string) =>
+    setSel((s) => (s.includes(id) ? s.filter((x) => x !== id) : s.length >= max ? s : [...s, id]));
+
+  const startReview = async () => {
+    await setMeta('customReview', { type, ids: sel });
+    location.hash = type === 'word' ? '#/session/review/custom' : '#/session/patterns/custom';
+  };
+
   return (
-    <div className="list">
-      {items.map((it) => {
-        const w = getWord(it.id);
-        const p = getPattern(it.id);
-        const text = w?.text ?? p?.text ?? it.id;
-        const due = it.card ? new Date(it.card.due) : null;
-        return (
-          <div key={it.id} className="list-item" onClick={() => setOpen(open === it.id ? null : it.id)}>
-            <div className="row between">
-              <span className="big-ish">{text}</span>
-              <span className="dots" title={RUNG_NAMES[it.rung]}>
-                {[1, 2, 3, 4, 5, 6].map((n) => (
-                  <i key={n} className={n <= it.rung ? 'on' : ''} />
-                ))}
-              </span>
-            </div>
-            {open === it.id && (
-              <div className="detail">
-                <p className="muted">
-                  {w?.tr ?? p?.function} · <b>{RUNG_NAMES[it.rung]}</b>
-                </p>
-                {(w?.examples ?? p?.variations ?? []).map((e) => (
-                  <p key={e}>
-                    <button
-                      className="link"
-                      onClick={(ev) => {
-                        ev.stopPropagation();
-                        void speak(e.replace(/…/g, ''), { accent });
-                      }}
-                    >
-                      🔊
-                    </button>{' '}
-                    {e}
-                  </p>
-                ))}
-                {due && <p className="muted small">Sonraki tekrar: {due.toLocaleDateString('tr-TR')}</p>}
+    <>
+      <div className="row between select-bar">
+        {selecting ? (
+          <>
+            <span className="muted small">
+              {sel.length}/{max} {noun} seçildi
+            </span>
+            <span className="row">
+              <button className="chip" onClick={() => setSel(sel.length ? [] : items.slice(0, max).map((i) => i.id))}>
+                {sel.length ? 'Temizle' : 'İlk ' + max}
+              </button>
+              <button
+                className="chip"
+                onClick={() => {
+                  setSelecting(false);
+                  setSel([]);
+                }}
+              >
+                Vazgeç
+              </button>
+            </span>
+          </>
+        ) : (
+          <button className="chip" onClick={() => setSelecting(true)}>
+            ☑︎ Seç ve tekrar et
+          </button>
+        )}
+      </div>
+      <div className="list">
+        {items.map((it) => {
+          const w = getWord(it.id);
+          const p = getPattern(it.id);
+          const text = w?.text ?? p?.text ?? it.id;
+          const due = it.card ? new Date(it.card.due) : null;
+          const checked = sel.includes(it.id);
+          return (
+            <div
+              key={it.id}
+              className={`list-item${selecting ? ' selectable' : ''}${checked ? ' checked' : ''}`}
+              onClick={() => (selecting ? toggle(it.id) : setOpen(open === it.id ? null : it.id))}
+            >
+              <div className="row between">
+                <span className="row" style={{ flexWrap: 'nowrap' }}>
+                  {selecting && <span className={`check${checked ? ' on' : ''}`}>{checked ? '✓' : ''}</span>}
+                  <span className="big-ish">{text}</span>
+                </span>
+                <span className="dots" title={RUNG_NAMES[it.rung]}>
+                  {[1, 2, 3, 4, 5, 6].map((n) => (
+                    <i key={n} className={n <= it.rung ? 'on' : ''} />
+                  ))}
+                </span>
               </div>
-            )}
-          </div>
-        );
-      })}
-    </div>
+              {!selecting && open === it.id && (
+                <div className="detail">
+                  <p className="muted">
+                    {w?.tr ?? p?.function} · <b>{RUNG_NAMES[it.rung]}</b>
+                  </p>
+                  {(w?.examples ?? p?.variations ?? []).map((e) => (
+                    <p key={e}>
+                      <button
+                        className="link"
+                        onClick={(ev) => {
+                          ev.stopPropagation();
+                          void speak(e.replace(/…/g, ''), { accent });
+                        }}
+                      >
+                        🔊
+                      </button>{' '}
+                      {e}
+                    </p>
+                  ))}
+                  {due && <p className="muted small">Sonraki tekrar: {due.toLocaleDateString('tr-TR')}</p>}
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+      {selecting && <div style={{ height: 84 }} />}
+      {selecting && sel.length > 0 && (
+        <div className="select-go">
+          <button className="primary go" onClick={() => void startReview()}>
+            Seçilen {sel.length} {type === 'word' ? 'kelimeyi' : 'kalıbı'} tekrar et
+          </button>
+        </div>
+      )}
+    </>
   );
 }
 

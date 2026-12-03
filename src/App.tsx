@@ -40,10 +40,10 @@ export default function App() {
   if (hash === '#/review') return <ReviewMenu start={(src) => go(`#/session/review/${src}`)} back={() => go('#/')} />;
   if (hash === '#/review/patterns')
     return <ReviewMenu type="pattern" start={(src) => go(`#/session/patterns/${src}`)} back={() => go('#/')} />;
-  const patternMatch = hash.match(/^#\/session\/patterns\/(due|weak|today|mixed)$/);
-  if (patternMatch) return <Session key={hash} kind="patterns" source={patternMatch[1] as ReviewSource} onExit={() => go('#/review/patterns')} />;
-  const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed)$/);
-  if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go('#/review')} />;
+  const patternMatch = hash.match(/^#\/session\/patterns\/(due|weak|today|mixed|custom)$/);
+  if (patternMatch) return <Session key={hash} kind="patterns" source={patternMatch[1] as ReviewSource} onExit={() => go(patternMatch[1] === 'custom' ? '#/library' : '#/review/patterns')} />;
+  const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed|custom)$/);
+  if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go(reviewMatch[1] === 'custom' ? '#/library' : '#/review')} />;
   const sessionMatch = hash.match(/^#\/session\/(quick|deep|extra)$/);
   if (sessionMatch) return <Session key={hash} kind={sessionMatch[1] as 'quick' | 'deep' | 'extra'} onExit={() => go('#/')} />;
 

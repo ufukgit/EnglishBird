@@ -426,3 +426,17 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .review-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
 .review-row .review-btn { margin-top: 0; font-size: 16px; padding: 8px; }
 .review-row .review-btn { white-space: nowrap; font-size: 15px; gap: 6px; min-height: 48px; }
+
+/* ---------- Kütüphaneden seç ---------- */
+.select-bar { margin: 0 0 10px; min-height: 40px; }
+.list-item.selectable { cursor: pointer; -webkit-user-select: none; user-select: none; }
+.list-item.checked { border-color: var(--primary); background: var(--primary-soft); }
+.check {
+  width: 24px; height: 24px; border-radius: 8px; border: 2px solid var(--line); flex-shrink: 0;
+  display: inline-grid; place-items: center; font-weight: 800; font-size: 15px; color: #fff; background: var(--surface);
+}
+.check.on { background: var(--primary); border-color: var(--primary-dark); }
+.select-go {
+  position: fixed; left: 0; right: 0; bottom: calc(env(safe-area-inset-bottom) + 76px); z-index: 11;
+  padding: 0 16px; max-width: 520px; margin: 0 auto;
+}

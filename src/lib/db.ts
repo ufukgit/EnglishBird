@@ -98,6 +98,7 @@ interface MetaMap {
   doneDays: string[];
   scenarioHistory: { id: string; base: string; day: string; success: boolean }[];
   blindTests: { day: string; total: number; correct: number }[];
+  customReview: { type: 'word' | 'pattern'; ids: string[] };
 }
 
 export interface DrillCache {

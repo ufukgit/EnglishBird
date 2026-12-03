@@ -171,7 +171,10 @@ export async function saveBlindTest(total: number, correct: number) {
 // ---------------------------------------------------------------------------
 // Kelime tekrarı (ayrı etkinlik): hangi kelimeler?
 
-export type ReviewSource = 'due' | 'weak' | 'today' | 'mixed';
+export type ReviewSource = 'due' | 'weak' | 'today' | 'mixed' | 'custom';
+
+/** Kütüphaneden elle seçilen öğeler (en fazla bu kadarı bir oturumda) */
+export const CUSTOM_MAX = { word: 15, pattern: 8 } as const;
 
 /** Son denemelerdeki doğruluk (0–1); deneme yoksa 0 */
 export function accuracy(it: ItemState, last = 8) {
@@ -190,5 +193,7 @@ export async function reviewPools(type: 'word' | 'pattern' = 'word'): Promise<Re
   const today =
     plan?.day !== sessionDay() ? [] : type === 'word' ? plan.introduced : words.some((w) => w.id === plan.patternId) ? [plan.patternId] : [];
   const mixed = words.map((i) => i.id).sort(() => Math.random() - 0.5);
-  return { due, weak, today, mixed };
+  const sel = await getMeta('customReview');
+  const custom = sel?.type === type ? sel.ids : [];
+  return { due, weak, today, mixed, custom };
 }
