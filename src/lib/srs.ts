@@ -179,15 +179,16 @@ export function accuracy(it: ItemState, last = 8) {
   return a.length ? a.filter((x) => x.correct && !x.helped).length / a.length : 0;
 }
 
-export async function reviewPools(): Promise<Record<ReviewSource, string[]>> {
-  const words = (await allItems()).filter((i) => i.type === 'word' && (i.card || i.attempts.length));
-  const due = (await dueItems()).filter((i) => i.type === 'word').map((i) => i.id);
+export async function reviewPools(type: 'word' | 'pattern' = 'word'): Promise<Record<ReviewSource, string[]>> {
+  const words = (await allItems()).filter((i) => i.type === type && (i.card || i.attempts.length));
+  const due = (await dueItems()).filter((i) => i.type === type).map((i) => i.id);
   const weak = words
     .filter((i) => i.rung <= 2 || accuracy(i) < 0.6)
     .sort((a, b) => accuracy(a) - accuracy(b) || a.rung - b.rung)
     .map((i) => i.id);
   const plan = await getMeta('plan');
-  const today = plan?.day === sessionDay() ? plan.introduced : [];
+  const today =
+    plan?.day !== sessionDay() ? [] : type === 'word' ? plan.introduced : words.some((w) => w.id === plan.patternId) ? [plan.patternId] : [];
   const mixed = words.map((i) => i.id).sort(() => Math.random() - 0.5);
   return { due, weak, today, mixed };
 }

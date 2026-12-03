@@ -213,3 +213,8 @@ Anahtarlar sohbete yapıştırılmaz; Worker'a `wrangler secret put` ile eklenir
 Ana ekranda **Kelime tekrarı** → kaynak seç: Vadesi gelenler / Zorlandıkların (düşük basamak ya da son denemelerde < %60) / Bugün öğrendiklerin / Karışık.
 En fazla 10 kelime, her biri üç turda başka bir yönden: Türkçeden söyle → doğal mı / eşdizim / hızlı dinleme / tanıma → kullan / hata avı / kendi hayatından / söylemeden anlat. Öğrenene kadar döngüsü ve "Geç" geçerli.
 Pratiktir: yalnızca vadesi gelen kelimeler tekrar takvimini günceller; günü "tamam" saymaz, hatırlatmayı durdurmaz.
+
+## 11. Kalıp tekrarı etkinliği (03.12.2026, kullanıcı isteği)
+
+Ana ekranda **Kalıp tekrarı** → Vadesi gelenler / Zorlandıkların / Günün kalıbı / Karışık. En fazla 5 kalıp, her biri dört turda:
+durumda kur (yapay zekâ değerlendirir) → dinle-tekrar et ya da diyalogda cevap ver → Türkçeden çevir → hata avı ya da başka bir durum. Kelime tekrarıyla aynı kurallar (pratik; yalnızca vadesi gelenler takvimi günceller).

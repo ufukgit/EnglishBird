@@ -38,6 +38,10 @@ export default function App() {
 
   if (hash === '#/test') return <SpeechTest />;
   if (hash === '#/review') return <ReviewMenu start={(src) => go(`#/session/review/${src}`)} back={() => go('#/')} />;
+  if (hash === '#/review/patterns')
+    return <ReviewMenu type="pattern" start={(src) => go(`#/session/patterns/${src}`)} back={() => go('#/')} />;
+  const patternMatch = hash.match(/^#\/session\/patterns\/(due|weak|today|mixed)$/);
+  if (patternMatch) return <Session key={hash} kind="patterns" source={patternMatch[1] as ReviewSource} onExit={() => go('#/review/patterns')} />;
   const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed)$/);
   if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go('#/review')} />;
   const sessionMatch = hash.match(/^#\/session\/(quick|deep|extra)$/);
@@ -47,7 +51,9 @@ export default function App() {
   return (
     <>
       <div className="page">
-        {tab === 'home' && <Home start={(k) => go(k === 'review' ? '#/review' : `#/session/${k}`)} />}
+        {tab === 'home' && (
+          <Home start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : `#/session/${k}`)} />
+        )}
         {tab === 'report' && <Report />}
         {tab === 'library' && <Library />}
       </div>

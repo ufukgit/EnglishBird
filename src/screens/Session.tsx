@@ -25,7 +25,8 @@ import {
   WordErrorHuntStep,
 } from './drillSteps';
 
-type Kind = 'quick' | 'deep' | 'extra' | 'review';
+type Kind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns';
+const PRACTICE = new Set<Kind>(['review', 'patterns']);
 
 type StepType =
   | 'intro'
@@ -130,8 +131,27 @@ async function buildReview(source: ReviewSource): Promise<Built> {
   return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
 }
 
+/** Kalıp tekrarı: en fazla 5 kalıp, her biri dört farklı yönden */
+async function buildPatternReview(source: ReviewSource): Promise<Built> {
+  const pools = await reviewPools('pattern');
+  const ids = pools[source].slice(0, 5);
+  const dueSet = new Set(pools.due);
+  const n = async (id: string) => (await ensureItem(id, 'pattern')).attempts.length;
+  const steps: Step[] = [];
+  // Tur 1: kalıbı hatırla — Türkçe durumda kur (vadesi gelenler takvimi burada günceller)
+  for (const id of shuffle(ids)) steps.push({ t: 'p-situation', id, variant: await n(id), review: dueSet.has(id) });
+  // Tur 2: dinle ve tekrar et ya da diyalogda cevap ver
+  for (const [i, id] of shuffle(ids).entries()) steps.push({ t: (i + (await n(id))) % 2 ? 'p-shadow' : 'p-gap', id, variant: (await n(id)) + 1 });
+  // Tur 3: Türkçeden çevir
+  for (const id of shuffle(ids)) steps.push({ t: 'p-translate', id, variant: await n(id) });
+  // Tur 4: Türk konuşucu hatasını düzelt ya da başka bir durumda kur
+  for (const [i, id] of shuffle(ids).entries()) steps.push({ t: (i + (await n(id))) % 2 ? 'p-situation' : 'p-error', id, variant: (await n(id)) + 2 });
+  return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
+}
+
 async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<Built> {
   if (kind === 'review') return buildReview(source);
+  if (kind === 'patterns') return buildPatternReview(source);
   const plan = await getTodayPlan();
   const deep = kind === 'deep';
   const ai = await workerConfigured();
@@ -408,6 +428,9 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     if (kind === 'review') {
       const studied = new Set(steps.map((x) => x.id));
       lines.push(`${studied.size} kelimeyi üç farklı yönden tekrar ettin.`);
+    } else if (kind === 'patterns') {
+      const studied = new Set(steps.map((x) => x.id));
+      lines.push(`${studied.size} kalıbı dört farklı yönden tekrar ettin.`);
     } else if (!sc?.played) lines.push('Bugün konuşmadın: senaryo yapılmadı.');
     else if (sc.spontaneous.length) lines.push(`Senaryoda kendiliğinden: ${sc.spontaneous.slice(0, 3).join(', ')}.`);
     else if (sc.userTurns && sc.helpTurns / sc.userTurns > 0.4) lines.push(`Senaryoda çoğu turda yardım aldın (${sc.helpTurns}/${sc.userTurns}).`);
@@ -443,7 +466,7 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     };
     await putSession(rec);
     // Kelime tekrarı günlük oturumun yerine geçmez: günü bitmiş saymaz, hatırlatmayı durdurmaz
-    if (kind !== 'review') {
+    if (!PRACTICE.has(kind)) {
       await markDayDone();
       void notifySessionDone(day);
     } else void backupToCloud().catch(() => undefined);
