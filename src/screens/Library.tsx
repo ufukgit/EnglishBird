@@ -4,7 +4,7 @@ import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, t
 import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWorker } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
 import { setAsrEngine } from '../lib/asr';
-import { asrLog } from '../lib/recorder';
+import { asrLog, setLivePreview } from '../lib/recorder';
 import { speak, type Accent } from '../lib/voice';
 import { RUNG_NAMES } from '../lib/types';
 import { CUSTOM_MAX } from '../lib/srs';
@@ -299,6 +299,15 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         </button>
       </div>
       <p className="muted small">Whisper daha güvenilir; Worker bağlantısı gerekir. Safari anlık yazı gösterir ama iOS'ta takılabilir.</p>
+      <div className="segmented">
+        <button aria-pressed={s.live} onClick={() => { setLivePreview(true); void save({ ...s, live: true }); }}>
+          Canlı yazı açık
+        </button>
+        <button aria-pressed={!s.live} onClick={() => { setLivePreview(false); void save({ ...s, live: false }); }}>
+          Kapalı
+        </button>
+      </div>
+      <p className="muted small">Whisper'da konuşurken söylediğin ~2 sn arayla görünür. Kapatırsan yazı yalnızca bırakınca gelir (daha az istek).</p>
 
       <h2>Mikrofon</h2>
       <div className="segmented">

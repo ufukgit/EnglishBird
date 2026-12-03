@@ -71,8 +71,13 @@ export default function TalkButton({ mode, onResult, disabled, label, lang }: Pr
 
   return (
     <div className="talk">
-      {listening && <p className="interim">{interim || (currentAsrEngine() === 'whisper' ? '● kaydediliyor' : '…')}</p>}
-      {busy && <p className="interim">…</p>}
+      {listening && (
+        <p className="interim live">
+          <span className="rec-dot" />
+          {interim || (currentAsrEngine() === 'whisper' ? 'dinliyorum…' : '…')}
+        </p>
+      )}
+      {busy && <p className="interim">{interim ? `${interim} …` : '…'}</p>}
       <button className={`talk-btn${listening ? ' on' : ''}`} disabled={disabled || busy} aria-label={label ?? 'Konuş'} {...handlers}>
         <Icon name="mic" size={52} stroke={2.2} />
       </button>

@@ -97,6 +97,31 @@ export function logAsr(e: AsrLogEntry) {
 
 // ---------------------------------------------------------------------------
 
+/** Sesi Worker üzerinden Whisper'a gönder */
+async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; status: number; text: string; noSpeech: number }> {
+  const s = await getSettings();
+  const form = new FormData();
+  const ext = blob.type.includes('webm') ? 'webm' : 'm4a';
+  form.set('file', blob, `speech.${ext}`);
+  form.set('language', lang.slice(0, 2));
+  const res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/transcribe', {
+    method: 'POST',
+    headers: { authorization: `Bearer ${s.secret}` },
+    body: form,
+  });
+  if (!res.ok) return { ok: false, status: res.status, text: '', noSpeech: 1 };
+  const j = (await res.json()) as { text?: string; noSpeech?: number };
+  return { ok: true, status: res.status, text: (j.text ?? '').trim(), noSpeech: j.noSpeech ?? 0 };
+}
+
+// Canlı yazı: konuşurken kaydın o ana kadarki kısmı aralıklarla yazıya dökülür
+let livePreview = true;
+export function setLivePreview(on: boolean) {
+  livePreview = on;
+}
+const LIVE_EVERY_MS = 1800;
+const LIVE_MAX = 6; // bir konuşmada en fazla bu kadar ara istek
+
 export class WhisperListener {
   private recorder: MediaRecorder | null = null;
   private chunks: Blob[] = [];
@@ -105,6 +130,13 @@ export class WhisperListener {
   private error: string | null = null;
   private fresh = false;
   private trackState = '';
+  // canlı önizleme: ayrı bir kaydedici (asıl kayıt etkilenmesin)
+  private liveRec: MediaRecorder | null = null;
+  private liveChunks: Blob[] = [];
+  private liveTimer: ReturnType<typeof setInterval> | null = null;
+  private liveBusy = false;
+  private liveCount = 0;
+  private stopped = false;
 
   constructor(
     private onInterim: (text: string) => void,
@@ -115,8 +147,50 @@ export class WhisperListener {
     return typeof MediaRecorder !== 'undefined' && !!navigator.mediaDevices?.getUserMedia;
   }
 
+  private startLive(stream: MediaStream, mime: string) {
+    try {
+      this.liveChunks = [];
+      this.liveCount = 0;
+      this.liveRec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+      this.liveRec.ondataavailable = (e) => e.data.size && this.liveChunks.push(e.data);
+      this.liveRec.start(600);
+      this.liveTimer = setInterval(() => void this.liveTick(), LIVE_EVERY_MS);
+    } catch {
+      this.liveRec = null; // canlı önizleme olmadan devam
+    }
+  }
+
+  private async liveTick() {
+    if (this.stopped || this.liveBusy || this.liveCount >= LIVE_MAX || !this.liveRec) return;
+    const blob = new Blob(this.liveChunks, { type: this.liveRec.mimeType || 'audio/mp4' });
+    if (blob.size < 4000) return;
+    this.liveBusy = true;
+    this.liveCount++;
+    try {
+      const r = await postAudio(blob, this.lang);
+      if (!this.stopped && r.ok && r.text && !HALLUCINATIONS.has(r.text.toLowerCase())) this.onInterim(r.text);
+    } catch {
+      /* canlı önizleme hatası asıl sonucu etkilemez */
+    } finally {
+      this.liveBusy = false;
+    }
+  }
+
+  private stopLive() {
+    if (this.liveTimer) clearInterval(this.liveTimer);
+    this.liveTimer = null;
+    try {
+      if (this.liveRec && this.liveRec.state !== 'inactive') this.liveRec.stop();
+    } catch {
+      /* yok say */
+    }
+    this.liveRec = null;
+    this.liveChunks = [];
+  }
+
   start() {
     stopSpeaking();
+    this.stopped = false;
     this.chunks = [];
     this.error = null;
     this.startedAt = performance.now();
@@ -132,6 +206,7 @@ export class WhisperListener {
         this.recorder.ondataavailable = (e) => e.data.size && this.chunks.push(e.data);
         // Zaman dilimi vermeden: Safari'de tek parça, eksiksiz dosya
         this.recorder.start();
+        if (livePreview) this.startLive(stream, mime);
       } catch (e) {
         this.error = (e as Error).name === 'NotAllowedError' ? 'not-allowed' : (e as Error).message;
         releaseMic();
@@ -141,6 +216,8 @@ export class WhisperListener {
 
   async stop(): Promise<HeardResult> {
     await this.starting;
+    this.stopped = true;
+    this.stopLive();
     const durationMs = Math.round(performance.now() - this.startedAt);
     const rec = this.recorder;
     if (!rec) {
@@ -174,27 +251,15 @@ export class WhisperListener {
   private async transcribe(blob: Blob, durationMs: number): Promise<HeardResult> {
     const base: AsrLogEntry = { at: new Date().toISOString(), engine: 'whisper', ms: durationMs, bytes: blob.size, fresh: this.fresh, track: this.trackState, text: '' };
     try {
-      const s = await getSettings();
-      const form = new FormData();
-      const ext = blob.type.includes('webm') ? 'webm' : 'm4a';
-      form.set('file', blob, `speech.${ext}`);
-      form.set('language', this.lang.slice(0, 2));
-      const res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/transcribe', {
-        method: 'POST',
-        headers: { authorization: `Bearer ${s.secret}` },
-        body: form,
-      });
-      if (!res.ok) {
-        logAsr({ ...base, error: `transcribe-${res.status}` });
-        return { transcript: '', confidence: null, durationMs, error: `transcribe-${res.status}` };
+      const r = await postAudio(blob, this.lang);
+      if (!r.ok) {
+        logAsr({ ...base, error: `transcribe-${r.status}` });
+        return { transcript: '', confidence: null, durationMs, error: `transcribe-${r.status}` };
       }
-      const j = (await res.json()) as { text?: string; noSpeech?: number };
-      const raw = (j.text ?? '').trim();
       // Sessizlik uydurmasını ayıkla; gerçek ama sessiz konuşmayı atma
-      const noSpeech = j.noSpeech ?? 0;
-      const text = HALLUCINATIONS.has(raw.toLowerCase()) || (noSpeech > 0.85 && raw.split(/\s+/).length < 3) ? '' : raw;
-      logAsr({ ...base, text: raw, noSpeech, error: text ? null : 'no-speech' });
-      return { transcript: text, confidence: 1 - noSpeech, durationMs, error: text ? null : 'no-speech' };
+      const text = HALLUCINATIONS.has(r.text.toLowerCase()) || (r.noSpeech > 0.85 && r.text.split(/\s+/).length < 3) ? '' : r.text;
+      logAsr({ ...base, text: r.text, noSpeech: r.noSpeech, error: text ? null : 'no-speech' });
+      return { transcript: text, confidence: 1 - r.noSpeech, durationMs, error: text ? null : 'no-speech' };
     } catch (e) {
       logAsr({ ...base, error: (e as Error).message });
       return { transcript: '', confidence: null, durationMs, error: (e as Error).message };
@@ -202,6 +267,8 @@ export class WhisperListener {
   }
 
   abort() {
+    this.stopped = true;
+    this.stopLive();
     try {
       this.recorder?.stop();
     } catch {
