@@ -90,12 +90,15 @@ export async function getTodayPlan(): Promise<DayPlan> {
   // Önceki günden sunulmamış öğeler kuyruğun başında kalır.
   let queue = (await getMeta('queue')) ?? [];
   if (existing) queue = [...existing.newIds.filter((id) => !existing.introduced.includes(id)), ...queue.filter((id) => !existing.newIds.includes(id))];
+  // Kütüphaneden kendi seçip zaten öğrenmeye başladığın kelimeler yeniden "yeni" diye gelmesin
+  const known = new Set((await allItems()).filter((i) => i.card).map((i) => i.id));
+  queue = queue.filter((id) => !known.has(id));
 
   const reducedLoad = (await dueItems()).length > REVIEW_OVERLOAD;
   const quota = reducedLoad ? REDUCED_NEW_PER_DAY : NEW_PER_DAY;
   let next = (await getMeta('curriculumNext')) ?? 0;
   while (queue.length < quota && next < CURRICULUM.length) {
-    queue.push(...CURRICULUM[next].items);
+    queue.push(...CURRICULUM[next].items.filter((id) => !known.has(id)));
     next++;
   }
   const dayCount = ((await getMeta('dayCount')) ?? 0) + 1;

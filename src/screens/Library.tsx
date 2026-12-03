@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { getPattern, getWord } from '../lib/content';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
 import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWorker } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
@@ -10,13 +10,13 @@ import { RUNG_NAMES } from '../lib/types';
 import { CUSTOM_MAX } from '../lib/srs';
 
 export default function Library() {
-  const [items, setItems] = useState<ItemState[]>([]);
+  const [states, setStates] = useState<Map<string, ItemState>>(new Map());
   const [tab, setTab] = useState<'word' | 'pattern' | 'settings'>('word');
   const [settings, setSettings] = useState<Settings | null>(null);
 
   useEffect(() => {
     void (async () => {
-      setItems((await allItems()).sort((a, b) => b.lastSeen.localeCompare(a.lastSeen)));
+      setStates(new Map((await allItems()).map((i) => [i.id, i])));
       setSettings(await getSettings());
     })();
   }, []);
@@ -31,19 +31,43 @@ export default function Library() {
           </button>
         ))}
       </div>
-      {tab !== 'settings' && <ItemList key={tab} type={tab} items={items.filter((i) => i.type === tab)} accent={settings?.accent ?? 'en-US'} />}
+      {tab !== 'settings' && <ItemList key={tab} type={tab} states={states} accent={settings?.accent ?? 'en-US'} />}
       {tab === 'settings' && settings && <SettingsPanel initial={settings} />}
     </main>
   );
 }
 
-function ItemList({ items, accent, type }: { items: ItemState[]; accent: Accent; type: 'word' | 'pattern' }) {
+const DOMAIN_TR: Record<string, string> = {
+  food: 'Yeme-içme', shopping: 'Alışveriş', transport: 'Ulaşım', travel: 'Seyahat', health: 'Sağlık', home: 'Ev',
+  services: 'Hizmetler', work: 'İş', social: 'Sosyal', phone: 'Telefon', conflict: 'Anlaşmazlık', opinion: 'Fikir',
+};
+
+type Filter = 'all' | 'learned' | 'new';
+
+function ItemList({ states, accent, type }: { states: Map<string, ItemState>; accent: Accent; type: 'word' | 'pattern' }) {
   const [open, setOpen] = useState<string | null>(null);
   const [selecting, setSelecting] = useState(false);
   const [sel, setSel] = useState<string[]>([]);
+  const [filter, setFilter] = useState<Filter>('all');
+  const [q, setQ] = useState('');
   const max = CUSTOM_MAX[type];
   const noun = type === 'word' ? 'kelime' : 'kalıp';
-  if (!items.length) return <p className="muted">Henüz yok. İlk oturumdan sonra burada görünür.</p>;
+
+  // Bütün içerik (300 kelime / 67 kalıp), öğrenme durumuyla birlikte
+  const rows = useMemo(() => {
+    const base =
+      type === 'word'
+        ? WORDS.map((w) => ({ id: w.id, text: w.text, sub: w.tr, group: DOMAIN_TR[w.domains[0]] ?? '' }))
+        : PATTERNS.map((p) => ({ id: p.id, text: p.text, sub: p.function, group: p.cefr }));
+    return base.map((r) => ({ ...r, st: states.get(r.id) }));
+  }, [type, states]);
+  const isLearned = (r: (typeof rows)[number]) => !!r.st && (!!r.st.card || r.st.attempts.length > 0);
+  const counts = { all: rows.length, learned: rows.filter(isLearned).length, new: rows.filter((r) => !isLearned(r)).length };
+  const needle = q.trim().toLowerCase();
+  const shown = rows
+    .filter((r) => (filter === 'all' ? true : filter === 'learned' ? isLearned(r) : !isLearned(r)))
+    .filter((r) => !needle || r.text.toLowerCase().includes(needle) || r.sub.toLowerCase().includes(needle))
+    .sort((a, b) => (filter === 'learned' ? (b.st?.lastSeen ?? '').localeCompare(a.st?.lastSeen ?? '') : 0));
 
   const toggle = (id: string) =>
     setSel((s) => (s.includes(id) ? s.filter((x) => x !== id) : s.length >= max ? s : [...s, id]));
@@ -55,6 +79,15 @@ function ItemList({ items, accent, type }: { items: ItemState[]; accent: Accent;
 
   return (
     <>
+      <div className="segmented small-seg">
+        {(['all', 'learned', 'new'] as const).map((f) => (
+          <button key={f} aria-pressed={filter === f} onClick={() => setFilter(f)}>
+            {{ all: 'Tümü', learned: 'Öğrendiğim', new: 'Yeni' }[f]} <span className="muted">{counts[f]}</span>
+          </button>
+        ))}
+      </div>
+      <input className="search" type="search" placeholder={type === 'word' ? 'Kelime ya da Türkçe anlam ara' : 'Kalıp ya da işlev ara'} value={q} onChange={(e) => setQ(e.target.value)} />
+
       <div className="row between select-bar">
         {selecting ? (
           <>
@@ -62,9 +95,11 @@ function ItemList({ items, accent, type }: { items: ItemState[]; accent: Accent;
               {sel.length}/{max} {noun} seçildi
             </span>
             <span className="row">
-              <button className="chip" onClick={() => setSel(sel.length ? [] : items.slice(0, max).map((i) => i.id))}>
-                {sel.length ? 'Temizle' : 'İlk ' + max}
-              </button>
+              {sel.length > 0 && (
+                <button className="chip" onClick={() => setSel([])}>
+                  Temizle
+                </button>
+              )}
               <button
                 className="chip"
                 onClick={() => {
@@ -82,52 +117,66 @@ function ItemList({ items, accent, type }: { items: ItemState[]; accent: Accent;
           </button>
         )}
       </div>
+      {shown.length === 0 && <p className="muted">Sonuç yok.</p>}
       <div className="list">
-        {items.map((it) => {
-          const w = getWord(it.id);
-          const p = getPattern(it.id);
-          const text = w?.text ?? p?.text ?? it.id;
-          const due = it.card ? new Date(it.card.due) : null;
-          const checked = sel.includes(it.id);
+        {shown.map((r, i) => {
+          const it = r.st;
+          const learned = isLearned(r);
+          const w = getWord(r.id);
+          const p = getPattern(r.id);
+          const due = it?.card ? new Date(it.card.due) : null;
+          const checked = sel.includes(r.id);
+          const header = filter !== 'learned' && !needle && type === 'word' && (i === 0 || shown[i - 1].group !== r.group);
           return (
-            <div
-              key={it.id}
-              className={`list-item${selecting ? ' selectable' : ''}${checked ? ' checked' : ''}`}
-              onClick={() => (selecting ? toggle(it.id) : setOpen(open === it.id ? null : it.id))}
-            >
-              <div className="row between">
-                <span className="row" style={{ flexWrap: 'nowrap' }}>
-                  {selecting && <span className={`check${checked ? ' on' : ''}`}>{checked ? '✓' : ''}</span>}
-                  <span className="big-ish">{text}</span>
-                </span>
-                <span className="dots" title={RUNG_NAMES[it.rung]}>
-                  {[1, 2, 3, 4, 5, 6].map((n) => (
-                    <i key={n} className={n <= it.rung ? 'on' : ''} />
-                  ))}
-                </span>
-              </div>
-              {!selecting && open === it.id && (
-                <div className="detail">
-                  <p className="muted">
-                    {w?.tr ?? p?.function} · <b>{RUNG_NAMES[it.rung]}</b>
-                  </p>
-                  {(w?.examples ?? p?.variations ?? []).map((e) => (
-                    <p key={e}>
-                      <button
-                        className="link"
-                        onClick={(ev) => {
-                          ev.stopPropagation();
-                          void speak(e.replace(/…/g, ''), { accent });
-                        }}
-                      >
-                        🔊
-                      </button>{' '}
-                      {e}
-                    </p>
-                  ))}
-                  {due && <p className="muted small">Sonraki tekrar: {due.toLocaleDateString('tr-TR')}</p>}
+            <div key={r.id}>
+              {header && <p className="group-head">{r.group}</p>}
+              <div
+                className={`list-item${selecting ? ' selectable' : ''}${checked ? ' checked' : ''}${learned ? '' : ' unlearned'}`}
+                onClick={() => (selecting ? toggle(r.id) : setOpen(open === r.id ? null : r.id))}
+              >
+                <div className="row between" style={{ flexWrap: 'nowrap' }}>
+                  <span className="row" style={{ flexWrap: 'nowrap', minWidth: 0 }}>
+                    {selecting && <span className={`check${checked ? ' on' : ''}`}>{checked ? '✓' : ''}</span>}
+                    <span className="item-texts">
+                      <span className="big-ish">{r.text}</span>
+                      <span className="muted small">{r.sub}</span>
+                    </span>
+                  </span>
+                  {learned && it ? (
+                    <span className="dots" title={RUNG_NAMES[it.rung]}>
+                      {[1, 2, 3, 4, 5, 6].map((n) => (
+                        <i key={n} className={n <= it.rung ? 'on' : ''} />
+                      ))}
+                    </span>
+                  ) : (
+                    <span className="new-tag">yeni</span>
+                  )}
                 </div>
-              )}
+                {!selecting && open === r.id && (
+                  <div className="detail">
+                    {it && learned && (
+                      <p className="muted">
+                        <b>{RUNG_NAMES[it.rung]}</b>
+                      </p>
+                    )}
+                    {(w?.examples ?? p?.variations ?? []).map((e) => (
+                      <p key={e}>
+                        <button
+                          className="link"
+                          onClick={(ev) => {
+                            ev.stopPropagation();
+                            void speak(e.replace(/…/g, ''), { accent });
+                          }}
+                        >
+                          🔊
+                        </button>{' '}
+                        {e}
+                      </p>
+                    ))}
+                    {due && <p className="muted small">Sonraki tekrar: {due.toLocaleDateString('tr-TR')}</p>}
+                  </div>
+                )}
+              </div>
             </div>
           );
         })}

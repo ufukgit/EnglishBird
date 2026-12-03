@@ -120,6 +120,16 @@ async function buildReview(source: ReviewSource): Promise<Built> {
   const pool = (exclude: string) => shuffle(WORDS.map((w) => w.id)).filter((x) => x !== exclude).slice(0, 6);
   const n = async (id: string) => (await ensureItem(id, 'word')).attempts.length;
   const steps: Step[] = [];
+  // Hiç görmediğin kelime (Kütüphaneden seçtiysen): önce tanıt ve tanı
+  const unseen: string[] = [];
+  for (const id of ids) {
+    const it = await ensureItem(id, 'word');
+    if (!it.card && it.attempts.length === 0) unseen.push(id);
+  }
+  for (const id of unseen) {
+    steps.push({ t: 'intro', id });
+    steps.push({ t: 'recognize', id, distractors: pool(id) });
+  }
   // Tur 1: Türkçeden söyle (vadesi gelenler burada tekrar takvimini günceller)
   for (const id of shuffle(ids)) steps.push({ t: 'recall', id, variant: await n(id), review: dueSet.has(id) });
   // Tur 2: tanıma ve dinleme yönü
@@ -128,7 +138,7 @@ async function buildReview(source: ReviewSource): Promise<Built> {
   // Tur 3: üretim yönü
   const r3: StepType[] = ai ? ['use', 'errhunt', 'ownlife', 'explain'] : ['use', 'errhunt'];
   for (const [i, id] of shuffle(ids).entries()) steps.push({ t: r3[(i + (await n(id))) % r3.length], id, variant: (await n(id)) + 2 });
-  return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
+  return { steps, newIds: unseen, patternId: '', domains: [], todayIds: [] };
 }
 
 /** Kalıp tekrarı: en fazla 5 kalıp, her biri dört farklı yönden */
@@ -138,6 +148,16 @@ async function buildPatternReview(source: ReviewSource): Promise<Built> {
   const dueSet = new Set(pools.due);
   const n = async (id: string) => (await ensureItem(id, 'pattern')).attempts.length;
   const steps: Step[] = [];
+  // Hiç görmediğin kalıp: önce kart ve dinle-tekrar et
+  const unseen: string[] = [];
+  for (const id of ids) {
+    const it = await ensureItem(id, 'pattern');
+    if (!it.card && it.attempts.length === 0) unseen.push(id);
+  }
+  for (const id of unseen) {
+    steps.push({ t: 'p-card', id });
+    steps.push({ t: 'p-shadow', id });
+  }
   // Tur 1: kalıbı hatırla — Türkçe durumda kur (vadesi gelenler takvimi burada günceller)
   for (const id of shuffle(ids)) steps.push({ t: 'p-situation', id, variant: await n(id), review: dueSet.has(id) });
   // Tur 2: dinle ve tekrar et ya da diyalogda cevap ver
@@ -146,7 +166,7 @@ async function buildPatternReview(source: ReviewSource): Promise<Built> {
   for (const id of shuffle(ids)) steps.push({ t: 'p-translate', id, variant: await n(id) });
   // Tur 4: Türk konuşucu hatasını düzelt ya da başka bir durumda kur
   for (const [i, id] of shuffle(ids).entries()) steps.push({ t: (i + (await n(id))) % 2 ? 'p-situation' : 'p-error', id, variant: (await n(id)) + 2 });
-  return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
+  return { steps, newIds: unseen, patternId: '', domains: [], todayIds: [] };
 }
 
 async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<Built> {
@@ -394,8 +414,9 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     const s = stats.current;
     // Yeni öğelerin ilk tekrar tarihi
     for (const id of built!.newIds) {
-      const it = await item(id, 'word');
-      if (!it.card) scheduleFirstDay(it, s.firstRecall[id] ?? false);
+      const isWord = !!getWord(id);
+      const it = await item(id, isWord ? 'word' : 'pattern');
+      if (!it.card) scheduleFirstDay(it, isWord ? (s.firstRecall[id] ?? false) : s.patternUsed);
     }
     if (built!.patternId) {
       const pat = await item(built!.patternId, 'pattern');
@@ -407,7 +428,7 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
       scheduleFirstDay(e, false);
       await putItem(e);
     }
-    await markIntroduced([...built!.newIds]);
+    if (!PRACTICE.has(kind)) await markIntroduced([...built!.newIds]);
 
     const day = sessionDay();
     const sessions = await allSessions();

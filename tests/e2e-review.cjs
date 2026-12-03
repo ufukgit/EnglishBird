@@ -59,9 +59,15 @@ const SHOT = require('os').tmpdir() + '/rv-';
   // Kütüphaneden seç ve tekrar et
   await p.goto('http://localhost:4173/#/library'); await p.waitForTimeout(600);
   await p.getByRole('button', { name: /Seç ve tekrar et/ }).click();
+  console.log('filters:', (await p.locator('.small-seg button').allTextContents()).join(' | '));
   const itemsEls = p.locator('.list-item');
-  await itemsEls.nth(0).click(); await itemsEls.nth(2).click();
+  await itemsEls.nth(0).click();
+  // öğrenilmemiş bir kelimeyi aramayla bul ve seç
+  await p.locator('.search').fill('laundry'); await p.waitForTimeout(200);
+  await p.locator('.list-item').first().click();
+  await p.locator('.search').fill(''); await p.waitForTimeout(200);
   await p.screenshot({ path: SHOT + 'select.png' });
+  await p.screenshot({ path: SHOT + 'select2.png' });
   await p.getByRole('button', { name: /Seçilen 2 kelimeyi tekrar et/ }).click(); await p.waitForTimeout(800);
   console.log('custom steps:', (await play(80)).join(' → '));
   console.log('custom closing:', await p.locator('.report').textContent().catch(() => 'NO'));
