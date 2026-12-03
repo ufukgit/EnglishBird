@@ -18,7 +18,8 @@ export type ExerciseKind =
   | 'error-hunt' // Hata avı: yanlış cümleyi düzelterek söyle (kullanım kanıtı)
   | 'own-life' // Kendi hayatından cümle, yapay zekâ değerlendirir (kullanım kanıtı)
   | 'explain' // Söylemeden anlat (basamak etkisi yok)
-  | 'say-word'; // Telaffuz: kelimeyi duyup söyle (basamak etkisi yok)
+  | 'say-word' // Telaffuz: kelimeyi duyup söyle (basamak etkisi yok)
+  | 'write'; // Yazarak cümle kurma, yapay zekâ değerlendirir (kullanım kanıtı)
 
 export interface Attempt {
   at: string; // ISO
@@ -51,7 +52,7 @@ export interface ItemState {
 export interface SessionRecord {
   id: string;
   day: string;
-  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns';
+  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing';
   startedAt: string;
   endedAt?: string;
   speakingMs: number;

@@ -19,7 +19,7 @@ interface HomeData {
   reducedLoad: boolean;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -96,12 +96,18 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
           </button>
         </div>
       )}
-      <div className="review-row">
+      <div className="review-row three">
         <button className="secondary review-btn" onClick={() => start('review')}>
-          <Icon name="brain" size={22} /> Kelime tekrarı
+          <Icon name="brain" size={24} />
+          <span>Kelime tekrarı</span>
         </button>
         <button className="secondary review-btn" onClick={() => start('patterns')}>
-          <Icon name="flag" size={22} /> Kalıp tekrarı
+          <Icon name="flag" size={24} />
+          <span>Kalıp tekrarı</span>
+        </button>
+        <button className="secondary review-btn" onClick={() => start('writing')}>
+          <Icon name="pen" size={24} />
+          <span>Cümle kur</span>
         </button>
       </div>
       {d.focus && !d.doneToday && <p className="muted small center">{d.focus}</p>}

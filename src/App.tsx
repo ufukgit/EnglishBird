@@ -44,6 +44,7 @@ export default function App() {
   if (patternMatch) return <Session key={hash} kind="patterns" source={patternMatch[1] as ReviewSource} onExit={() => go(patternMatch[1] === 'custom' ? '#/library' : '#/review/patterns')} />;
   const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed|custom)$/);
   if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go(reviewMatch[1] === 'custom' ? '#/library' : '#/review')} />;
+  if (hash === '#/session/writing') return <Session key={hash} kind="writing" onExit={() => go('#/')} />;
   const sessionMatch = hash.match(/^#\/session\/(quick|deep|extra)$/);
   if (sessionMatch) return <Session key={hash} kind={sessionMatch[1] as 'quick' | 'deep' | 'extra'} onExit={() => go('#/')} />;
 
@@ -52,7 +53,9 @@ export default function App() {
     <>
       <div className="page">
         {tab === 'home' && (
-          <Home start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : `#/session/${k}`)} />
+          <Home
+            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : `#/session/${k}`)}
+          />
         )}
         {tab === 'report' && <Report />}
         {tab === 'library' && <Library />}

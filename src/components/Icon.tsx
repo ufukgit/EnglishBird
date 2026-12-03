@@ -16,6 +16,7 @@ const PATHS: Record<string, string> = {
   clock: 'M12 3 a9 9 0 1 0 0.01 0 Z M12 7 V12 L15 14',
   brain: 'M9 4 a3 3 0 0 0 -3 3 a3 3 0 0 0 -2 5 a3 3 0 0 0 2 5 a3 3 0 0 0 6 1 V5 a2 2 0 0 0 -3 -1 Z M15 4 a3 3 0 0 1 3 3 a3 3 0 0 1 2 5 a3 3 0 0 1 -2 5 a3 3 0 0 1 -6 1',
   up: 'M12 20 V5 M6 11 L12 5 L18 11',
+  pen: 'M4 20 L4.5 16 L16 4.5 a2 2 0 0 1 3 3 L7.5 19 Z M14 7 L17 10 M4 20 H20',
 };
 
 export default function Icon({ name, size = 24, stroke = 2.4 }: { name: keyof typeof PATHS | string; size?: number; stroke?: number }) {

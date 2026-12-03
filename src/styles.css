@@ -455,3 +455,17 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .list { gap: 0; }
 .search:focus { outline: none; border-color: var(--primary); }
 .small-seg button { white-space: nowrap; }
+
+/* ---------- Cümle kurma ---------- */
+.review-row.three { grid-template-columns: repeat(3, 1fr); }
+.review-row.three .review-btn { flex-direction: column; display: flex; gap: 4px; white-space: normal; line-height: 1.15; font-size: 14px; min-height: 76px; padding: 8px 4px; }
+.word-chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.word-chip { display: grid; justify-items: center; background: var(--primary-soft); border: 2px solid var(--line); border-radius: 16px; padding: 8px 14px; }
+.word-chip b { font-size: 22px; color: var(--primary); }
+.word-chip small { color: var(--muted); font-weight: 600; }
+.write-box {
+  width: 100%; font: inherit; font-size: 19px; line-height: 1.4; padding: 14px 16px; border-radius: 18px;
+  border: 2px solid var(--line); border-bottom-width: 4px; background: var(--surface); color: var(--text); resize: none;
+}
+.write-box:focus { outline: none; border-color: var(--primary); }
+.model-line .diff { margin: 0; font-size: 18px; }

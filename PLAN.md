@@ -226,3 +226,11 @@ Seçim kelime/kalıp tekrarıyla aynı turlarla oynanır; bitince Kütüphane'ye
 Güncelleme: Kütüphane bütün içeriği gösterir (300 kelime / 67 kalıp), Tümü / Öğrendiğim / Yeni filtresi, arama ve alan başlıkları vardır.
 Henüz öğrenilmemiş bir öğe seçilirse tekrar onu önce tanıtır (kelime: tanıt+tanı; kalıp: kart+dinle-tekrar et) ve tekrar takvimine ekler;
 o öğe müfredatta artık "yeni" olarak tekrar gelmez.
+
+## 13. Cümle kurma — yazarak (03.12.2026, kullanıcı isteği)
+
+Ana ekranda **Cümle kur**: öğrendiğin kelimelerden 6 tanesi (önce zorlandıkların ve vadesi gelenler).
+Görevler dönüşümlü: kendi hayatından serbest cümle / Türkçe durumu bu kelimeyle yaz / iki kelimeyi aynı cümlede kullan.
+Yazılanı yapay zekâ değerlendirir (`content/prompts/write-judge.md`): kelimeler doğru kullanıldı mı, dilbilgisi, yazım; doğal hali farkları vurgulanarak ve Türkçe açıklamayla gösterilir.
+Yanlışsa bir kez düzeltip tekrar yazılabilir; ilk denemedeki düzeltme hata kartı olarak tekrar kuyruğuna girer. Doğru yazım 4. basamak kanıtıdır.
+Pratiktir (günü bitirmez). Worker yoksa yalnızca kelimenin geçip geçmediği kontrol edilir ve örnek cümle gösterilir.

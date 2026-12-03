@@ -11,6 +11,7 @@ import { stopSpeaking } from '../lib/voice';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 import ScenarioPlay, { type ScenarioOutcome } from './ScenarioPlay';
+import WriteStep, { type WriteMode } from './WriteStep';
 import { CatchStep, IntroStep, PatternCardStep, PatternSceneStep, RecallStep, RecognizeStep, FixStep, UseStep, type StepResult } from './steps';
 import {
   CollocationStep,
@@ -25,8 +26,8 @@ import {
   WordErrorHuntStep,
 } from './drillSteps';
 
-type Kind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns';
-const PRACTICE = new Set<Kind>(['review', 'patterns']);
+type Kind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing';
+const PRACTICE = new Set<Kind>(['review', 'patterns', 'writing']);
 
 type StepType =
   | 'intro'
@@ -48,11 +49,14 @@ type StepType =
   | 'p-gap'
   | 'p-translate'
   | 'p-error'
+  | 'write'
   | 'scenario';
 
 interface Step {
   t: StepType;
   id: string;
+  id2?: string; // yazma: ikinci kelime
+  mode?: WriteMode;
   variant?: number;
   review?: boolean; // vadesi gelen tekrar (FSRS güncellenir)
   retry?: number; // "öğrenene kadar" döngüsünde kaçıncı tekrar
@@ -71,6 +75,7 @@ const LADDER: Partial<Record<StepType, ExerciseKind>> = {
   errhunt: 'error-hunt',
   ownlife: 'own-life',
   explain: 'explain',
+  write: 'write',
   'p-scene': 'recognize',
   'p-shadow': 'say-word',
   'p-situation': 'recall',
@@ -169,7 +174,24 @@ async function buildPatternReview(source: ReviewSource): Promise<Built> {
   return { steps, newIds: unseen, patternId: '', domains: [], todayIds: [] };
 }
 
+/** Cümle kurma (yazarak): öğrendiğin 6 kelime; serbest, durumlu ve iki kelimeli görevler */
+async function buildWriting(): Promise<Built> {
+  const pools = await reviewPools();
+  const order = [...new Set([...pools.weak, ...pools.due, ...pools.mixed])];
+  const ids = order.slice(0, 6);
+  await withTimeout(ensureDailyDrills(ids, null), 5000);
+  const modes: WriteMode[] = ['free', 'situation', 'pair'];
+  const steps: Step[] = shuffle(ids).map((id, i) => {
+    const mode = modes[i % modes.length];
+    // İkinci kelime: önce seçilmemiş öğrenilmiş kelimeler, yoksa listedeki başka biri
+    const partner = mode === 'pair' ? (order.find((x) => !ids.includes(x)) ?? ids.find((x) => x !== id)) : undefined;
+    return { t: 'write' as const, id, id2: mode === 'pair' && partner ? partner : undefined, mode: mode === 'pair' && !partner ? 'free' : mode, variant: i };
+  });
+  return { steps, newIds: [], patternId: '', domains: [], todayIds: [] };
+}
+
 async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<Built> {
+  if (kind === 'writing') return buildWriting();
   if (kind === 'review') return buildReview(source);
   if (kind === 'patterns') return buildPatternReview(source);
   const plan = await getTodayPlan();
@@ -264,6 +286,7 @@ interface Stats {
   blindTotal: number;
   blindCorrect: number;
   skipped: number;
+  writeErrors: number;
 }
 
 export default function Session({ kind, source, onExit }: { kind: Kind; source?: ReviewSource; onExit: () => void }) {
@@ -288,6 +311,7 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     blindTotal: 0,
     blindCorrect: 0,
     skipped: 0,
+    writeErrors: 0,
   });
   const items = useRef(new Map<string, ItemState>());
   const retries = useRef(new Map<string, number>());
@@ -313,6 +337,18 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     );
 
   const step = steps[index];
+  if (!step)
+    return (
+      <main className="session" style={{ justifyContent: 'center' }}>
+        <Bird mood="think" size={100} say="Önce birkaç kelime öğren!" side="below" />
+        <p className="muted center">Bu etkinlik öğrendiğin kelimelerle çalışır. Önce bir günlük oturum yap.</p>
+        <div className="footer">
+          <button className="primary" onClick={onExit}>
+            Geri
+          </button>
+        </div>
+      </main>
+    );
 
   async function item(id: string, type: ItemState['type']) {
     const cached = items.current.get(id);
@@ -404,6 +440,18 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
         if (st.retry && r.correct) s.mastered.add(st.id);
         if (isPattern && r.correct && st.t !== 'p-scene' && st.t !== 'p-shadow') s.patternUsed = true;
         if (RETRYABLE.has(st.t) && r.correct === false) scheduleRetry(st);
+        if (st.t === 'write') {
+          s.recallTotal++;
+          if (r.correct) s.recallCorrect++;
+          if (st.id2) await record(st.id2, 'word', 'write', r);
+          if (r.writeError) {
+            const e = r.writeError;
+            const eid = `err-${e.better.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 40)}`;
+            const it = await item(eid, 'error');
+            it.error = { quote: e.quote, better: e.better, whyTr: e.whyTr, kind: 'writing' };
+            s.writeErrors++;
+          }
+        }
       }
     }
     if (index + 1 < steps.length) setIndex(index + 1);
@@ -449,6 +497,9 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
     if (kind === 'review') {
       const studied = new Set(steps.map((x) => x.id));
       lines.push(`${studied.size} kelimeyi üç farklı yönden tekrar ettin.`);
+    } else if (kind === 'writing') {
+      lines.push(`${steps.length} cümle yazdın; ${s.recallCorrect} tanesi ilk denemede doğruydu.`);
+      if (s.writeErrors) lines.push(`${s.writeErrors} düzeltme tekrar kuyruğuna eklendi.`);
     } else if (kind === 'patterns') {
       const studied = new Set(steps.map((x) => x.id));
       lines.push(`${studied.size} kalıbı dört farklı yönden tekrar ettin.`);
@@ -574,6 +625,7 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
       {step.t === 'p-gap' && <PatternGapStep key={key} patternId={step.id} variant={v} {...common} />}
       {step.t === 'p-translate' && <PatternTranslateStep key={key} patternId={step.id} variant={v} {...common} />}
       {step.t === 'p-error' && <PatternErrorHuntStep key={key} patternId={step.id} variant={v} {...common} />}
+      {step.t === 'write' && <WriteStep key={key} id={step.id} id2={step.id2} mode={step.mode ?? 'free'} variant={v} accent={settings.accent} onDone={common.onDone} />}
       {step.t === 'scenario' && (
         <ScenarioPlay
           key={key}

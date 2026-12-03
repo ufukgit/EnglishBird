@@ -15,6 +15,7 @@ const RUNG_OF: Partial<Record<ExerciseKind, Rung>> = {
   collocation: 1,
   'error-hunt': 4,
   'own-life': 4,
+  write: 4,
   recall: 2,
   catch: 3,
   use: 4,

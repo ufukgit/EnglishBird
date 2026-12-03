@@ -4,6 +4,7 @@ import wordsTpl from '../../content/prompts/drills-words.md?raw';
 import patternTpl from '../../content/prompts/drills-pattern.md?raw';
 import judgeTpl from '../../content/prompts/judge.md?raw';
 import guessTpl from '../../content/prompts/guess.md?raw';
+import writeTpl from '../../content/prompts/write-judge.md?raw';
 import staticWordDrills from '../../content/drills.words.json';
 import staticPatternDrills from '../../content/drills.patterns.json';
 import { getPattern, getWord } from './content';
@@ -210,6 +211,28 @@ export async function guessWord(description: string): Promise<string[] | null> {
       120,
     );
     return [r.guess, ...(r.alternatives ?? [])].filter(Boolean);
+  } catch {
+    return null;
+  }
+}
+
+// ---------------------------------------------------------------------------
+// Yazılı cümle değerlendirmesi
+
+export interface WriteJudgement extends Judgement {
+  spelling: string[];
+}
+
+export async function judgeWriting(task: string, targets: string[], sentence: string): Promise<WriteJudgement | null> {
+  if (!(await workerConfigured())) return null;
+  try {
+    const level = (await getSettings()).level;
+    const r = await chatJson<WriteJudgement>(
+      [{ role: 'user', content: fill(writeTpl, { cefr: level, task, targets: targets.map((t) => `"${t}"`).join(', '), sentence }) }],
+      'content',
+      350,
+    );
+    return { ok: !!r.ok, usedTarget: !!r.usedTarget, better: r.better ?? '', whyTr: r.whyTr ?? '', spelling: r.spelling ?? [] };
   } catch {
     return null;
   }
