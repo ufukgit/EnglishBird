@@ -14,7 +14,7 @@ Kullanıcı kararı (04.12.2026): "Kelime ve kalıp havuzunu genişlet; işler b
 |---|---|---|---|
 | words.2.txt | drills.words.5.txt | food | ✅ |
 | words.3.txt | drills.words.6.txt | shopping | ✅ |
-| words.4.txt | drills.words.7.txt | transport | ⏳ |
+| words.4.txt | drills.words.7.txt | transport | ✅ |
 | words.5.txt | drills.words.8.txt | travel | ⏳ |
 | words.6.txt | drills.words.9.txt | health | ⏳ |
 | words.7.txt | drills.words.10.txt | home | ⏳ |

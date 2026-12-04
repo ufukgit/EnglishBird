@@ -8850,5 +8850,1281 @@
   ],
   "source": "cefr-j",
   "batch": 2
+ },
+ {
+  "id": "w-ticket-machine",
+  "text": "ticket machine",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "bilet makinesi",
+  "examples": [
+   "The ticket machine only takes cards.",
+   "Where's the ticket machine?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye bilet makinesinin nerede olduğunu sor.",
+    "en": "Excuse me, where's the ticket machine?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-one-way-ticket",
+  "text": "one-way ticket",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "tek yön bilet",
+  "examples": [
+   "A one-way ticket to Leeds, please.",
+   "Is a one-way ticket cheaper?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Gişede Bristol'a tek yön bilet iste.",
+    "en": "A one-way ticket to Bristol, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-return-ticket",
+  "text": "return ticket",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "gidiş-dönüş bilet",
+  "examples": [
+   "A return ticket, please.",
+   "Is the return ticket valid for a month?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Gişede Oxford'a gidiş-dönüş bilet iste.",
+    "en": "Could I have a return ticket to Oxford, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-timetable",
+  "text": "timetable",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "sefer saatleri tablosu",
+  "examples": [
+   "Check the timetable.",
+   "The timetable changed in winter."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına otobüs saatlerini tablodan kontrol edeceğini söyle.",
+    "en": "I'll check the bus timetable."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-connection",
+  "text": "connection",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "aktarma",
+  "examples": [
+   "I missed my connection.",
+   "You've got a tight connection in Paris."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye aktarmayı kaçırdığını söyle.",
+    "en": "I've missed my connection. What should I do?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-get-on",
+  "text": "get on",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "binmek (otobüs, tren)",
+  "examples": [
+   "Get on at the front.",
+   "We got on the wrong bus."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış trene bindiklerini söyle.",
+    "en": "I think we got on the wrong train."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-board",
+  "text": "board",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "binmek (uçak, gemi)",
+  "examples": [
+   "The flight is now boarding.",
+   "When do we board?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye binişin ne zaman başladığını sor.",
+    "en": "What time do we start boarding?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-cancelled",
+  "text": "cancelled",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "iptal edilmiş",
+  "examples": [
+   "My train was cancelled.",
+   "All flights are cancelled."
+  ],
+  "sayIt": [
+   {
+    "tr": "Patronuna trenin iptal edildiğini ve geç kalacağını söyle.",
+    "en": "My train's been cancelled, so I'll be late."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-time",
+  "text": "on time",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "zamanında",
+  "examples": [
+   "The bus was on time for once.",
+   "Is the flight on time?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye uçağın zamanında kalkıp kalkmayacağını sor.",
+    "en": "Is the flight on time?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-next-stop",
+  "text": "next stop",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "sonraki durak",
+  "examples": [
+   "Is the next stop the station?",
+   "I get off at the next stop."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yanındakine sonraki durağın müze olup olmadığını sor.",
+    "en": "Is the next stop the museum?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-is-this-seat-taken",
+  "text": "is this seat taken",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "bu koltuk dolu mu",
+  "examples": [
+   "Excuse me, is this seat taken?",
+   "Sorry, this seat's taken."
+  ],
+  "sayIt": [
+   {
+    "tr": "Trende boş görünen koltuğun dolu olup olmadığını sor.",
+    "en": "Excuse me, is this seat taken?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-driving-licence",
+  "text": "driving licence",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "ehliyet",
+  "examples": [
+   "Can I see your driving licence?",
+   "I just got my driving licence."
+  ],
+  "sayIt": [
+   {
+    "tr": "Araç kiralarken ehliyetinin Türk ehliyeti olduğunu söyle.",
+    "en": "I've got a Turkish driving licence. Is that okay?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-speed-limit",
+  "text": "speed limit",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "hız sınırı",
+  "examples": [
+   "What's the speed limit here?",
+   "He was going over the speed limit."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına buradaki hız sınırını sor.",
+    "en": "What's the speed limit on this road?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-traffic-jam",
+  "text": "traffic jam",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "trafik sıkışıklığı",
+  "examples": [
+   "There's a huge traffic jam on the bridge.",
+   "We sat in a traffic jam for an hour."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına köprüde büyük bir trafik sıkışıklığı olduğunu söyle.",
+    "en": "There's a massive traffic jam on the bridge."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-traffic-lights",
+  "text": "traffic lights",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "trafik ışıkları",
+  "examples": [
+   "Turn left at the traffic lights.",
+   "The traffic lights aren't working."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye ışıklarda sağa dönmesini söyle.",
+    "en": "Turn right at the traffic lights, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-roundabout",
+  "text": "roundabout",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "göbek, döner kavşak",
+  "examples": [
+   "Take the second exit at the roundabout.",
+   "There's a roundabout after the bridge."
+  ],
+  "sayIt": [
+   {
+    "tr": "Göbekten üçüncü çıkışı alması gerektiğini söyle.",
+    "en": "Take the third exit at the roundabout."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-crossroads",
+  "text": "crossroads",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "dört yol ağzı",
+  "examples": [
+   "Turn left at the crossroads.",
+   "There's a café at the crossroads."
+  ],
+  "sayIt": [
+   {
+    "tr": "Dört yol ağzından sonra düz devam etmesini söyle.",
+    "en": "Go straight over at the crossroads."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-crosswalk",
+  "text": "crosswalk",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yaya geçidi",
+  "examples": [
+   "Cross at the crosswalk.",
+   "The car didn't stop at the crosswalk."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çocuğa yaya geçidinden karşıya geçmesini söyle.",
+    "en": "Let's cross at the crosswalk."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-go-straight-on",
+  "text": "go straight on",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "düz devam etmek",
+  "examples": [
+   "Go straight on for two minutes.",
+   "Go straight on past the bank."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turiste düz devam edip bankayı geçmesini söyle.",
+    "en": "Go straight on past the bank."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-the-second-left",
+  "text": "take the second left",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "ikinci soldan dönmek",
+  "examples": [
+   "Take the second left.",
+   "Take the first right after the park."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turiste ikinci sokaktan sola dönmesini söyle.",
+    "en": "Take the second left, and it's on your right."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-opposite",
+  "text": "opposite",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "karşısında",
+  "examples": [
+   "It's opposite the station.",
+   "The bank is opposite the post office."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczanenin postanenin karşısında olduğunu söyle.",
+    "en": "The pharmacy is opposite the post office."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-around-the-corner",
+  "text": "around the corner",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "köşeyi dönünce",
+  "examples": [
+   "The shop is just around the corner.",
+   "There's a cash machine around the corner."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turiste otelin köşeyi dönünce olduğunu söyle.",
+    "en": "The hotel's just around the corner."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-lost",
+  "text": "get lost",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "kaybolmak",
+  "examples": [
+   "We got lost on the way.",
+   "Don't get lost!"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yolda kaybolduğunuz için geciktiğinizi söyle.",
+    "en": "Sorry we're late. We got lost."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-you-cant-miss-it",
+  "text": "you can't miss it",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "gözden kaçırmazsın",
+  "examples": [
+   "It's a big red building. You can't miss it.",
+   "It's right next to the station; you can't miss it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turiste binanın çok büyük olduğunu, gözden kaçırmayacağını söyle.",
+    "en": "It's a huge white building. You can't miss it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-walking-distance",
+  "text": "walking distance",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yürüme mesafesi",
+  "examples": [
+   "Is it within walking distance?",
+   "Everything is within walking distance."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona müzenin yürüme mesafesinde olup olmadığını sor.",
+    "en": "Is the museum within walking distance?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-taxi-rank",
+  "text": "taxi rank",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "taksi durağı",
+  "examples": [
+   "There's a taxi rank outside.",
+   "Where's the nearest taxi rank?"
+  ],
+  "sayIt": [
+   {
+    "tr": "En yakın taksi durağını sor.",
+    "en": "Where's the nearest taxi rank?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-meter",
+  "text": "meter",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "taksimetre",
+  "examples": [
+   "Could you turn on the meter?",
+   "The meter's still running."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye taksimetreyi açmasını iste.",
+    "en": "Could you put the meter on, please?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-pull-over",
+  "text": "pull over",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "kenara çekmek",
+  "examples": [
+   "Could you pull over here?",
+   "The police told us to pull over."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye burada kenara çekmesini söyle.",
+    "en": "Could you pull over here, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-slow-down",
+  "text": "slow down",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yavaşlamak",
+  "examples": [
+   "Slow down, please!",
+   "The bus slowed down near the school."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye biraz yavaşlamasını rica et.",
+    "en": "Could you slow down a bit, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-seat-belt",
+  "text": "seat belt",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "emniyet kemeri",
+  "examples": [
+   "Put your seat belt on.",
+   "My seat belt is stuck."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına emniyet kemerini takmasını söyle.",
+    "en": "Put your seat belt on."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-break-down",
+  "text": "break down",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "bozulmak (araç)",
+  "examples": [
+   "Our car broke down on the motorway.",
+   "The bus broke down."
+  ],
+  "sayIt": [
+   {
+    "tr": "Patronuna arabanın yolda bozulduğunu söyle.",
+    "en": "My car broke down on the way to work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-tow",
+  "text": "tow",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "çekmek (çekici)",
+  "examples": [
+   "They towed my car away.",
+   "We need someone to tow the car."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabanı çekiciyle götürdüklerini söyle.",
+    "en": "They towed my car!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-petrol-station",
+  "text": "petrol station",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "benzinlik",
+  "examples": [
+   "Is there a petrol station nearby?",
+   "Let's stop at the next petrol station."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir sonraki benzinlikte durmayı öner.",
+    "en": "Let's stop at the next petrol station."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-car-park",
+  "text": "car park",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "otopark",
+  "examples": [
+   "The car park is full.",
+   "Is there a car park near the hotel?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Otel resepsiyonuna yakında otopark olup olmadığını sor.",
+    "en": "Is there a car park near the hotel?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-parking-fine",
+  "text": "parking fine",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "park cezası",
+  "examples": [
+   "I got a parking fine.",
+   "How much is the parking fine?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına park cezası yediğini söyle.",
+    "en": "I got a parking fine this morning."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-one-way-street",
+  "text": "one-way street",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "tek yön sokak",
+  "examples": [
+   "It's a one-way street.",
+   "You can't turn here; it's one-way."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye buranın tek yön olduğunu söyle.",
+    "en": "I think this is a one-way street."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cycle-lane",
+  "text": "cycle lane",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "bisiklet yolu",
+  "examples": [
+   "Stay in the cycle lane.",
+   "There's a new cycle lane by the river."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına nehir kenarında yeni bisiklet yolu olduğunu söyle.",
+    "en": "There's a new cycle lane along the river."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-scooter",
+  "text": "scooter",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "scooter, elektrikli scooter",
+  "examples": [
+   "I rented an electric scooter.",
+   "Scooters aren't allowed on the pavement."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işe elektrikli scooterla gittiğini söyle.",
+    "en": "I go to work on an electric scooter."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-helmet",
+  "text": "helmet",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "kask",
+  "examples": [
+   "Wear a helmet.",
+   "Can I rent a helmet too?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bisiklet kiralarken kask da isteyip isteyemeyeceğini sor.",
+    "en": "Can I get a helmet as well?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-ferry",
+  "text": "ferry",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "feribot, vapur",
+  "examples": [
+   "We took the ferry to the island.",
+   "The last ferry leaves at ten."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye adaya son vapurun kaçta olduğunu sor.",
+    "en": "What time is the last ferry to the island?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-underground",
+  "text": "underground",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "metro",
+  "examples": [
+   "Let's take the underground.",
+   "The underground is faster."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına metroyla gitmenin daha hızlı olduğunu söyle.",
+    "en": "The underground is quicker at this time of day."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-tram",
+  "text": "tram",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "tramvay",
+  "examples": [
+   "Take the tram to the centre.",
+   "The tram stop is over there."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turiste merkeze tramvayla gidebileceğini söyle.",
+    "en": "You can take the tram to the centre."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-journey",
+  "text": "journey",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yolculuk",
+  "examples": [
+   "How was your journey?",
+   "It's a two-hour journey."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine yolculuğun uzun ama rahat geçtiğini söyle.",
+    "en": "The journey was long but comfortable."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-passenger",
+  "text": "passenger",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yolcu",
+  "examples": [
+   "All passengers must show their tickets.",
+   "The passenger next to me was asleep."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanındaki yolcunun bütün yol konuştuğunu söyle.",
+    "en": "The passenger next to me talked the whole way."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-conductor",
+  "text": "conductor",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "kondüktör",
+  "examples": [
+   "Ask the conductor.",
+   "The conductor checked our tickets."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kondüktöre sormayı öner.",
+    "en": "Let's ask the conductor."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-top-up",
+  "text": "top up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "(kart) yüklemek",
+  "examples": [
+   "I need to top up my travel card.",
+   "Where can I top up?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye kartına nerede para yükleyebileceğini sor.",
+    "en": "Where can I top up my card?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-travel-card",
+  "text": "travel card",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "ulaşım kartı",
+  "examples": [
+   "Get a weekly travel card.",
+   "My travel card has run out."
+  ],
+  "sayIt": [
+   {
+    "tr": "Gişede bir haftalık ulaşım kartı iste.",
+    "en": "Could I get a weekly travel card, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-off-peak",
+  "text": "off-peak",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yoğun olmayan saat",
+  "examples": [
+   "Off-peak tickets are cheaper.",
+   "Travel off-peak if you can."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye yoğun olmayan saat biletinin ne zaman geçerli olduğunu sor.",
+    "en": "When are off-peak tickets valid?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-replacement-bus",
+  "text": "replacement bus",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "aktarma (yedek) otobüs",
+  "examples": [
+   "There's a replacement bus service today.",
+   "Where does the replacement bus leave from?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye yedek otobüsün nereden kalktığını sor.",
+    "en": "Where does the replacement bus leave from?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-strike",
+  "text": "strike",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "grev",
+  "examples": [
+   "There's a train strike tomorrow.",
+   "The drivers are on strike."
+  ],
+  "sayIt": [
+   {
+    "tr": "Patronuna yarın tren grevi olduğu için evden çalışacağını söyle.",
+    "en": "There's a train strike tomorrow, so I'll work from home."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-diversion",
+  "text": "diversion",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "güzergâh değişikliği",
+  "examples": [
+   "There's a diversion because of the roadworks.",
+   "Follow the diversion signs."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yol çalışması yüzünden güzergâh değiştiğini söyle.",
+    "en": "There's a diversion because of the roadworks."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overtake",
+  "text": "overtake",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "sollamak",
+  "examples": [
+   "Don't overtake on a bend.",
+   "A truck overtook us."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına virajda sollamamasını söyle.",
+    "en": "Don't overtake here. It's a bend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-reverse",
+  "text": "reverse",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "geri geri gitmek",
+  "examples": [
+   "Can you reverse a bit?",
+   "I'm bad at reversing into spaces."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına biraz geri gelmesini söyle.",
+    "en": "Can you reverse a little bit?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-dent",
+  "text": "dent",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "göçük",
+  "examples": [
+   "There's a dent in the door.",
+   "Who made this dent?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Araç kiralama görevlisine kapıda zaten göçük olduğunu söyle.",
+    "en": "There was already a dent in the door when I got it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-carpool",
+  "text": "carpool",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "araç paylaşmak",
+  "examples": [
+   "Let's carpool to work.",
+   "We carpool on Mondays."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına işe aynı arabayla gitmeyi öner.",
+    "en": "Do you want to carpool to work?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ride",
+  "text": "ride",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yolculuk, (uygulama) araç",
+  "examples": [
+   "I'll book a ride.",
+   "Do you need a ride home?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eve gitmek için araç çağıracağını söyle.",
+    "en": "I'll book a ride home."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-in-time",
+  "text": "in time",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "yetişecek şekilde, vaktinde",
+  "examples": [
+   "We got there just in time.",
+   "Will we make it in time?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına filme yetişip yetişemeyeceğinizi sor.",
+    "en": "Do you think we'll get there in time for the film?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-running-late",
+  "text": "running late",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "transport"
+  ],
+  "tr": "gecikmek (yoldayken)",
+  "examples": [
+   "I'm running late.",
+   "Sorry, I'm running ten minutes late."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına on dakika geç kalacağını mesajla yaz.",
+    "en": "Sorry, I'm running ten minutes late."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

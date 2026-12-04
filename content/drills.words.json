@@ -14142,5 +14142,1977 @@
     "whyTr": "\"False\" yanlış (bilgi)."
    }
   ]
+ },
+ "w-ticket-machine": {
+  "sayIt": [
+   {
+    "tr": "Görevliye bilet makinesinin kartını kabul etmediğini söyle.",
+    "en": "The ticket machine won't take my card."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll get one from the ticket machine.",
+    "bad": "I'll get one from the ticket robot.",
+    "whyTr": "Bilet makinesi = ticket machine."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ticket ___ only takes coins.",
+    "options": [
+     "machine",
+     "automat",
+     "device"
+    ],
+    "answer": "machine",
+    "whyTr": "Ticket machine."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The bilet automat is broken.",
+    "right": "The ticket machine is broken.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-one-way-ticket": {
+  "sayIt": [
+   {
+    "tr": "Gişede yarın için Manchester'a tek yön bilet iste.",
+    "en": "A one-way ticket to Manchester for tomorrow, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Just a one-way ticket, please.",
+    "bad": "Just a single-way ticket, please.",
+    "whyTr": "Tek yön = one-way (BrE: single)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A ___ ticket to Leeds, please.",
+    "options": [
+     "one-way",
+     "one-direction",
+     "alone"
+    ],
+    "answer": "one-way",
+    "whyTr": "One-way."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "One direction ticket, please.",
+    "right": "A one-way ticket, please.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-return-ticket": {
+  "sayIt": [
+   {
+    "tr": "Görevliye gidiş-dönüş biletin tek yönden ne kadar pahalı olduğunu sor.",
+    "en": "How much more is a return than a one-way?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "A return ticket, please.",
+    "bad": "A go-and-come ticket, please.",
+    "whyTr": "Gidiş-dönüş = return."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is the ___ ticket valid for a week?",
+    "options": [
+     "return",
+     "back",
+     "round"
+    ],
+    "answer": "return",
+    "whyTr": "BrE return; AmE round-trip."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want a going-coming ticket.",
+    "right": "I'd like a return ticket.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-timetable": {
+  "sayIt": [
+   {
+    "tr": "Görevliye pazar günü sefer saatlerinin farklı olup olmadığını sor.",
+    "en": "Is the timetable different on Sundays?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "According to the timetable, it's at ten.",
+    "bad": "According to the time table list, it's at ten.",
+    "whyTr": "Sefer tablosu = timetable."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you checked the bus ___?",
+    "options": [
+     "timetable",
+     "time list",
+     "clock"
+    ],
+    "answer": "timetable",
+    "whyTr": "Timetable."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Look at the hours table.",
+    "right": "Look at the timetable.",
+    "whyTr": "Tek kelime."
+   }
+  ]
+ },
+ "w-connection": {
+  "sayIt": [
+   {
+    "tr": "Görevliye aktarma için ne kadar süren olduğunu sor.",
+    "en": "How long do I have for my connection?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got a tight connection.",
+    "bad": "I've got a narrow transfer time connection.",
+    "whyTr": "Kısa aktarma = tight connection."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I missed my ___ in Frankfurt.",
+    "options": [
+     "connection",
+     "connect",
+     "transfer flight"
+    ],
+    "answer": "connection",
+    "whyTr": "İsim: connection."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I lost my connection flight.",
+    "right": "I missed my connecting flight.",
+    "whyTr": "Kaçırmak = miss."
+   }
+  ]
+ },
+ "w-get-on": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına otobüse ön kapıdan binmesi gerektiğini söyle.",
+    "en": "You have to get on at the front."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's get on this one.",
+    "bad": "Let's ride in this one.",
+    "whyTr": "Binmek = get on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We got ___ the train at 8.",
+    "options": [
+     "on",
+     "in",
+     "to"
+    ],
+    "answer": "on",
+    "whyTr": "Otobüs/tren: get on; araba: get in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I got in the bus.",
+    "right": "I got on the bus.",
+    "whyTr": "Otobüs: on."
+   }
+  ]
+ },
+ "w-board": {
+  "sayIt": [
+   {
+    "tr": "Görevliye uçağa binmenin başlayıp başlamadığını sor.",
+    "en": "Has boarding started yet?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're boarding now.",
+    "bad": "We're getting in the plane now.",
+    "whyTr": "Binmek (uçak) = board."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Passengers may now ___.",
+    "options": [
+     "board",
+     "boarding",
+     "enter in"
+    ],
+    "answer": "board",
+    "whyTr": "Fiil: board."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We will board to the plane.",
+    "right": "We'll board the plane.",
+    "whyTr": "Board + nesne (to yok)."
+   }
+  ]
+ },
+ "w-cancelled": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabahki uçuşunun iptal edildiğini ve yarına kaldığını söyle.",
+    "en": "My morning flight was cancelled, so I'm stuck here till tomorrow."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The train's been cancelled.",
+    "bad": "The train is canceled out.",
+    "whyTr": "İptal = cancelled."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "All trains are ___ today.",
+    "options": [
+     "cancelled",
+     "cancel",
+     "cancelling"
+    ],
+    "answer": "cancelled",
+    "whyTr": "Edilgen: be cancelled."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The flight is cancel.",
+    "right": "The flight is cancelled.",
+    "whyTr": "Edilgen yapı."
+   }
+  ]
+ },
+ "w-on-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına trenin şaşırtıcı biçimde zamanında geldiğini söyle.",
+    "en": "Amazingly, the train was on time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is it running on time?",
+    "bad": "Is it running in time clock?",
+    "whyTr": "Zamanında = on time."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The flight left ___ time.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On time: tam saatinde."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The bus came in time exactly.",
+    "right": "The bus was right on time.",
+    "whyTr": "On time = planlanan saatte."
+   }
+  ]
+ },
+ "w-next-stop": {
+  "sayIt": [
+   {
+    "tr": "Otobüs şoförüne sonraki durakta inmek istediğini söyle.",
+    "en": "Could you let me off at the next stop?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "This is my stop.",
+    "bad": "This is my station stop.",
+    "whyTr": "Durak = stop."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm getting off at the ___ stop.",
+    "options": [
+     "next",
+     "after",
+     "other"
+    ],
+    "answer": "next",
+    "whyTr": "Next stop."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In the next station of the bus I go down.",
+    "right": "I'm getting off at the next stop.",
+    "whyTr": "Inmek = get off."
+   }
+  ]
+ },
+ "w-is-this-seat-taken": {
+  "sayIt": [
+   {
+    "tr": "Kafede yanındaki boş sandalyenin dolu olup olmadığını sor.",
+    "en": "Excuse me, is this chair taken?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is anyone sitting here?",
+    "bad": "Is someone here sitting?",
+    "whyTr": "Alternatif: Is anyone sitting here?"
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Excuse me, is this seat ___?",
+    "options": [
+     "taken",
+     "full",
+     "busy"
+    ],
+    "answer": "taken",
+    "whyTr": "Taken."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is this seat full?",
+    "right": "Is this seat taken?",
+    "whyTr": "\"Full\" değil."
+   }
+  ]
+ },
+ "w-driving-licence": {
+  "sayIt": [
+   {
+    "tr": "Görevliye uluslararası ehliyetinin olduğunu söyle.",
+    "en": "I've got an international driving licence."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I see your licence?",
+    "bad": "Can I see your driver paper?",
+    "whyTr": "Ehliyet = driving licence (AmE driver's license)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You need a valid driving ___.",
+    "options": [
+     "licence",
+     "permission",
+     "card"
+    ],
+    "answer": "licence",
+    "whyTr": "BrE licence."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have driving ehliyet.",
+    "right": "I've got a driving licence.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-speed-limit": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hız sınırının 50 olduğunu, yavaşlaması gerektiğini söyle.",
+    "en": "The speed limit's fifty, so slow down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He was over the speed limit.",
+    "bad": "He was over the speed border.",
+    "whyTr": "Hız sınırı = speed limit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Stick to the speed ___.",
+    "options": [
+     "limit",
+     "border",
+     "max"
+    ],
+    "answer": "limit",
+    "whyTr": "Speed limit."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The speed border is 90.",
+    "right": "The speed limit is 90.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-traffic-jam": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına trafik sıkışıklığına takıldığın için geç kalacağını söyle.",
+    "en": "I'm stuck in a traffic jam, so I'll be late."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a big traffic jam.",
+    "bad": "There's a big traffic crowd.",
+    "whyTr": "Trafik sıkışıklığı = traffic jam."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We were stuck in a ___ for hours.",
+    "options": [
+     "traffic jam",
+     "traffic block",
+     "road crowd"
+    ],
+    "answer": "traffic jam",
+    "whyTr": "Traffic jam."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The traffic is very crowded.",
+    "right": "The traffic is terrible. / There's a lot of traffic.",
+    "whyTr": "Trafik \"crowded\" olmaz."
+   }
+  ]
+ },
+ "w-traffic-lights": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ikinci ışıklardan sonra durmasını söyle.",
+    "en": "Stop after the second set of traffic lights."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Turn at the lights.",
+    "bad": "Turn at the lamps.",
+    "whyTr": "Kısaca: the lights."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Wait for the traffic ___ to turn green.",
+    "options": [
+     "lights",
+     "lamps",
+     "signs"
+    ],
+    "answer": "lights",
+    "whyTr": "Traffic lights."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Turn left at the lambs.",
+    "right": "Turn left at the lights.",
+    "whyTr": "Telaffuz/kelime."
+   }
+  ]
+ },
+ "w-roundabout": {
+  "sayIt": [
+   {
+    "tr": "Taksiciye göbekten sola çıkmasını söyle.",
+    "en": "Take the first exit at the roundabout."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Go round the roundabout.",
+    "bad": "Go turn the round road.",
+    "whyTr": "Döner kavşak = roundabout."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take the second exit at the ___.",
+    "options": [
+     "roundabout",
+     "circle road",
+     "turn"
+    ],
+    "answer": "roundabout",
+    "whyTr": "Roundabout."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Turn the göbek.",
+    "right": "Go round the roundabout.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-crossroads": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dört yol ağzında beklediğini söyle.",
+    "en": "I'm waiting at the crossroads."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Turn right at the crossroads.",
+    "bad": "Turn right at the four roads.",
+    "whyTr": "Dört yol ağzı = crossroads."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The bakery is at the ___.",
+    "options": [
+     "crossroads",
+     "crossroad points",
+     "cross"
+    ],
+    "answer": "crossroads",
+    "whyTr": "Tekil anlamda da -s."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "At the four way, turn left.",
+    "right": "At the crossroads, turn left.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-crosswalk": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabaların yaya geçidinde durmadığını söyle.",
+    "en": "Cars here don't stop at the crosswalk."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Use the crosswalk.",
+    "bad": "Use the walking line.",
+    "whyTr": "Yaya geçidi = crosswalk (BrE zebra crossing)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Always cross at the ___.",
+    "options": [
+     "crosswalk",
+     "walkline",
+     "cross"
+    ],
+    "answer": "crosswalk",
+    "whyTr": "Crosswalk."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Pass from the pedestrian pass.",
+    "right": "Cross at the crosswalk.",
+    "whyTr": "Karşıya geçmek = cross."
+   }
+  ]
+ },
+ "w-go-straight-on": {
+  "sayIt": [
+   {
+    "tr": "Turiste trafik ışıklarına kadar düz gitmesini söyle.",
+    "en": "Go straight on until you get to the traffic lights."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Keep going straight.",
+    "bad": "Keep going direct.",
+    "whyTr": "Düz devam = go straight (on)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Go ___ on for 200 metres.",
+    "options": [
+     "straight",
+     "direct",
+     "forward on"
+    ],
+    "answer": "straight",
+    "whyTr": "Go straight on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Go directly to the end.",
+    "right": "Go straight on to the end.",
+    "whyTr": "Yol tarifi: straight."
+   }
+  ]
+ },
+ "w-take-the-second-left": {
+  "sayIt": [
+   {
+    "tr": "Taksiciye ilk sağdan dönmesini söyle.",
+    "en": "Take the first right, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take the second left.",
+    "bad": "Turn the second to left.",
+    "whyTr": "Kalıp: take the + sıra + left/right."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ the first right after the bridge.",
+    "options": [
+     "Take",
+     "Do",
+     "Make"
+    ],
+    "answer": "Take",
+    "whyTr": "Take the first right."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Turn to second left.",
+    "right": "Take the second left.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-opposite": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kafenin tam karşısında beklediğini söyle.",
+    "en": "I'm waiting right opposite the café."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's opposite the bank.",
+    "bad": "It's opposite of the bank.",
+    "whyTr": "Opposite + yer (of yok)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The hotel is ___ the station.",
+    "options": [
+     "opposite",
+     "against",
+     "front"
+    ],
+    "answer": "opposite",
+    "whyTr": "Opposite."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's in front of the opposite side bank.",
+    "right": "It's opposite the bank.",
+    "whyTr": "Kısa ve doğal."
+   }
+  ]
+ },
+ "w-around-the-corner": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına köşede iyi bir fırın olduğunu söyle.",
+    "en": "There's a great bakery just around the corner."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's just round the corner.",
+    "bad": "It's just at the turning point.",
+    "whyTr": "Köşeyi dönünce = (a)round the corner."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The station's just ___ the corner.",
+    "options": [
+     "around",
+     "on",
+     "behind"
+    ],
+    "answer": "around",
+    "whyTr": "Around the corner."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's after the corner turn.",
+    "right": "It's just around the corner.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-lost": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eski şehirde kaybolmanın kolay olduğunu söyle.",
+    "en": "It's easy to get lost in the old town."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We got lost.",
+    "bad": "We lost.",
+    "whyTr": "Kaybolmak = get lost (\"We lost\" = kaybettik)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take a map so you don't get ___.",
+    "options": [
+     "lost",
+     "lose",
+     "losing"
+    ],
+    "answer": "lost",
+    "whyTr": "Get lost."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I lost in the city.",
+    "right": "I got lost in the city.",
+    "whyTr": "Get lost."
+   }
+  ]
+ },
+ "w-you-cant-miss-it": {
+  "sayIt": [
+   {
+    "tr": "Turiste kırmızı kapılı binayı gözden kaçırmayacağını söyle.",
+    "en": "It's the building with the red door. You can't miss it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You can't miss it.",
+    "bad": "You can't lose it.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's huge. You can't ___ it.",
+    "options": [
+     "miss",
+     "lose",
+     "pass"
+    ],
+    "answer": "miss",
+    "whyTr": "Can't miss it."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You will surely see it, impossible not to see.",
+    "right": "You can't miss it.",
+    "whyTr": "Kısa kalıp."
+   }
+  ]
+ },
+ "w-walking-distance": {
+  "sayIt": [
+   {
+    "tr": "Emlakçıya evin istasyona yürüme mesafesinde olup olmadığını sor.",
+    "en": "Is the flat within walking distance of the station?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's within walking distance.",
+    "bad": "It's in a walking distance far.",
+    "whyTr": "Kalıp: within walking distance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The beach is ___ walking distance.",
+    "options": [
+     "within",
+     "in",
+     "on"
+    ],
+    "answer": "within",
+    "whyTr": "Within walking distance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It is walkable distance.",
+    "right": "It's within walking distance.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-taxi-rank": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına taksi durağının istasyonun önünde olduğunu söyle.",
+    "en": "The taxi rank is in front of the station."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a queue at the taxi rank.",
+    "bad": "There's a queue at the taxi station.",
+    "whyTr": "Taksi durağı = taxi rank (AmE taxi stand)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's go to the taxi ___.",
+    "options": [
+     "rank",
+     "stop",
+     "garage"
+    ],
+    "answer": "rank",
+    "whyTr": "Taxi rank."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where is taxi stop?",
+    "right": "Where's the taxi rank?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-meter": {
+  "sayIt": [
+   {
+    "tr": "Taksiciye taksimetrenin çalışmadığını söyle.",
+    "en": "I don't think the meter's on."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is the meter running?",
+    "bad": "Is the taximeter walking?",
+    "whyTr": "Taksimetre = the meter."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Could you put the ___ on, please?",
+    "options": [
+     "meter",
+     "clock",
+     "counter"
+    ],
+    "answer": "meter",
+    "whyTr": "The meter."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Open the taximeter please.",
+    "right": "Could you put the meter on, please?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-pull-over": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabayı kenara çekip haritaya bakmayı öner.",
+    "en": "Let's pull over and check the map."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Pull over here, please.",
+    "bad": "Stop to the side here, please.",
+    "whyTr": "Kenara çekmek = pull over."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The police asked us to ___ over.",
+    "options": [
+     "pull",
+     "push",
+     "take"
+    ],
+    "answer": "pull",
+    "whyTr": "Pull over."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you take it to side?",
+    "right": "Can you pull over?",
+    "whyTr": "Phrasal verb."
+   }
+  ]
+ },
+ "w-slow-down": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yolun buzlu olduğunu ve yavaşlamasını söyle.",
+    "en": "The road's icy. Slow down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can you slow down a bit?",
+    "bad": "Can you make slow a bit?",
+    "whyTr": "Yavaşlamak = slow down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please ___ down!",
+    "options": [
+     "slow",
+     "slowly",
+     "low"
+    ],
+    "answer": "slow",
+    "whyTr": "Slow down."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Drive more slowly down.",
+    "right": "Slow down.",
+    "whyTr": "Kısa kalıp."
+   }
+  ]
+ },
+ "w-seat-belt": {
+  "sayIt": [
+   {
+    "tr": "Taksiciye arka koltukta emniyet kemerinin olmadığını söyle.",
+    "en": "There's no seat belt in the back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Fasten your seat belt.",
+    "bad": "Tie your seat belt.",
+    "whyTr": "Takmak = put on / fasten."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please fasten your seat ___.",
+    "options": [
+     "belt",
+     "band",
+     "rope"
+    ],
+    "answer": "belt",
+    "whyTr": "Seat belt."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Wear your security belt.",
+    "right": "Put your seat belt on.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-break-down": {
+  "sayIt": [
+   {
+    "tr": "Yol yardımına aracın otoyolda bozulduğunu söyle.",
+    "en": "My car's broken down on the motorway."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The car broke down.",
+    "bad": "The car broke.",
+    "whyTr": "Araç bozulmak = break down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Our bus ___ down on the way.",
+    "options": [
+     "broke",
+     "broken",
+     "breaked"
+    ],
+    "answer": "broke",
+    "whyTr": "Geçmiş: broke."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My car is broken on the road.",
+    "right": "My car's broken down.",
+    "whyTr": "Break down."
+   }
+  ]
+ },
+ "w-tow": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabayı çekmek için çekici çağırdığını söyle.",
+    "en": "I've called someone to tow the car."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My car got towed.",
+    "bad": "My car got pulled.",
+    "whyTr": "Çekilmek = get towed."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They ___ my car away.",
+    "options": [
+     "towed",
+     "pulled",
+     "carried"
+    ],
+    "answer": "towed",
+    "whyTr": "Tow."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The police took my car with a çekici.",
+    "right": "The police towed my car.",
+    "whyTr": "Tow."
+   }
+  ]
+ },
+ "w-petrol-station": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına benzinin az olduğunu, benzinliğe uğramanız gerektiğini söyle.",
+    "en": "We're low on petrol. We need to find a petrol station."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's stop at a petrol station.",
+    "bad": "Let's stop at a fuel shop.",
+    "whyTr": "Benzinlik = petrol station (AmE gas station)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ station is closed.",
+    "options": [
+     "petrol",
+     "fuel",
+     "oil"
+    ],
+    "answer": "petrol",
+    "whyTr": "Petrol station."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where is the benzin station?",
+    "right": "Where's the petrol station?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-car-park": {
+  "sayIt": [
+   {
+    "tr": "Otel resepsiyonuna otopark ücretini sor.",
+    "en": "How much is the car park?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The car park's full.",
+    "bad": "The car garden is full.",
+    "whyTr": "Otopark = car park (AmE parking lot)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I left the car in the ___ park.",
+    "options": [
+     "car",
+     "auto",
+     "parking"
+    ],
+    "answer": "car",
+    "whyTr": "Car park."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is there an otopark?",
+    "right": "Is there a car park?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-parking-fine": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına park cezasını internetten ödeyebileceğini söyle.",
+    "en": "You can pay the parking fine online."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got a parking ticket.",
+    "bad": "I ate a parking punishment.",
+    "whyTr": "Ceza yemek = get a fine/ticket."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I got a parking ___.",
+    "options": [
+     "fine",
+     "punish",
+     "price"
+    ],
+    "answer": "fine",
+    "whyTr": "Fine (ceza)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I ate a parking penalty.",
+    "right": "I got a parking fine.",
+    "whyTr": "\"Ceza yemek\" = get a fine."
+   }
+  ]
+ },
+ "w-one-way-street": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu sokağa giremeyeceğinizi, tek yön olduğunu söyle.",
+    "en": "We can't go down there. It's one-way."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's one-way.",
+    "bad": "It's single direction.",
+    "whyTr": "Tek yön = one-way."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can't turn here. It's a ___ street.",
+    "options": [
+     "one-way",
+     "single",
+     "alone"
+    ],
+    "answer": "one-way",
+    "whyTr": "One-way street."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This street is one direction.",
+    "right": "This is a one-way street.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cycle-lane": {
+  "sayIt": [
+   {
+    "tr": "Belediyeye bisiklet yolunda park eden arabalardan şikâyet et.",
+    "en": "Cars keep parking in the cycle lane."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Stay in the cycle lane.",
+    "bad": "Stay in the bicycle road.",
+    "whyTr": "Bisiklet yolu = cycle lane / bike lane."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's no cycle ___ on this road.",
+    "options": [
+     "lane",
+     "way",
+     "line"
+    ],
+    "answer": "lane",
+    "whyTr": "Cycle lane."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There's bicycle way here.",
+    "right": "There's a cycle lane here.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-scooter": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına elektrikli scooterları kaldırımda sürmenin yasak olduğunu söyle.",
+    "en": "You can't ride scooters on the pavement."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll take a scooter.",
+    "bad": "I'll drive a scooter.",
+    "whyTr": "Scooter/bisiklet: ride."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She ___ an e-scooter to work.",
+    "options": [
+     "rides",
+     "drives",
+     "goes"
+    ],
+    "answer": "rides",
+    "whyTr": "Ride a scooter."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I drive scooter every day.",
+    "right": "I ride a scooter every day.",
+    "whyTr": "Ride."
+   }
+  ]
+ },
+ "w-helmet": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kask takmadan bisiklete binmemesini söyle.",
+    "en": "Don't ride without a helmet."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Put your helmet on.",
+    "bad": "Wear on your helmet.",
+    "whyTr": "Takmak = put on / wear."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Always wear a ___ on a bike.",
+    "options": [
+     "helmet",
+     "hat",
+     "cask"
+    ],
+    "answer": "helmet",
+    "whyTr": "Helmet."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where is my kask?",
+    "right": "Where's my helmet?",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-ferry": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına köprü yerine vapurla gitmeyi öner.",
+    "en": "Let's take the ferry instead of the bridge."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We took the ferry.",
+    "bad": "We rode the ship ferry.",
+    "whyTr": "Vapura binmek = take the ferry."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ leaves every half hour.",
+    "options": [
+     "ferry",
+     "fairy",
+     "feri"
+    ],
+    "answer": "ferry",
+    "whyTr": "Ferry (fairy = peri)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We went by vapur.",
+    "right": "We went by ferry.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-underground": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına metroda telefonun çekmediğini söyle.",
+    "en": "There's no signal on the underground."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's get the underground.",
+    "bad": "Let's get the metro train underground.",
+    "whyTr": "Metro = the underground (AmE subway)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's quicker by ___.",
+    "options": [
+     "underground",
+     "under",
+     "tunnel"
+    ],
+    "answer": "underground",
+    "whyTr": "By underground."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I go to work with metro.",
+    "right": "I take the underground to work.",
+    "whyTr": "Take + taşıt."
+   }
+  ]
+ },
+ "w-tram": {
+  "sayIt": [
+   {
+    "tr": "Turiste tramvay durağının nerede olduğunu sor.",
+    "en": "Where's the tram stop?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's catch the tram.",
+    "bad": "Let's hold the tram.",
+    "whyTr": "Yakalamak = catch."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ runs every ten minutes.",
+    "options": [
+     "tram",
+     "train way",
+     "tramvay"
+    ],
+    "answer": "tram",
+    "whyTr": "Tram."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I go with tramvay.",
+    "right": "I go by tram.",
+    "whyTr": "By + taşıt."
+   }
+  ]
+ },
+ "w-journey": {
+  "sayIt": [
+   {
+    "tr": "Misafirine yolculuğunun nasıl geçtiğini sor.",
+    "en": "How was your journey?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a long journey.",
+    "bad": "It's a long way travel.",
+    "whyTr": "Yolculuk = journey."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have a safe ___!",
+    "options": [
+     "journey",
+     "travel",
+     "trip way"
+    ],
+    "answer": "journey",
+    "whyTr": "Have a safe journey."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How was your travel?",
+    "right": "How was your journey?",
+    "whyTr": "\"Travel\" genelde fiil."
+   }
+  ]
+ },
+ "w-passenger": {
+  "sayIt": [
+   {
+    "tr": "Şoföre bir yolcunun fenalaştığını söyle.",
+    "en": "A passenger isn't feeling well."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I was the only passenger.",
+    "bad": "I was the only traveller person.",
+    "whyTr": "Yolcu = passenger."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ must keep their bags with them.",
+    "options": [
+     "Passengers",
+     "Travels",
+     "Passers"
+    ],
+    "answer": "Passengers",
+    "whyTr": "Passengers."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The travellers of the bus were angry.",
+    "right": "The passengers were angry.",
+    "whyTr": "Taşıttaki yolcu: passenger."
+   }
+  ]
+ },
+ "w-conductor": {
+  "sayIt": [
+   {
+    "tr": "Kondüktöre bileti telefonda gösterebileceğini söyle.",
+    "en": "Can I show you my ticket on my phone?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The conductor's coming.",
+    "bad": "The ticket controller man is coming.",
+    "whyTr": "Kondüktör = conductor (ticket inspector)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ checked our tickets.",
+    "options": [
+     "conductor",
+     "driver",
+     "pilot"
+    ],
+    "answer": "conductor",
+    "whyTr": "Conductor."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The kondüktör wants tickets.",
+    "right": "The conductor wants to see our tickets.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-top-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonuna kontör yüklemesi gerektiğini söyle.",
+    "en": "I need to top up my phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll top up my card.",
+    "bad": "I'll load up money my card.",
+    "whyTr": "Yüklemek = top up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can ___ up at any station.",
+    "options": [
+     "top",
+     "put",
+     "fill"
+    ],
+    "answer": "top",
+    "whyTr": "Top up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will charge money to my card.",
+    "right": "I'll top up my card.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-travel-card": {
+  "sayIt": [
+   {
+    "tr": "Görevliye ulaşım kartının süresinin dolduğunu söyle.",
+    "en": "My travel card has expired."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Have you got a travel card?",
+    "bad": "Have you got a transport card?",
+    "whyTr": "Ulaşım kartı = travel card."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A weekly travel ___ is cheaper.",
+    "options": [
+     "card",
+     "ticket card",
+     "pass card"
+    ],
+    "answer": "card",
+    "whyTr": "Travel card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My transportation card finished.",
+    "right": "My travel card has run out.",
+    "whyTr": "Run out / expire."
+   }
+  ]
+ },
+ "w-off-peak": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabah dokuzdan sonra yoğun olmayan saat biletinin daha ucuz olduğunu söyle.",
+    "en": "After nine, off-peak tickets are cheaper."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's travel off-peak.",
+    "bad": "Let's travel not-busy time.",
+    "whyTr": "Yoğun olmayan saat = off-peak."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Tickets are half price at ___ times.",
+    "options": [
+     "off-peak",
+     "low-peak",
+     "out-peak"
+    ],
+    "answer": "off-peak",
+    "whyTr": "Off-peak."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Go in the empty hours.",
+    "right": "Travel off-peak.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-replacement-bus": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu hafta sonu trenler yerine yedek otobüs olduğunu söyle.",
+    "en": "There are replacement buses instead of trains this weekend."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a replacement bus service.",
+    "bad": "There's a change bus service.",
+    "whyTr": "Yedek otobüs = replacement bus."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take the replacement ___ to York.",
+    "options": [
+     "bus",
+     "car",
+     "train"
+    ],
+    "answer": "bus",
+    "whyTr": "Replacement bus."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The instead bus leaves from here.",
+    "right": "The replacement bus leaves from here.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-strike": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına grevin ne kadar süreceğini sor.",
+    "en": "How long is the strike going to last?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They're on strike.",
+    "bad": "They're in strike.",
+    "whyTr": "Grevde = on strike."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The pilots are ___ strike.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On strike."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Tomorrow is grev.",
+    "right": "There's a strike tomorrow.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-diversion": {
+  "sayIt": [
+   {
+    "tr": "Şoföre güzergâh değişikliği yüzünden otobüsün o duraktan geçip geçmeyeceğini sor.",
+    "en": "Because of the diversion, does this bus still stop at the hospital?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Follow the diversion.",
+    "bad": "Follow the change road.",
+    "whyTr": "Güzergâh değişikliği = diversion (AmE detour)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a ___ because of an accident.",
+    "options": [
+     "diversion",
+     "diverse",
+     "divert road"
+    ],
+    "answer": "diversion",
+    "whyTr": "Diversion."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The road is changed direction.",
+    "right": "There's a diversion.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-overtake": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önündeki kamyonu şimdi sollamamasını söyle.",
+    "en": "Don't overtake the lorry yet."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He overtook me on the right.",
+    "bad": "He passed over me on the right.",
+    "whyTr": "Sollamak = overtake."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's dangerous to ___ on a hill.",
+    "options": [
+     "overtake",
+     "overpass",
+     "pass over"
+    ],
+    "answer": "overtake",
+    "whyTr": "Overtake."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He solladı me.",
+    "right": "He overtook me.",
+    "whyTr": "Geçmiş: overtook."
+   }
+  ]
+ },
+ "w-reverse": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabayı park yerine geri geri sokmasını söyle.",
+    "en": "Reverse into the space."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Reverse a bit.",
+    "bad": "Go back-back a bit.",
+    "whyTr": "Geri gitmek = reverse (AmE back up)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm not good at ___ parking.",
+    "options": [
+     "reverse",
+     "back",
+     "behind"
+    ],
+    "answer": "reverse",
+    "whyTr": "Reverse parking."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Drive back back.",
+    "right": "Reverse a bit.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dent": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına birinin arabana çarpıp göçük bıraktığını söyle.",
+    "en": "Someone hit my car and left a dent."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a small dent.",
+    "bad": "There's a small hole in.",
+    "whyTr": "Göçük = dent."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a ___ in the bumper.",
+    "options": [
+     "dent",
+     "hole",
+     "crack"
+    ],
+    "answer": "dent",
+    "whyTr": "Dent."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The door has a göçük.",
+    "right": "There's a dent in the door.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-carpool": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşlarına benzin masrafını bölüşmek için araç paylaşmayı öner.",
+    "en": "Why don't we carpool and split the petrol?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We carpool to save money.",
+    "bad": "We share the car to save money together.",
+    "whyTr": "Araç paylaşımı = carpool."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ to work every day.",
+    "options": [
+     "carpool",
+     "car share pool",
+     "pool car"
+    ],
+    "answer": "carpool",
+    "whyTr": "Carpool."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's go together with one car to work.",
+    "right": "Let's carpool to work.",
+    "whyTr": "Tek kelime."
+   }
+  ]
+ },
+ "w-ride": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni eve bırakmasını rica et.",
+    "en": "Could you give me a ride home?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Do you need a ride?",
+    "bad": "Do you need a transport?",
+    "whyTr": "Araba ile götürmek = a ride / a lift."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll book a ___ on the app.",
+    "options": [
+     "ride",
+     "drive",
+     "road"
+    ],
+    "answer": "ride",
+    "whyTr": "Book a ride."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you bring me with car?",
+    "right": "Can you give me a ride?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-in-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına toplantıya ancak yetiştiğini söyle.",
+    "en": "I only just got there in time for the meeting."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We made it just in time.",
+    "bad": "We made it just on the time.",
+    "whyTr": "Yetişmek = (just) in time."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Will we get there ___ time?",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "whyTr": "In time: yetişecek kadar erken."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I arrived on time for catch the train.",
+    "right": "I got there in time to catch the train.",
+    "whyTr": "In time + to."
+   }
+  ]
+ },
+ "w-running-late": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantıya biraz gecikeceğini mesajla bildir.",
+    "en": "Running a bit late. Start without me."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm running late.",
+    "bad": "I'm going late.",
+    "whyTr": "Gecikiyorum = I'm running late."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Sorry, I'm ___ late.",
+    "options": [
+     "running",
+     "going",
+     "walking"
+    ],
+    "answer": "running",
+    "whyTr": "Running late."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am late running.",
+    "right": "I'm running late.",
+    "whyTr": "Sıra."
+   }
+  ]
  }
 }

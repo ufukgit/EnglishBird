@@ -616,6 +616,25 @@
  {
   "day": 33,
   "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-board",
+   "w-ride",
+   "w-ticket-machine",
+   "w-one-way-ticket",
+   "w-return-ticket",
+   "w-timetable",
+   "w-get-on",
+   "w-cancelled",
+   "w-on-time",
+   "w-next-stop"
+  ],
+  "pattern": "p-if-i-were-you-id"
+ },
+ {
+  "day": 34,
+  "domains": [
    "food"
   ],
   "items": [
@@ -630,10 +649,10 @@
    "w-on-a-diet",
    "w-to-share"
   ],
-  "pattern": "p-if-i-were-you-id"
+  "pattern": "p-i-could-be-wrong-but"
  },
  {
-  "day": 34,
+  "day": 35,
   "domains": [
    "shopping"
   ],
@@ -649,10 +668,29 @@
    "w-waste-money",
    "w-price-tag"
   ],
-  "pattern": "p-i-could-be-wrong-but"
+  "pattern": "p-im-used-to"
  },
  {
-  "day": 35,
+  "day": 36,
+  "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-is-this-seat-taken",
+   "w-driving-licence",
+   "w-traffic-jam",
+   "w-traffic-lights",
+   "w-go-straight-on",
+   "w-take-the-second-left",
+   "w-opposite",
+   "w-get-lost",
+   "w-meter",
+   "w-slow-down"
+  ],
+  "pattern": "p-its-been-ages-since"
+ },
+ {
+  "day": 37,
   "domains": [
    "food"
   ],
@@ -668,10 +706,10 @@
    "w-rare",
    "w-sour"
   ],
-  "pattern": "p-im-used-to"
+  "pattern": "p-do-you-mind-if-i"
  },
  {
-  "day": 36,
+  "day": 38,
   "domains": [
    "shopping"
   ],
@@ -687,10 +725,29 @@
    "w-loyalty-card",
    "w-voucher"
   ],
-  "pattern": "p-its-been-ages-since"
+  "pattern": "p-sorry-i-didnt-catch-that"
  },
  {
-  "day": 37,
+  "day": 39,
+  "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-seat-belt",
+   "w-petrol-station",
+   "w-car-park",
+   "w-underground",
+   "w-tram",
+   "w-journey",
+   "w-passenger",
+   "w-travel-card",
+   "w-strike",
+   "w-in-time"
+  ],
+  "pattern": "p-what-do-you-mean-by"
+ },
+ {
+  "day": 40,
   "domains": [
    "food"
   ],
@@ -706,10 +763,10 @@
    "w-dig-in",
    "w-food-poisoning"
   ],
-  "pattern": "p-do-you-mind-if-i"
+  "pattern": "p-so-what-youre-saying-is"
  },
  {
-  "day": 38,
+  "day": 41,
   "domains": [
    "shopping"
   ],
@@ -725,10 +782,29 @@
    "w-reasonable",
    "w-suits-you"
   ],
-  "pattern": "p-sorry-i-didnt-catch-that"
+  "pattern": "p-just-to-be-clear"
  },
  {
-  "day": 39,
+  "day": 42,
+  "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-running-late",
+   "w-connection",
+   "w-speed-limit",
+   "w-roundabout",
+   "w-crossroads",
+   "w-crosswalk",
+   "w-around-the-corner",
+   "w-you-cant-miss-it",
+   "w-walking-distance",
+   "w-taxi-rank"
+  ],
+  "pattern": "p-thanks-but-im-good"
+ },
+ {
+  "day": 43,
   "domains": [
    "food"
   ],
@@ -744,10 +820,10 @@
    "w-recipe",
    "w-chop"
   ],
-  "pattern": "p-what-do-you-mean-by"
+  "pattern": "p-what-i-mean-is"
  },
  {
-  "day": 40,
+  "day": 44,
   "domains": [
    "shopping"
   ],
@@ -763,10 +839,29 @@
    "w-shipping",
    "w-store-credit"
   ],
-  "pattern": "p-so-what-youre-saying-is"
+  "pattern": "p-as-far-as-i-know"
  },
  {
-  "day": 41,
+  "day": 45,
+  "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-break-down",
+   "w-parking-fine",
+   "w-one-way-street",
+   "w-cycle-lane",
+   "w-helmet",
+   "w-ferry",
+   "w-top-up",
+   "w-carpool",
+   "w-pull-over",
+   "w-tow"
+  ],
+  "pattern": "p-i-wish-i-could"
+ },
+ {
+  "day": 46,
   "domains": [
    "food"
   ],
@@ -780,10 +875,10 @@
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-just-to-be-clear"
+  "pattern": "p-i-should-have"
  },
  {
-  "day": 42,
+  "day": 47,
   "domains": [
    "shopping"
   ],
@@ -797,6 +892,23 @@
    "w-stock-up-on",
    "w-genuine"
   ],
-  "pattern": "p-thanks-but-im-good"
+  "pattern": "p-its-up-to-you"
+ },
+ {
+  "day": 48,
+  "domains": [
+   "transport"
+  ],
+  "items": [
+   "w-scooter",
+   "w-conductor",
+   "w-off-peak",
+   "w-replacement-bus",
+   "w-diversion",
+   "w-overtake",
+   "w-reverse",
+   "w-dent"
+  ],
+  "pattern": "p-what-have-you-been-up-to"
  }
 ]
