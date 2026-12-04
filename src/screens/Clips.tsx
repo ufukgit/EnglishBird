@@ -431,6 +431,7 @@ export default function Clips({ onExit }: { onExit: () => void }) {
   const [settings, setSettings] = useState<Settings | null>(null);
   const [clips, setClips] = useState<Clip[]>([]);
   const [scenes, setScenes] = useState<Scene[]>([]);
+  const [scenePage, setScenePage] = useState(0);
   const [view, setView] = useState<{ k: 'list' } | { k: 'add'; scene: Scene | null } | { k: 'play'; clip: Clip } | { k: 'done'; clip: Clip; r: ListenRecord }>({ k: 'list' });
   const [scene, setScene] = useState<Scene | null>(null);
   const startedAt = useRef(new Date().toISOString());
@@ -445,6 +446,13 @@ export default function Clips({ onExit }: { onExit: () => void }) {
       setScenes(suggestScenes(listenLevel(s) as Cefr, f.listenDomain));
     })();
   }, []);
+
+  const moreScenes = async () => {
+    if (!settings) return;
+    const next = scenePage + 1;
+    setScenePage(next);
+    setScenes(suggestScenes(listenLevel(settings) as Cefr, (await getFocus()).listenDomain, 6, next));
+  };
 
   const done = async (clip: Clip, r: ListenRecord | null) => {
     if (!r) {
@@ -598,6 +606,9 @@ export default function Clips({ onExit }: { onExit: () => void }) {
             </a>
           ))}
         </div>
+        <button className="chip more-scenes" onClick={() => void moreScenes()}>
+          ↻ Başka sahneler
+        </button>
       </div>
     </main>
   );

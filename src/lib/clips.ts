@@ -379,16 +379,63 @@ export const SCENES: Scene[] = [
   { id: 'voicemail', tr: 'Sesli mesaj', query: 'voicemail scene tv show', cefr: 'B1', domain: 'phone' },
   { id: 'debate', tr: 'Yemekte tartışma', query: 'dinner table debate scene', cefr: 'C1', domain: 'opinion' },
   { id: 'speech', tr: 'Etkileyici konuşma', query: 'inspiring speech scene movie', cefr: 'C1', domain: 'opinion' },
+  // Genişletme (04.12.2026): her alanda 6 sahne türü
+  { id: 'bakery', tr: 'Fırında', query: 'bakery scene ordering bread tv show', cefr: 'A2', domain: 'food' },
+  { id: 'dinner-party', tr: 'Akşam yemeği daveti', query: 'dinner party scene conversation', cefr: 'B2', domain: 'food' },
+  { id: 'cooking-together', tr: 'Birlikte yemek yapmak', query: 'cooking together kitchen scene', cefr: 'B1', domain: 'food' },
+  { id: 'wrong-order', tr: 'Yanlış sipariş', query: 'wrong order restaurant scene', cefr: 'B1', domain: 'food' },
+  { id: 'market-stall', tr: 'Pazarda', query: 'street market haggling scene', cefr: 'B1', domain: 'shopping' },
+  { id: 'clothes-shopping', tr: 'Kıyafet alışverişi', query: 'clothes shopping fitting room scene', cefr: 'A2', domain: 'shopping' },
+  { id: 'car-buying', tr: 'Araba almak', query: 'car dealership scene', cefr: 'B2', domain: 'shopping' },
+  { id: 'supermarket', tr: 'Süpermarket kasası', query: 'supermarket checkout scene sitcom', cefr: 'A2', domain: 'shopping' },
+  { id: 'train-station', tr: 'Tren istasyonunda', query: 'train station ticket scene', cefr: 'A2', domain: 'transport' },
+  { id: 'bus-stranger', tr: 'Otobüste yabancıyla', query: 'conversation with stranger on bus scene', cefr: 'B1', domain: 'transport' },
+  { id: 'driving-lesson', tr: 'Direksiyon dersi', query: 'driving lesson scene', cefr: 'B1', domain: 'transport' },
+  { id: 'travel-delay', tr: 'Rötar ve iptal', query: 'flight cancelled airport desk scene', cefr: 'B2', domain: 'travel' },
+  { id: 'tour-guide', tr: 'Rehberli tur', query: 'tour guide scene movie', cefr: 'B1', domain: 'travel' },
+  { id: 'lost-luggage', tr: 'Kayıp bavul', query: 'lost luggage airport scene', cefr: 'B1', domain: 'travel' },
+  { id: 'passport-control', tr: 'Pasaport kontrolü', query: 'passport control border scene', cefr: 'B2', domain: 'travel' },
+  { id: 'pharmacy', tr: 'Eczanede', query: 'pharmacy scene tv show', cefr: 'A2', domain: 'health' },
+  { id: 'dentist', tr: 'Dişçide', query: 'dentist scene funny', cefr: 'B1', domain: 'health' },
+  { id: 'therapy', tr: 'Terapi seansı', query: 'therapy session scene', cefr: 'C1', domain: 'health' },
+  { id: 'emergency-room', tr: 'Acil serviste', query: 'emergency room scene tv', cefr: 'B2', domain: 'health' },
+  { id: 'moving-in', tr: 'Eve taşınma', query: 'moving in together scene', cefr: 'B1', domain: 'home' },
+  { id: 'house-rules', tr: 'Ev kuralları', query: 'flatmate house rules scene sitcom', cefr: 'B1', domain: 'home' },
+  { id: 'repairman', tr: 'Tamirci geliyor', query: 'plumber repairman scene', cefr: 'B1', domain: 'home' },
+  { id: 'family-breakfast', tr: 'Aile kahvaltısı', query: 'family breakfast kitchen scene', cefr: 'A2', domain: 'home' },
+  { id: 'post-office', tr: 'Postanede', query: 'post office scene sitcom', cefr: 'A2', domain: 'services' },
+  { id: 'hairdresser', tr: 'Kuaförde', query: 'hairdresser salon scene', cefr: 'B1', domain: 'services' },
+  { id: 'customer-service', tr: 'Müşteri hizmetleri', query: 'customer service call scene', cefr: 'B2', domain: 'services' },
+  { id: 'lawyer', tr: 'Avukatla görüşme', query: 'lawyer client meeting scene', cefr: 'C1', domain: 'services' },
+  { id: 'first-day-work', tr: 'İşte ilk gün', query: 'first day at new job scene', cefr: 'B1', domain: 'work' },
+  { id: 'meet-strangers', tr: 'Yeni insanlarla tanışma', query: 'meeting new people introduction scene', cefr: 'A2', domain: 'social' },
+  { id: 'old-friend', tr: 'Eski dostla karşılaşma', query: 'running into old friend scene', cefr: 'B1', domain: 'social' },
+  { id: 'wedding-toast', tr: 'Düğün konuşması', query: 'wedding toast speech scene', cefr: 'C1', domain: 'social' },
+  { id: 'video-call', tr: 'Görüntülü arama', query: 'video call scene funny', cefr: 'B1', domain: 'phone' },
+  { id: 'wrong-number', tr: 'Yanlış numara', query: 'wrong number phone call scene', cefr: 'A2', domain: 'phone' },
+  { id: 'phone-argument', tr: 'Telefonda tartışma', query: 'argument on the phone scene', cefr: 'B2', domain: 'phone' },
+  { id: 'emergency-call', tr: 'Acil arama', query: '911 call scene movie', cefr: 'B2', domain: 'phone' },
+  { id: 'family-argument', tr: 'Aile tartışması', query: 'family argument dinner scene', cefr: 'C1', domain: 'conflict' },
+  { id: 'make-up', tr: 'Barışma', query: 'making up after fight scene', cefr: 'B1', domain: 'conflict' },
+  { id: 'interview-tv', tr: 'Televizyon röportajı', query: 'tv interview scene movie', cefr: 'C1', domain: 'opinion' },
+  { id: 'persuade-friend', tr: 'Arkadaşı ikna etmek', query: 'convincing a friend scene', cefr: 'B1', domain: 'opinion' },
+  { id: 'film-review', tr: 'Film hakkında konuşmak', query: 'friends discussing a movie scene', cefr: 'B1', domain: 'opinion' },
+  { id: 'courtroom', tr: 'Mahkeme konuşması', query: 'courtroom closing argument scene', cefr: 'C1', domain: 'opinion' },
 ];
 
 export const searchUrl = (s: Scene) => `https://www.youtube.com/results?search_query=${encodeURIComponent(s.query)}`;
 
-/** Seviye ve zayıf alana göre sıralı sahne önerileri. */
-export function suggestScenes(level: Cefr, weakDomain?: Domain, n = 6): Scene[] {
+/** Seviye ve zayıf alana göre sıralı sahne önerileri. Eşit uygunlukta alanlar sırayla karışır;
+ *  `page` ile sonraki öneriler (katalog bitince başa döner). */
+export function suggestScenes(level: Cefr, weakDomain?: Domain, n = 6, page = 0): Scene[] {
   const li = CEFRS.indexOf(level);
-  return [...SCENES]
+  const rank = new Map<string, number>();
+  const seen: Record<string, number> = {};
+  for (const s of SCENES) rank.set(s.id, (seen[s.domain] = (seen[s.domain] ?? -1) + 1));
+  const sorted = [...SCENES]
     .map((s) => ({ s, d: Math.abs(CEFRS.indexOf(s.cefr) - li) - (s.domain === weakDomain ? 2 : 0) + (CEFRS.indexOf(s.cefr) < li - 1 ? 1 : 0) }))
-    .sort((a, b) => a.d - b.d)
-    .slice(0, n)
+    .sort((a, b) => a.d - b.d || rank.get(a.s.id)! - rank.get(b.s.id)!)
     .map((x) => x.s);
+  const start = (page * n) % sorted.length;
+  return [...sorted, ...sorted].slice(start, start + Math.min(n, sorted.length));
 }

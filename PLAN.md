@@ -330,8 +330,8 @@ Amaç: sentetik sesten (TTS) gerçek konuşmaya geçiş — doğal hız, üst ü
 
 **Neden hazır video listesi yok:** Telif ve doğruluk. Bağlantısı doğrulanamayan video kimlikleri uydurmak yerine
 iki katmanlı katalog:
-1. **Sahne kataloğu** (`src/lib/clips.ts`, ~30 sahne türü, CEFR + alan etiketli): "kafede sipariş sahnesi", "iş görüşmesi sahnesi",
-   "kavga sonrası özür"… Her biri YouTube'da arama bağlantısı açar. Zayıf yön alanı öne alınır.
+1. **Sahne kataloğu** (`src/lib/clips.ts`, 72 sahne türü, her alanda ≥6, CEFR + alan etiketli): "kafede sipariş sahnesi", "iş görüşmesi sahnesi",
+   "kavga sonrası özür"… Her biri YouTube'da arama bağlantısı açar. Zayıf yön alanı öne alınır; "↻ Başka sahneler" düğmesi 6’şarlı sayfalarla tüm kataloğu gezer (04.12.2026: 31 → 72).
 2. **Kesit kütüphanem** (cihazda, `meta.clips`): YouTube'da sahneyi bul → Paylaş → Bağlantıyı kopyala → Kesitler'e yapıştır,
    başlangıç/bitiş saniyesini seç (en çok 3 dk).
 

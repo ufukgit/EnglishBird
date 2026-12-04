@@ -656,3 +656,4 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .clip-transcript-box { font-size: 15px; }
 .t-time { display: block; color: var(--muted); font-size: 12px; }
 .weak-dot.k-clip { background: var(--sun); }
+.clip-how .more-scenes { margin-top: 10px; }

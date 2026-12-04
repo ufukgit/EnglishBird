@@ -1,4 +1,4 @@
-import { addDays, lineRange, offlineQuestions, parseTime, parseTranscript, parseYouTube, pickDictation, type Clip } from '../src/lib/clips';
+import { addDays, lineRange, offlineQuestions, parseTime, parseTranscript, parseYouTube, pickDictation, SCENES, suggestScenes, type Clip } from '../src/lib/clips';
 
 let fail = 0;
 const eq = (name: string, a: unknown, b: unknown) => {
@@ -61,8 +61,21 @@ eq('lineRange', lineRange(clip, 1), [97.6, 102.3]);
 eq('lineRange last', lineRange(clip, 3), [106.6, 113.3]);
 eq('addDays', addDays('2026-12-30', 3), '2027-01-02');
 
+// Sahne kataloğu: benzersiz kimlikler, her alanda en az 6, sayfalar bütün katalogu dolaşır, zayıf alan önde
+eq('sahne kimlikleri benzersiz', new Set(SCENES.map((s) => s.id)).size, SCENES.length);
+const perDomain: Record<string, number> = {};
+SCENES.forEach((s) => (perDomain[s.domain] = (perDomain[s.domain] ?? 0) + 1));
+eq('12 alan', Object.keys(perDomain).length, 12);
+eq('her alanda ≥6 sahne', Object.values(perDomain).every((n) => n >= 6), true);
+const seenScenes = new Set<string>();
+for (let p = 0; p < Math.ceil(SCENES.length / 6); p++) suggestScenes('B1', 'health', 6, p).forEach((s) => seenScenes.add(s.id));
+eq('sayfalarla bütün katalog', seenScenes.size, SCENES.length);
+eq('zayıf alan önde', suggestScenes('B1', 'health')[0].domain, 'health');
+eq('sayfa başına 6', suggestScenes('B1', undefined, 6, 3).length, 6);
+
 if (fail) {
   console.log(`${fail} hata`);
   process.exit(1);
 }
 console.log('clips: ok');
+
