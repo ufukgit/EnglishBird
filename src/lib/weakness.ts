@@ -11,7 +11,8 @@ import type { Domain, TwistInfo, TwistType } from './types';
 export const WINDOW_DAYS = 21;
 const TARGET = 0.75; // hedef başarı
 
-export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill';
+export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill' | 'prosody';
+export type ProsodyWeak = 'flat' | 'final-rise' | 'final-fall' | 'stress' | 'pace';
 
 export interface Weakness {
   key: string; // "domain:food", "grammar:articles" …
@@ -292,7 +293,33 @@ export async function weaknesses(): Promise<Weakness[]> {
     );
   }
 
-  // 5) Seviye testi: konuşma becerileri (son 28 gün)
+  // 5) Tonlama ve ritim (taklit kayıtlarından)
+  const sh = ((await getMeta('shadowHistory')) ?? []).filter((r) => recent(r.day) && r.prosody);
+  const share = (xs: typeof sh, bad: (x: (typeof sh)[number]) => boolean) => (xs.length ? xs.filter(bad).length / xs.length : 0);
+  const pw = (key: ProsodyWeak, n: number, sev: number, title: string, evidence: string, action: string, full = 4) =>
+    push({ key: `prosody:${key}`, kind: 'prosody', title, evidence, action, examples: [], severity: clamp01(sev), n }, full);
+  if (sh.length >= 4) {
+    const flat = share(sh, (x) => x.prosody!.range < 3.5);
+    if (flat >= 0.5)
+      pw('flat', sh.length, flat, 'Tonlama: tekdüze ses', `Taklit ettiğin ${sh.length} cümlenin ${Math.round(flat * sh.length)} tanesinde ses aralığın dardı.`, 'Kalın yazılı kelimelerde sesini yükselt, aradaki küçük kelimeleri hızlı ve hafif geç. Taklitte eğriyi hedef şeride yaklaştır.');
+    const hits = sh.reduce((n, x) => n + x.prosody!.stressHit, 0),
+      tot = sh.reduce((n, x) => n + x.prosody!.stressTotal, 0);
+    if (tot && hits / tot < 0.55)
+      pw('stress', sh.length, (0.55 - hits / tot) / 0.4 + 0.3, 'Vurgu: önemli kelimeler', `Vurgulanması gereken ${tot} kelimenin ${hits} tanesini öne çıkardın.`, 'İsim, fiil, sıfat gibi anlam taşıyan kelimeleri biraz daha uzun ve yüksek söyle; the, a, to gibi kelimeleri yut.');
+    const slow = share(sh, (x) => x.prosody!.pace === 'slow' || x.prosody!.pauses > 0);
+    if (slow >= 0.5)
+      pw('pace', sh.length, slow * 0.8, 'Ritim: yavaş ve kesik', `${sh.length} cümlenin ${Math.round(slow * sh.length)} tanesinde modelden çok yavaştın ya da cümle ortasında durdun.`, 'Cümleyi parçalara bölme: önce 0.75× dinle, sonra kelimeleri birbirine bağlayarak tek nefeste söyle.');
+  }
+  const yn = sh.filter((r) => r.type === 'yes-no');
+  const ynBad = share(yn, (x) => !x.prosody!.finalOk);
+  if (yn.length >= 2 && ynBad >= 0.5)
+    pw('final-rise', yn.length, ynBad, 'Tonlama: soru sonu', `Evet/hayır sorularının ${yn.length} tanesinin ${Math.round(ynBad * yn.length)} tanesinde sonda sesin yükselmedi.`, '"Do you…?", "Is it…?" sorularında son kelimede sesini yukarı çek ↗. Taklitte bu tür sorular daha sık gelecek.', 2);
+  const st = sh.filter((r) => r.type !== 'yes-no');
+  const stBad = share(st, (x) => !x.prosody!.finalOk);
+  if (st.length >= 3 && stBad >= 0.5)
+    pw('final-fall', st.length, stBad * 0.9, 'Tonlama: cümle sonu', `${st.length} cümlenin ${Math.round(stBad * st.length)} tanesini düz ya da yükselerek bitirdin.`, 'Bildirme ve "what/where" sorularında son vurgulu kelimeden sonra sesini aşağı bırak ↘; yoksa cümle bitmemiş gibi duyulur.', 3);
+
+  // 6) Seviye testi: konuşma becerileri (son 28 gün)
   const lt = ((await getMeta('levelTests')) ?? []).at(-1);
   if (lt && daysBetween(lt.day, today) < 28)
     lt.weak.forEach((w, i) => {
@@ -314,6 +341,7 @@ export interface Focus {
   listenDomain?: Domain;
   listenReason?: MissReason;
   tags: Tag[]; // zayıf hata türleri → düzeltme kartları önce
+  prosody?: ProsodyWeak; // tonlama zayıflığı → taklit cümleleri
   top?: { title: string; action: string };
 }
 
@@ -330,6 +358,7 @@ export async function getFocus(refresh = false): Promise<Focus> {
     listenDomain: (first('listen-domain') as Domain) ?? undefined,
     listenReason: (first('listen-reason') as MissReason) ?? undefined,
     tags: ws.filter((w) => w.kind === 'grammar').map((w) => w.key.split(':')[1] as Tag),
+    prosody: (first('prosody') as ProsodyWeak) ?? undefined,
     top: ws[0] ? { title: ws[0].title, action: ws[0].action } : undefined,
   };
   await setMeta('focus', f);

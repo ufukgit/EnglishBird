@@ -6,7 +6,7 @@
 // mikrofon veriyor (arada uygulama ses çaldıysa). Bu yüzden mikrofon oturum boyunca açık tutulur,
 // kayıt başına yalnızca yeni bir MediaRecorder açılır; mikrofon susmuş/bitmişse yeniden alınır.
 import { getSettings } from './db';
-import { stopSpeaking, type HeardResult } from './voice';
+import { stopSpeaking, type HeardResult, type TimedWord } from './voice';
 
 // Whisper'ın sessizlikte uydurduğu tipik cümleler
 const HALLUCINATIONS = new Set(['thank you.', 'thank you', 'thanks for watching.', 'you', 'bye.', 'bye', '.', 'thank you for watching.', 'thanks.']);
@@ -98,7 +98,7 @@ export function logAsr(e: AsrLogEntry) {
 // ---------------------------------------------------------------------------
 
 /** Sesi Worker üzerinden Whisper'a gönder */
-async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; status: number; text: string; noSpeech: number }> {
+async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; status: number; text: string; noSpeech: number; words: TimedWord[] }> {
   const s = await getSettings();
   const form = new FormData();
   const ext = blob.type.includes('webm') ? 'webm' : 'm4a';
@@ -109,9 +109,9 @@ async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; statu
     headers: { authorization: `Bearer ${s.secret}` },
     body: form,
   });
-  if (!res.ok) return { ok: false, status: res.status, text: '', noSpeech: 1 };
-  const j = (await res.json()) as { text?: string; noSpeech?: number };
-  return { ok: true, status: res.status, text: (j.text ?? '').trim(), noSpeech: j.noSpeech ?? 0 };
+  if (!res.ok) return { ok: false, status: res.status, text: '', noSpeech: 1, words: [] };
+  const j = (await res.json()) as { text?: string; noSpeech?: number; words?: TimedWord[] };
+  return { ok: true, status: res.status, text: (j.text ?? '').trim(), noSpeech: j.noSpeech ?? 0, words: Array.isArray(j.words) ? j.words : [] };
 }
 
 // Canlı yazı: konuşurken kaydın o ana kadarki kısmı aralıklarla yazıya dökülür
@@ -259,7 +259,7 @@ export class WhisperListener {
       // Sessizlik uydurmasını ayıkla; gerçek ama sessiz konuşmayı atma
       const text = HALLUCINATIONS.has(r.text.toLowerCase()) || (r.noSpeech > 0.85 && r.text.split(/\s+/).length < 3) ? '' : r.text;
       logAsr({ ...base, text: r.text, noSpeech: r.noSpeech, error: text ? null : 'no-speech' });
-      return { transcript: text, confidence: 1 - r.noSpeech, durationMs, error: text ? null : 'no-speech' };
+      return { transcript: text, confidence: 1 - r.noSpeech, durationMs, error: text ? null : 'no-speech', words: text ? r.words : [] };
     } catch (e) {
       logAsr({ ...base, error: (e as Error).message });
       return { transcript: '', confidence: null, durationMs, error: (e as Error).message };

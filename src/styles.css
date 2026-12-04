@@ -558,7 +558,7 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .weak-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--purple); flex: none; }
 .weak-dot.k-domain, .weak-dot.k-twist, .weak-dot.k-skill { background: var(--mint); }
 .weak-dot.k-grammar { background: var(--coral); }
-.weak-dot.k-pron { background: var(--sun); }
+.weak-dot.k-pron, .weak-dot.k-prosody { background: var(--sun); }
 .weak-dot.k-listen-reason, .weak-dot.k-listen-domain { background: var(--primary); }
 .weak-meter { width: 56px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; flex: none; }
 .weak-meter span { display: block; height: 100%; background: var(--coral); border-radius: 4px; }
@@ -584,3 +584,33 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .weak-num { width: 26px; height: 26px; border-radius: 50%; background: var(--coral); color: #fff; font-weight: 800; display: grid; place-items: center; flex: none; font-size: 14px; }
 .week-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; margin-bottom: 8px; }
 .week-ready { border-color: var(--primary); color: var(--primary); }
+
+/* ---------- Taklit (shadowing) ---------- */
+.ear-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+.ear-row .listen-btn { margin-top: 0; flex-direction: column; gap: 2px; min-height: 84px; }
+.shadow-btn { border-color: var(--mint-dark); color: var(--mint-dark); }
+.shadow-card { display: grid; gap: 12px; }
+.shadow-text { font-size: 22px; line-height: 1.45; text-align: center; margin: 0; }
+.shadow-text .stress { font-weight: 800; }
+.shadow-text .focus { font-weight: 900; text-decoration: underline; text-decoration-thickness: 3px; text-decoration-color: var(--sun); text-underline-offset: 4px; }
+.shadow-text .tone { display: inline-block; margin-left: 6px; font-weight: 900; color: var(--primary); }
+.shadow-text .tone.rise { color: var(--mint-dark); }
+.prosody-chart { width: 100%; height: auto; margin-top: 10px; }
+.pc-mid { stroke: var(--line); stroke-dasharray: 3 4; }
+.pc-target { fill: none; stroke: var(--sun); stroke-opacity: 0.45; stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; }
+.pc-user { fill: none; stroke: var(--primary); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.pc-word { font-size: 11px; fill: var(--muted); font-weight: 600; }
+.pc-word.content { fill: var(--text); font-weight: 800; }
+.pc-word.focus { text-decoration: underline; }
+.pc-word.hit { fill: var(--mint-dark); }
+.pc-word.miss { fill: var(--coral-dark); }
+.pc-legend { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 2px 0 6px; }
+.lg-target, .lg-user { display: inline-block; width: 22px; border-radius: 4px; }
+.lg-target { height: 10px; background: var(--sun); opacity: 0.5; }
+.lg-user { height: 3px; background: var(--primary); margin-left: 8px; }
+.pchips { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.pchip { border-radius: 12px; padding: 6px 10px; font-size: 14px; font-weight: 700; background: var(--surface-2); border: 2px solid var(--line); }
+.pchip.ok { border-color: var(--mint); color: var(--mint-dark); }
+.pchip.bad { border-color: var(--coral); color: var(--coral-dark); }
+.pchip b { margin-right: 4px; }
+.ptips { margin: 8px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }

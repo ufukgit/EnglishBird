@@ -27,7 +27,7 @@ interface HomeData {
   listen: string;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -130,11 +130,18 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
           <small>~12 dk</small>
         </button>
       )}
-      <button className="secondary listen-btn" onClick={() => start('listen')}>
-        <Icon name="ear" size={28} />
-        Dinleme
-        <small>2 kısa metin</small>
-      </button>
+      <div className="ear-row">
+        <button className="secondary listen-btn" onClick={() => start('listen')}>
+          <Icon name="ear" size={28} />
+          Dinleme
+          <small>2 kısa metin</small>
+        </button>
+        <button className="secondary listen-btn shadow-btn" onClick={() => start('shadow')}>
+          <Icon name="wave" size={28} />
+          Taklit
+          <small>tonlama, ritim</small>
+        </button>
+      </div>
       <div className="review-row three">
         <button className="secondary review-btn" onClick={() => start('review')}>
           <Icon name="brain" size={24} />

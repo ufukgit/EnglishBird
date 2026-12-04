@@ -80,6 +80,13 @@ export interface HeardResult {
   durationMs: number;
   error: string | null;
   audio?: Blob; // Whisper modunda kaydın kendisi (telaffuz değerlendirmesi için)
+  words?: TimedWord[]; // Whisper kelime zamanları (saniye, kaydın başından)
+}
+
+export interface TimedWord {
+  word: string;
+  start: number;
+  end: number;
 }
 
 export class Listener {

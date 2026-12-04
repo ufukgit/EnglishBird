@@ -113,7 +113,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | **0 · Temel ve içerik iskeleti** | Proje iskeleti, **iPhone ses testi sayfası**, Worker iskeleti; 300 kelime + 60 kalıp (CEFR etiketli), 100 senaryo iskeleti, beklenmedik olay listesi, sistem talimatları | iPhone ses testi sonucu → ses tanıma kararı |
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
 | **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor ✅ | Rapordaki zayıf yönler gözlemle örtüşüyor |
-| **3 · Derinleşme** | Shadowing, perde eğrisi, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
+| **3 · Derinleşme** | Shadowing ✅, perde eğrisi ✅, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
 | **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
 
 ### Aşama 0 durumu
@@ -295,3 +295,18 @@ Pazartesiden itibaren geçen haftanın raporu açılmadıysa ana ekranda "📊 G
 - **En büyük 3 zayıf yön** ve somut eylem (zayıf yön motorundan). Her haftanın özeti `meta.weekSnapshots`'ta saklanır;
   **geçen haftanın odağı** bu hafta ne durumda: düzeliyor / aynı / kötüleşti / artık zayıf yön değil.
 - Rozet, seri, puan yok. Test: `tests/e2e-weekly.cjs`.
+
+## 19. Aşama 3 — Taklit (shadowing) ve tonlama eğrisi (04.12.2026)
+
+Ana ekranda **Taklit** (Dinleme'nin yanında, rota `#/shadow`). 5 cümle: günün kalıbının sahnesinden 1, evet/hayır sorusu, ne/nerede sorusu, bildirme cümleleri
+(dinleme metinlerinden 5–14 kelimelik satırlar; 280 cümle, katalog büyüdükçe artar).
+- **Akış:** cümle yazılı; vurgulanacak kelimeler kalın, odak kelime altı çizili, sonda ↘/↗. Dinle (1× / 0.75×) → hemen tekrar et → geri bildirim → "Bir daha" ya da Devam.
+- **Analiz (`src/lib/prosody.ts`):** kayıt 16 kHz'e çevrilir, YIN ile perde çıkarılır, Whisper'ın kelime zamanlarıyla hizalanır.
+  - Tonlama sonu: odak kelimeden sona hareket (bildirme ve ne-sorusu ↘, evet/hayır sorusu ↗).
+  - Canlılık: ses aralığı (yarım ton, p90−p10): < 3.5 tekdüze, 3.5–6 iyi, 6+ canlı.
+  - Vurgu: içerik kelimelerinin perde + enerjisi, işlev kelimelerinin ortancasının belirgin üstünde mi.
+  - Ritim: modele göre süre oranı (seslendirme süresi ölçülür) ve noktalama olmayan yerde ≥ 0.45 sn duraklar.
+  - Grafik: sarı kalın şerit = hedef (kurallarla üretilir: iPhone seslendirmesi kaydedilemediği için), mavi çizgi = sen; kelimeler altta, vurgulananlar yeşil, kaçanlar kırmızı.
+- **Zayıf yön motoru:** taklit kayıtlarından tekdüze ses, vurgu, ritim, soru sonu, cümle sonu. Soru sonunda zorlanıyorsan taklitte iki evet/hayır sorusu gelir.
+- Whisper yoksa yalnızca kelime farkı gösterilir. Kayıt: `meta.shadowHistory`, oturum `kind: 'shadowing'`.
+- Testler: `tests/prosody.test.ts` (sentetik sesle 14 kontrol), `tests/e2e-shadow.cjs` (sahte tekdüze mikrofon → raporda tekdüze ses).
