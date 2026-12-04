@@ -6,12 +6,13 @@ import { DOMAIN_TR, getWord, SPEAKING_SCENARIOS } from './content';
 import { allItems, getMeta, setMeta, type ItemState } from './db';
 import { sessionDay } from './day';
 import { daysBetween, listenHistory, REASON_TR, type ListeningItem, type MissReason } from './listening';
+import { microStats, microTip, microTitle } from './micro';
 import type { Domain, TwistInfo, TwistType } from './types';
 
 export const WINDOW_DAYS = 21;
 const TARGET = 0.75; // hedef başarı
 
-export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill' | 'prosody';
+export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill' | 'prosody' | 'micro';
 export type ProsodyWeak = 'flat' | 'final-rise' | 'final-fall' | 'stress' | 'pace';
 
 export interface Weakness {
@@ -319,6 +320,14 @@ export async function weaknesses(): Promise<Weakness[]> {
   if (st.length >= 3 && stBad >= 0.5)
     pw('final-fall', st.length, stBad * 0.9, 'Tonlama: cümle sonu', `${st.length} cümlenin ${Math.round(stBad * st.length)} tanesini düz ya da yükselerek bitirdin.`, 'Bildirme ve "what/where" sorularında son vurgulu kelimeden sonra sesini aşağı bırak ↘; yoksa cümle bitmemiş gibi duyulur.', 3);
 
+  // 5b) Mikro beceriler (kulak eğitimi): 21 günde en az 4 deneme, %70 altı
+  for (const [key, g] of await microStats()) {
+    if (g.n < 4) continue;
+    const acc = (g.ok + 0.85 * 2) / (g.n + 2);
+    if (acc >= 0.7) continue;
+    push({ key: `micro:${key}`, kind: 'micro', title: `Kulak: ${microTitle(key)}`, evidence: `Son denemelerde ${g.n} sorunun ${g.ok} tanesini doğru ayırdın.`, action: `${microTip(key)} Kulak eğitiminde bu tür daha sık gelecek.`, examples: [], severity: clamp01((0.85 - acc) / 0.45), n: g.n }, 6);
+  }
+
   // 6) Seviye testi: konuşma becerileri (son 28 gün)
   const lt = ((await getMeta('levelTests')) ?? []).at(-1);
   if (lt && daysBetween(lt.day, today) < 28)
@@ -342,6 +351,7 @@ export interface Focus {
   listenReason?: MissReason;
   tags: Tag[]; // zayıf hata türleri → düzeltme kartları önce
   prosody?: ProsodyWeak; // tonlama zayıflığı → taklit cümleleri
+  micro?: string[]; // zayıf kulak becerileri → mikro set
   top?: { title: string; action: string };
 }
 
@@ -359,6 +369,7 @@ export async function getFocus(refresh = false): Promise<Focus> {
     listenReason: (first('listen-reason') as MissReason) ?? undefined,
     tags: ws.filter((w) => w.kind === 'grammar').map((w) => w.key.split(':')[1] as Tag),
     prosody: (first('prosody') as ProsodyWeak) ?? undefined,
+    micro: ws.filter((w) => w.kind === 'micro').map((w) => w.key.slice(6)),
     top: ws[0] ? { title: ws[0].title, action: ws[0].action } : undefined,
   };
   await setMeta('focus', f);

@@ -52,7 +52,7 @@ export interface ItemState {
 export interface SessionRecord {
   id: string;
   day: string;
-  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listening' | 'leveltest' | 'shadowing';
+  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listening' | 'leveltest' | 'shadowing' | 'micro';
   startedAt: string;
   endedAt?: string;
   speakingMs: number;
@@ -114,6 +114,7 @@ interface MetaMap {
   weekSnapshots: import('./weekly').WeekSnapshot[];
   weekSeen: string; // açılan son haftalık raporun pazartesisi
   shadowHistory: import('./shadow').ShadowRecord[];
+  microHistory: import('./micro').MicroRecord[];
   levelTrack: { speak: number[]; listen: number[] }; // test sonrası günlük sonuçlar (ince ayar)
 }
 

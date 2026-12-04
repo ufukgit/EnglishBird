@@ -558,7 +558,7 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .weak-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--purple); flex: none; }
 .weak-dot.k-domain, .weak-dot.k-twist, .weak-dot.k-skill { background: var(--mint); }
 .weak-dot.k-grammar { background: var(--coral); }
-.weak-dot.k-pron, .weak-dot.k-prosody { background: var(--sun); }
+.weak-dot.k-pron, .weak-dot.k-prosody, .weak-dot.k-micro { background: var(--sun); }
 .weak-dot.k-listen-reason, .weak-dot.k-listen-domain { background: var(--primary); }
 .weak-meter { width: 56px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; flex: none; }
 .weak-meter span { display: block; height: 100%; background: var(--coral); border-radius: 4px; }
@@ -614,3 +614,18 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .pchip.bad { border-color: var(--coral); color: var(--coral-dark); }
 .pchip b { margin-right: 4px; }
 .ptips { margin: 8px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
+
+/* --- Kulak eğitimi (mikro beceriler) --- */
+.ear-row { grid-template-columns: 1fr 1fr 1fr; }
+.micro-btn { border-color: var(--coral-dark); color: var(--coral-dark); }
+.micro-card { display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.micro-kind { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.micro-show { font-size: 22px; font-weight: 700; text-align: center; margin: 0; line-height: 1.35; }
+.options.micro-grid { grid-template-columns: 1fr 1fr; }
+.options.micro-grid .opt { text-align: center; font-size: 22px; font-weight: 700; }
+.micro-explain { display: flex; flex-direction: column; gap: 10px; border-color: var(--coral); }
+.micro-explain.good { border-color: var(--mint); }
+.micro-explain p { margin: 0; font-size: 16px; line-height: 1.45; }
+.micro-sum { display: grid; gap: 10px; }
+.micro-row { display: flex; align-items: center; gap: 10px; }
+.micro-row span:first-child { flex: 1; font-weight: 600; }

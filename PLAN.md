@@ -113,7 +113,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | **0 · Temel ve içerik iskeleti** | Proje iskeleti, **iPhone ses testi sayfası**, Worker iskeleti; 300 kelime + 60 kalıp (CEFR etiketli), 100 senaryo iskeleti, beklenmedik olay listesi, sistem talimatları | iPhone ses testi sonucu → ses tanıma kararı |
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
 | **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor ✅ | Rapordaki zayıf yönler gözlemle örtüşüyor |
-| **3 · Derinleşme** | Shadowing ✅, perde eğrisi ✅, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
+| **3 · Derinleşme** | Shadowing ✅, perde eğrisi ✅, mikro beceriler ✅, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
 | **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
 
 ### Aşama 0 durumu
@@ -310,3 +310,16 @@ Ana ekranda **Taklit** (Dinleme'nin yanında, rota `#/shadow`). 5 cümle: günü
 - **Zayıf yön motoru:** taklit kayıtlarından tekdüze ses, vurgu, ritim, soru sonu, cümle sonu. Soru sonunda zorlanıyorsan taklitte iki evet/hayır sorusu gelir.
 - Whisper yoksa yalnızca kelime farkı gösterilir. Kayıt: `meta.shadowHistory`, oturum `kind: 'shadowing'`.
 - Testler: `tests/prosody.test.ts` (sentetik sesle 14 kontrol), `tests/e2e-shadow.cjs` (sahte tekdüze mikrofon → raporda tekdüze ses).
+
+## 20. Aşama 3 — Mikro beceriler: kulak eğitimi (04.12.2026)
+
+Ana ekranda **Kulak** (Dinleme ve Taklit'in yanında, rota `#/micro`). 10 kısa soru, her biri ~10 sn: dinle → seç → açıklama + "İkisini art arda dinle".
+- **Ses ayrımı:** Türkçe konuşanların karıştırdığı 11 çift (ship/sheep, bad/bed, cat/cut, thin/tin, think/sink, they/day, west/vest, full/fool, work/walk,
+  bag/back, sing/sin), ~75 kelime çifti. Her çiftin ağız/dil ipucu var.
+- **Sayılar:** 13/30…19/90 cümle içinde, saatler (quarter to, half eight), fiyatlar (fifteen fifty), tarih ve yıllar, telefon numarası.
+- **Kısaltmalar ve ekler:** can/can't, I'd/I'll, -ed, -s, 've, they're/they were, do you/did you — iki neredeyse aynı cümleden hangisi söylendi.
+- **Yutulan kelimeler:** cümle boşluklu görünür, hızlı söylenir; to/of/at/for gibi zayıf okunan kelime seçilir.
+- **Kişiselleştirme:** son 21 günde ≥ 4 denemede %70 altı kalan tür zayıf yön olur ("Kulak: …"), sette daha sık gelir. Dinlemede sayı kaçırıyorsan
+  sayılar, bağlı ses/hız sorunun varsa kısaltma ve yutulan kelimeler, aksan sorunun varsa farklı aksanlar artar. Telaffuzda zorlandığın kelimeler
+  (th, w, -ng…) ilgili ses çiftini getirir. Sorular %25 ihtimalle başka aksanla gelir.
+- Kayıt: `meta.microHistory`, oturum `kind: 'micro'`. Test: `tests/e2e-micro.cjs`.

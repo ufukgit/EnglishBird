@@ -27,7 +27,7 @@ interface HomeData {
   listen: string;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -139,7 +139,12 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
         <button className="secondary listen-btn shadow-btn" onClick={() => start('shadow')}>
           <Icon name="wave" size={28} />
           Taklit
-          <small>tonlama, ritim</small>
+          <small>tonlama</small>
+        </button>
+        <button className="secondary listen-btn micro-btn" onClick={() => start('micro')}>
+          <Icon name="tune" size={28} />
+          Kulak
+          <small>ses ayrımı</small>
         </button>
       </div>
       <div className="review-row three">
