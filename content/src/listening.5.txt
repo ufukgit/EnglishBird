@@ -1,0 +1,893 @@
+# Dinleme metinleri — 5: food (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## food
+@ A1 | dialogue | Dondurma | Hangi tat, kaç top? | en-US | slow | street
+A: Hi there! What flavor would you like?
+B: Chocolate, please. Two scoops.
+A: In a cup or a cone?
+B: A cone, please.
+A: That's four fifty.
+? Hangi tat? | Çikolata | Vanilya | Çilek
+? Kaç top? | İki | Bir | Üç
+! 1
+
+@ A1 | dialogue | Pizza siparişi | Hangi pizza, hangi boy? | en-GB | slow | none
+A: Hello, Tony's Pizza.
+B: Hi. One large cheese pizza, please.
+A: Anything to drink?
+B: Yes, a bottle of water.
+A: Okay. Twenty minutes.
+? Hangi pizza? | Peynirli | Sucuklu | Sebzeli
+? Ne kadar sürecek? | 20 dakika | 30 dakika | 10 dakika
+! 2
+
+@ A1 | dialogue | Kahvaltı masası | Ne yiyor, ne içiyor? | en-AU | slow | none
+A: What do you want for breakfast?
+B: Eggs and toast, please.
+A: Tea or coffee?
+B: Tea with milk, thanks.
+? Ne yiyecek? | Yumurta ve kızarmış ekmek | Mısır gevreği | Pankek
+? Ne içecek? | Sütlü çay | Kahve | Portakal suyu
+! 4
+
+@ A1 | dialogue | Meyve tezgâhı | Ne aldı, ne kadar ödedi? | en-IN | slow | street
+A: How much are the bananas?
+B: One dollar for six.
+A: Okay, six bananas and three apples, please.
+B: That's two dollars fifty.
+? Kaç muz aldı? | Altı | Üç | Beş
+? Ne kadar ödedi? | 2,50 dolar | 1 dolar | 3,50 dolar
+! 3
+
+@ A1 | dialogue | Su mu meyve suyu mu | Ne içmek istiyor? | en-US | slow | cafe
+A: Would you like something to drink?
+B: Yes. Do you have orange juice?
+A: Sorry, no. We have apple juice.
+B: Okay, apple juice, please. No ice.
+? Ne istiyor? | Elma suyu | Portakal suyu | Su
+? Ne istemiyor? | Buz | Şeker | Pipet
+! 4
+
+@ A1 | dialogue | Okul yemekhanesi | Bugün ne var? | en-GB | slow | none
+A: What's for lunch today?
+B: Chicken and rice, or pasta with tomato sauce.
+A: Pasta, please.
+B: Here you go. Do you want a yogurt too?
+A: Yes, please.
+? Ne seçti? | Domatesli makarna | Tavuk ve pilav | Çorba
+? Yanına ne aldı? | Yoğurt | Elma | Kek
+! 2
+
+@ A1 | dialogue | Doğum günü pastası | Pasta ne zaman, kaç kişilik? | en-AU | slow | none
+A: I want a birthday cake for Saturday.
+B: For how many people?
+A: Ten people. A chocolate cake.
+B: Okay. You can pick it up at noon.
+? Pasta kaç kişilik? | On | Altı | On iki
+? Ne zaman alacak? | Cumartesi öğlen | Cuma akşam | Pazar sabah
+! 1
+
+@ A1 | dialogue | Çay molası | Kaç şeker? | en-IN | slow | office
+A: I'm making tea. Do you want some?
+B: Yes, please. With milk.
+A: Sugar?
+B: One sugar, thank you.
+? Çayı nasıl istiyor? | Sütlü, bir şekerli | Sade | Sütsüz, iki şekerli
+! 1
+
+@ A1 | dialogue | Sandviç | Hangi ekmek, içinde ne? | en-US | slow | cafe
+A: What bread would you like?
+B: White bread, please.
+A: And in the sandwich?
+B: Cheese and tomato. No onion.
+A: Here you are. Five dollars.
+? İçinde ne var? | Peynir ve domates | Tavuk | Ton balığı
+? Ne istemiyor? | Soğan | Domates | Marul
+! 4
+
+@ A1 | announcement | Kafe kapanıyor | Kafe saat kaçta kapanıyor? | en-GB | slow | cafe
+A: Hello, everyone. The cafe closes in ten minutes.
+A: The kitchen is now closed.
+A: You can still buy drinks at the counter.
+A: Thank you and have a nice evening.
+? Kafe ne zaman kapanıyor? | On dakika sonra | Bir saat sonra | Şimdi
+? Hâlâ ne alınabilir? | İçecek | Sıcak yemek | Tatlı
+! 3
+
+@ A1 | dialogue | Market listesi | Neler alınacak? | en-AU | slow | none
+A: What do we need from the shop?
+B: Milk, eggs and bread.
+A: How many eggs?
+B: Twelve. And some cheese, please.
+? Kaç yumurta? | On iki | Altı | On
+? Listede olmayan hangisi? | Tereyağı | Süt | Peynir
+! 4
+
+@ A1 | dialogue | Yemekte tuz | Ne istiyor? | en-US | slow | none
+A: This soup is very good.
+B: Thank you! Is it hot enough?
+A: Yes. Can you pass the salt, please?
+B: Sure, here you are.
+? Ne istedi? | Tuz | Biber | Ekmek
+! 3
+
+@ A2 | dialogue | Paket servis | Ne zaman ve nereye gelecek? | en-GB | normal | none
+A: Hi, I'd like to order a takeaway for delivery, please.
+B: Sure. What's the address?
+A: Forty-two Mill Road. Flat three.
+B: And what would you like?
+A: Two chicken curries and one rice, please.
+B: Okay, it'll be with you in about forty minutes.
+? Hangi daire? | 3 | 42 | 4
+? Ne zaman gelecek? | Yaklaşık 40 dakika | 14 dakika | 1 saat
+! 6
+
+@ A2 | dialogue | Garsonun önerisi | Garson ne öneriyor? | en-US | normal | cafe
+A: Are you ready to order?
+B: Not quite. What do you recommend?
+A: The fish of the day is really good. It's salmon with potatoes.
+B: That sounds nice. I'll have that.
+A: Great. And to drink?
+B: Just sparkling water, please.
+? Günün balığı ne? | Somon | Levrek | Ton
+? Ne içecek? | Maden suyu | Şarap | Kola
+! 3
+
+@ A2 | dialogue | Vejetaryen seçenek | Menüde ne var? | en-AU | normal | cafe
+A: Excuse me, do you have any vegetarian dishes?
+B: Yes, we've got a mushroom risotto and a vegetable burger.
+A: Is the burger made with egg?
+B: No, it's completely vegan.
+A: Perfect, I'll have the burger then.
+? Ne sipariş etti? | Sebze burger | Mantarlı risotto | Salata
+? Burger hakkında ne söyleniyor? | Tamamen vegan | Yumurtalı | Acılı
+! 2
+
+@ A2 | voicemail | Akşam yemeği daveti | Davet ne zaman, ne getirecek? | en-GB | normal | none
+A: Hi Emre, it's Kate. We're having a few friends for dinner on Friday at eight.
+A: Would you like to come? Nothing fancy, just pasta and salad.
+A: If you want, you could bring some dessert.
+A: Let me know by Wednesday. Bye!
+? Yemek ne zaman? | Cuma saat 8 | Çarşamba saat 8 | Cuma saat 6
+? Emre ne getirebilir? | Tatlı | Salata | İçecek
+! 2
+
+@ A2 | dialogue | Kasap | Ne kadar et? | en-IN | normal | street
+A: Good morning. What can I get you today?
+B: Half a kilo of minced beef, please.
+A: Anything else?
+B: Yes, four chicken breasts.
+A: That comes to eleven twenty.
+? Ne kadar kıyma? | Yarım kilo | Bir kilo | 250 gram
+? Kaç tavuk göğsü? | Dört | İki | Altı
+! 2
+
+@ A2 | dialogue | Hesap ayrı ayrı | Nasıl ödüyorlar? | en-US | normal | cafe
+A: Could we have the bill, please?
+B: Sure. Together or separate?
+A: Separate, please. I had the pasta and a lemonade.
+B: Okay, that's sixteen dollars for you.
+A: Can I pay by card?
+B: Of course.
+? Ne yemişti? | Makarna ve limonata | Pizza ve kola | Salata ve su
+? Ne kadar ödeyecek? | 16 dolar | 60 dolar | 6 dolar
+! 3
+
+@ A2 | announcement | Uçakta yemek servisi | Ne servis ediliyor? | en-GB | normal | none
+A: Ladies and gentlemen, we'll shortly be serving a light lunch.
+A: Today there's a choice of chicken salad or a cheese and tomato wrap.
+A: Hot drinks and soft drinks are free. Alcoholic drinks are available to buy.
+A: Please have your card ready.
+? Seçenekler neler? | Tavuk salata veya peynirli dürüm | Makarna veya pilav | Çorba veya sandviç
+? Ücretsiz olan ne? | Sıcak ve soğuk içecekler | Alkollü içecekler | Tatlılar
+! 2
+
+@ A2 | dialogue | Kafe masası | Kaç kişi, nerede oturuyorlar? | en-AU | normal | cafe
+A: Hi, a table for three, please.
+B: Inside or outside?
+A: Outside, if there's space.
+B: There's one by the window, but it's in the sun.
+A: That's fine. Can we have the menus too?
+? Kaç kişiler? | Üç | İki | Dört
+? Nerede oturuyorlar? | Dışarıda, güneşte | İçeride | Barda
+! 4
+
+@ A2 | dialogue | Yemek tarifi soruyor | Hangi malzemeler? | en-US | normal | none
+A: This cake is delicious. How do you make it?
+B: It's easy. You need flour, sugar, three eggs and some butter.
+A: Is there anything special in it?
+B: Yes, a little lemon. That's the secret.
+? Kaç yumurta? | Üç | İki | Dört
+? Sır ne? | Biraz limon | Tarçın | Bal
+! 2
+
+@ A2 | dialogue | Süpermarkette ürün arama | Ürün nerede? | en-IN | normal | none
+A: Excuse me, where can I find the rice?
+B: It's in aisle seven, next to the pasta.
+A: And olive oil?
+B: That's in aisle nine, on the top shelf.
+? Pirinç hangi reyonda? | 7 | 9 | 11
+? Zeytinyağı nerede? | 9. reyon, üst raf | 7. reyon, alt raf | Makarnanın yanında
+! 2
+
+@ A2 | voicemail | Restorandan arama | Neden aradılar? | en-GB | normal | none
+A: Hello, this is Bella Cucina calling about your booking for tonight.
+A: I'm afraid we have a problem with our oven, so we can't serve hot food until eight.
+A: We can move your table from seven to eight fifteen if you like.
+A: Please call us back on oh one six two, four four five, nine eight one.
+? Sorun ne? | Fırın bozuk | Şef hasta | Masa yok
+? Yeni saat? | 20:15 | 19:00 | 20:00
+! 2
+
+@ A2 | dialogue | Kahve dükkânında isim | Bardağa hangi isim yazılıyor? | en-US | normal | cafe
+A: Can I get a name for the order?
+B: Deniz.
+A: Sorry, Denise?
+B: No, Deniz. D-E-N-I-Z.
+A: Got it. Your latte will be ready at the end of the counter.
+? Ne sipariş etti? | Latte | Çay | Americano
+? Kahve nerede hazır olacak? | Tezgâhın sonunda | Masada | Kasada
+! 5
+
+@ A2 | dialogue | Brunch planı | Nerede, saat kaçta buluşacaklar? | en-AU | normal | none
+A: Do you want to get brunch on Sunday?
+B: Sure! Where?
+A: There's a new place by the beach. They do great pancakes.
+B: Sounds good. Ten thirty?
+A: Let's say eleven. I want a lie-in.
+? Nerede? | Sahildeki yeni yerde | Şehir merkezinde | Evde
+? Saat kaçta? | 11:00 | 10:30 | 10:00
+! 3
+
+@ A2 | instructions | Mikrodalga yemeği | Kaç dakika ısıtılacak? | en-GB | normal | none
+A: Take the meal out of the box and remove the film.
+A: Heat it on full power for four minutes.
+A: Stir it, then heat it for another two minutes.
+A: Leave it to stand for one minute before eating.
+? İlk ısıtma kaç dakika? | 4 | 2 | 1
+? Toplam ısıtma süresi? | 6 dakika | 4 dakika | 7 dakika
+! 2
+
+@ A2 | dialogue | Okulda öğle yemeği parası | Ne kadar ve ne zamana kadar? | en-IN | normal | none
+A: How much are school lunches this term?
+B: It's two pounds forty a day.
+A: Can I pay for the whole month?
+B: Yes, you can pay online before the first of the month.
+? Günlük ücret? | 2,40 sterlin | 4,20 sterlin | 2,14 sterlin
+? Ne zamana kadar ödenmeli? | Ayın birinden önce | Ayın sonunda | Her cuma
+! 4
+
+@ A2 | dialogue | Yemek siparişi gecikti | Sipariş nerede? | en-US | normal | none
+A: Hi, I ordered a pizza an hour ago and it's still not here.
+B: I'm sorry. Can I have your phone number?
+A: It's five five five, two one three, four four zero.
+B: Okay, the driver is on his way. About ten more minutes.
+? Ne zaman sipariş vermişti? | Bir saat önce | Yarım saat önce | İki saat önce
+? Ne kadar sürecek? | 10 dakika daha | 30 dakika | 1 saat
+! 4
+
+@ A2 | dialogue | Kahvaltı büfesi | Kahvaltı saat kaçta? | en-GB | normal | none
+A: What time is breakfast?
+B: From seven until half past ten, in the restaurant on the ground floor.
+A: Is it included in the price?
+B: Yes, it's included for all guests.
+? Kahvaltı ne zamana kadar? | 10:30 | 10:00 | 11:30
+? Ücretli mi? | Hayır, fiyata dahil | Evet, ayrıca ödenir | Sadece hafta sonu dahil
+! 2
+
+@ A2 | dialogue | Çiftçi pazarı | Ne alıyor, neden? | en-AU | normal | street
+A: These strawberries look lovely. Are they local?
+B: Yes, picked this morning, just down the road.
+A: How much is a box?
+B: Five dollars, or two boxes for eight.
+A: I'll take two, then.
+? Ne zaman toplanmış? | Bu sabah | Dün | Geçen hafta
+? Ne kadar ödeyecek? | 8 dolar | 5 dolar | 10 dolar
+! 2
+
+@ A2 | dialogue | Acılı mı? | Yemek ne kadar acı? | en-IN | normal | cafe
+A: Is the chicken curry very spicy?
+B: It's medium. But we can make it mild for you.
+A: Yes, mild, please. And some extra bread.
+B: No problem. Naan or chapati?
+A: Naan, please.
+? Köri nasıl olacak? | Hafif | Orta | Çok acılı
+? Hangi ekmek? | Naan | Chapati | Pide
+! 2
+
+@ B1 | dialogue | Siparişte yanlışlık | Ne yanlış geldi, ne oluyor? | en-GB | normal | cafe
+A: Excuse me, I'm sorry, but I ordered the steak medium and this is quite rare.
+B: Oh, I do apologise. Would you like me to take it back to the kitchen?
+A: Yes, please. Could they cook it a bit longer?
+B: Of course. It'll only be a few minutes. Can I get you another drink while you wait?
+A: That's kind of you. Another glass of water would be great.
+? Sorun ne? | Biftek az pişmiş | Biftek soğuk | Yanlış yemek geldi
+? Beklerken ne teklif edildi? | Bir içecek | Tatlı | İndirim
+! 1
+
+@ B1 | voicemail | Catering firması | Ne değişti, ne yapılmalı? | en-US | normal | office
+A: Hi, this is Mark from Green Leaf Catering about your office lunch on Thursday.
+A: Unfortunately, our supplier can't get the salmon this week, so we'd like to replace it with grilled chicken.
+A: The price stays the same. If anyone in your team doesn't eat chicken, just let us know and we'll add a veggie option.
+A: You can reach me at five five five, eight one seven, three two two zero before Wednesday afternoon.
+? Somon yerine ne gelecek? | Izgara tavuk | Ton balığı | Sebze
+? Fiyat ne olacak? | Aynı kalacak | Artacak | Azalacak
+! 2
+
+@ B1 | dialogue | Yemek alışkanlıkları | Neyi değiştirmeye çalışıyor? | en-AU | normal | none
+A: You're not having any cake? That's not like you.
+B: I'm trying to cut down on sugar. I was having three or four sweet snacks a day.
+A: Wow. How's it going?
+B: Honestly, the first week was awful, but now I hardly miss it. I have fruit instead.
+A: Maybe I should try it too.
+? Neyi azaltıyor? | Şekeri | Kahveyi | Tuzu
+? Şimdi ne yiyor? | Meyve | Kuruyemiş | Hiçbir şey
+! 2
+
+@ B1 | dialogue | Gıda zehirlenmesi şüphesi | Ne oldu, ne yapacak? | en-IN | normal | none
+A: You look pale. Are you okay?
+B: Not really. I think it was the prawns I had last night. I've been sick all morning.
+A: Did anyone else eat them?
+B: My sister did, and she's fine. Maybe I was just unlucky.
+A: You should drink lots of water, and if it's not better by tomorrow, see a doctor.
+? Neyi suçluyor? | Karidesleri | Tavuğu | Salatayı
+? Ne zaman doktora gitmeli? | Yarına kadar düzelmezse | Hemen | Hiç gerek yok
+! 2
+
+@ B1 | announcement | Gıda festivali | Festival nerede, ne zaman? | en-GB | normal | street
+A: This weekend, the Riverside Food Festival returns to Victoria Park.
+A: There'll be over sixty stalls with food from around the world, plus live music both days.
+A: Entry is free, but tickets for the cooking workshops cost eight pounds and must be booked online.
+A: Gates open at eleven on Saturday and Sunday.
+? Festival nerede? | Victoria Park | Nehir kenarı | Şehir meydanı
+? Ücretli olan ne? | Yemek atölyeleri | Giriş | Canlı müzik
+! 2
+
+@ B1 | dialogue | Yeni restoran yorumu | Yeri nasıl buldu? | en-US | normal | cafe
+A: So, how was the new Thai place?
+B: The food was amazing, especially the green curry. But the service was really slow.
+A: How slow?
+B: We waited forty-five minutes for our mains. They said two chefs were off sick.
+A: Would you go back?
+B: Probably, but maybe on a weekday when it's quieter.
+? En çok neyi beğendi? | Yeşil köriyi | Tatlıyı | Servisi
+? Neden yavaştı? | İki şef hastaydı | Çok kalabalıktı | Fırın bozuktu
+! 2
+
+@ B1 | dialogue | Kahve makinesi | Sorun ne, nasıl çözüldü? | en-AU | normal | office
+A: Is the coffee machine broken again?
+B: It just says "descale". Apparently nobody's cleaned it for months.
+A: Do you know how to do it?
+B: There's a tablet in the drawer. You put it in the water tank and run it twice.
+A: I'll do it. I can't survive the afternoon without coffee.
+? Makinede ne yazıyor? | Kireç temizle | Su yok | Hata
+? Temizlemek için ne yapılıyor? | Tablet atıp iki kez çalıştırılıyor | Servis çağrılıyor | Su değiştiriliyor
+! 4
+
+@ B1 | instructions | Ekmek yapımı | Hamur ne kadar bekleyecek? | en-GB | normal | none
+A: Mix the flour, yeast, salt and warm water in a large bowl.
+A: Knead the dough for about ten minutes, until it's smooth.
+A: Cover it with a tea towel and leave it somewhere warm for an hour, until it's doubled in size.
+A: Then shape it, put it in a tin, and bake it at two hundred degrees for thirty minutes.
+? Hamur ne kadar mayalanacak? | Bir saat | On dakika | Otuz dakika
+? Fırın kaç derece? | 200 | 180 | 220
+! 3
+
+@ B1 | dialogue | Market teslimatı eksik | Ne eksik, ne yapılacak? | en-IN | normal | none
+A: Hi, my online grocery order arrived, but a few things are missing.
+B: I'm sorry about that. Which items?
+A: The eggs and the yogurt. And they've sent oat milk instead of normal milk.
+B: I can refund the eggs and yogurt now. Would you like to keep the oat milk for free?
+A: Sure, why not. Thanks.
+? Eksik olanlar? | Yumurta ve yoğurt | Süt ve ekmek | Peynir
+? Yulaf sütü ne olacak? | Ücretsiz kalacak | Geri gönderilecek | Parası ödenecek
+! 3
+
+@ B1 | dialogue | Ev arkadaşıyla yemek planı | Kim ne yapacak? | en-US | normal | none
+A: Shall we take turns cooking? Eating out every night is killing my budget.
+B: Good idea. I could do Mondays and Wednesdays.
+A: Then I'll do Tuesdays and Thursdays. Fridays we order something.
+B: Deal. But whoever cooks doesn't wash up.
+A: Fair enough.
+? B hangi günler yemek yapacak? | Pazartesi ve çarşamba | Salı ve perşembe | Cuma
+? Yemek yapan ne yapmayacak? | Bulaşık | Alışveriş | Sofra kurmak
+! 1
+
+@ B1 | overheard | Kafede iki arkadaş | Neden konuşuyorlar? | en-GB | normal | cafe
+A: I can't believe they've put the price of a flat white up again. It's nearly four pounds now.
+B: I know. I've started bringing coffee from home in a flask.
+A: Doesn't it get cold?
+B: Not in a good flask. And I'm saving about fifteen pounds a week.
+? Ne şikâyet ediliyor? | Kahve fiyatının artması | Kahvenin soğuk olması | Kuyruk
+? B haftada ne kadar tasarruf ediyor? | Yaklaşık 15 sterlin | 4 sterlin | 50 sterlin
+! 1
+
+@ B1 | dialogue | Yemekte diyet kısıtlaması | Ev sahibine ne söylüyor? | en-AU | normal | none
+A: Before I forget, is there anything you don't eat? I'm planning the menu for Saturday.
+B: That's really thoughtful. I don't eat pork, but anything else is fine.
+A: Great. I was thinking of a roast chicken with vegetables.
+B: That sounds perfect. Can I bring anything?
+A: Maybe some bread or a salad.
+? Neyi yemiyor? | Domuz eti | Tavuk | Sebze
+? Menüde ne var? | Fırında tavuk ve sebze | Balık | Makarna
+! 4
+
+@ B1 | voicemail | Yemek kursu iptali | Ne oldu, seçenekler ne? | en-US | normal | none
+A: Hello, this is a message for students on the Tuesday evening Italian cooking class.
+A: Unfortunately, our chef has broken her wrist, so this week's class is cancelled.
+A: You can either join the Thursday group at the same time, or we'll add an extra session at the end of the course.
+A: Please reply by email to let us know which you prefer.
+? Ders neden iptal? | Şefin bileği kırıldı | Mutfak kapalı | Az öğrenci var
+? Seçeneklerden biri? | Perşembe grubuna katılmak | Para iadesi | Online ders
+! 2
+
+@ B1 | discussion | Okul yemekleri | Hangi değişiklik tartışılıyor? | en-GB | normal | none
+A: The school wants to stop selling fizzy drinks in the canteen from next term.
+B: I think that's a good idea. Kids drink far too much sugar.
+A: But won't they just buy them from the shop across the road?
+B: Some will, but at least the school isn't encouraging it.
+? Ne yasaklanacak? | Gazlı içecekler | Cips | Fast food
+? A'nın endişesi ne? | Karşıdaki dükkândan alacaklar | Okul para kaybedecek | Veliler kızacak
+! 1
+
+@ B1 | dialogue | Barda içecek | Ne sipariş ediyorlar? | en-IN | normal | cafe
+A: What are you having? My round.
+B: Just a lime soda for me. I'm driving.
+A: Okay. And I'll have a mango lassi.
+B: Shall we get some snacks too? I'm starving.
+A: Let's share a plate of samosas.
+? B neden alkolsüz içiyor? | Araba kullanıyor | Hasta | İçki sevmiyor
+? Ne paylaşacaklar? | Samosa | Patates | Pizza
+! 2
+
+@ B1 | dialogue | Kahve dükkânında sadakat kartı | Kart nasıl çalışıyor? | en-US | normal | cafe
+A: Do you have a loyalty card?
+B: No. How does it work?
+A: You get a stamp every time you buy a coffee, and the tenth one is free.
+B: Oh nice. Does it work at the other branches too?
+A: Yes, any of our stores in the city.
+? Kaçıncı kahve bedava? | Onuncu | Beşinci | Sekizinci
+? Kart nerede geçerli? | Şehirdeki tüm şubelerde | Sadece burada | Yalnızca hafta sonu
+! 3
+
+@ B1 | story | Yanan yemek | Ne oldu, nasıl bitti? | en-AU | normal | none
+A: Last year I invited my boss and her husband for dinner, and I wanted everything to be perfect.
+A: I'd made a lamb dish that takes three hours. Then, while I was showing them the garden, the oven set off the smoke alarm.
+A: The lamb was black. I was so embarrassed I wanted to disappear.
+A: In the end we ordered fish and chips, and my boss said it was the most fun dinner she'd had in ages.
+? Ne yandı? | Kuzu eti | Ekmek | Tatlı
+? Sonunda ne yediler? | Balık ve patates kızartması | Pizza | Salata
+! 2
+
+@ B1 | dialogue | Gluten içermeyen | Ne yiyebilir? | en-GB | normal | cafe
+A: I'm coeliac. Which of your cakes are gluten-free?
+B: The chocolate brownie and the orange cake are both gluten-free.
+A: Are they made in the same kitchen as the others?
+B: Yes, but we use separate equipment. I can't promise there are no traces, though.
+A: Okay, I'll risk the orange cake.
+? Glutensiz olanlar? | Brownie ve portakallı kek | Elmalı turta | Havuçlu kek
+? Garson neyi garanti edemiyor? | Hiç iz olmadığını | Fiyatı | Tazeliği
+! 3
+
+@ B1 | dialogue | Market indirimi | İndirim nasıl? | en-US | normal | none
+A: Excuse me, the sign says buy one get one free on these cereals, but I was charged for both.
+B: Let me see. Oh, the offer is only for the large boxes. These are the small ones.
+A: Really? The sign is right above them.
+B: You're right, that's confusing. I'll give you the discount anyway.
+? Kampanya neydi? | Bir alana bir bedava | Yüzde yirmi indirim | İkinci yarı fiyat
+? Sonuç ne? | İndirimi yine de verdi | İade etmedi | Büyük paket verdi
+! 1
+
+@ B2 | dialogue | Şarap seçimi | Garson neyi öneriyor, neden? | en-GB | normal | cafe
+A: We're having the lamb and the sea bass. Could you suggest a wine that would go with both?
+B: That's a tricky combination. A light red, like a Pinot Noir, could work. It won't overpower the fish.
+A: We're not huge red wine drinkers, to be honest.
+B: In that case, a rosé from Provence would be a safe bet. It's dry, quite fresh, and it's on offer by the bottle this week.
+A: Let's go with that.
+? Neden zor bir kombinasyon? | Kuzu ve balık birlikte | Çok pahalı | Şarap listesi kısa
+? Sonunda ne seçtiler? | Roze | Pinot Noir | Beyaz şarap
+! 2
+
+@ B2 | voicemail | Düğün yemeği | Ne değişti, ne bekleniyor? | en-US | normal | office
+A: Hi, it's Laura from Willow Events. I'm calling about the catering for your wedding.
+A: We've had a look at the final numbers, and since you've gone up from eighty to ninety-five guests, we'll need to add a second serving station.
+A: That would add around four hundred dollars to the quote. Alternatively, we could switch to a buffet, which would actually bring the price down.
+A: There's no rush, but we'd need a decision by the end of next week to order supplies.
+? Misafir sayısı kaça çıktı? | 95 | 80 | 90
+? Alternatif ne? | Açık büfe | Daha az yemek | Başka mekân
+? Ne zamana kadar karar verilmeli? | Gelecek haftanın sonuna kadar | Yarın | Düğün günü
+! 3
+
+@ B2 | dialogue | Restoran şikâyeti | Müşteri ne istiyor, ne alıyor? | en-AU | fast | cafe
+A: I don't want to make a fuss, but we booked a table for seven and it's now twenty to eight.
+B: I'm really sorry. The party before you is taking much longer than expected.
+A: I understand, but we've got theatre tickets at nine.
+B: Here's what I can do: I'll seat you at the bar now, and we'll fast-track your order. And your drinks are on us.
+A: Okay, that works. Thanks.
+? Ne kadar beklediler? | 40 dakika | 20 dakika | 1 saat
+? Neden acele ediyorlar? | Saat 9'da tiyatroları var | Çocuklar yorgun | Mutfak kapanıyor
+! 4
+
+@ B2 | discussion | Et tüketimi | Kimin görüşü ne? | en-GB | normal | none
+A: I've decided to stop eating meat during the week. Just weekends from now on.
+B: For health or for the environment?
+A: Both, really. But mostly because of the climate impact. Beef in particular.
+B: I see the logic, but I'm not sure one person makes any difference.
+A: Maybe not on its own, but if enough people do it, it adds up. And I feel better anyway.
+? A ne zaman et yiyecek? | Sadece hafta sonları | Hiç | Her gün az
+? B neden şüpheli? | Tek kişinin fark yaratmayacağını düşünüyor | Etin sağlıklı olduğunu düşünüyor | Pahalı buluyor
+! 1
+
+@ B2 | dialogue | Ofiste yemek israfı | Hangi çözüm öneriliyor? | en-US | normal | office
+A: Every Friday after the team lunch, we're throwing away half the food. It's a waste.
+B: The problem is we order for everyone, but half the team works from home on Fridays.
+A: What if we ask people to sign up by Thursday morning?
+B: That makes sense. And whatever's left could go to the shelter on Fifth Street.
+A: I'll send an email around today.
+? Sorun ne? | Yemeğin yarısı çöpe gidiyor | Yemek geç geliyor | Pahalı
+? Neden fazla yemek kalıyor? | Ekibin yarısı cuma evden çalışıyor | Yemek kötü | Porsiyonlar büyük
+? Artanlar ne olacak? | Barınağa verilecek | Eve götürülecek | Dondurulacak
+! 2
+
+@ B2 | dialogue | Yemek kursunda hata | Ne yanlış gitti, nasıl kurtarılıyor? | en-AU | fast | none
+A: Chef, my sauce has split. It looks like scrambled eggs.
+B: Don't panic. Take it off the heat straight away. Did you add the butter too quickly?
+A: Probably. I was rushing.
+B: Right. Put a spoonful of cold water in a clean bowl and whisk the sauce into it, little by little.
+A: Oh wow, it's coming back together.
+B: There you go. Low heat and patience, that's the whole trick.
+? Sosun sorunu? | Kesildi | Yandı | Çok tuzlu
+? Nasıl kurtarıldı? | Soğuk suya azar azar çırparak | Daha çok tereyağı ekleyerek | Kaynatarak
+! 4
+
+@ B2 | announcement | Gıda geri çağırma | Hangi ürün, ne yapılmalı? | en-GB | normal | none
+A: This is an important customer notice.
+A: We are recalling our own-brand chicken and mushroom pies with a use-by date of the fourteenth of March, because they may contain small pieces of plastic.
+A: If you've bought this product, please don't eat it. Return it to any of our stores for a full refund. You don't need a receipt.
+A: No other products are affected.
+? Hangi ürün? | Tavuklu mantarlı börek | Tavuk göğsü | Mantar çorbası
+? Sorun ne? | Plastik parçası olabilir | Bozulmuş | Etiket yanlış
+? Fiş gerekli mi? | Hayır | Evet | Sadece 10 sterlin üstü için
+! 2
+
+@ B2 | dialogue | Kafe sahibiyle tedarikçi | Ne pazarlık ediliyor? | en-IN | normal | office
+A: Your coffee beans have gone up eighteen percent in six months. I can't keep absorbing that.
+B: I understand. Prices at origin have been very high this year.
+A: I've had an offer from another roaster at about ten percent less.
+B: If you sign a twelve-month contract, I could hold the current price and give you free delivery.
+A: Let me think about it. I'd need that in writing.
+? Fiyat ne kadar arttı? | Yüzde 18 | Yüzde 10 | Yüzde 12
+? Tedarikçinin teklifi? | 12 aylık sözleşmeyle aynı fiyat ve ücretsiz teslimat | Yüzde 10 indirim | Bedava kahve
+! 1
+
+@ B2 | overheard | Kuyrukta konuşma | Neden şikâyet ediyorlar? | en-US | normal | street
+A: Forty minutes in line for a doughnut. I must be crazy.
+B: They went viral online last week. Everyone wants one now.
+A: Are they really that good?
+B: Honestly? They're fine. But you're not paying for the doughnut, you're paying for the photo.
+A: Well, I'm not leaving now. I've already invested too much time.
+? Ne kadar beklediler? | 40 dakika | 14 dakika | 1 saat
+? B'nin tavrı ne? | Biraz alaycı, abartıldığını düşünüyor | Çok heyecanlı | Kızgın
+! 3
+
+@ B2 | dialogue | Garsonun hatası | Hesapta ne yanlış? | en-GB | normal | cafe
+A: Sorry, I think there's a mistake on the bill. We've been charged for three desserts but we only had two.
+B: Let me check. Ah, you're right, table twelve's tiramisu has ended up on yours.
+A: And the service charge, is that optional?
+B: It is, yes. I can take it off if you'd prefer.
+A: No, leave it. You've been great, it's just the dessert.
+? Hata ne? | Fazladan tatlı yazılmış | Fazla içecek yazılmış | İndirim yapılmamış
+? Servis ücreti ne oldu? | Bıraktılar | Kaldırıldı | İki katına çıktı
+! 1
+
+@ B2 | meeting | Kantin menüsü toplantısı | Hangi karar alındı? | en-AU | normal | office
+A: The survey results are in. Seventy percent of staff want more vegetarian options in the canteen.
+B: That's higher than I expected. What about the cost?
+A: Vegetable dishes are actually cheaper to make. The issue is the chef's time to develop new recipes.
+B: Could we start small? Say, two new dishes a week, and see what sells?
+A: Agreed. We'll review it again at the end of the quarter.
+? Personelin yüzde kaçı daha fazla vejetaryen seçenek istiyor? | Yüzde 70 | Yüzde 17 | Yüzde 50
+? Asıl sorun ne? | Şefin yeni tarif geliştirme zamanı | Maliyet | Malzeme bulmak
+? Karar ne? | Haftada iki yeni yemekle başlamak | Menüyü tamamen değiştirmek | Hiçbir şey yapmamak
+! 4
+
+@ B2 | dialogue | Gıda alerjisi acil durum | Ne oluyor, ne yapılıyor? | en-US | fast | cafe
+A: Excuse me! My friend's lips are swelling. She's allergic to nuts. Was there anything in the salad?
+B: There's a little walnut oil in the dressing. Oh no, I'm so sorry.
+A: She has an EpiPen in her bag. Can you call an ambulance, please?
+B: Calling now. Is she able to breathe?
+A: Yes, but it's getting worse. I'm using the pen.
+? Alerjiye ne sebep oldu? | Sostaki ceviz yağı | Ekmek | Peynir
+? A ne yapıyor? | Adrenalin kalemini kullanıyor | Su veriyor | Bekliyor
+! 2
+
+@ B2 | dialogue | Market çalışanı ile tarih | Ne tartışılıyor? | en-IN | normal | none
+A: Excuse me, this milk expires tomorrow, but the one at the back of the shelf is the same date.
+B: Yes, we had a delivery problem this morning. The fresh stock will be here after two.
+A: I need it for tonight, so tomorrow's fine. But shouldn't these be reduced?
+B: You're right. I'll put a yellow sticker on them, thirty percent off.
+? Sütün sorunu ne? | Son kullanma tarihi yarın | Ekşimiş | Yanlış fiyat
+? Yeni stok ne zaman gelecek? | Saat 2'den sonra | Yarın sabah | Akşam
+! 2
+
+@ B2 | story | Lokanta işletmek | Ne öğrendi? | en-GB | normal | none
+A: When I opened my café, I thought the hardest part would be the cooking. It wasn't.
+A: The hardest part was the numbers. Rent, wages, waste, broken equipment. In the first year I barely paid myself.
+A: What turned it around was simplifying the menu. I went from twenty dishes to eight, and suddenly we were wasting less and serving faster.
+A: Less choice, oddly, made customers happier.
+? En zor kısım neydi? | Para hesapları | Yemek pişirmek | Personel bulmak
+? Ne değişti? | Menüyü sadeleştirdi | Fiyatları artırdı | Yeni şef aldı
+! 3
+
+@ B2 | dialogue | Özel yemek talebi | Restoran ne yapabilir? | en-AU | normal | none
+A: Hi, I'm calling ahead because I'm bringing my grandmother on Friday. She's ninety and can only eat soft food.
+B: Thanks for letting us know. Our chef could do a fish dish with mashed potato, or a vegetable soup.
+A: The fish sounds perfect. And is the restaurant accessible? She uses a walker.
+B: Yes, there's a ramp at the side entrance, and we'll keep a table near the door.
+? Büyükanne ne yiyebilir? | Yumuşak yiyecekler | Sadece çorba | Her şey
+? Restoran ne yapacak? | Kapıya yakın masa ayıracak | Özel oda verecek | İndirim yapacak
+! 1
+
+@ B2 | dialogue | Kafede çalışan arkadaş | Neden memnun değil? | en-US | normal | cafe
+A: How's the new job at the bakery?
+B: I love the baking part, but I start at four in the morning.
+A: Four? That's brutal.
+B: You get used to it, sort of. The real problem is my manager keeps changing the rota with a day's notice.
+A: Have you talked to her?
+B: Not yet. I'm still on probation, so I don't want to rock the boat.
+? Ne zaman başlıyor? | Sabah 4'te | Sabah 6'da | Gece yarısı
+? Asıl sorun ne? | Müdür çizelgeyi son dakika değiştiriyor | Maaş düşük | İş zor
+? Neden konuşmamış? | Deneme sürecinde | Müdür yok | Çekiniyor ama sebep yok
+! 4
+
+@ C1 | discussion | Gıda etiketleri | Konuşmacılar hangi konuda ayrışıyor? | en-GB | fast | none
+A: I'm all for clearer labelling, but traffic-light systems can be misleading. Olive oil gets a red light for fat, while a diet fizzy drink looks perfectly healthy.
+B: That's a fair criticism, but the alternative is a wall of numbers that nobody reads. At least a colour code gets people thinking.
+A: Thinking, maybe, but not necessarily about the right things. You end up demonising whole categories of food.
+B: So what would you do instead? Leave it to the manufacturers?
+A: No. I'd rate the whole product, how processed it is, rather than isolated nutrients.
+? A neden trafik ışığı sistemini eleştiriyor? | Yanıltıcı olabileceği için | Pahalı olduğu için | Okunması zor olduğu için
+? A ne öneriyor? | Ürünü işlenme derecesine göre bütün olarak değerlendirmek | Hiç etiket olmamasını | Daha çok sayı yazılmasını
+? B'nin tutumu? | Kusurlu ama yine de faydalı buluyor | Tamamen karşı | Kararsız
+! 1
+
+@ C1 | dialogue | Şefle kritik | Şef neyi eleştiriyor, ima ne? | en-US | fast | none
+A: The flavors are there, I'll give you that. But tell me, who's this dish for?
+B: I guess for people who like bold, spicy food.
+A: Then why is it on a tasting menu where the next course is a delicate fish? You've numbed their palate before they get there.
+B: So I should tone it down?
+A: Not necessarily. Maybe it just belongs later in the menu. Think about the whole meal, not just your plate.
+? Şefin asıl eleştirisi? | Yemeğin menüdeki yeri yanlış | Lezzetsiz | Fazla tuzlu
+? Şefin önerisi? | Yemeği menüde daha sona almak | Acıyı tamamen kaldırmak | Yeni tarif bulmak
+! 3
+
+@ C1 | voicemail | Yatırımcıya dönüş | Mesajın asıl amacı ne? | en-AU | normal | office
+A: Hi James, it's Priya. Thanks for sending over the term sheet for the restaurant group.
+A: I've been through it with our accountant and, broadly speaking, we're comfortable, but the clause on menu approval gives you more say than we'd anticipated.
+A: We'd be happy for you to have input on pricing, but creative control over the food really needs to stay with us. Otherwise, I'm not sure what we'd be bringing to the table.
+A: Could we find twenty minutes this week to talk it through? I'm fairly flexible after Wednesday.
+? Priya hangi maddeye itiraz ediyor? | Menü onayı | Fiyatlandırma | Hisse oranı
+? Ne kabul ediyor? | Fiyatlarda görüş alınmasını | Menüyü yatırımcının belirlemesini | Ortaklığın bitmesini
+? Mesajın tonu? | Olumlu ama kararlı | Öfkeli | Kararsız
+! 2
+
+@ C1 | discussion | Yemek kültürü ve göç | Konuşmacının ana fikri ne? | en-IN | normal | none
+A: My grandmother's recipes changed the moment she moved to London in the seventies. She couldn't find half the spices.
+B: So the food you grew up with wasn't really "authentic"?
+A: That's exactly the question I find unhelpful. It was authentic to her life. She adapted with what she had, and that became a tradition in itself.
+B: But surely there's value in preserving the original?
+A: Of course. I just think food is a living thing. Freezing it in time is a kind of nostalgia, not respect.
+? Büyükanne neden tarifleri değiştirdi? | Baharatların yarısını bulamadı | Sağlık nedeniyle | Zevki değişti
+? A'nın görüşü? | Yemek yaşayan bir şeydir, uyum da bir gelenektir | Orijinal tarif her zaman korunmalı | Otantiklik önemsizdir
+! 1
+
+@ C1 | meeting | Restoran zinciri stratejisi | Hangi risk tartışılıyor? | en-GB | fast | office
+A: The numbers from the delivery apps look great on paper, but the commission is eating into our margins. We're making less per order than we were two years ago.
+B: True, but the volume's tripled. And a lot of those customers have never set foot in one of our restaurants.
+A: That's my point. We're becoming a brand people only know through someone else's app. If they raise their fees again, we've got no leverage.
+B: So, what, we build our own ordering system?
+A: At least for repeat customers. Offer a loyalty discount if they order directly.
+? A'nın asıl endişesi? | Teslimat uygulamalarına bağımlı kalmak | Satışların düşmesi | Personel eksikliği
+? Ne öneriyor? | Düzenli müşteriler için kendi sipariş sistemi | Uygulamaları bırakmak | Fiyatları artırmak
+? B'nin karşı argümanı? | Sipariş hacmi üç katına çıktı | Uygulamalar ucuz | Müşteriler memnun
+! 3
+
+@ C1 | story | Michelin mutfağında ilk gün | Anlatıcı ne öğrendi? | en-US | normal | none
+A: My first day in a serious kitchen, I was given one job: peeling shallots. Two crates of them.
+A: I thought it was some kind of hazing ritual. By lunchtime my eyes were streaming and I was quietly furious.
+A: Then the head chef came over, picked one up, and said, "This one's nicked. If it's nicked, it burns." I'd damaged about a third of them.
+A: That was the lesson. Nobody cared about my ambition. They cared whether I could do the smallest thing perfectly, every single time.
+? İlk gün ne yaptı? | Arpacık soğan soydu | Bulaşık yıkadı | Sos yaptı
+? Şef neden eleştirdi? | Soğanların bir kısmı zarar görmüştü | Çok yavaştı | Yanlış soğan soymuştu
+? Asıl ders? | En küçük işi her seferinde kusursuz yapmak | Hırslı olmak | Hızlı çalışmak
+! 4
+
+@ C1 | discussion | Bahşiş kültürü | Hangi noktada anlaşamıyorlar? | en-US | fast | cafe
+A: I'm sorry, but twenty percent as a default is absurd. I'm being asked to tip at a self-service kiosk now.
+B: The kiosk thing is ridiculous, I'll grant you. But for table service, tips are most of a server's income here.
+A: Which is precisely the problem. Customers are subsidising wages that employers should be paying.
+B: Sure, in an ideal world. But refusing to tip doesn't fix the system. It just punishes the waiter.
+A: So we're stuck being complicit?
+B: Or you tip and vote for policies that change it. Those aren't mutually exclusive.
+? Konuşmacılar neyde hemfikir? | Kiosklarda bahşiş istemek saçma | Yüzde yirmi az | Bahşiş kaldırılmalı
+? B'nin argümanı? | Bahşiş vermemek garsonu cezalandırır | İşverenler haklı | Bahşiş zorunlu olmalı
+? B'nin önerisi? | Bahşiş verip sistemi değiştirecek politikaları desteklemek | Bahşişi bırakmak | Sadece nakit vermek
+! 3
+
+@ C1 | dialogue | Gıda girişimi sunumu | Yatırımcı neden şüpheli? | en-GB | fast | office
+A: So the idea is a subscription box of surplus produce from local farms, sold at forty percent below supermarket prices.
+B: I like the mission. But surplus is unpredictable by definition. What happens in a week when there isn't any?
+A: We'd have partnerships with twelve farms, so the risk is spread.
+B: Twelve farms in one region all have a bad harvest at the same time. That's not diversification, that's correlation.
+A: That's fair. We could look at seasonal contracts further afield.
+? İş fikri ne? | Çiftliklerin fazla ürünlerinden abonelik kutusu | Restoran zinciri | Organik market
+? Yatırımcının itirazı? | Aynı bölgedeki çiftlikler aynı anda kötü hasat yapabilir | Fiyatlar çok düşük | Çiftlik sayısı az
+! 4
+
+@ C1 | overheard | Restoran mutfağı yoğun saat | Gerilim neden? | en-AU | fast | none
+A: Table six is asking where their mains are. It's been half an hour.
+B: Their order never came through. Did you put it in the system?
+A: I'm sure I did. Look, it doesn't matter now, can you fire two lamb and a risotto?
+B: Risotto's twenty minutes, minimum. Tell them that, or offer them something else.
+A: I'll tell them it's on the house. Just, please, as fast as you can.
+? Sorun ne? | Sipariş mutfağa hiç ulaşmamış | Yemek soğuk | Yanlış masa
+? Risotto ne kadar sürer? | En az 20 dakika | 10 dakika | Yarım saat
+? A ne yapmaya karar veriyor? | Yemeği ikram etmeye | Masayı değiştirmeye | Müdürü çağırmaya
+! 4
+
+@ A2 | phone-menu | Pizza zinciri telefon menüsü | Hangi tuşa basılmalı? | en-US | normal | none
+A: Thank you for calling Pizza Planet.
+A: To place a new order, press one.
+A: To check on an order you've already placed, press two.
+A: For allergy information, press three. For all other questions, please stay on the line.
+? Verilmiş siparişi sormak için? | 2 | 1 | 3
+? Alerji bilgisi için? | 3 | 2 | Hatta kalmak
+! 3
+
+@ B1 | phone-menu | Market müşteri hizmetleri | Teslimat sorunu için ne yapılmalı? | en-GB | normal | none
+A: Welcome to FreshMart customer services. Calls may be recorded for training purposes.
+A: If your delivery is late or hasn't arrived, press one. Please have your order number ready.
+A: For missing or damaged items, you can get a refund faster through our app, under "My orders".
+A: To speak to someone about anything else, press four. Our lines are open from eight till eight.
+? Teslimat gecikmesi için? | 1'e basmak | 4'e basmak | Uygulamayı kullanmak
+? Eksik ürün iadesi en hızlı nasıl? | Uygulamadan | Telefonla | Mağazaya giderek
+! 3
+
+@ B1 | instructions | Kahve demleme | Kahve ne kadar demlenecek? | en-AU | normal | cafe
+A: Okay, so for a French press, you want about one heaped tablespoon of coffee per cup.
+A: Boil the water, then let it sit for thirty seconds. If it's too hot, it burns the coffee.
+A: Pour it in, stir once, and put the lid on without pushing down.
+A: Wait four minutes, then press slowly. Pour it straight away, or it'll go bitter.
+? Su kaynadıktan sonra ne kadar beklenmeli? | 30 saniye | 4 dakika | Hiç
+? Kaç dakika demlenir? | 4 | 3 | 5
+! 2
+
+@ B1 | dialogue | Market kasasında poşet | Ne sorun oldu? | en-IN | normal | none
+A: Do you need a bag?
+B: Yes, please. Oh, how much are they?
+A: Twenty pence each now. They went up last month.
+B: I always forget my own bags. Just one, then. I'll carry the bread.
+? Poşet ne kadar? | 20 peni | 10 peni | 50 peni
+? Kaç poşet aldı? | Bir | İki | Hiç
+! 4
+
+@ B1 | overheard | Lokantada aile | Kim ne istiyor? | en-US | normal | cafe
+A: Can I have the kids' burger?
+B: You always get the burger. Why don't you try the fish?
+A: Because I don't like fish, Mom.
+B: Okay, the burger. But you're eating your vegetables this time.
+A: Only if I can have ice cream after.
+? Çocuk ne istiyor? | Çocuk burgeri | Balık | Makarna
+? Çocuğun şartı ne? | Sonra dondurma yemek | Sebze yememek | Kola içmek
+! 4
+
+@ B1 | dialogue | Yemek kutusu aboneliği | Neden iptal ediyor? | en-GB | normal | none
+A: I'd like to cancel my meal kit subscription, please.
+B: I'm sorry to hear that. Can I ask why?
+A: The recipes are lovely, but there's so much packaging. Every box has about ten plastic bags in it.
+B: That's useful feedback. We're actually switching to paper packaging next month. Would you like to pause instead of cancelling?
+A: Okay, pause it for a month and I'll see.
+? Neden iptal etmek istiyor? | Çok fazla ambalaj var | Tarifler kötü | Pahalı
+? Sonunda ne yaptı? | Bir ay dondurdu | İptal etti | Devam etti
+! 3
+
+@ B1 | voicemail | Komşudan mesaj | Ne istiyor? | en-AU | normal | none
+A: Hi, it's Sue from next door. Sorry to bother you.
+A: I'm making jam this weekend, and I've got far too many plums from my tree.
+A: If you'd like some, just knock on my door on Saturday morning. Bring a bag!
+A: Oh, and if you have any empty jam jars, I'd love them.
+? Ne ikram ediyor? | Erik | Elma | Reçel
+? Ne istiyor? | Boş reçel kavanozları | Şeker | Torba
+! 2
+
+@ B2 | dialogue | Garsonla porsiyon | Ne sorun var? | en-GB | normal | cafe
+A: Sorry, is this the sharing platter? It's quite small for twenty-four pounds.
+B: It's designed for two as a starter, rather than a main.
+A: The menu doesn't really say that. We ordered it as our main course.
+B: I see what you mean. Would you like me to bring some extra bread and fries, at no charge?
+A: That would help. Thank you.
+? Müşteri neden şikâyet ediyor? | Porsiyon fiyatına göre küçük | Yemek soğuk | Yanlış tabak
+? Garsonun teklifi? | Ücretsiz ekstra ekmek ve patates | İndirim | Başka yemek
+! 1
+
+@ B2 | discussion | Organik gıda | Kim neye inanıyor? | en-US | normal | none
+A: I only buy organic now, even though it costs nearly twice as much.
+B: Do you think it's actually healthier? The research is pretty mixed.
+A: Maybe not dramatically, but it's better for the soil and for farm workers.
+B: That's a better argument than the health one, honestly. But a lot of people can't afford it.
+A: Agreed. That's why I think the subsidies are going to the wrong farms.
+? A neden organik alıyor? | Toprak ve çiftçiler için daha iyi | Daha lezzetli | Ucuz
+? B neyi sorguluyor? | Sağlık faydasını | Çevre etkisini | Fiyatı
+! 3
+
+@ B2 | dialogue | Yemek eleştirmeni | Eleştirmen ne düşünüyor? | en-AU | fast | cafe
+A: So, honest opinion. Would you give us a good review?
+B: The starters were excellent. The scallops especially, really well judged.
+A: But?
+B: But the main was underseasoned, and the dessert felt like it came from a different restaurant entirely.
+A: That's fair. The dessert chef only started last week.
+? En çok neyi beğendi? | Deniz taraklı başlangıcı | Ana yemeği | Tatlıyı
+? Ana yemeğin sorunu? | Yeterince tuzlu/baharatlı değil | Soğuk | Çok pahalı
+! 2
+
+@ B2 | voicemail | Toptancı uyarısı | Ne olacak, kafe ne yapmalı? | en-IN | normal | office
+A: Hello, this is Arun from City Wholesale. Just a heads-up for our café customers.
+A: Due to the bank holiday, there'll be no deliveries on Monday. Tuesday's deliveries will arrive in the afternoon rather than the morning.
+A: If you're likely to run low on milk or bread, I'd suggest placing a larger order on Friday.
+A: Any questions, just give us a ring.
+? Pazartesi ne olacak? | Teslimat yok | Erken teslimat | Fiyat artışı
+? Öneri ne? | Cuma günü daha fazla sipariş vermek | Pazartesi aramak | Salıyı beklemek
+! 2
+
+@ B2 | dialogue | Barista eğitimi | Neyi düzeltiyor? | en-US | fast | cafe
+A: Your milk's too hot. Feel the jug. Can you hold your hand on it?
+B: Not really, no.
+A: That's over seventy degrees. You've cooked the sugars out, so it tastes flat.
+B: How do I know when to stop?
+A: Use the thermometer for the first few weeks. Stop at sixty. Eventually your hand will just know.
+? Sorun ne? | Süt çok sıcak | Kahve çok sert | Süt köpürmemiş
+? Kaç derecede durmalı? | 60 | 70 | 50
+! 3
+
+@ C1 | discussion | Fast food reklamları | Tartışmanın özü ne? | en-GB | fast | none
+A: Banning junk food adverts before nine pm sounds sensible, but I doubt it'll shift obesity rates much.
+B: The evidence from London's transport ban suggests otherwise. Purchases of the targeted products dropped noticeably.
+A: Purchases dropped. Whether people's diets actually improved overall is another question.
+B: True, it's not a silver bullet. But you don't refuse to do something useful because it doesn't solve everything.
+? A neden şüpheli? | Obezite oranlarını pek değiştirmeyeceğini düşünüyor | Yasağın yasal olmadığını düşünüyor | Reklamları seviyor
+? B hangi kanıtı gösteriyor? | Londra ulaşım reklam yasağı | Bir anket | Başka bir ülke
+? B'nin son cümlesinin anlamı? | Her şeyi çözmüyor diye faydalı bir şeyi reddetmemeli | Yasak gereksiz | Daha fazla araştırma lazım
+! 1
+
+@ C1 | dialogue | Restoran kira pazarlığı | Taraflar ne istiyor? | en-AU | fast | office
+A: We've been here eight years and never missed a payment. A thirty percent increase would put us out of business.
+B: I appreciate that, but the market rate on this street has moved a lot.
+A: The market rate for an empty unit, maybe. Do you really want this place sitting vacant for six months?
+B: What are you proposing?
+A: Ten percent now, and we revisit it in two years. And we'll take on the repairs to the shopfront ourselves.
+? Ev sahibi ne kadar artış istiyor? | Yüzde 30 | Yüzde 10 | Yüzde 20
+? A'nın baskı unsuru ne? | Dükkânın aylarca boş kalma riski | Avukatı | Başka mekân teklifi
+? A neyi üstlenmeyi teklif ediyor? | Vitrin tamirini | Vergileri | Elektrik faturasını
+! 3
+
+@ C1 | story | Sokak yemeği | Anlatıcı neyi fark ediyor? | en-IN | normal | street
+A: There's a man near my old flat in Mumbai who has sold the same snack, from the same cart, for forty years.
+A: People have tried to persuade him to open a shop, to sell online, to make a franchise. He always says no.
+A: When I asked him why, he said, "If I grow, I stop standing here. And standing here is the job."
+A: I've thought about that a lot since. Not everything good needs to scale.
+? Adam ne kadar zamandır aynı yerde? | 40 yıl | 14 yıl | 20 yıl
+? Neden büyümek istemiyor? | O köşede durmak işin kendisi | Parası yok | Yaşlı
+? Anlatıcının çıkardığı ders? | İyi olan her şeyin büyümesi gerekmez | Hep büyümek lazım | Online satış şart
+! 3
+
+@ C1 | meeting | Yemek kitabı yayıncısı | Hangi ödünleşim tartışılıyor? | en-US | fast | office
+A: The photographer's quote came in at nearly double our budget.
+B: The photos are what sells a cookbook, though. People buy with their eyes.
+A: I'm not disputing that. But we could cut the number of photos from ninety to sixty and keep the same photographer.
+B: Then a third of the recipes have no picture. Readers hate that.
+A: Or we put two dishes in some shots. It's very common now, and it actually looks more natural.
+? Sorun ne? | Fotoğrafçı teklifi bütçenin neredeyse iki katı | Kitap çok uzun | Tarifler eksik
+? A'nın önerisi? | Fotoğraf sayısını 90'dan 60'a indirmek | Başka fotoğrafçı | Fotoğrafsız kitap
+? B'nin itirazı? | Tariflerin üçte biri fotoğrafsız kalır | Fiyat artar | Kitap gecikir
+! 3

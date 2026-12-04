@@ -330,6 +330,7 @@ function listeningVocab(lines) {
 
 function buildListening(files) {
   const out = [];
+  const lisTitles = new Set();
   const count = {};
   for (const file of files) {
     let domain = null;
@@ -373,6 +374,9 @@ function buildListening(files) {
           if (!ACCENTS.includes(accent)) errors.push(`${at} aksan: ${accent}`);
           if (!['slow', 'normal', 'fast'].includes(speed)) errors.push(`${at} hız: ${speed}`);
           if (!LIS_NOISE.includes(noise ?? 'none')) errors.push(`${at} ortam: ${noise}`);
+          const tk = `${domain}|${title}`;
+          if (lisTitles.has(tk)) errors.push(`${at} aynı başlık alanda zaten var: ${title}`);
+          lisTitles.add(tk);
           count[domain] = (count[domain] ?? 0) + 1;
           const id = `LIS-${DOMAIN_CODE[domain]}-${String(count[domain]).padStart(3, '0')}`;
           cur = { id, domain, cefr: cefrL, format, title, task, accent, speed, noise: noise ?? 'none', lines: [], questions: [], dictation: -1 };

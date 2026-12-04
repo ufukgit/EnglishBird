@@ -6344,5 +6344,5659 @@
    "overnight": "B1",
    "policy": "B1"
   }
+ },
+ {
+  "id": "LIS-FOD-010",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Dondurma",
+  "task": "Hangi tat, kaç top?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi there! What flavor would you like?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Chocolate, please. Two scoops."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In a cup or a cone?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "A cone, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's four fifty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi tat?",
+    "options": [
+     "Çikolata",
+     "Vanilya",
+     "Çilek"
+    ]
+   },
+   {
+    "q": "Kaç top?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "flavor": "B1",
+   "scoops": "?",
+   "cone": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-011",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Pizza siparişi",
+  "task": "Hangi pizza, hangi boy?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, Tony's Pizza."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Hi. One large cheese pizza, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Anything to drink?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, a bottle of water."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay. Twenty minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi pizza?",
+    "options": [
+     "Peynirli",
+     "Sucuklu",
+     "Sebzeli"
+    ]
+   },
+   {
+    "q": "Ne kadar sürecek?",
+    "options": [
+     "20 dakika",
+     "30 dakika",
+     "10 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-012",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kahvaltı masası",
+  "task": "Ne yiyor, ne içiyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What do you want for breakfast?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Eggs and toast, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Tea or coffee?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Tea with milk, thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yiyecek?",
+    "options": [
+     "Yumurta ve kızarmış ekmek",
+     "Mısır gevreği",
+     "Pankek"
+    ]
+   },
+   {
+    "q": "Ne içecek?",
+    "options": [
+     "Sütlü çay",
+     "Kahve",
+     "Portakal suyu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-013",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Meyve tezgâhı",
+  "task": "Ne aldı, ne kadar ödedi?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much are the bananas?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "One dollar for six."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, six bananas and three apples, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's two dollars fifty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç muz aldı?",
+    "options": [
+     "Altı",
+     "Üç",
+     "Beş"
+    ]
+   },
+   {
+    "q": "Ne kadar ödedi?",
+    "options": [
+     "2,50 dolar",
+     "1 dolar",
+     "3,50 dolar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-014",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Su mu meyve suyu mu",
+  "task": "Ne içmek istiyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Would you like something to drink?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes. Do you have orange juice?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sorry, no. We have apple juice."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, apple juice, please. No ice."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Elma suyu",
+     "Portakal suyu",
+     "Su"
+    ]
+   },
+   {
+    "q": "Ne istemiyor?",
+    "options": [
+     "Buz",
+     "Şeker",
+     "Pipet"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-015",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Okul yemekhanesi",
+  "task": "Bugün ne var?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What's for lunch today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Chicken and rice, or pasta with tomato sauce."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Pasta, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Here you go. Do you want a yogurt too?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne seçti?",
+    "options": [
+     "Domatesli makarna",
+     "Tavuk ve pilav",
+     "Çorba"
+    ]
+   },
+   {
+    "q": "Yanına ne aldı?",
+    "options": [
+     "Yoğurt",
+     "Elma",
+     "Kek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-016",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Doğum günü pastası",
+  "task": "Pasta ne zaman, kaç kişilik?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I want a birthday cake for Saturday."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "For how many people?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Ten people. A chocolate cake."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay. You can pick it up at noon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pasta kaç kişilik?",
+    "options": [
+     "On",
+     "Altı",
+     "On iki"
+    ]
+   },
+   {
+    "q": "Ne zaman alacak?",
+    "options": [
+     "Cumartesi öğlen",
+     "Cuma akşam",
+     "Pazar sabah"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-017",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Çay molası",
+  "task": "Kaç şeker?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm making tea. Do you want some?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, please. With milk."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sugar?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "One sugar, thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çayı nasıl istiyor?",
+    "options": [
+     "Sütlü, bir şekerli",
+     "Sade",
+     "Sütsüz, iki şekerli"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-018",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Sandviç",
+  "task": "Hangi ekmek, içinde ne?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What bread would you like?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "White bread, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "And in the sandwich?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Cheese and tomato. No onion."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Here you are. Five dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İçinde ne var?",
+    "options": [
+     "Peynir ve domates",
+     "Tavuk",
+     "Ton balığı"
+    ]
+   },
+   {
+    "q": "Ne istemiyor?",
+    "options": [
+     "Soğan",
+     "Domates",
+     "Marul"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-019",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Kafe kapanıyor",
+  "task": "Kafe saat kaçta kapanıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, everyone. The cafe closes in ten minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The kitchen is now closed."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can still buy drinks at the counter."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you and have a nice evening."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kafe ne zaman kapanıyor?",
+    "options": [
+     "On dakika sonra",
+     "Bir saat sonra",
+     "Şimdi"
+    ]
+   },
+   {
+    "q": "Hâlâ ne alınabilir?",
+    "options": [
+     "İçecek",
+     "Sıcak yemek",
+     "Tatlı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "counter": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-020",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Market listesi",
+  "task": "Neler alınacak?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What do we need from the shop?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Milk, eggs and bread."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How many eggs?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Twelve. And some cheese, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yumurta?",
+    "options": [
+     "On iki",
+     "Altı",
+     "On"
+    ]
+   },
+   {
+    "q": "Listede olmayan hangisi?",
+    "options": [
+     "Tereyağı",
+     "Süt",
+     "Peynir"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-021",
+  "domain": "food",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Yemekte tuz",
+  "task": "Ne istiyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This soup is very good."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thank you! Is it hot enough?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes. Can you pass the salt, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure, here you are."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istedi?",
+    "options": [
+     "Tuz",
+     "Biber",
+     "Ekmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-022",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Paket servis",
+  "task": "Ne zaman ve nereye gelecek?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I'd like to order a takeaway for delivery, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sure. What's the address?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Forty-two Mill Road. Flat three."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And what would you like?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Two chicken curries and one rice, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay, it'll be with you in about forty minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi daire?",
+    "options": [
+     "3",
+     "42",
+     "4"
+    ]
+   },
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "Yaklaşık 40 dakika",
+     "14 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 5,
+  "vocab": {
+   "takeaway": "B1",
+   "delivery": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-023",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Garsonun önerisi",
+  "task": "Garson ne öneriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Are you ready to order?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Not quite. What do you recommend?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The fish of the day is really good. It's salmon with potatoes."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That sounds nice. I'll have that."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Great. And to drink?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Just sparkling water, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Günün balığı ne?",
+    "options": [
+     "Somon",
+     "Levrek",
+     "Ton"
+    ]
+   },
+   {
+    "q": "Ne içecek?",
+    "options": [
+     "Maden suyu",
+     "Şarap",
+     "Kola"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "recommend": "B1",
+   "salmon": "B1",
+   "sparkling": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-024",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Vejetaryen seçenek",
+  "task": "Menüde ne var?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Excuse me, do you have any vegetarian dishes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, we've got a mushroom risotto and a vegetable burger."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is the burger made with egg?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, it's completely vegan."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Perfect, I'll have the burger then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sipariş etti?",
+    "options": [
+     "Sebze burger",
+     "Mantarlı risotto",
+     "Salata"
+    ]
+   },
+   {
+    "q": "Burger hakkında ne söyleniyor?",
+    "options": [
+     "Tamamen vegan",
+     "Yumurtalı",
+     "Acılı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "vegetarian": "B1",
+   "risotto": "?",
+   "completely": "B1",
+   "vegan": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-025",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Akşam yemeği daveti",
+  "task": "Davet ne zaman, ne getirecek?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi Emre, it's Kate. We're having a few friends for dinner on Friday at eight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Would you like to come? Nothing fancy, just pasta and salad."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you want, you could bring some dessert."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Let me know by Wednesday. Bye!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yemek ne zaman?",
+    "options": [
+     "Cuma saat 8",
+     "Çarşamba saat 8",
+     "Cuma saat 6"
+    ]
+   },
+   {
+    "q": "Emre ne getirebilir?",
+    "options": [
+     "Tatlı",
+     "Salata",
+     "İçecek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-026",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kasap",
+  "task": "Ne kadar et?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Good morning. What can I get you today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Half a kilo of minced beef, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Anything else?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, four chicken breasts."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That comes to eleven twenty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar kıyma?",
+    "options": [
+     "Yarım kilo",
+     "Bir kilo",
+     "250 gram"
+    ]
+   },
+   {
+    "q": "Kaç tavuk göğsü?",
+    "options": [
+     "Dört",
+     "İki",
+     "Altı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "minced": "?",
+   "breasts": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-027",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hesap ayrı ayrı",
+  "task": "Nasıl ödüyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Could we have the bill, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. Together or separate?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Separate, please. I had the pasta and a lemonade."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, that's sixteen dollars for you."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I pay by card?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Of course."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yemişti?",
+    "options": [
+     "Makarna ve limonata",
+     "Pizza ve kola",
+     "Salata ve su"
+    ]
+   },
+   {
+    "q": "Ne kadar ödeyecek?",
+    "options": [
+     "16 dolar",
+     "60 dolar",
+     "6 dolar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-028",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Uçakta yemek servisi",
+  "task": "Ne servis ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Ladies and gentlemen, we'll shortly be serving a light lunch."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Today there's a choice of chicken salad or a cheese and tomato wrap."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hot drinks and soft drinks are free. Alcoholic drinks are available to buy."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please have your card ready."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seçenekler neler?",
+    "options": [
+     "Tavuk salata veya peynirli dürüm",
+     "Makarna veya pilav",
+     "Çorba veya sandviç"
+    ]
+   },
+   {
+    "q": "Ücretsiz olan ne?",
+    "options": [
+     "Sıcak ve soğuk içecekler",
+     "Alkollü içecekler",
+     "Tatlılar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "gentlemen": "?",
+   "shortly": "B1",
+   "wrap": "B1",
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-029",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kafe masası",
+  "task": "Kaç kişi, nerede oturuyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, a table for three, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Inside or outside?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Outside, if there's space."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "There's one by the window, but it's in the sun."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's fine. Can we have the menus too?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kişiler?",
+    "options": [
+     "Üç",
+     "İki",
+     "Dört"
+    ]
+   },
+   {
+    "q": "Nerede oturuyorlar?",
+    "options": [
+     "Dışarıda, güneşte",
+     "İçeride",
+     "Barda"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-030",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yemek tarifi soruyor",
+  "task": "Hangi malzemeler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This cake is delicious. How do you make it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It's easy. You need flour, sugar, three eggs and some butter."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there anything special in it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, a little lemon. That's the secret."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yumurta?",
+    "options": [
+     "Üç",
+     "İki",
+     "Dört"
+    ]
+   },
+   {
+    "q": "Sır ne?",
+    "options": [
+     "Biraz limon",
+     "Tarçın",
+     "Bal"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-031",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Süpermarkette ürün arama",
+  "task": "Ürün nerede?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Excuse me, where can I find the rice?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It's in aisle seven, next to the pasta."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And olive oil?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's in aisle nine, on the top shelf."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pirinç hangi reyonda?",
+    "options": [
+     "7",
+     "9",
+     "11"
+    ]
+   },
+   {
+    "q": "Zeytinyağı nerede?",
+    "options": [
+     "9. reyon, üst raf",
+     "7. reyon, alt raf",
+     "Makarnanın yanında"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "olive": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-032",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Restorandan arama",
+  "task": "Neden aradılar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Bella Cucina calling about your booking for tonight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm afraid we have a problem with our oven, so we can't serve hot food until eight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We can move your table from seven to eight fifteen if you like."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please call us back on oh one six two, four four five, nine eight one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Fırın bozuk",
+     "Şef hasta",
+     "Masa yok"
+    ]
+   },
+   {
+    "q": "Yeni saat?",
+    "options": [
+     "20:15",
+     "19:00",
+     "20:00"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "booking": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-033",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kahve dükkânında isim",
+  "task": "Bardağa hangi isim yazılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I get a name for the order?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Deniz."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sorry, Denise?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, Deniz. D-E-N-I-Z."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Got it. Your latte will be ready at the end of the counter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sipariş etti?",
+    "options": [
+     "Latte",
+     "Çay",
+     "Americano"
+    ]
+   },
+   {
+    "q": "Kahve nerede hazır olacak?",
+    "options": [
+     "Tezgâhın sonunda",
+     "Masada",
+     "Kasada"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "deniz": "?",
+   "latte": "?",
+   "counter": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-034",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Brunch planı",
+  "task": "Nerede, saat kaçta buluşacaklar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you want to get brunch on Sunday?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure! Where?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's a new place by the beach. They do great pancakes."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sounds good. Ten thirty?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Let's say eleven. I want a lie-in."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede?",
+    "options": [
+     "Sahildeki yeni yerde",
+     "Şehir merkezinde",
+     "Evde"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "11:00",
+     "10:30",
+     "10:00"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "brunch": "?",
+   "pancakes": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-035",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "instructions",
+  "title": "Mikrodalga yemeği",
+  "task": "Kaç dakika ısıtılacak?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Take the meal out of the box and remove the film."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Heat it on full power for four minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Stir it, then heat it for another two minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Leave it to stand for one minute before eating."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk ısıtma kaç dakika?",
+    "options": [
+     "4",
+     "2",
+     "1"
+    ]
+   },
+   {
+    "q": "Toplam ısıtma süresi?",
+    "options": [
+     "6 dakika",
+     "4 dakika",
+     "7 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "remove": "B1",
+   "stir": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-036",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Okulda öğle yemeği parası",
+  "task": "Ne kadar ve ne zamana kadar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much are school lunches this term?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It's two pounds forty a day."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can I pay for the whole month?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, you can pay online before the first of the month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Günlük ücret?",
+    "options": [
+     "2,40 sterlin",
+     "4,20 sterlin",
+     "2,14 sterlin"
+    ]
+   },
+   {
+    "q": "Ne zamana kadar ödenmeli?",
+    "options": [
+     "Ayın birinden önce",
+     "Ayın sonunda",
+     "Her cuma"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "term": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-037",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yemek siparişi gecikti",
+  "task": "Sipariş nerede?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, I ordered a pizza an hour ago and it's still not here."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm sorry. Can I have your phone number?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's five five five, two one three, four four zero."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, the driver is on his way. About ten more minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman sipariş vermişti?",
+    "options": [
+     "Bir saat önce",
+     "Yarım saat önce",
+     "İki saat önce"
+    ]
+   },
+   {
+    "q": "Ne kadar sürecek?",
+    "options": [
+     "10 dakika daha",
+     "30 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "zero": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-038",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kahvaltı büfesi",
+  "task": "Kahvaltı saat kaçta?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What time is breakfast?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "From seven until half past ten, in the restaurant on the ground floor."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Is it included in the price?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, it's included for all guests."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kahvaltı ne zamana kadar?",
+    "options": [
+     "10:30",
+     "10:00",
+     "11:30"
+    ]
+   },
+   {
+    "q": "Ücretli mi?",
+    "options": [
+     "Hayır, fiyata dahil",
+     "Evet, ayrıca ödenir",
+     "Sadece hafta sonu dahil"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-039",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Çiftçi pazarı",
+  "task": "Ne alıyor, neden?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "These strawberries look lovely. Are they local?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, picked this morning, just down the road."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How much is a box?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Five dollars, or two boxes for eight."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'll take two, then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman toplanmış?",
+    "options": [
+     "Bu sabah",
+     "Dün",
+     "Geçen hafta"
+    ]
+   },
+   {
+    "q": "Ne kadar ödeyecek?",
+    "options": [
+     "8 dolar",
+     "5 dolar",
+     "10 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "strawberries": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-040",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Acılı mı?",
+  "task": "Yemek ne kadar acı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is the chicken curry very spicy?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It's medium. But we can make it mild for you."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, mild, please. And some extra bread."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No problem. Naan or chapati?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Naan, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Köri nasıl olacak?",
+    "options": [
+     "Hafif",
+     "Orta",
+     "Çok acılı"
+    ]
+   },
+   {
+    "q": "Hangi ekmek?",
+    "options": [
+     "Naan",
+     "Chapati",
+     "Pide"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "spicy": "B1",
+   "medium": "B1",
+   "mild": "B1",
+   "chapati": "?",
+   "naan": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-041",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Siparişte yanlışlık",
+  "task": "Ne yanlış geldi, ne oluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, I'm sorry, but I ordered the steak medium and this is quite rare."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, I do apologise. Would you like me to take it back to the kitchen?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, please. Could they cook it a bit longer?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. It'll only be a few minutes. Can I get you another drink while you wait?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's kind of you. Another glass of water would be great."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Biftek az pişmiş",
+     "Biftek soğuk",
+     "Yanlış yemek geldi"
+    ]
+   },
+   {
+    "q": "Beklerken ne teklif edildi?",
+    "options": [
+     "Bir içecek",
+     "Tatlı",
+     "İndirim"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "medium": "B1",
+   "rare": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-042",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Catering firması",
+  "task": "Ne değişti, ne yapılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Mark from Green Leaf Catering about your office lunch on Thursday."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Unfortunately, our supplier can't get the salmon this week, so we'd like to replace it with grilled chicken."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The price stays the same. If anyone in your team doesn't eat chicken, just let us know and we'll add a veggie option."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You can reach me at five five five, eight one seven, three two two zero before Wednesday afternoon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Somon yerine ne gelecek?",
+    "options": [
+     "Izgara tavuk",
+     "Ton balığı",
+     "Sebze"
+    ]
+   },
+   {
+    "q": "Fiyat ne olacak?",
+    "options": [
+     "Aynı kalacak",
+     "Artacak",
+     "Azalacak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "supplier": "B2",
+   "salmon": "B1",
+   "veggie": "?",
+   "option": "B1",
+   "zero": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-043",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yemek alışkanlıkları",
+  "task": "Neyi değiştirmeye çalışıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You're not having any cake? That's not like you."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm trying to cut down on sugar. I was having three or four sweet snacks a day."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Wow. How's it going?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Honestly, the first week was awful, but now I hardly miss it. I have fruit instead."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Maybe I should try it too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi azaltıyor?",
+    "options": [
+     "Şekeri",
+     "Kahveyi",
+     "Tuzu"
+    ]
+   },
+   {
+    "q": "Şimdi ne yiyor?",
+    "options": [
+     "Meyve",
+     "Kuruyemiş",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "trying": "C1",
+   "wow": "?",
+   "honestly": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-044",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Gıda zehirlenmesi şüphesi",
+  "task": "Ne oldu, ne yapacak?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You look pale. Are you okay?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Not really. I think it was the prawns I had last night. I've been sick all morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Did anyone else eat them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "My sister did, and she's fine. Maybe I was just unlucky."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You should drink lots of water, and if it's not better by tomorrow, see a doctor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi suçluyor?",
+    "options": [
+     "Karidesleri",
+     "Tavuğu",
+     "Salatayı"
+    ]
+   },
+   {
+    "q": "Ne zaman doktora gitmeli?",
+    "options": [
+     "Yarına kadar düzelmezse",
+     "Hemen",
+     "Hiç gerek yok"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "pale": "B1",
+   "prawns": "B2",
+   "unlucky": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-045",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Gıda festivali",
+  "task": "Festival nerede, ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This weekend, the Riverside Food Festival returns to Victoria Park."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There'll be over sixty stalls with food from around the world, plus live music both days."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Entry is free, but tickets for the cooking workshops cost eight pounds and must be booked online."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Gates open at eleven on Saturday and Sunday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Festival nerede?",
+    "options": [
+     "Victoria Park",
+     "Nehir kenarı",
+     "Şehir meydanı"
+    ]
+   },
+   {
+    "q": "Ücretli olan ne?",
+    "options": [
+     "Yemek atölyeleri",
+     "Giriş",
+     "Canlı müzik"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stalls": "B1",
+   "entry": "B1",
+   "workshops": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-046",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yeni restoran yorumu",
+  "task": "Yeri nasıl buldu?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So, how was the new Thai place?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The food was amazing, especially the green curry. But the service was really slow."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How slow?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We waited forty-five minutes for our mains. They said two chefs were off sick."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Would you go back?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Probably, but maybe on a weekday when it's quieter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En çok neyi beğendi?",
+    "options": [
+     "Yeşil köriyi",
+     "Tatlıyı",
+     "Servisi"
+    ]
+   },
+   {
+    "q": "Neden yavaştı?",
+    "options": [
+     "İki şef hastaydı",
+     "Çok kalabalıktı",
+     "Fırın bozuktu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "amazing": "B1",
+   "service": "B1",
+   "mains": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-047",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kahve makinesi",
+  "task": "Sorun ne, nasıl çözüldü?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is the coffee machine broken again?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It just says \"descale\". Apparently nobody's cleaned it for months."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you know how to do it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "There's a tablet in the drawer. You put it in the water tank and run it twice."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'll do it. I can't survive the afternoon without coffee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Makinede ne yazıyor?",
+    "options": [
+     "Kireç temizle",
+     "Su yok",
+     "Hata"
+    ]
+   },
+   {
+    "q": "Temizlemek için ne yapılıyor?",
+    "options": [
+     "Tablet atıp iki kez çalıştırılıyor",
+     "Servis çağrılıyor",
+     "Su değiştiriliyor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "descale": "?",
+   "tablet": "B1",
+   "tank": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-048",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Ekmek yapımı",
+  "task": "Hamur ne kadar bekleyecek?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Mix the flour, yeast, salt and warm water in a large bowl."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Knead the dough for about ten minutes, until it's smooth."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Cover it with a tea towel and leave it somewhere warm for an hour, until it's doubled in size."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then shape it, put it in a tin, and bake it at two hundred degrees for thirty minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hamur ne kadar mayalanacak?",
+    "options": [
+     "Bir saat",
+     "On dakika",
+     "Otuz dakika"
+    ]
+   },
+   {
+    "q": "Fırın kaç derece?",
+    "options": [
+     "200",
+     "180",
+     "220"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "yeast": "?",
+   "knead": "?",
+   "dough": "?",
+   "tin": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-049",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Market teslimatı eksik",
+  "task": "Ne eksik, ne yapılacak?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, my online grocery order arrived, but a few things are missing."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm sorry about that. Which items?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The eggs and the yogurt. And they've sent oat milk instead of normal milk."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I can refund the eggs and yogurt now. Would you like to keep the oat milk for free?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sure, why not. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eksik olanlar?",
+    "options": [
+     "Yumurta ve yoğurt",
+     "Süt ve ekmek",
+     "Peynir"
+    ]
+   },
+   {
+    "q": "Yulaf sütü ne olacak?",
+    "options": [
+     "Ücretsiz kalacak",
+     "Geri gönderilecek",
+     "Parası ödenecek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "grocery": "?",
+   "oat": "?",
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-050",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ev arkadaşıyla yemek planı",
+  "task": "Kim ne yapacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Shall we take turns cooking? Eating out every night is killing my budget."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Good idea. I could do Mondays and Wednesdays."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then I'll do Tuesdays and Thursdays. Fridays we order something."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Deal. But whoever cooks doesn't wash up."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Fair enough."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B hangi günler yemek yapacak?",
+    "options": [
+     "Pazartesi ve çarşamba",
+     "Salı ve perşembe",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "Yemek yapan ne yapmayacak?",
+    "options": [
+     "Bulaşık",
+     "Alışveriş",
+     "Sofra kurmak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "killing": "B1",
+   "whoever": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-051",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Kafede iki arkadaş",
+  "task": "Neden konuşuyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I can't believe they've put the price of a flat white up again. It's nearly four pounds now."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I know. I've started bringing coffee from home in a flask."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Doesn't it get cold?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Not in a good flask. And I'm saving about fifteen pounds a week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne şikâyet ediliyor?",
+    "options": [
+     "Kahve fiyatının artması",
+     "Kahvenin soğuk olması",
+     "Kuyruk"
+    ]
+   },
+   {
+    "q": "B haftada ne kadar tasarruf ediyor?",
+    "options": [
+     "Yaklaşık 15 sterlin",
+     "4 sterlin",
+     "50 sterlin"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "pounds": "B1",
+   "flask": "C1",
+   "saving": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-052",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yemekte diyet kısıtlaması",
+  "task": "Ev sahibine ne söylüyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Before I forget, is there anything you don't eat? I'm planning the menu for Saturday."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's really thoughtful. I don't eat pork, but anything else is fine."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Great. I was thinking of a roast chicken with vegetables."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That sounds perfect. Can I bring anything?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Maybe some bread or a salad."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi yemiyor?",
+    "options": [
+     "Domuz eti",
+     "Tavuk",
+     "Sebze"
+    ]
+   },
+   {
+    "q": "Menüde ne var?",
+    "options": [
+     "Fırında tavuk ve sebze",
+     "Balık",
+     "Makarna"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "planning": "B2",
+   "thoughtful": "B2",
+   "pork": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-053",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Yemek kursu iptali",
+  "task": "Ne oldu, seçenekler ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, this is a message for students on the Tuesday evening Italian cooking class."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Unfortunately, our chef has broken her wrist, so this week's class is cancelled."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You can either join the Thursday group at the same time, or we'll add an extra session at the end of the course."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please reply by email to let us know which you prefer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ders neden iptal?",
+    "options": [
+     "Şefin bileği kırıldı",
+     "Mutfak kapalı",
+     "Az öğrenci var"
+    ]
+   },
+   {
+    "q": "Seçeneklerden biri?",
+    "options": [
+     "Perşembe grubuna katılmak",
+     "Para iadesi",
+     "Online ders"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "wrist": "B1",
+   "cancelled": "B1",
+   "session": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-054",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Okul yemekleri",
+  "task": "Hangi değişiklik tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The school wants to stop selling fizzy drinks in the canteen from next term."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I think that's a good idea. Kids drink far too much sugar."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But won't they just buy them from the shop across the road?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Some will, but at least the school isn't encouraging it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yasaklanacak?",
+    "options": [
+     "Gazlı içecekler",
+     "Cips",
+     "Fast food"
+    ]
+   },
+   {
+    "q": "A'nın endişesi ne?",
+    "options": [
+     "Karşıdaki dükkândan alacaklar",
+     "Okul para kaybedecek",
+     "Veliler kızacak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "fizzy": "?",
+   "canteen": "B1",
+   "term": "B1",
+   "encouraging": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-055",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Barda içecek",
+  "task": "Ne sipariş ediyorlar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What are you having? My round."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Just a lime soda for me. I'm driving."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay. And I'll have a mango lassi."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Shall we get some snacks too? I'm starving."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Let's share a plate of samosas."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden alkolsüz içiyor?",
+    "options": [
+     "Araba kullanıyor",
+     "Hasta",
+     "İçki sevmiyor"
+    ]
+   },
+   {
+    "q": "Ne paylaşacaklar?",
+    "options": [
+     "Samosa",
+     "Patates",
+     "Pizza"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lime": "?",
+   "mango": "B2",
+   "lassi": "?",
+   "starving": "B2",
+   "samosas": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-056",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kahve dükkânında sadakat kartı",
+  "task": "Kart nasıl çalışıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you have a loyalty card?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No. How does it work?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You get a stamp every time you buy a coffee, and the tenth one is free."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh nice. Does it work at the other branches too?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes, any of our stores in the city."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaçıncı kahve bedava?",
+    "options": [
+     "Onuncu",
+     "Beşinci",
+     "Sekizinci"
+    ]
+   },
+   {
+    "q": "Kart nerede geçerli?",
+    "options": [
+     "Şehirdeki tüm şubelerde",
+     "Sadece burada",
+     "Yalnızca hafta sonu"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "loyalty": "B1",
+   "tenth": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-057",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Yanan yemek",
+  "task": "Ne oldu, nasıl bitti?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Last year I invited my boss and her husband for dinner, and I wanted everything to be perfect."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd made a lamb dish that takes three hours. Then, while I was showing them the garden, the oven set off the smoke alarm."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The lamb was black. I was so embarrassed I wanted to disappear."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "In the end we ordered fish and chips, and my boss said it was the most fun dinner she'd had in ages."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yandı?",
+    "options": [
+     "Kuzu eti",
+     "Ekmek",
+     "Tatlı"
+    ]
+   },
+   {
+    "q": "Sonunda ne yediler?",
+    "options": [
+     "Balık ve patates kızartması",
+     "Pizza",
+     "Salata"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lamb": "B1",
+   "embarrassed": "B1",
+   "chips": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-058",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Gluten içermeyen",
+  "task": "Ne yiyebilir?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm coeliac. Which of your cakes are gluten-free?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The chocolate brownie and the orange cake are both gluten-free."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Are they made in the same kitchen as the others?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, but we use separate equipment. I can't promise there are no traces, though."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay, I'll risk the orange cake."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Glutensiz olanlar?",
+    "options": [
+     "Brownie ve portakallı kek",
+     "Elmalı turta",
+     "Havuçlu kek"
+    ]
+   },
+   {
+    "q": "Garson neyi garanti edemiyor?",
+    "options": [
+     "Hiç iz olmadığını",
+     "Fiyatı",
+     "Tazeliği"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "coeliac": "?",
+   "gluten-free": "?",
+   "brownie": "?",
+   "equipment": "B1",
+   "traces": "B1",
+   "risk": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-059",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Market indirimi",
+  "task": "İndirim nasıl?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, the sign says buy one get one free on these cereals, but I was charged for both."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let me see. Oh, the offer is only for the large boxes. These are the small ones."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Really? The sign is right above them."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You're right, that's confusing. I'll give you the discount anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kampanya neydi?",
+    "options": [
+     "Bir alana bir bedava",
+     "Yüzde yirmi indirim",
+     "İkinci yarı fiyat"
+    ]
+   },
+   {
+    "q": "Sonuç ne?",
+    "options": [
+     "İndirimi yine de verdi",
+     "İade etmedi",
+     "Büyük paket verdi"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "charged": "B1",
+   "confusing": "B1",
+   "discount": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-060",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Şarap seçimi",
+  "task": "Garson neyi öneriyor, neden?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're having the lamb and the sea bass. Could you suggest a wine that would go with both?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a tricky combination. A light red, like a Pinot Noir, could work. It won't overpower the fish."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're not huge red wine drinkers, to be honest."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "In that case, a rosé from Provence would be a safe bet. It's dry, quite fresh, and it's on offer by the bottle this week."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Let's go with that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden zor bir kombinasyon?",
+    "options": [
+     "Kuzu ve balık birlikte",
+     "Çok pahalı",
+     "Şarap listesi kısa"
+    ]
+   },
+   {
+    "q": "Sonunda ne seçtiler?",
+    "options": [
+     "Roze",
+     "Pinot Noir",
+     "Beyaz şarap"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lamb": "B1",
+   "bass": "?",
+   "tricky": "B2",
+   "combination": "B1",
+   "overpower": "?",
+   "huge": "B1",
+   "drinkers": "?",
+   "honest": "B1",
+   "ros": "?",
+   "bet": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-061",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Düğün yemeği",
+  "task": "Ne değişti, ne bekleniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Laura from Willow Events. I'm calling about the catering for your wedding."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We've had a look at the final numbers, and since you've gone up from eighty to ninety-five guests, we'll need to add a second serving station."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That would add around four hundred dollars to the quote. Alternatively, we could switch to a buffet, which would actually bring the price down."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "There's no rush, but we'd need a decision by the end of next week to order supplies."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Misafir sayısı kaça çıktı?",
+    "options": [
+     "95",
+     "80",
+     "90"
+    ]
+   },
+   {
+    "q": "Alternatif ne?",
+    "options": [
+     "Açık büfe",
+     "Daha az yemek",
+     "Başka mekân"
+    ]
+   },
+   {
+    "q": "Ne zamana kadar karar verilmeli?",
+    "options": [
+     "Gelecek haftanın sonuna kadar",
+     "Yarın",
+     "Düğün günü"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "catering": "B2",
+   "quote": "B2",
+   "switch": "B1",
+   "buffet": "?",
+   "decision": "B1",
+   "supplies": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-062",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Restoran şikâyeti",
+  "task": "Müşteri ne istiyor, ne alıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I don't want to make a fuss, but we booked a table for seven and it's now twenty to eight."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm really sorry. The party before you is taking much longer than expected."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I understand, but we've got theatre tickets at nine."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Here's what I can do: I'll seat you at the bar now, and we'll fast-track your order. And your drinks are on us."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, that works. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar beklediler?",
+    "options": [
+     "40 dakika",
+     "20 dakika",
+     "1 saat"
+    ]
+   },
+   {
+    "q": "Neden acele ediyorlar?",
+    "options": [
+     "Saat 9'da tiyatroları var",
+     "Çocuklar yorgun",
+     "Mutfak kapanıyor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "fuss": "B1",
+   "expected": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-063",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Et tüketimi",
+  "task": "Kimin görüşü ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've decided to stop eating meat during the week. Just weekends from now on."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "For health or for the environment?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Both, really. But mostly because of the climate impact. Beef in particular."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I see the logic, but I'm not sure one person makes any difference."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe not on its own, but if enough people do it, it adds up. And I feel better anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne zaman et yiyecek?",
+    "options": [
+     "Sadece hafta sonları",
+     "Hiç",
+     "Her gün az"
+    ]
+   },
+   {
+    "q": "B neden şüpheli?",
+    "options": [
+     "Tek kişinin fark yaratmayacağını düşünüyor",
+     "Etin sağlıklı olduğunu düşünüyor",
+     "Pahalı buluyor"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "environment": "B2",
+   "climate": "B1",
+   "particular": "B2",
+   "logic": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-064",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ofiste yemek israfı",
+  "task": "Hangi çözüm öneriliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Every Friday after the team lunch, we're throwing away half the food. It's a waste."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The problem is we order for everyone, but half the team works from home on Fridays."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What if we ask people to sign up by Thursday morning?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That makes sense. And whatever's left could go to the shelter on Fifth Street."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'll send an email around today."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yemeğin yarısı çöpe gidiyor",
+     "Yemek geç geliyor",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "Neden fazla yemek kalıyor?",
+    "options": [
+     "Ekibin yarısı cuma evden çalışıyor",
+     "Yemek kötü",
+     "Porsiyonlar büyük"
+    ]
+   },
+   {
+    "q": "Artanlar ne olacak?",
+    "options": [
+     "Barınağa verilecek",
+     "Eve götürülecek",
+     "Dondurulacak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "waste": "B1",
+   "shelter": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-065",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yemek kursunda hata",
+  "task": "Ne yanlış gitti, nasıl kurtarılıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Chef, my sauce has split. It looks like scrambled eggs."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Don't panic. Take it off the heat straight away. Did you add the butter too quickly?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Probably. I was rushing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Right. Put a spoonful of cold water in a clean bowl and whisk the sauce into it, little by little."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh wow, it's coming back together."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "There you go. Low heat and patience, that's the whole trick."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sosun sorunu?",
+    "options": [
+     "Kesildi",
+     "Yandı",
+     "Çok tuzlu"
+    ]
+   },
+   {
+    "q": "Nasıl kurtarıldı?",
+    "options": [
+     "Soğuk suya azar azar çırparak",
+     "Daha çok tereyağı ekleyerek",
+     "Kaynatarak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "scrambled": "B2",
+   "spoonful": "?",
+   "whisk": "?",
+   "wow": "?",
+   "patience": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-066",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Gıda geri çağırma",
+  "task": "Hangi ürün, ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This is an important customer notice."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We are recalling our own-brand chicken and mushroom pies with a use-by date of the fourteenth of March, because they may contain small pieces of plastic."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you've bought this product, please don't eat it. Return it to any of our stores for a full refund. You don't need a receipt."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No other products are affected."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi ürün?",
+    "options": [
+     "Tavuklu mantarlı börek",
+     "Tavuk göğsü",
+     "Mantar çorbası"
+    ]
+   },
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Plastik parçası olabilir",
+     "Bozulmuş",
+     "Etiket yanlış"
+    ]
+   },
+   {
+    "q": "Fiş gerekli mi?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece 10 sterlin üstü için"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "recalling": "B1",
+   "pies": "B1",
+   "fourteenth": "?",
+   "contain": "B1",
+   "refund": "B1",
+   "affected": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-067",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kafe sahibiyle tedarikçi",
+  "task": "Ne pazarlık ediliyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Your coffee beans have gone up eighteen percent in six months. I can't keep absorbing that."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I understand. Prices at origin have been very high this year."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've had an offer from another roaster at about ten percent less."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "If you sign a twelve-month contract, I could hold the current price and give you free delivery."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Let me think about it. I'd need that in writing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fiyat ne kadar arttı?",
+    "options": [
+     "Yüzde 18",
+     "Yüzde 10",
+     "Yüzde 12"
+    ]
+   },
+   {
+    "q": "Tedarikçinin teklifi?",
+    "options": [
+     "12 aylık sözleşmeyle aynı fiyat ve ücretsiz teslimat",
+     "Yüzde 10 indirim",
+     "Bedava kahve"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "percent": "B1",
+   "absorbing": "B1",
+   "origin": "B1",
+   "contract": "B2",
+   "current": "B1",
+   "delivery": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-068",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Kuyrukta konuşma",
+  "task": "Neden şikâyet ediyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Forty minutes in line for a doughnut. I must be crazy."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "They went viral online last week. Everyone wants one now."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Are they really that good?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Honestly? They're fine. But you're not paying for the doughnut, you're paying for the photo."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Well, I'm not leaving now. I've already invested too much time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar beklediler?",
+    "options": [
+     "40 dakika",
+     "14 dakika",
+     "1 saat"
+    ]
+   },
+   {
+    "q": "B'nin tavrı ne?",
+    "options": [
+     "Biraz alaycı, abartıldığını düşünüyor",
+     "Çok heyecanlı",
+     "Kızgın"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "doughnut": "?",
+   "viral": "?",
+   "honestly": "B1",
+   "invested": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-069",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Garsonun hatası",
+  "task": "Hesapta ne yanlış?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Sorry, I think there's a mistake on the bill. We've been charged for three desserts but we only had two."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Let me check. Ah, you're right, table twelve's tiramisu has ended up on yours."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And the service charge, is that optional?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It is, yes. I can take it off if you'd prefer."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No, leave it. You've been great, it's just the dessert."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hata ne?",
+    "options": [
+     "Fazladan tatlı yazılmış",
+     "Fazla içecek yazılmış",
+     "İndirim yapılmamış"
+    ]
+   },
+   {
+    "q": "Servis ücreti ne oldu?",
+    "options": [
+     "Bıraktılar",
+     "Kaldırıldı",
+     "İki katına çıktı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "charged": "B1",
+   "tiramisu": "?",
+   "service": "B1",
+   "charge": "B1",
+   "optional": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-070",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Kantin menüsü toplantısı",
+  "task": "Hangi karar alındı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The survey results are in. Seventy percent of staff want more vegetarian options in the canteen."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's higher than I expected. What about the cost?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Vegetable dishes are actually cheaper to make. The issue is the chef's time to develop new recipes."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Could we start small? Say, two new dishes a week, and see what sells?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Agreed. We'll review it again at the end of the quarter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Personelin yüzde kaçı daha fazla vejetaryen seçenek istiyor?",
+    "options": [
+     "Yüzde 70",
+     "Yüzde 17",
+     "Yüzde 50"
+    ]
+   },
+   {
+    "q": "Asıl sorun ne?",
+    "options": [
+     "Şefin yeni tarif geliştirme zamanı",
+     "Maliyet",
+     "Malzeme bulmak"
+    ]
+   },
+   {
+    "q": "Karar ne?",
+    "options": [
+     "Haftada iki yeni yemekle başlamak",
+     "Menüyü tamamen değiştirmek",
+     "Hiçbir şey yapmamak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "percent": "B1",
+   "vegetarian": "B1",
+   "options": "B1",
+   "canteen": "B1",
+   "expected": "B2",
+   "recipes": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-071",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gıda alerjisi acil durum",
+  "task": "Ne oluyor, ne yapılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me! My friend's lips are swelling. She's allergic to nuts. Was there anything in the salad?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There's a little walnut oil in the dressing. Oh no, I'm so sorry."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "She has an EpiPen in her bag. Can you call an ambulance, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Calling now. Is she able to breathe?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes, but it's getting worse. I'm using the pen."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Alerjiye ne sebep oldu?",
+    "options": [
+     "Sostaki ceviz yağı",
+     "Ekmek",
+     "Peynir"
+    ]
+   },
+   {
+    "q": "A ne yapıyor?",
+    "options": [
+     "Adrenalin kalemini kullanıyor",
+     "Su veriyor",
+     "Bekliyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "swelling": "B1",
+   "allergic": "B1",
+   "nuts": "B2",
+   "walnut": "B2",
+   "ambulance": "B1",
+   "able": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-072",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Market çalışanı ile tarih",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Excuse me, this milk expires tomorrow, but the one at the back of the shelf is the same date."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, we had a delivery problem this morning. The fresh stock will be here after two."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I need it for tonight, so tomorrow's fine. But shouldn't these be reduced?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You're right. I'll put a yellow sticker on them, thirty percent off."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sütün sorunu ne?",
+    "options": [
+     "Son kullanma tarihi yarın",
+     "Ekşimiş",
+     "Yanlış fiyat"
+    ]
+   },
+   {
+    "q": "Yeni stok ne zaman gelecek?",
+    "options": [
+     "Saat 2'den sonra",
+     "Yarın sabah",
+     "Akşam"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "expires": "C1",
+   "delivery": "B1",
+   "stock": "B2",
+   "reduced": "B1",
+   "sticker": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-073",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Lokanta işletmek",
+  "task": "Ne öğrendi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "When I opened my café, I thought the hardest part would be the cooking. It wasn't."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The hardest part was the numbers. Rent, wages, waste, broken equipment. In the first year I barely paid myself."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What turned it around was simplifying the menu. I went from twenty dishes to eight, and suddenly we were wasting less and serving faster."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Less choice, oddly, made customers happier."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En zor kısım neydi?",
+    "options": [
+     "Para hesapları",
+     "Yemek pişirmek",
+     "Personel bulmak"
+    ]
+   },
+   {
+    "q": "Ne değişti?",
+    "options": [
+     "Menüyü sadeleştirdi",
+     "Fiyatları artırdı",
+     "Yeni şef aldı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "caf": "?",
+   "wages": "B2",
+   "waste": "B1",
+   "equipment": "B1",
+   "barely": "B1",
+   "simplifying": "B1",
+   "suddenly": "B1",
+   "wasting": "B1",
+   "oddly": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-074",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Özel yemek talebi",
+  "task": "Restoran ne yapabilir?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, I'm calling ahead because I'm bringing my grandmother on Friday. She's ninety and can only eat soft food."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thanks for letting us know. Our chef could do a fish dish with mashed potato, or a vegetable soup."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The fish sounds perfect. And is the restaurant accessible? She uses a walker."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, there's a ramp at the side entrance, and we'll keep a table near the door."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Büyükanne ne yiyebilir?",
+    "options": [
+     "Yumuşak yiyecekler",
+     "Sadece çorba",
+     "Her şey"
+    ]
+   },
+   {
+    "q": "Restoran ne yapacak?",
+    "options": [
+     "Kapıya yakın masa ayıracak",
+     "Özel oda verecek",
+     "İndirim yapacak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "mashed": "B1",
+   "accessible": "B1",
+   "walker": "B2",
+   "ramp": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-075",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kafede çalışan arkadaş",
+  "task": "Neden memnun değil?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How's the new job at the bakery?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I love the baking part, but I start at four in the morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Four? That's brutal."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You get used to it, sort of. The real problem is my manager keeps changing the rota with a day's notice."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Have you talked to her?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Not yet. I'm still on probation, so I don't want to rock the boat."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman başlıyor?",
+    "options": [
+     "Sabah 4'te",
+     "Sabah 6'da",
+     "Gece yarısı"
+    ]
+   },
+   {
+    "q": "Asıl sorun ne?",
+    "options": [
+     "Müdür çizelgeyi son dakika değiştiriyor",
+     "Maaş düşük",
+     "İş zor"
+    ]
+   },
+   {
+    "q": "Neden konuşmamış?",
+    "options": [
+     "Deneme sürecinde",
+     "Müdür yok",
+     "Çekiniyor ama sebep yok"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "bakery": "B1",
+   "brutal": "?",
+   "sort": "B1",
+   "rota": "?",
+   "probation": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-076",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Gıda etiketleri",
+  "task": "Konuşmacılar hangi konuda ayrışıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm all for clearer labelling, but traffic-light systems can be misleading. Olive oil gets a red light for fat, while a diet fizzy drink looks perfectly healthy."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a fair criticism, but the alternative is a wall of numbers that nobody reads. At least a colour code gets people thinking."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thinking, maybe, but not necessarily about the right things. You end up demonising whole categories of food."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So what would you do instead? Leave it to the manufacturers?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No. I'd rate the whole product, how processed it is, rather than isolated nutrients."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden trafik ışığı sistemini eleştiriyor?",
+    "options": [
+     "Yanıltıcı olabileceği için",
+     "Pahalı olduğu için",
+     "Okunması zor olduğu için"
+    ]
+   },
+   {
+    "q": "A ne öneriyor?",
+    "options": [
+     "Ürünü işlenme derecesine göre bütün olarak değerlendirmek",
+     "Hiç etiket olmamasını",
+     "Daha çok sayı yazılmasını"
+    ]
+   },
+   {
+    "q": "B'nin tutumu?",
+    "options": [
+     "Kusurlu ama yine de faydalı buluyor",
+     "Tamamen karşı",
+     "Kararsız"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "labelling": "B2",
+   "misleading": "B2",
+   "fizzy": "?",
+   "criticism": "B2",
+   "alternative": "B1",
+   "necessarily": "B2",
+   "demonising": "?",
+   "categories": "B1",
+   "manufacturers": "B2",
+   "processed": "B1",
+   "isolated": "C1",
+   "nutrients": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-077",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Şefle kritik",
+  "task": "Şef neyi eleştiriyor, ima ne?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The flavors are there, I'll give you that. But tell me, who's this dish for?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I guess for people who like bold, spicy food."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then why is it on a tasting menu where the next course is a delicate fish? You've numbed their palate before they get there."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So I should tone it down?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Not necessarily. Maybe it just belongs later in the menu. Think about the whole meal, not just your plate."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şefin asıl eleştirisi?",
+    "options": [
+     "Yemeğin menüdeki yeri yanlış",
+     "Lezzetsiz",
+     "Fazla tuzlu"
+    ]
+   },
+   {
+    "q": "Şefin önerisi?",
+    "options": [
+     "Yemeği menüde daha sona almak",
+     "Acıyı tamamen kaldırmak",
+     "Yeni tarif bulmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "flavors": "B1",
+   "bold": "B1",
+   "spicy": "B1",
+   "tasting": "B1",
+   "delicate": "B1",
+   "numbed": "C1",
+   "palate": "C2",
+   "necessarily": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-078",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Yatırımcıya dönüş",
+  "task": "Mesajın asıl amacı ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi James, it's Priya. Thanks for sending over the term sheet for the restaurant group."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've been through it with our accountant and, broadly speaking, we're comfortable, but the clause on menu approval gives you more say than we'd anticipated."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We'd be happy for you to have input on pricing, but creative control over the food really needs to stay with us. Otherwise, I'm not sure what we'd be bringing to the table."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Could we find twenty minutes this week to talk it through? I'm fairly flexible after Wednesday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Priya hangi maddeye itiraz ediyor?",
+    "options": [
+     "Menü onayı",
+     "Fiyatlandırma",
+     "Hisse oranı"
+    ]
+   },
+   {
+    "q": "Ne kabul ediyor?",
+    "options": [
+     "Fiyatlarda görüş alınmasını",
+     "Menüyü yatırımcının belirlemesini",
+     "Ortaklığın bitmesini"
+    ]
+   },
+   {
+    "q": "Mesajın tonu?",
+    "options": [
+     "Olumlu ama kararlı",
+     "Öfkeli",
+     "Kararsız"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "term": "B1",
+   "sheet": "B1",
+   "accountant": "B1",
+   "broadly": "B2",
+   "clause": "B2",
+   "approval": "B1",
+   "anticipated": "B2",
+   "input": "B2",
+   "flexible": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-079",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Yemek kültürü ve göç",
+  "task": "Konuşmacının ana fikri ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My grandmother's recipes changed the moment she moved to London in the seventies. She couldn't find half the spices."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "So the food you grew up with wasn't really \"authentic\"?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's exactly the question I find unhelpful. It was authentic to her life. She adapted with what she had, and that became a tradition in itself."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "But surely there's value in preserving the original?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Of course. I just think food is a living thing. Freezing it in time is a kind of nostalgia, not respect."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Büyükanne neden tarifleri değiştirdi?",
+    "options": [
+     "Baharatların yarısını bulamadı",
+     "Sağlık nedeniyle",
+     "Zevki değişti"
+    ]
+   },
+   {
+    "q": "A'nın görüşü?",
+    "options": [
+     "Yemek yaşayan bir şeydir, uyum da bir gelenektir",
+     "Orijinal tarif her zaman korunmalı",
+     "Otantiklik önemsizdir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "recipes": "B2",
+   "spices": "B1",
+   "grew": "?",
+   "authentic": "?",
+   "unhelpful": "B2",
+   "adapted": "B1",
+   "became": "?",
+   "surely": "B1",
+   "preserving": "B1",
+   "nostalgia": "C2",
+   "respect": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-080",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Restoran zinciri stratejisi",
+  "task": "Hangi risk tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The numbers from the delivery apps look great on paper, but the commission is eating into our margins. We're making less per order than we were two years ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "True, but the volume's tripled. And a lot of those customers have never set foot in one of our restaurants."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's my point. We're becoming a brand people only know through someone else's app. If they raise their fees again, we've got no leverage."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So, what, we build our own ordering system?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At least for repeat customers. Offer a loyalty discount if they order directly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın asıl endişesi?",
+    "options": [
+     "Teslimat uygulamalarına bağımlı kalmak",
+     "Satışların düşmesi",
+     "Personel eksikliği"
+    ]
+   },
+   {
+    "q": "Ne öneriyor?",
+    "options": [
+     "Düzenli müşteriler için kendi sipariş sistemi",
+     "Uygulamaları bırakmak",
+     "Fiyatları artırmak"
+    ]
+   },
+   {
+    "q": "B'nin karşı argümanı?",
+    "options": [
+     "Sipariş hacmi üç katına çıktı",
+     "Uygulamalar ucuz",
+     "Müşteriler memnun"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "delivery": "B1",
+   "apps": "?",
+   "commission": "B2",
+   "margins": "B2",
+   "per": "B1",
+   "volume": "B1",
+   "tripled": "?",
+   "foot": "B1",
+   "app": "?",
+   "leverage": "?",
+   "loyalty": "B1",
+   "discount": "B1",
+   "directly": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-081",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Michelin mutfağında ilk gün",
+  "task": "Anlatıcı ne öğrendi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My first day in a serious kitchen, I was given one job: peeling shallots. Two crates of them."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I thought it was some kind of hazing ritual. By lunchtime my eyes were streaming and I was quietly furious."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then the head chef came over, picked one up, and said, \"This one's nicked. If it's nicked, it burns.\" I'd damaged about a third of them."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That was the lesson. Nobody cared about my ambition. They cared whether I could do the smallest thing perfectly, every single time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk gün ne yaptı?",
+    "options": [
+     "Arpacık soğan soydu",
+     "Bulaşık yıkadı",
+     "Sos yaptı"
+    ]
+   },
+   {
+    "q": "Şef neden eleştirdi?",
+    "options": [
+     "Soğanların bir kısmı zarar görmüştü",
+     "Çok yavaştı",
+     "Yanlış soğan soymuştu"
+    ]
+   },
+   {
+    "q": "Asıl ders?",
+    "options": [
+     "En küçük işi her seferinde kusursuz yapmak",
+     "Hırslı olmak",
+     "Hızlı çalışmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "serious": "B1",
+   "peeling": "B2",
+   "shallots": "?",
+   "crates": "?",
+   "hazing": "?",
+   "ritual": "B2",
+   "streaming": "B1",
+   "furious": "B2",
+   "nicked": "?",
+   "damaged": "B1",
+   "whether": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-082",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Bahşiş kültürü",
+  "task": "Hangi noktada anlaşamıyorlar?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm sorry, but twenty percent as a default is absurd. I'm being asked to tip at a self-service kiosk now."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The kiosk thing is ridiculous, I'll grant you. But for table service, tips are most of a server's income here."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Which is precisely the problem. Customers are subsidising wages that employers should be paying."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure, in an ideal world. But refusing to tip doesn't fix the system. It just punishes the waiter."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So we're stuck being complicit?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Or you tip and vote for policies that change it. Those aren't mutually exclusive."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Konuşmacılar neyde hemfikir?",
+    "options": [
+     "Kiosklarda bahşiş istemek saçma",
+     "Yüzde yirmi az",
+     "Bahşiş kaldırılmalı"
+    ]
+   },
+   {
+    "q": "B'nin argümanı?",
+    "options": [
+     "Bahşiş vermemek garsonu cezalandırır",
+     "İşverenler haklı",
+     "Bahşiş zorunlu olmalı"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Bahşiş verip sistemi değiştirecek politikaları desteklemek",
+     "Bahşişi bırakmak",
+     "Sadece nakit vermek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "percent": "B1",
+   "default": "?",
+   "absurd": "B2",
+   "self-service": "B1",
+   "kiosk": "?",
+   "ridiculous": "B1",
+   "grant": "B1",
+   "service": "B1",
+   "server": "B1",
+   "income": "B1",
+   "precisely": "B2",
+   "subsidising": "?",
+   "wages": "B2",
+   "employers": "B2",
+   "refusing": "B1",
+   "punishes": "B1",
+   "stuck": "B1",
+   "complicit": "?",
+   "policies": "B1",
+   "mutually": "C1",
+   "exclusive": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-083",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Gıda girişimi sunumu",
+  "task": "Yatırımcı neden şüpheli?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So the idea is a subscription box of surplus produce from local farms, sold at forty percent below supermarket prices."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I like the mission. But surplus is unpredictable by definition. What happens in a week when there isn't any?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'd have partnerships with twelve farms, so the risk is spread."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Twelve farms in one region all have a bad harvest at the same time. That's not diversification, that's correlation."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's fair. We could look at seasonal contracts further afield."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İş fikri ne?",
+    "options": [
+     "Çiftliklerin fazla ürünlerinden abonelik kutusu",
+     "Restoran zinciri",
+     "Organik market"
+    ]
+   },
+   {
+    "q": "Yatırımcının itirazı?",
+    "options": [
+     "Aynı bölgedeki çiftlikler aynı anda kötü hasat yapabilir",
+     "Fiyatlar çok düşük",
+     "Çiftlik sayısı az"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "subscription": "?",
+   "surplus": "?",
+   "percent": "B1",
+   "mission": "B1",
+   "unpredictable": "B1",
+   "definition": "B1",
+   "partnerships": "B2",
+   "risk": "B1",
+   "region": "B1",
+   "diversification": "?",
+   "correlation": "C2",
+   "seasonal": "B2",
+   "contracts": "B2",
+   "afield": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-084",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "overheard",
+  "title": "Restoran mutfağı yoğun saat",
+  "task": "Gerilim neden?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Table six is asking where their mains are. It's been half an hour."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Their order never came through. Did you put it in the system?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm sure I did. Look, it doesn't matter now, can you fire two lamb and a risotto?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Risotto's twenty minutes, minimum. Tell them that, or offer them something else."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'll tell them it's on the house. Just, please, as fast as you can."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Sipariş mutfağa hiç ulaşmamış",
+     "Yemek soğuk",
+     "Yanlış masa"
+    ]
+   },
+   {
+    "q": "Risotto ne kadar sürer?",
+    "options": [
+     "En az 20 dakika",
+     "10 dakika",
+     "Yarım saat"
+    ]
+   },
+   {
+    "q": "A ne yapmaya karar veriyor?",
+    "options": [
+     "Yemeği ikram etmeye",
+     "Masayı değiştirmeye",
+     "Müdürü çağırmaya"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "mains": "B1",
+   "lamb": "B1",
+   "risotto": "?",
+   "minimum": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-085",
+  "domain": "food",
+  "cefr": "A2",
+  "format": "phone-menu",
+  "title": "Pizza zinciri telefon menüsü",
+  "task": "Hangi tuşa basılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you for calling Pizza Planet."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To place a new order, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To check on an order you've already placed, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For allergy information, press three. For all other questions, please stay on the line."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Verilmiş siparişi sormak için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "q": "Alerji bilgisi için?",
+    "options": [
+     "3",
+     "2",
+     "Hatta kalmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "press": "B1",
+   "allergy": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-086",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Market müşteri hizmetleri",
+  "task": "Teslimat sorunu için ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Welcome to FreshMart customer services. Calls may be recorded for training purposes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If your delivery is late or hasn't arrived, press one. Please have your order number ready."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For missing or damaged items, you can get a refund faster through our app, under \"My orders\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To speak to someone about anything else, press four. Our lines are open from eight till eight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Teslimat gecikmesi için?",
+    "options": [
+     "1'e basmak",
+     "4'e basmak",
+     "Uygulamayı kullanmak"
+    ]
+   },
+   {
+    "q": "Eksik ürün iadesi en hızlı nasıl?",
+    "options": [
+     "Uygulamadan",
+     "Telefonla",
+     "Mağazaya giderek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "services": "B1",
+   "delivery": "B1",
+   "press": "B1",
+   "damaged": "B1",
+   "refund": "B1",
+   "app": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-087",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Kahve demleme",
+  "task": "Kahve ne kadar demlenecek?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, so for a French press, you want about one heaped tablespoon of coffee per cup."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Boil the water, then let it sit for thirty seconds. If it's too hot, it burns the coffee."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Pour it in, stir once, and put the lid on without pushing down."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Wait four minutes, then press slowly. Pour it straight away, or it'll go bitter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Su kaynadıktan sonra ne kadar beklenmeli?",
+    "options": [
+     "30 saniye",
+     "4 dakika",
+     "Hiç"
+    ]
+   },
+   {
+    "q": "Kaç dakika demlenir?",
+    "options": [
+     "4",
+     "3",
+     "5"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "press": "B1",
+   "heaped": "B2",
+   "per": "B1",
+   "stir": "B1",
+   "lid": "B2",
+   "bitter": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-088",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Market kasasında poşet",
+  "task": "Ne sorun oldu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you need a bag?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, please. Oh, how much are they?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Twenty pence each now. They went up last month."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I always forget my own bags. Just one, then. I'll carry the bread."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Poşet ne kadar?",
+    "options": [
+     "20 peni",
+     "10 peni",
+     "50 peni"
+    ]
+   },
+   {
+    "q": "Kaç poşet aldı?",
+    "options": [
+     "Bir",
+     "İki",
+     "Hiç"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-089",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Lokantada aile",
+  "task": "Kim ne istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I have the kids' burger?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You always get the burger. Why don't you try the fish?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Because I don't like fish, Mom."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, the burger. But you're eating your vegetables this time."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Only if I can have ice cream after."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çocuk ne istiyor?",
+    "options": [
+     "Çocuk burgeri",
+     "Balık",
+     "Makarna"
+    ]
+   },
+   {
+    "q": "Çocuğun şartı ne?",
+    "options": [
+     "Sonra dondurma yemek",
+     "Sebze yememek",
+     "Kola içmek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-FOD-090",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yemek kutusu aboneliği",
+  "task": "Neden iptal ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to cancel my meal kit subscription, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry to hear that. Can I ask why?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The recipes are lovely, but there's so much packaging. Every box has about ten plastic bags in it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's useful feedback. We're actually switching to paper packaging next month. Would you like to pause instead of cancelling?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay, pause it for a month and I'll see."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iptal etmek istiyor?",
+    "options": [
+     "Çok fazla ambalaj var",
+     "Tarifler kötü",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "Sonunda ne yaptı?",
+    "options": [
+     "Bir ay dondurdu",
+     "İptal etti",
+     "Devam etti"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cancel": "B1",
+   "subscription": "?",
+   "recipes": "B2",
+   "packaging": "B1",
+   "feedback": "B2",
+   "switching": "B1",
+   "pause": "B1",
+   "cancelling": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-091",
+  "domain": "food",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Komşudan mesaj",
+  "task": "Ne istiyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Sue from next door. Sorry to bother you."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm making jam this weekend, and I've got far too many plums from my tree."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you'd like some, just knock on my door on Saturday morning. Bring a bag!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh, and if you have any empty jam jars, I'd love them."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne ikram ediyor?",
+    "options": [
+     "Erik",
+     "Elma",
+     "Reçel"
+    ]
+   },
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Boş reçel kavanozları",
+     "Şeker",
+     "Torba"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "plums": "B2",
+   "jars": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-092",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Garsonla porsiyon",
+  "task": "Ne sorun var?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Sorry, is this the sharing platter? It's quite small for twenty-four pounds."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's designed for two as a starter, rather than a main."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The menu doesn't really say that. We ordered it as our main course."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I see what you mean. Would you like me to bring some extra bread and fries, at no charge?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That would help. Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri neden şikâyet ediyor?",
+    "options": [
+     "Porsiyon fiyatına göre küçük",
+     "Yemek soğuk",
+     "Yanlış tabak"
+    ]
+   },
+   {
+    "q": "Garsonun teklifi?",
+    "options": [
+     "Ücretsiz ekstra ekmek ve patates",
+     "İndirim",
+     "Başka yemek"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "platter": "?",
+   "pounds": "B1",
+   "main": "B1",
+   "charge": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-093",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Organik gıda",
+  "task": "Kim neye inanıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I only buy organic now, even though it costs nearly twice as much."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Do you think it's actually healthier? The research is pretty mixed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Maybe not dramatically, but it's better for the soil and for farm workers."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's a better argument than the health one, honestly. But a lot of people can't afford it."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Agreed. That's why I think the subsidies are going to the wrong farms."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden organik alıyor?",
+    "options": [
+     "Toprak ve çiftçiler için daha iyi",
+     "Daha lezzetli",
+     "Ucuz"
+    ]
+   },
+   {
+    "q": "B neyi sorguluyor?",
+    "options": [
+     "Sağlık faydasını",
+     "Çevre etkisini",
+     "Fiyatı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "organic": "B1",
+   "dramatically": "B2",
+   "soil": "B1",
+   "honestly": "B1",
+   "afford": "B1",
+   "subsidies": "C2"
+  }
+ },
+ {
+  "id": "LIS-FOD-094",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yemek eleştirmeni",
+  "task": "Eleştirmen ne düşünüyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So, honest opinion. Would you give us a good review?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The starters were excellent. The scallops especially, really well judged."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But the main was underseasoned, and the dessert felt like it came from a different restaurant entirely."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's fair. The dessert chef only started last week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En çok neyi beğendi?",
+    "options": [
+     "Deniz taraklı başlangıcı",
+     "Ana yemeği",
+     "Tatlıyı"
+    ]
+   },
+   {
+    "q": "Ana yemeğin sorunu?",
+    "options": [
+     "Yeterince tuzlu/baharatlı değil",
+     "Soğuk",
+     "Çok pahalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "honest": "B1",
+   "starters": "?",
+   "scallops": "?",
+   "main": "B1",
+   "underseasoned": "?",
+   "entirely": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-095",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Toptancı uyarısı",
+  "task": "Ne olacak, kafe ne yapmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is Arun from City Wholesale. Just a heads-up for our café customers."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Due to the bank holiday, there'll be no deliveries on Monday. Tuesday's deliveries will arrive in the afternoon rather than the morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you're likely to run low on milk or bread, I'd suggest placing a larger order on Friday."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Any questions, just give us a ring."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pazartesi ne olacak?",
+    "options": [
+     "Teslimat yok",
+     "Erken teslimat",
+     "Fiyat artışı"
+    ]
+   },
+   {
+    "q": "Öneri ne?",
+    "options": [
+     "Cuma günü daha fazla sipariş vermek",
+     "Pazartesi aramak",
+     "Salıyı beklemek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "caf": "?",
+   "deliveries": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-096",
+  "domain": "food",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Barista eğitimi",
+  "task": "Neyi düzeltiyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your milk's too hot. Feel the jug. Can you hold your hand on it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Not really, no."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's over seventy degrees. You've cooked the sugars out, so it tastes flat."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "How do I know when to stop?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Use the thermometer for the first few weeks. Stop at sixty. Eventually your hand will just know."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Süt çok sıcak",
+     "Kahve çok sert",
+     "Süt köpürmemiş"
+    ]
+   },
+   {
+    "q": "Kaç derecede durmalı?",
+    "options": [
+     "60",
+     "70",
+     "50"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "jug": "B1",
+   "tastes": "B1",
+   "thermometer": "B2"
+  }
+ },
+ {
+  "id": "LIS-FOD-097",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Fast food reklamları",
+  "task": "Tartışmanın özü ne?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Banning junk food adverts before nine pm sounds sensible, but I doubt it'll shift obesity rates much."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The evidence from London's transport ban suggests otherwise. Purchases of the targeted products dropped noticeably."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Purchases dropped. Whether people's diets actually improved overall is another question."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "True, it's not a silver bullet. But you don't refuse to do something useful because it doesn't solve everything."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden şüpheli?",
+    "options": [
+     "Obezite oranlarını pek değiştirmeyeceğini düşünüyor",
+     "Yasağın yasal olmadığını düşünüyor",
+     "Reklamları seviyor"
+    ]
+   },
+   {
+    "q": "B hangi kanıtı gösteriyor?",
+    "options": [
+     "Londra ulaşım reklam yasağı",
+     "Bir anket",
+     "Başka bir ülke"
+    ]
+   },
+   {
+    "q": "B'nin son cümlesinin anlamı?",
+    "options": [
+     "Her şeyi çözmüyor diye faydalı bir şeyi reddetmemeli",
+     "Yasak gereksiz",
+     "Daha fazla araştırma lazım"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "banning": "B2",
+   "adverts": "B1",
+   "sensible": "B2",
+   "shift": "B1",
+   "obesity": "?",
+   "transport": "B1",
+   "ban": "B2",
+   "otherwise": "B1",
+   "noticeably": "?",
+   "purchases": "B2",
+   "improved": "B2",
+   "overall": "B2",
+   "bullet": "B1",
+   "refuse": "B1"
+  }
+ },
+ {
+  "id": "LIS-FOD-098",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Restoran kira pazarlığı",
+  "task": "Taraflar ne istiyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've been here eight years and never missed a payment. A thirty percent increase would put us out of business."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I appreciate that, but the market rate on this street has moved a lot."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The market rate for an empty unit, maybe. Do you really want this place sitting vacant for six months?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What are you proposing?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Ten percent now, and we revisit it in two years. And we'll take on the repairs to the shopfront ourselves."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ev sahibi ne kadar artış istiyor?",
+    "options": [
+     "Yüzde 30",
+     "Yüzde 10",
+     "Yüzde 20"
+    ]
+   },
+   {
+    "q": "A'nın baskı unsuru ne?",
+    "options": [
+     "Dükkânın aylarca boş kalma riski",
+     "Avukatı",
+     "Başka mekân teklifi"
+    ]
+   },
+   {
+    "q": "A neyi üstlenmeyi teklif ediyor?",
+    "options": [
+     "Vitrin tamirini",
+     "Vergileri",
+     "Elektrik faturasını"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "payment": "B2",
+   "percent": "B1",
+   "vacant": "B2",
+   "proposing": "B1",
+   "revisit": "?",
+   "shopfront": "?"
+  }
+ },
+ {
+  "id": "LIS-FOD-099",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Sokak yemeği",
+  "task": "Anlatıcı neyi fark ediyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "There's a man near my old flat in Mumbai who has sold the same snack, from the same cart, for forty years."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "People have tried to persuade him to open a shop, to sell online, to make a franchise. He always says no."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "When I asked him why, he said, \"If I grow, I stop standing here. And standing here is the job.\""
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've thought about that a lot since. Not everything good needs to scale."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Adam ne kadar zamandır aynı yerde?",
+    "options": [
+     "40 yıl",
+     "14 yıl",
+     "20 yıl"
+    ]
+   },
+   {
+    "q": "Neden büyümek istemiyor?",
+    "options": [
+     "O köşede durmak işin kendisi",
+     "Parası yok",
+     "Yaşlı"
+    ]
+   },
+   {
+    "q": "Anlatıcının çıkardığı ders?",
+    "options": [
+     "İyi olan her şeyin büyümesi gerekmez",
+     "Hep büyümek lazım",
+     "Online satış şart"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cart": "?",
+   "persuade": "B1",
+   "franchise": "?",
+   "standing": "C2"
+  }
+ },
+ {
+  "id": "LIS-FOD-100",
+  "domain": "food",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Yemek kitabı yayıncısı",
+  "task": "Hangi ödünleşim tartışılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The photographer's quote came in at nearly double our budget."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The photos are what sells a cookbook, though. People buy with their eyes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm not disputing that. But we could cut the number of photos from ninety to sixty and keep the same photographer."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then a third of the recipes have no picture. Readers hate that."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Or we put two dishes in some shots. It's very common now, and it actually looks more natural."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Fotoğrafçı teklifi bütçenin neredeyse iki katı",
+     "Kitap çok uzun",
+     "Tarifler eksik"
+    ]
+   },
+   {
+    "q": "A'nın önerisi?",
+    "options": [
+     "Fotoğraf sayısını 90'dan 60'a indirmek",
+     "Başka fotoğrafçı",
+     "Fotoğrafsız kitap"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Tariflerin üçte biri fotoğrafsız kalır",
+     "Fiyat artar",
+     "Kitap gecikir"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "quote": "B2",
+   "cookbook": "?",
+   "disputing": "B2",
+   "recipes": "B2"
+  }
  }
 ]
