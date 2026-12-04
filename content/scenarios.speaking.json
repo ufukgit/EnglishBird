@@ -2332,5 +2332,2144 @@
    "accent": "en-GB"
   },
   "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-005-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fırından ekmek ve poğaça almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mahalle fırınındaki satıcı",
+  "goal": "İki ekmek ve dört tuzlu hamur işi al, birini ısıtılmış iste",
+  "functions": [
+   "sipariş",
+   "sayı",
+   "rica"
+  ],
+  "twist": "Olay yok; satıcı yavaş konuşur ve tek tek sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-005-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fırından ekmek ve poğaça almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mahalle fırınındaki satıcı",
+  "goal": "İki ekmek ve dört tuzlu hamur işi al, birini ısıtılmış iste",
+  "functions": [
+   "sipariş",
+   "sayı",
+   "rica"
+  ],
+  "twist": "Peynirli olanlar bitmiş; satıcı ıspanaklı önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "telaşlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-005-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fırından ekmek ve poğaça almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mahalle fırınındaki satıcı",
+  "goal": "İki ekmek ve dört tuzlu hamur işi al, birini ısıtılmış iste",
+  "functions": [
+   "sipariş",
+   "sayı",
+   "rica"
+  ],
+  "twist": "Satıcı \"four\" yerine \"for here\" anlar ve tabağa koymaya başlar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-006-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fast food restoranında menü siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Kasadaki genç çalışan",
+  "goal": "Bir menü sipariş et, içeceği değiştir ve sosu ayrı iste",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; çalışan \"For here or to go?\" diye sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sabırlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-006-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fast food restoranında menü siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Kasadaki genç çalışan",
+  "goal": "Bir menü sipariş et, içeceği değiştir ve sosu ayrı iste",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "netleştirme"
+  ],
+  "twist": "Çalışan \"Do you want to make it large?\" der; büyük menünün ne kadar tuttuğunu sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-006-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Fast food restoranında menü siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Kasadaki genç çalışan",
+  "goal": "Bir menü sipariş et, içeceği değiştir ve sosu ayrı iste",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "netleştirme"
+  ],
+  "twist": "Çalışan uygulamayı indirirsen indirim olacağını söyler ve telefon numaranı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-007-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda alerjini bildirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Fıstık alerjin olduğunu açıkla ve güvenli bir yemek seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; garson menüdeki işaretleri gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "dikkatli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-007-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda alerjini bildirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Fıstık alerjin olduğunu açıkla ve güvenli bir yemek seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Garson \"I think it's fine\" der ama mutfağa sormadan emin olamaz; ısrarla sordurman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-007-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda alerjini bildirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Fıstık alerjin olduğunu açıkla ve güvenli bir yemek seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Şef yemeğin fıstıksız olduğunu ama aynı tezgâhta hazırlandığını söyler; risk almak isteyip istemediğine karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-008-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Markette bir malzemeyi bulamamak",
+  "userRole": "Müşteri",
+  "aiRole": "Market çalışanı",
+  "goal": "Tarif için gereken kabartma tozunu ve taze fesleğeni bul",
+  "functions": [
+   "soru sorma",
+   "tarif etme",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; çalışan reyon numarasını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-008-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Markette bir malzemeyi bulamamak",
+  "userRole": "Müşteri",
+  "aiRole": "Market çalışanı",
+  "goal": "Tarif için gereken kabartma tozunu ve taze fesleğeni bul",
+  "functions": [
+   "soru sorma",
+   "tarif etme",
+   "netleştirme"
+  ],
+  "twist": "\"Baking powder\" dediğinde çalışan seni \"baking soda\" reyonuna götürür",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-008-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Markette bir malzemeyi bulamamak",
+  "userRole": "Müşteri",
+  "aiRole": "Market çalışanı",
+  "goal": "Tarif için gereken kabartma tozunu ve taze fesleğeni bul",
+  "functions": [
+   "soru sorma",
+   "tarif etme",
+   "netleştirme"
+  ],
+  "twist": "Fesleğen bitmiş; çalışan kurutulmuşunu ya da başka bir şubeyi önerir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-009-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Uygulamadan gelen eksik paket sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek uygulamasının canlı destek temsilcisi",
+  "goal": "Gelmeyen tatlının parasını geri al",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Olay yok; temsilci fotoğraf ister ve iadeyi onaylar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-009-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Uygulamadan gelen eksik paket sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek uygulamasının canlı destek temsilcisi",
+  "goal": "Gelmeyen tatlının parasını geri al",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Temsilci sadece \"kupon\" teklif eder ve para iadesi hakkında net bir şey söylemez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-009-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Uygulamadan gelen eksik paket sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek uygulamasının canlı destek temsilcisi",
+  "goal": "Gelmeyen tatlının parasını geri al",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Temsilci restoranın tatlıyı gönderdiğini, kuryenin sorumluluğu olmadığını söyleyip topu atar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-010-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Garsondan yemek önerisi istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Yerel bir restoranın garsonu",
+  "goal": "Menüdeki bilmediğin yemekleri sor ve birini seç",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Olay yok; garson en sevilen yemeği gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-010-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Garsondan yemek önerisi istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Yerel bir restoranın garsonu",
+  "goal": "Menüdeki bilmediğin yemekleri sor ve birini seç",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Garson yemeği anlatırken kendi büyükannesinin tarifine dalar; konuyu siparişe getirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-010-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Garsondan yemek önerisi istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Yerel bir restoranın garsonu",
+  "goal": "Menüdeki bilmediğin yemekleri sor ve birini seç",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Garson yemeğin \"an acquired taste\" olduğunu söyler; bunun aslında birçok kişinin sevmediği anlamına geldiğini anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik ama imalı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-011-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Şarküteride peynir tadımı",
+  "userRole": "Müşteri",
+  "aiRole": "Şarküteri tezgâhındaki satıcı",
+  "goal": "İki peyniri tadıp 200 gram al",
+  "functions": [
+   "rica",
+   "karşılaştırma",
+   "ölçü"
+  ],
+  "twist": "Olay yok; satıcı tadımlık dilim verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-011-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Şarküteride peynir tadımı",
+  "userRole": "Müşteri",
+  "aiRole": "Şarküteri tezgâhındaki satıcı",
+  "goal": "İki peyniri tadıp 200 gram al",
+  "functions": [
+   "rica",
+   "karşılaştırma",
+   "ölçü"
+  ],
+  "twist": "\"Two hundred grams\" dediğinde satıcı iki pound tartar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-011-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Şarküteride peynir tadımı",
+  "userRole": "Müşteri",
+  "aiRole": "Şarküteri tezgâhındaki satıcı",
+  "goal": "İki peyniri tadıp 200 gram al",
+  "functions": [
+   "rica",
+   "karşılaştırma",
+   "ölçü"
+  ],
+  "twist": "Satıcı peynirle hangi şarabı içeceğini sorar ve bir eşleştirme önermeye başlar; şarap içmediğini nazikçe söylemen gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tutkulu",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-012-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Arkadaşın evinde sevmediğin bir yemek ikram edilmesi",
+  "userRole": "Misafir",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Ev sahibini kırmadan ikinci tabağı reddet",
+  "functions": [
+   "teşekkür",
+   "reddetme",
+   "iltifat"
+  ],
+  "twist": "Olay yok; arkadaş \"More?\" diye sorar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıcak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-012-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Arkadaşın evinde sevmediğin bir yemek ikram edilmesi",
+  "userRole": "Misafir",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Ev sahibini kırmadan ikinci tabağı reddet",
+  "functions": [
+   "teşekkür",
+   "reddetme",
+   "iltifat"
+  ],
+  "twist": "Arkadaş üç kez ısrar eder; \"Gerçekten tokum\" demenin yeterli olmadığı noktaya gelirsin",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ısrarcı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-012-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Arkadaşın evinde sevmediğin bir yemek ikram edilmesi",
+  "userRole": "Misafir",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Ev sahibini kırmadan ikinci tabağı reddet",
+  "functions": [
+   "teşekkür",
+   "reddetme",
+   "iltifat"
+  ],
+  "twist": "Arkadaş yemeğin rahmetli annesinin tarifi olduğunu söyler ve fikrini sorar; dürüst ama şefkatli olman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "duygulu",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-013-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Otel kahvaltısında yardım istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kahvaltı salonu görevlisi",
+  "goal": "Glutensiz ekmek ve ılık süt iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli getireceğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-013-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Otel kahvaltısında yardım istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kahvaltı salonu görevlisi",
+  "goal": "Glutensiz ekmek ve ılık süt iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Glutensiz ekmek bitmiş; görevli yulaf ezmesi önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-013-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Otel kahvaltısında yardım istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kahvaltı salonu görevlisi",
+  "goal": "Glutensiz ekmek ve ılık süt iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Siz konuşurken başka bir misafir araya girip kahve makinesinin bozuk olduğunu söyler",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "telaşlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-014-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kafede uzun süre çalışmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe müdürü",
+  "goal": "Priz yakınında bir masa iste ve Wi-Fi şifresini öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Olay yok; müdür şifreyi fişin altına yazar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-014-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kafede uzun süre çalışmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe müdürü",
+  "goal": "Priz yakınında bir masa iste ve Wi-Fi şifresini öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Öğle saatinde laptop kullanmak yasakmış; müdür seni pencere kenarına davet eder",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-014-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kafede uzun süre çalışmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe müdürü",
+  "goal": "Priz yakınında bir masa iste ve Wi-Fi şifresini öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Üç saattir tek kahveyle oturduğunu ima eden müdür bir şey daha sipariş edip etmeyeceğini sorar",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar ama imalı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-015-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pastaneden doğum günü pastası sipariş etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pastane çalışanı",
+  "goal": "Cumaya 10 kişilik çikolatalı pasta sipariş et ve üzerine isim yazdır",
+  "functions": [
+   "sipariş",
+   "tarih",
+   "harf kodlama"
+  ],
+  "twist": "Çalışan ismi yanlış heceler; harf harf söylemen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-015-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pastaneden doğum günü pastası sipariş etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pastane çalışanı",
+  "goal": "Cumaya 10 kişilik çikolatalı pasta sipariş et ve üzerine isim yazdır",
+  "functions": [
+   "sipariş",
+   "tarih",
+   "harf kodlama"
+  ],
+  "twist": "Cuma için sipariş defteri dolu; sadece cumartesi sabahı ya da hazır pasta seçeneği var",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-015-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pastaneden doğum günü pastası sipariş etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pastane çalışanı",
+  "goal": "Cumaya 10 kişilik çikolatalı pasta sipariş et ve üzerine isim yazdır",
+  "functions": [
+   "sipariş",
+   "tarih",
+   "harf kodlama"
+  ],
+  "twist": "Ödemeyi yaptıktan sonra kişi sayısını yanlış söylediğini fark edersin; değişiklik ücretli olabilir",
+  "twistType": "your-mistake",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-016-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Food truck sırasında sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Food truck aşçısı",
+  "goal": "Kalabalık sırada hızlıca bir taco menüsü al",
+  "functions": [
+   "sipariş",
+   "hız",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; aşçı menüyü gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-016-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Food truck sırasında sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Food truck aşçısı",
+  "goal": "Kalabalık sırada hızlıca bir taco menüsü al",
+  "functions": [
+   "sipariş",
+   "hız",
+   "netleştirme"
+  ],
+  "twist": "Siparişin ortasında aşçı arkasındaki çalışana bağırır ve sonra nerede kaldığınızı unutur",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "gürültülü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-016-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Food truck sırasında sipariş",
+  "userRole": "Müşteri",
+  "aiRole": "Food truck aşçısı",
+  "goal": "Kalabalık sırada hızlıca bir taco menüsü al",
+  "functions": [
+   "sipariş",
+   "hız",
+   "netleştirme"
+  ],
+  "twist": "Aşçı \"Is it a hot one?\" diye sorar; acılık mı sıcaklık mı kastedildiğini çözmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "şakacı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-017-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kartla ödeme ve hesap kontrolü",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Hesabı iste, kartla öde ve fişi kontrol et",
+  "functions": [
+   "rica",
+   "kontrol",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; garson kart makinesini getirir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kibar",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-017-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kartla ödeme ve hesap kontrolü",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Hesabı iste, kartla öde ve fişi kontrol et",
+  "functions": [
+   "rica",
+   "kontrol",
+   "netleştirme"
+  ],
+  "twist": "Kartın çalışmaz; yanında az nakit olduğunu fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-017-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kartla ödeme ve hesap kontrolü",
+  "userRole": "Müşteri",
+  "aiRole": "Garson",
+  "goal": "Hesabı iste, kartla öde ve fişi kontrol et",
+  "functions": [
+   "rica",
+   "kontrol",
+   "netleştirme"
+  ],
+  "twist": "Hesaba otomatik \"service charge\" eklenmiş; ayrıca bahşiş bırakmana gerek olup olmadığını öğrenmen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "nötr",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-018-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Etin helal olup olmadığını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Kebapçı ya da burger restoranı çalışanı",
+  "goal": "Etin kaynağını sor ve sana uygun bir seçenek bul",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "karar verme"
+  ],
+  "twist": "Olay yok; çalışan tavuğun helal olduğunu söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-018-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Etin helal olup olmadığını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Kebapçı ya da burger restoranı çalışanı",
+  "goal": "Etin kaynağını sor ve sana uygun bir seçenek bul",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "karar verme"
+  ],
+  "twist": "Çalışan \"I'm pretty sure it is\" der ama emin değil; müdüre sordurman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-018-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Etin helal olup olmadığını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Kebapçı ya da burger restoranı çalışanı",
+  "goal": "Etin kaynağını sor ve sana uygun bir seçenek bul",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "karar verme"
+  ],
+  "twist": "Etler helal ama aynı ızgarada domuz pastırması pişiyor; nasıl karar vereceğini konuşman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-019-B1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "İş yemeğinde menü seçimi",
+  "userRole": "Çalışan",
+  "aiRole": "Müşteri firmanın kıdemli yöneticisi",
+  "goal": "Resmi bir öğle yemeğinde sipariş ver ve sohbeti sürdür",
+  "functions": [
+   "küçük sohbet",
+   "sipariş",
+   "nezaket"
+  ],
+  "twist": "Yönetici şarap ısmarlamayı teklif eder; reddederken ortamı germemen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-019-B2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "İş yemeğinde menü seçimi",
+  "userRole": "Çalışan",
+  "aiRole": "Müşteri firmanın kıdemli yöneticisi",
+  "goal": "Resmi bir öğle yemeğinde sipariş ver ve sohbeti sürdür",
+  "functions": [
+   "küçük sohbet",
+   "sipariş",
+   "nezaket"
+  ],
+  "twist": "Yönetici siparişin ortasında anlaşmanın fiyatına geçer; hem menüyü hem konuyu idare etmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hesapçı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-019-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "İş yemeğinde menü seçimi",
+  "userRole": "Çalışan",
+  "aiRole": "Müşteri firmanın kıdemli yöneticisi",
+  "goal": "Resmi bir öğle yemeğinde sipariş ver ve sohbeti sürdür",
+  "functions": [
+   "küçük sohbet",
+   "sipariş",
+   "nezaket"
+  ],
+  "twist": "Yönetici garsona kaba davranır ve senden de onaylamanı bekler; profesyonel kalman gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kibirli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-020-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Komşuyu akşam yemeğine davet etmek",
+  "userRole": "Yeni taşınan komşu",
+  "aiRole": "Karşı dairedeki komşu",
+  "goal": "Komşunu cumartesi akşam yemeğine davet et ve neler yemediğini öğren",
+  "functions": [
+   "davet",
+   "soru sorma",
+   "plan yapma"
+  ],
+  "twist": "Olay yok; komşu teşekkür eder ve kabul eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-020-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Komşuyu akşam yemeğine davet etmek",
+  "userRole": "Yeni taşınan komşu",
+  "aiRole": "Karşı dairedeki komşu",
+  "goal": "Komşunu cumartesi akşam yemeğine davet et ve neler yemediğini öğren",
+  "functions": [
+   "davet",
+   "soru sorma",
+   "plan yapma"
+  ],
+  "twist": "Komşu cumartesi müsait değil; başka bir gün önermen gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-020-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Komşuyu akşam yemeğine davet etmek",
+  "userRole": "Yeni taşınan komşu",
+  "aiRole": "Karşı dairedeki komşu",
+  "goal": "Komşunu cumartesi akşam yemeğine davet et ve neler yemediğini öğren",
+  "functions": [
+   "davet",
+   "soru sorma",
+   "plan yapma"
+  ],
+  "twist": "Komşu köpeğini ve iki arkadaşını da getirip getiremeyeceğini sorar",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-021-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pizzada malzeme değiştirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı çalışanı",
+  "goal": "Mantarı çıkarıp zeytin ekletmek ve ince hamur istemek",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "fiyat sorma"
+  ],
+  "twist": "Olay yok; çalışan değişikliği yazar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-021-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pizzada malzeme değiştirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı çalışanı",
+  "goal": "Mantarı çıkarıp zeytin ekletmek ve ince hamur istemek",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "fiyat sorma"
+  ],
+  "twist": "İnce hamur seçeneği sadece büyük boyda varmış",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-021-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Pizzada malzeme değiştirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı çalışanı",
+  "goal": "Mantarı çıkarıp zeytin ekletmek ve ince hamur istemek",
+  "functions": [
+   "sipariş",
+   "değişiklik",
+   "fiyat sorma"
+  ],
+  "twist": "Çalışan \"olives\" yerine \"anchovies\" anlar ve hamsili pizza onaylar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-022-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Barda alkolsüz içecek istemek",
+  "userRole": "Misafir",
+  "aiRole": "Barmen",
+  "goal": "Alkolsüz bir kokteyl iste ve içinde ne olduğunu sor",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Olay yok; barmen mocktail listesini gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-022-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Barda alkolsüz içecek istemek",
+  "userRole": "Misafir",
+  "aiRole": "Barmen",
+  "goal": "Alkolsüz bir kokteyl iste ve içinde ne olduğunu sor",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Barmen \"Are you driving tonight?\" diye şaka yapar; neden içmediğini açıklamak zorunda olmadığını hissettirerek cevap vermen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-022-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Barda alkolsüz içecek istemek",
+  "userRole": "Misafir",
+  "aiRole": "Barmen",
+  "goal": "Alkolsüz bir kokteyl iste ve içinde ne olduğunu sor",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Yanındaki tanıdık \"Just one shot!\" diye ısrar edip seni grubun önünde zor durumda bırakır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-023-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Manavda kiloyla alışveriş",
+  "userRole": "Müşteri",
+  "aiRole": "Semt pazarındaki manav",
+  "goal": "Yarım kilo domates ve bir demet maydanoz al, olgunluğunu sor",
+  "functions": [
+   "sipariş",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; manav tartıp fiyatı söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-023-A2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Manavda kiloyla alışveriş",
+  "userRole": "Müşteri",
+  "aiRole": "Semt pazarındaki manav",
+  "goal": "Yarım kilo domates ve bir demet maydanoz al, olgunluğunu sor",
+  "functions": [
+   "sipariş",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Manav pound ile tartar; kiloya çevirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-023-B1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Manavda kiloyla alışveriş",
+  "userRole": "Müşteri",
+  "aiRole": "Semt pazarındaki manav",
+  "goal": "Yarım kilo domates ve bir demet maydanoz al, olgunluğunu sor",
+  "functions": [
+   "sipariş",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Manav domateslerin \"nearly ripe\" olduğunu söyler; bugün mü yarın mı yenebileceğini netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-024-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yemek kursunda şefe soru sormak",
+  "userRole": "Kursiyer",
+  "aiRole": "Yemek kursundaki şef",
+  "goal": "Hamurun neden kabarmadığını sor ve çözümü öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "anlamadığını söyleme"
+  ],
+  "twist": "Şef \"proof\" kelimesini kullanır; ne demek olduğunu sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-024-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yemek kursunda şefe soru sormak",
+  "userRole": "Kursiyer",
+  "aiRole": "Yemek kursundaki şef",
+  "goal": "Hamurun neden kabarmadığını sor ve çözümü öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "anlamadığını söyleme"
+  ],
+  "twist": "Şef açıklarken fırının alarmı çalar ve başka bir kursiyer araya girer",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-024-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yemek kursunda şefe soru sormak",
+  "userRole": "Kursiyer",
+  "aiRole": "Yemek kursundaki şef",
+  "goal": "Hamurun neden kabarmadığını sor ve çözümü öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "anlamadığını söyleme"
+  ],
+  "twist": "Konuşurken ölçüyü yanlış okuyup tuzu iki katı koyduğunu fark edersin; şefe itiraf edip kurtarma yolu sorman gerekir",
+  "twistType": "your-mistake",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "esprili",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-025-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda masa değiştirmek istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran şefgarsonu",
+  "goal": "Klima altındaki masadan sessiz bir köşeye geç",
+  "functions": [
+   "rica",
+   "şikâyet",
+   "nezaket"
+  ],
+  "twist": "Olay yok; şefgarson başka bir masa gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-025-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda masa değiştirmek istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran şefgarsonu",
+  "goal": "Klima altındaki masadan sessiz bir köşeye geç",
+  "functions": [
+   "rica",
+   "şikâyet",
+   "nezaket"
+  ],
+  "twist": "Boş masaların hepsi rezerve; şefgarson klimayı kısmayı önerir",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-025-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda masa değiştirmek istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran şefgarsonu",
+  "goal": "Klima altındaki masadan sessiz bir köşeye geç",
+  "functions": [
+   "rica",
+   "şikâyet",
+   "nezaket"
+  ],
+  "twist": "Şefgarson sadece \"minimum harcama\" şartı olan teras masasını önerir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-026-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Rezervasyonsuz kalabalık restoran",
+  "userRole": "Müşteri",
+  "aiRole": "Kapıdaki karşılama görevlisi",
+  "goal": "İki kişilik masa için ne kadar bekleyeceğini öğren ve adını listeye yazdır",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "karar verme"
+  ],
+  "twist": "Olay yok; görevli on dakika der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-026-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Rezervasyonsuz kalabalık restoran",
+  "userRole": "Müşteri",
+  "aiRole": "Kapıdaki karşılama görevlisi",
+  "goal": "İki kişilik masa için ne kadar bekleyeceğini öğren ve adını listeye yazdır",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "karar verme"
+  ],
+  "twist": "Görevli \"Could be a while\" der; dakika olarak sormanız gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-026-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Rezervasyonsuz kalabalık restoran",
+  "userRole": "Müşteri",
+  "aiRole": "Kapıdaki karşılama görevlisi",
+  "goal": "İki kişilik masa için ne kadar bekleyeceğini öğren ve adını listeye yazdır",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "karar verme"
+  ],
+  "twist": "Görevli barda yemek yemeyi ya da başka bir grupla ortak masayı önerir",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "pratik",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-027-B1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ofis buzdolabında yemeğin yenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yemeği yiyen iş arkadaşı",
+  "goal": "Yemeğinin yendiğini kibarca dile getir ve tekrar olmamasını sağla",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı kutuları karıştırdığını, kendi yemeğini sandığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-027-B2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ofis buzdolabında yemeğin yenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yemeği yiyen iş arkadaşı",
+  "goal": "Yemeğinin yendiğini kibarca dile getir ve tekrar olmamasını sağla",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı \"It was just sitting there for days\" diyerek suçu sana atar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-027-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ofis buzdolabında yemeğin yenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yemeği yiyen iş arkadaşı",
+  "goal": "Yemeğinin yendiğini kibarca dile getir ve tekrar olmamasını sağla",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Ortak sütü herkesin kullandığı ama senin aldığın ortaya çıkar; ortak kural önerirken kimseyi suçlamadan konuşman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "gergin",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-028-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ortak yemek davetine ne götüreceğini konuşmak",
+  "userRole": "Davetli",
+  "aiRole": "Davet sahibi arkadaş",
+  "goal": "Ne götürmen gerektiğini sor ve bir Türk yemeği öner",
+  "functions": [
+   "soru sorma",
+   "öneri",
+   "açıklama"
+  ],
+  "twist": "Olay yok; arkadaş tatlı getirmeni ister",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-028-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ortak yemek davetine ne götüreceğini konuşmak",
+  "userRole": "Davetli",
+  "aiRole": "Davet sahibi arkadaş",
+  "goal": "Ne götürmen gerektiğini sor ve bir Türk yemeği öner",
+  "functions": [
+   "soru sorma",
+   "öneri",
+   "açıklama"
+  ],
+  "twist": "Arkadaş 20 kişilik yemek yapmanı ve tarifini de yazmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-028-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ortak yemek davetine ne götüreceğini konuşmak",
+  "userRole": "Davetli",
+  "aiRole": "Davet sahibi arkadaş",
+  "goal": "Ne götürmen gerektiğini sor ve bir Türk yemeği öner",
+  "functions": [
+   "soru sorma",
+   "öneri",
+   "açıklama"
+  ],
+  "twist": "Arkadaş \"Bring whatever you like, no pressure\" der; aslında listede eksik olan şeyi ima ediyordur",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-029-A1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yerel birine sokak lezzetleri sormak",
+  "userRole": "Turist",
+  "aiRole": "Pazarda tezgâh açan yerel biri",
+  "goal": "Mutlaka denemen gereken bir sokak yemeğini ve yerini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; yerel kişi bir tezgâh gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "samimi",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-029-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yerel birine sokak lezzetleri sormak",
+  "userRole": "Turist",
+  "aiRole": "Pazarda tezgâh açan yerel biri",
+  "goal": "Mutlaka denemen gereken bir sokak yemeğini ve yerini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Kişi yemekten şehrin tarihine ve kendi ailesine geçer; kibarca konuya dönmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-029-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Yerel birine sokak lezzetleri sormak",
+  "userRole": "Turist",
+  "aiRole": "Pazarda tezgâh açan yerel biri",
+  "goal": "Mutlaka denemen gereken bir sokak yemeğini ve yerini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Kişi tezgâhın yerini tarif ederken \"opposite the old cinema\" der ama sinema artık yok",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-030-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kuryenin yanlış adrese gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek kuryesi",
+  "goal": "Telefonda kuryeye doğru adresi tarif et",
+  "functions": [
+   "yol tarifi",
+   "netleştirme",
+   "sabır"
+  ],
+  "twist": "Kurye sokak adını yanlış telaffuz eder; harf harf kontrol etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-030-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kuryenin yanlış adrese gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek kuryesi",
+  "goal": "Telefonda kuryeye doğru adresi tarif et",
+  "functions": [
+   "yol tarifi",
+   "netleştirme",
+   "sabır"
+  ],
+  "twist": "Görüşme sırasında kuryenin hattı kesilir ve geri aradığında baştan anlatman gerekir",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "stresli",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-030-B2-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Kuryenin yanlış adrese gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Yemek kuryesi",
+  "goal": "Telefonda kuryeye doğru adresi tarif et",
+  "functions": [
+   "yol tarifi",
+   "netleştirme",
+   "sabır"
+  ],
+  "twist": "Kurye yanlış adresin senin hatan olduğunu söyleyip yemeği aşağıda bırakmakla tehdit eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sinirli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-031-A2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ödeme ekranında bahşiş seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe kasiyeri",
+  "goal": "Tablet ekranındaki bahşiş seçeneklerini anla ve kendine uygun olanı seç",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "reddetme"
+  ],
+  "twist": "Olay yok; kasiyer \"No tip\" seçeneğini de gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-031-B1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ödeme ekranında bahşiş seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe kasiyeri",
+  "goal": "Tablet ekranındaki bahşiş seçeneklerini anla ve kendine uygun olanı seç",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "reddetme"
+  ],
+  "twist": "Ekranda %20, %25, %30 seçenekleri var; kasiyer seni izliyor ve sadece kahve aldın",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "beklentili",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-FOD-031-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ödeme ekranında bahşiş seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kafe kasiyeri",
+  "goal": "Tablet ekranındaki bahşiş seçeneklerini anla ve kendine uygun olanı seç",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "reddetme"
+  ],
+  "twist": "Arkadaşın self-servis bir yere %25 bahşiş vermeni eleştirir; bahşiş kültürü üzerine görüşünü savunman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "alaycı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-032-B2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Toplantı için yemek siparişi planlamak",
+  "userRole": "Etkinlik organizatörü",
+  "aiRole": "Catering firmasının satış sorumlusu",
+  "goal": "30 kişilik bir toplantı için farklı diyetlere uygun menü ve bütçe anlaşması yap",
+  "functions": [
+   "pazarlık",
+   "netleştirme",
+   "planlama"
+  ],
+  "twist": "Firma vegan seçeneği için ek bir şef gerektiğini ve fiyatın %15 artacağını söyler",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-032-C1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Toplantı için yemek siparişi planlamak",
+  "userRole": "Etkinlik organizatörü",
+  "aiRole": "Catering firmasının satış sorumlusu",
+  "goal": "30 kişilik bir toplantı için farklı diyetlere uygun menü ve bütçe anlaşması yap",
+  "functions": [
+   "pazarlık",
+   "netleştirme",
+   "planlama"
+  ],
+  "twist": "Satış sorumlusu sürekli pahalı paketi önerir ve bütçeni küçümser",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ukala",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-032-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Toplantı için yemek siparişi planlamak",
+  "userRole": "Etkinlik organizatörü",
+  "aiRole": "Catering firmasının satış sorumlusu",
+  "goal": "30 kişilik bir toplantı için farklı diyetlere uygun menü ve bütçe anlaşması yap",
+  "functions": [
+   "pazarlık",
+   "netleştirme",
+   "planlama"
+  ],
+  "twist": "Sorumlu alerjen etiketlemesi ve iptal politikası hakkında net yanıt vermekten kaçınır; yazılı teyit istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-033-B2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda kötü bir deneyimi yöneticiye anlatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran müdürü",
+  "goal": "Bir saat bekletildiğin akşamı sakin bir dille anlat ve makul bir telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Müdür çok yorgun olduğunu, iki aşçının hastalandığını anlatır ve gözleri dolar",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "bitkin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-033-C1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda kötü bir deneyimi yöneticiye anlatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran müdürü",
+  "goal": "Bir saat bekletildiğin akşamı sakin bir dille anlat ve makul bir telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Müdür hem özür dileyip hem de \"You should have booked earlier\" diyerek suçu sana atar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-033-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Restoranda kötü bir deneyimi yöneticiye anlatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Restoran müdürü",
+  "goal": "Bir saat bekletildiğin akşamı sakin bir dille anlat ve makul bir telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Müdür telafi olarak bir sonraki ziyarette bedava tatlı önerir; bunu yeterli bulmadığını kibarca ama net söylemen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-034-B1-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ev arkadaşlarıyla ortak market bütçesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Evdeki en tutumlu ev arkadaşı",
+  "goal": "Haftalık ortak market listesini ve harcama paylaşımını kararlaştır",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı senin pahalı kahveni ortak bütçeden almak istemez ama kendi organik ürünlerini listeye ekler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hesapçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-034-B2-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ev arkadaşlarıyla ortak market bütçesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Evdeki en tutumlu ev arkadaşı",
+  "goal": "Haftalık ortak market listesini ve harcama paylaşımını kararlaştır",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı her kalemi kuruşu kuruşuna tartışır ve geçen ayki fişleri çıkarır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-034-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Ev arkadaşlarıyla ortak market bütçesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Evdeki en tutumlu ev arkadaşı",
+  "goal": "Haftalık ortak market listesini ve harcama paylaşımını kararlaştır",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Bütçe konuşması evde kimin daha az temizlik yaptığı tartışmasına döner; ikisini ayırıp çözüm önermen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-035-B2-a",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Düğün yemeği için tadım randevusu",
+  "userRole": "Gelin ya da damadın yakını",
+  "aiRole": "Düğün salonunun yiyecek içecek müdürü",
+  "goal": "Tadımdaki yemekleri değerlendir ve menüde değişiklik iste",
+  "functions": [
+   "değerlendirme",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Müdür menüde domuz eti ve alkol soslu yemeklerin standart olduğunu söyler; misafirlerin hassasiyetini anlatman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-035-C1-b",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Düğün yemeği için tadım randevusu",
+  "userRole": "Gelin ya da damadın yakını",
+  "aiRole": "Düğün salonunun yiyecek içecek müdürü",
+  "goal": "Tadımdaki yemekleri değerlendir ve menüde değişiklik iste",
+  "functions": [
+   "değerlendirme",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Müdür değişiklik için ek ücret ister ve \"Most couples love it as it is\" diyerek seni vazgeçirmeye çalışır",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-FOD-035-C1-c",
+  "modality": "speaking",
+  "domain": "food",
+  "situation": "Düğün yemeği için tadım randevusu",
+  "userRole": "Gelin ya da damadın yakını",
+  "aiRole": "Düğün salonunun yiyecek içecek müdürü",
+  "goal": "Tadımdaki yemekleri değerlendir ve menüde değişiklik iste",
+  "functions": [
+   "değerlendirme",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Tadıma gelen akraban yemeklerin hepsini yüksek sesle eleştirir; hem müdürü hem akrabanı idare etmen gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-IN"
+  },
+  "length": "deep"
  }
 ]
