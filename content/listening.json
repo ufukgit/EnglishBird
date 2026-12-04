@@ -22824,5 +22824,5451 @@
    "lorry": "B1",
    "pounds": "B1"
   }
+ },
+ {
+  "id": "LIS-TRV-010",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Otel odası anahtarı",
+  "task": "Oda kaçıncı katta?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Here is your key. You're in room two-oh-five."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is it on the second floor?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes. The lift is on the left."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thank you. What time is breakfast?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "From seven to ten."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Oda numarası?",
+    "options": [
+     "205",
+     "250",
+     "25"
+    ]
+   },
+   {
+    "q": "Kahvaltı saat kaça kadar?",
+    "options": [
+     "10",
+     "7",
+     "11"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "two-oh-five": "?",
+   "lift": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-011",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Müze bileti",
+  "task": "Kaç bilet, ne kadar?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Two tickets, please. One adult and one child."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's twenty dollars for the adult and ten for the child."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Here you are."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thank you. The museum closes at five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç bilet?",
+    "options": [
+     "İki",
+     "Üç",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Müze saat kaçta kapanıyor?",
+    "options": [
+     "5",
+     "6",
+     "7"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-012",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Döviz bürosu",
+  "task": "Ne kadar para bozduruyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I want to change some money, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. How much?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Two hundred euros to dollars."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay. That's three hundred and twenty dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar euro?",
+    "options": [
+     "200",
+     "320",
+     "100"
+    ]
+   },
+   {
+    "q": "Kaç dolar aldı?",
+    "options": [
+     "320",
+     "200",
+     "230"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-013",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Plajda şezlong",
+  "task": "Şezlong ne kadar?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much is a sun bed?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ten euros for the day."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And an umbrella?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Five euros. So fifteen together."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şezlong günlük ne kadar?",
+    "options": [
+     "10 euro",
+     "15 euro",
+     "5 euro"
+    ]
+   },
+   {
+    "q": "Toplam?",
+    "options": [
+     "15 euro",
+     "10 euro",
+     "20 euro"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-014",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Fotoğraf rica etmek",
+  "task": "Ne rica ediyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, can you take a photo of us?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sure. Stand next to the fountain."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Smile! One, two, three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede duruyorlar?",
+    "options": [
+     "Çeşmenin yanında",
+     "Kapının önünde",
+     "Köprüde"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "fountain": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-015",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Otel wifi",
+  "task": "Şifre ne?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, what's the wifi password?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It's on your key card. \"Sunshine\" with a capital S."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks. Is it free?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, it's free for all guests."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şifre nerede yazıyor?",
+    "options": [
+     "Anahtar kartında",
+     "Odada",
+     "Resepsiyonda"
+    ]
+   },
+   {
+    "q": "Wifi ücretli mi?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece lobide ücretsiz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "wifi": "?",
+   "password": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-016",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Tur otobüsü",
+  "task": "Otobüs ne zaman kalkacak?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay everyone, we're stopping here for forty minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please be back at the bus at eleven thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There are toilets and a café near the car park."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mola ne kadar?",
+    "options": [
+     "40 dakika",
+     "14 dakika",
+     "30 dakika"
+    ]
+   },
+   {
+    "q": "Saat kaçta otobüste olmalılar?",
+    "options": [
+     "11:30",
+     "11:00",
+     "12:30"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "caf": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-017",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kale gezisi",
+  "task": "Nereden giriliyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Where is the entrance to the castle?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Go up these steps. The entrance is at the top."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is there a lift?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Sorry, no lift. Only steps."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Giriş nerede?",
+    "options": [
+     "Merdivenlerin tepesinde",
+     "Otoparkta",
+     "Arkada"
+    ]
+   },
+   {
+    "q": "Asansör var mı?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece hafta sonu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lift": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-018",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kartpostal",
+  "task": "Ne alıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How much are the postcards?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "One pound each, or five for four pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Five, please. And stamps?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Stamps for Turkey are two pounds each."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Beş kartpostal ne kadar?",
+    "options": [
+     "4 sterlin",
+     "5 sterlin",
+     "1 sterlin"
+    ]
+   },
+   {
+    "q": "Pul ne kadar?",
+    "options": [
+     "2 sterlin",
+     "1 sterlin",
+     "4 sterlin"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "postcards": "B1",
+   "pound": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-019",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hostelde oda",
+  "task": "Kaç kişilik oda?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi. Do you have a bed for tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, in a room with six beds. It's thirty dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is there a locker?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, but you need your own lock."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Odada kaç yatak?",
+    "options": [
+     "Altı",
+     "Dört",
+     "Sekiz"
+    ]
+   },
+   {
+    "q": "Dolap için ne lazım?",
+    "options": [
+     "Kendi kilidi",
+     "Anahtar",
+     "Para"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-020",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Tuvalet nerede",
+  "task": "Tuvalet nerede?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, where are the toilets?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Downstairs, next to the gift shop."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tuvalet nerede?",
+    "options": [
+     "Alt katta, hediyelik eşya dükkânının yanında",
+     "Üst katta",
+     "Dışarıda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-021",
+  "domain": "travel",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hava durumu",
+  "task": "Yarın hava nasıl?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What's the weather like tomorrow?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's sunny in the morning, but it rains in the afternoon."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So we can go to the beach in the morning?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, that's a good idea."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Öğleden sonra hava?",
+    "options": [
+     "Yağmurlu",
+     "Güneşli",
+     "Rüzgârlı"
+    ]
+   },
+   {
+    "q": "Plaja ne zaman gidebilirler?",
+    "options": [
+     "Sabah",
+     "Öğleden sonra",
+     "Akşam"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-022",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otel odası sorunu",
+  "task": "Ne sorun var?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, reception? The air conditioning in my room isn't working."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry. Which room are you in?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Room three-one-four."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll send someone up in ten minutes. If we can't fix it, we'll move you to another room."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Klima çalışmıyor",
+     "Duş bozuk",
+     "Oda kirli"
+    ]
+   },
+   {
+    "q": "Oda numarası?",
+    "options": [
+     "314",
+     "340",
+     "413"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "reception": "B1",
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-023",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Şehir turu",
+  "task": "Tur ne zaman, nereden?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd like to book a city tour for tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We have a morning tour at nine and an afternoon tour at two."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How long is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Three hours. It starts outside the town hall."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The morning one, please. Two people."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi turu seçti?",
+    "options": [
+     "Sabah 9",
+     "Öğleden sonra 2",
+     "Akşam"
+    ]
+   },
+   {
+    "q": "Tur nerede başlıyor?",
+    "options": [
+     "Belediye binasının önünde",
+     "Otelde",
+     "Müzede"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-024",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otelden çıkış",
+  "task": "Bavul nerede bırakılır?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We're checking out, but our flight isn't until the evening. Can we leave our bags here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course. We'll keep them in the luggage room."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Thank you. Can we pick them up at five?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Anytime before midnight. Here's your ticket."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uçuş ne zaman?",
+    "options": [
+     "Akşam",
+     "Sabah",
+     "Öğlen"
+    ]
+   },
+   {
+    "q": "Bavullar ne zamana kadar alınabilir?",
+    "options": [
+     "Gece yarısına kadar",
+     "Saat 5'e kadar",
+     "Öğlene kadar"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "luggage": "B1",
+   "anytime": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-025",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Tur şirketinden",
+  "task": "Tur neden değişti?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is Royal Tours. Your boat trip tomorrow is cancelled because of the weather."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The sea will be too rough."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You can come on Thursday instead, or we can give you your money back."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Please call us before six this evening."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iptal?",
+    "options": [
+     "Deniz çok dalgalı olacak",
+     "Tekne bozuk",
+     "Az kişi var"
+    ]
+   },
+   {
+    "q": "Seçeneklerden biri?",
+    "options": [
+     "Perşembe gitmek",
+     "Cuma gitmek",
+     "Otobüs turu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cancelled": "B1",
+   "rough": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-026",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yerel yemek önerisi",
+  "task": "Rehber ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We want to try some local food. Where should we go?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Go to the market behind the cathedral. There are lots of small stalls."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What should we try?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The fish soup. It's famous here. And it's cheap."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Market nerede?",
+    "options": [
+     "Katedralin arkasında",
+     "Limanda",
+     "İstasyonda"
+    ]
+   },
+   {
+    "q": "Ne önerildi?",
+    "options": [
+     "Balık çorbası",
+     "Pizza",
+     "Tatlı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "cathedral": "B2",
+   "stalls": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-027",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Müze kapanış",
+  "task": "Kaç dakika kaldı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Ladies and gentlemen, the museum will close in fifteen minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The gift shop will stay open until five thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please make your way to the exit. Thank you for visiting."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müze ne zaman kapanacak?",
+    "options": [
+     "15 dakika sonra",
+     "50 dakika sonra",
+     "5 dakika sonra"
+    ]
+   },
+   {
+    "q": "Hediye dükkânı saat kaça kadar açık?",
+    "options": [
+     "17:30",
+     "17:00",
+     "18:00"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gentlemen": "?",
+   "exit": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-028",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bisiklet turu",
+  "task": "Tur kaç kilometre?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How long is the bike tour?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's about twenty kilometres, along the river."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is it difficult? I don't ride very often."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, it's flat. And we stop for lunch halfway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tur kaç kilometre?",
+    "options": [
+     "Yaklaşık 20",
+     "12",
+     "40"
+    ]
+   },
+   {
+    "q": "Zor mu?",
+    "options": [
+     "Hayır, düz",
+     "Evet, çok tepe var",
+     "Orta"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "halfway": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-029",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otel kahvaltısı",
+  "task": "Kahvaltı odaya gelir mi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can we have breakfast in our room tomorrow?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes. Just fill in this card and hang it on your door before two am."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is it extra?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "There's a five-dollar charge for room service."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kart ne zamana kadar asılmalı?",
+    "options": [
+     "Gece 2'den önce",
+     "Sabah 7'den önce",
+     "Akşam"
+    ]
+   },
+   {
+    "q": "Ek ücret?",
+    "options": [
+     "5 dolar",
+     "Ücretsiz",
+     "15 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "hang": "B1",
+   "charge": "B1",
+   "service": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-030",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kamp alanı",
+  "task": "Ne sorulmuş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, we've booked a pitch for two nights."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Welcome. You're number fourteen, near the showers."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Great. Can we make a fire?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Only in the fire pits. And please be quiet after ten."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yer numarası?",
+    "options": [
+     "14",
+     "40",
+     "4"
+    ]
+   },
+   {
+    "q": "Ateş nerede yakılabilir?",
+    "options": [
+     "Ateş çukurlarında",
+     "Her yerde",
+     "Hiçbir yerde"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "pitch": "B2",
+   "pits": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-031",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Turist kartı",
+  "task": "Kart neleri kapsıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What's included in the city pass?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Free entry to twelve museums and all buses and trams."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How much is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Forty-five dollars for two days, or sixty for three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç müzeye ücretsiz?",
+    "options": [
+     "12",
+     "20",
+     "2"
+    ]
+   },
+   {
+    "q": "Üç günlük ne kadar?",
+    "options": [
+     "60 dolar",
+     "45 dolar",
+     "50 dolar"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "entry": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-032",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yürüyüş rotası",
+  "task": "Yol ne kadar sürer?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Which walk do you recommend to the waterfall?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The blue path. It's about two hours there and back."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do we need special shoes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Good trainers are fine, but take water. There's no shop."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi patika?",
+    "options": [
+     "Mavi",
+     "Kırmızı",
+     "Yeşil"
+    ]
+   },
+   {
+    "q": "Ne almalılar?",
+    "options": [
+     "Su",
+     "Harita",
+     "Yemek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "recommend": "B1",
+   "waterfall": "B1",
+   "trainers": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-033",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Kiralık daire sahibi",
+  "task": "Anahtar nerede?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, it's Anna, the owner of the flat. I'm sorry I can't meet you today."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The key is in a small box next to the front door. The code is four-nine-two-one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The wifi password is on the fridge. Enjoy your stay!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Anahtar nerede?",
+    "options": [
+     "Kapının yanındaki küçük kutuda",
+     "Komşuda",
+     "Paspasın altında"
+    ]
+   },
+   {
+    "q": "Kutu şifresi?",
+    "options": [
+     "4921",
+     "4912",
+     "9421"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "wifi": "?",
+   "password": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-034",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hediyelik eşya",
+  "task": "Ne alıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much is this little elephant?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Twelve dollars. It's handmade."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And the big one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Thirty. But for two, I can do thirty-five."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, two small ones, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Küçük fil ne kadar?",
+    "options": [
+     "12 dolar",
+     "30 dolar",
+     "35 dolar"
+    ]
+   },
+   {
+    "q": "Ne aldı?",
+    "options": [
+     "İki küçük fil",
+     "Bir büyük fil",
+     "Bir küçük bir büyük"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "handmade": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-035",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Plaj güvenliği",
+  "task": "Nerede yüzülmeli?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is it safe to swim here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Only between the red and yellow flags. The lifeguards watch that area."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What about over there?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, there are strong currents. Please don't swim there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede yüzülmeli?",
+    "options": [
+     "Kırmızı ve sarı bayraklar arasında",
+     "Her yerde",
+     "Kayalıklarda"
+    ]
+   },
+   {
+    "q": "Diğer yerde neden yüzülmez?",
+    "options": [
+     "Güçlü akıntı var",
+     "Köpekbalığı",
+     "Kirli"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "lifeguards": "B1",
+   "currents": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-036",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Gezi otobüsünde bilet",
+  "task": "Bilet ne kadar geçerli?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Is this the hop-on hop-off bus?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes. Tickets are valid for twenty-four hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can I get off and get on again?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "As many times as you like. There are twelve stops."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bilet ne kadar geçerli?",
+    "options": [
+     "24 saat",
+     "12 saat",
+     "2 gün"
+    ]
+   },
+   {
+    "q": "Kaç durak var?",
+    "options": [
+     "12",
+     "24",
+     "20"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "hop-on": "B1",
+   "hop-off": "B1",
+   "valid": "B2",
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-037",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Vize sorusu",
+  "task": "Vize gerekli mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do I need a visa to visit for two weeks?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "For Turkish passport holders, yes. You can apply online."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How long does it take?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Usually about ten days. Apply at least a month before you travel."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Vize nasıl alınır?",
+    "options": [
+     "Online",
+     "Havalimanında",
+     "Gerekmez"
+    ]
+   },
+   {
+    "q": "Ne zaman başvurmalı?",
+    "options": [
+     "En az bir ay önce",
+     "Bir hafta önce",
+     "Seyahat günü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "visa": "B1",
+   "passport": "B1",
+   "holders": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-038",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Otel havuzu",
+  "task": "Havuz ne zaman açık?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Good morning, guests. The swimming pool is open from eight am to eight pm."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Children under twelve must be with an adult."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Towels are available at the pool bar."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Havuz saat kaça kadar açık?",
+    "options": [
+     "20:00",
+     "18:00",
+     "22:00"
+    ]
+   },
+   {
+    "q": "Kaç yaş altı çocuklar yetişkinle olmalı?",
+    "options": [
+     "12",
+     "10",
+     "16"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-039",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tren istasyonundan otele",
+  "task": "Otel ne kadar uzakta?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, how far is the Park Hotel from here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's about a fifteen-minute walk, or two stops on the tram."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Which tram?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Number six. Get off at Rose Square."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yürüyerek ne kadar?",
+    "options": [
+     "15 dakika",
+     "50 dakika",
+     "5 dakika"
+    ]
+   },
+   {
+    "q": "Hangi tramvay?",
+    "options": [
+     "6",
+     "2",
+     "16"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-040",
+  "domain": "travel",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tatil planı",
+  "task": "Nereye, ne zaman?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Where are you going on holiday this year?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Bali, in July. Two weeks."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Lucky you! Is it your first time?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, second. I loved it last time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gidiyor?",
+    "options": [
+     "Bali",
+     "Tayland",
+     "Fiji"
+    ]
+   },
+   {
+    "q": "Ne kadar süre?",
+    "options": [
+     "İki hafta",
+     "Bir hafta",
+     "Bir ay"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "bali": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-041",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Overbooking otelde",
+  "task": "Otel ne teklif ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I have a reservation for three nights under the name Kaya."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm very sorry, Mr Kaya, but we've had a problem with our booking system and the hotel is full tonight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You're joking. I booked this two months ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I know, and I apologise. We've arranged a room for you at our sister hotel, five minutes away, at no cost. Tomorrow you can come back here, and we'll upgrade you to a suite."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Rezervasyon sistemi hatası, otel dolu",
+     "Oda kirli",
+     "İsim yanlış"
+    ]
+   },
+   {
+    "q": "Telafi ne?",
+    "options": [
+     "Bu gece kardeş otel, yarın süit",
+     "Para iadesi",
+     "İndirim"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "reservation": "B1",
+   "booking": "B1",
+   "arranged": "B1",
+   "upgrade": "B2",
+   "suite": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-042",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Rehberli müze turu",
+  "task": "Tur neyi kapsıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there a guided tour in English today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, at eleven and at three. It lasts about ninety minutes and covers the main collection."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Does it include the special exhibition?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, that needs a separate ticket. But you can visit it on your own after the tour."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tur ne kadar sürüyor?",
+    "options": [
+     "Yaklaşık 90 dakika",
+     "1 saat",
+     "2 saat"
+    ]
+   },
+   {
+    "q": "Özel sergi turda var mı?",
+    "options": [
+     "Hayır, ayrı bilet gerekli",
+     "Evet",
+     "Sadece sabah turunda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "guided": "B1",
+   "main": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-043",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Havalimanı oteli",
+  "task": "Mesajın amacı ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Sarah from the Airport Lodge. We see your flight lands at one in the morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Just to let you know, our reception closes at midnight, but there's a self check-in machine in the lobby."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You'll need the booking number and the card you paid with."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you have any problems, there's a phone next to the machine that connects to our night manager."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Resepsiyon ne zaman kapanıyor?",
+    "options": [
+     "Gece yarısı",
+     "Sabah 1'de",
+     "23:00'te"
+    ]
+   },
+   {
+    "q": "Makine için ne gerekli?",
+    "options": [
+     "Rezervasyon numarası ve ödeme kartı",
+     "Pasaport",
+     "Kod"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reception": "B1",
+   "lobby": "B2",
+   "booking": "B1",
+   "connects": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-044",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayıp cüzdan tatilde",
+  "task": "Ne yapmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I think my wallet was stolen on the beach. It had my cards and about a hundred euros."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm sorry. First, call your bank and cancel the cards. Then go to the police station and get a report."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Why do I need a police report?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "For your travel insurance. They won't pay without it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Cüzdanda ne vardı?",
+    "options": [
+     "Kartlar ve yaklaşık 100 euro",
+     "Pasaport",
+     "Telefon"
+    ]
+   },
+   {
+    "q": "Polis raporu neden gerekli?",
+    "options": [
+     "Seyahat sigortası için",
+     "Banka için",
+     "Otel için"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stolen": "?",
+   "cancel": "B1",
+   "insurance": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-045",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Tatil yeri karşılaştırma",
+  "task": "Hangisini seçiyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So, Croatia or Portugal? I can't decide."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Portugal's cheaper, and the food's amazing."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But Croatia has those islands. We could do a boat trip between them."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Flights to Croatia are almost double, though. Let's do Portugal this year and Croatia next year."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Portekiz'in avantajı?",
+    "options": [
+     "Ucuz ve yemekler harika",
+     "Adalar",
+     "Tekne turları"
+    ]
+   },
+   {
+    "q": "Hırvatistan'ın dezavantajı?",
+    "options": [
+     "Uçuşlar neredeyse iki kat pahalı",
+     "Sıcak",
+     "Kalabalık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "portugal": "?",
+   "amazing": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-046",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayak okulu",
+  "task": "Nasıl bir ders?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've never skied before. What lessons do you have for beginners?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We have group lessons every morning, from nine to twelve. Maximum eight people."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do I need to bring anything?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We can rent you skis, boots and a helmet. Just bring warm clothes and sunglasses."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Grup dersleri ne zaman?",
+    "options": [
+     "9–12 arası",
+     "12–3 arası",
+     "Akşam"
+    ]
+   },
+   {
+    "q": "Grupta en fazla kaç kişi?",
+    "options": [
+     "Sekiz",
+     "On",
+     "Altı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "boots": "B1",
+   "helmet": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-047",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Rehberden önemli bilgi",
+  "task": "Yarın program ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, everyone, a few things about tomorrow."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We leave the hotel at seven thirty sharp, so please have breakfast before."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Bring a hat and plenty of water. It's going to be over thirty-five degrees."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And remember, at the temple, shoulders and knees must be covered."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otelden saat kaçta çıkılacak?",
+    "options": [
+     "7:30",
+     "7:00",
+     "8:30"
+    ]
+   },
+   {
+    "q": "Tapınak için kural?",
+    "options": [
+     "Omuzlar ve dizler kapalı",
+     "Ayakkabı çıkarmak",
+     "Sessiz olmak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "sharp": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-048",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kiralık ev şikâyeti",
+  "task": "Ev sahibi ne diyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, we've just arrived at the apartment, but it hasn't been cleaned. There are dirty towels in the bathroom."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh no, I'm so sorry. The cleaner must have missed it. I'll send someone in an hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We're quite tired. Is there anything you can do now?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There are clean towels and sheets in the wardrobe in the hall. And I'll refund one night for the trouble."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Ev temizlenmemiş",
+     "Anahtar yok",
+     "Wifi çalışmıyor"
+    ]
+   },
+   {
+    "q": "Telafi ne?",
+    "options": [
+     "Bir gecelik ücret iadesi",
+     "İndirim kuponu",
+     "Başka ev"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "sheets": "B1",
+   "wardrobe": "B1",
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-049",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yerel festival",
+  "task": "Festival hakkında ne öğreniyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Why are all the streets decorated?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's the town festival. It starts tomorrow and goes on for five days."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What happens?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's a parade on the first day, live music every night, and fireworks on the last night."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fireworks! When exactly?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Saturday at midnight, over the harbour."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Festival kaç gün?",
+    "options": [
+     "Beş",
+     "Üç",
+     "Yedi"
+    ]
+   },
+   {
+    "q": "Havai fişek ne zaman?",
+    "options": [
+     "Cumartesi gece yarısı",
+     "Cuma akşamı",
+     "İlk gün"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "decorated": "B2",
+   "parade": "B2",
+   "fireworks": "B1",
+   "harbour": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-050",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Seyahat sigortası",
+  "task": "Ne kapsanıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Does this travel insurance cover medical costs abroad?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, up to two million dollars, including emergency flights home."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What about if my bag is stolen?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Belongings are covered up to fifteen hundred, but single items are limited to three hundred."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tıbbi masraf sınırı?",
+    "options": [
+     "2 milyon dolar",
+     "1,5 milyon",
+     "300 bin"
+    ]
+   },
+   {
+    "q": "Tek bir eşya için sınır?",
+    "options": [
+     "300 dolar",
+     "1.500 dolar",
+     "3.000 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "insurance": "B1",
+   "including": "B1",
+   "stolen": "?",
+   "belongings": "B2",
+   "limited": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-051",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Otel lobisinde turistler",
+  "task": "Neden şikâyet ediyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The photos online looked nothing like this. They said \"sea view\"."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Well, you can see the sea, technically. If you lean out of the window and look left."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm going to ask for a different room."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Good luck. The receptionist said they're fully booked."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şikâyet ne?",
+    "options": [
+     "Deniz manzarası yok sayılır",
+     "Oda küçük",
+     "Gürültü"
+    ]
+   },
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Otel tamamen dolu",
+     "Resepsiyon kapalı",
+     "Fiyat yüksek"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "technically": "B2",
+   "lean": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-052",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ada turuna kayıt",
+  "task": "Tur neleri içeriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What's included in the island tour?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The boat trip, lunch on the beach, and snorkelling equipment."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Are drinks included?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Water and soft drinks, yes. Alcoholic drinks you pay for on board."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How long is the whole trip?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "About seven hours. We're back around five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Turda olmayan?",
+    "options": [
+     "Alkollü içecekler",
+     "Öğle yemeği",
+     "Şnorkel ekipmanı"
+    ]
+   },
+   {
+    "q": "Tur ne kadar sürüyor?",
+    "options": [
+     "Yaklaşık 7 saat",
+     "5 saat",
+     "4 saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "snorkelling": "?",
+   "equipment": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-053",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Otel oda yükseltmesi",
+  "task": "Ne teklif ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I see it's your honeymoon. Congratulations!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thank you!"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We have a room with a balcony available. Normally it's an extra forty pounds a night, but I can give it to you for twenty."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's lovely. Yes, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden indirim?",
+    "options": [
+     "Balayında oldukları için",
+     "Uzun kalıyorlar",
+     "Hata yapıldı"
+    ]
+   },
+   {
+    "q": "Ne kadar ek ödeyecekler?",
+    "options": [
+     "Gecelik 20 sterlin",
+     "Gecelik 40 sterlin",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "honeymoon": "B1",
+   "available": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-054",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Kaybolma",
+  "task": "Ne oldu?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "On our trip to Venice, my phone died on the second day, so we had no map."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We tried to find our hotel for over an hour. Every street looked the same, and every bridge too."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In the end, we asked a woman selling fruit. She didn't speak English, but she walked us there herself."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Now I always carry a paper map. Just in case."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden haritası yoktu?",
+    "options": [
+     "Telefonun şarjı bitti",
+     "Haritayı kaybetti",
+     "İnternet yoktu"
+    ]
+   },
+   {
+    "q": "Kim yardım etti?",
+    "options": [
+     "Meyve satan bir kadın",
+     "Polis",
+     "Otel çalışanı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRV-055",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Otelde yangın talimatı",
+  "task": "Yangında ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In case of fire, a loud alarm will sound throughout the building."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Leave your room immediately. Don't stop to collect your belongings, and don't use the lifts."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Follow the green signs to the nearest stairs. The meeting point is in the car park opposite the main entrance."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please report to a member of staff so we know you're safe."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kullanılmamalı?",
+    "options": [
+     "Asansör",
+     "Merdiven",
+     "Yan çıkış"
+    ]
+   },
+   {
+    "q": "Toplanma yeri?",
+    "options": [
+     "Ana girişin karşısındaki otopark",
+     "Lobi",
+     "Havuz kenarı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "loud": "B1",
+   "throughout": "B1",
+   "immediately": "B1",
+   "belongings": "B2",
+   "lifts": "B1",
+   "main": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-056",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Otel rezervasyon hattı",
+  "task": "Mevcut rezervasyonu değiştirmek için?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you for calling Seaside Resorts. For new reservations, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To change or cancel an existing reservation, press two. Please note that cancellations within forty-eight hours of arrival may be charged."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For our spa and restaurant, press three."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For directions to the resort, press four."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Değişiklik için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "q": "Hangi iptaller ücretli olabilir?",
+    "options": [
+     "Varıştan 48 saat önceki",
+     "Bir hafta önceki",
+     "Hepsi"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reservations": "B1",
+   "press": "B1",
+   "cancel": "B1",
+   "existing": "B2",
+   "reservation": "B1",
+   "cancellations": "?",
+   "arrival": "B1",
+   "charged": "B1",
+   "spa": "B2",
+   "resort": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-057",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yerel rehber önerisi",
+  "task": "Ne öneriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've got one free day. What would you do?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Skip the main beach, it's packed. Take the coastal walk to Little Bay instead."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How far is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "About an hour and a half. There's a small café there that does the best fish tacos in town."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi atlamalarını öneriyor?",
+    "options": [
+     "Ana plajı",
+     "Kıyı yürüyüşünü",
+     "Kafeyi"
+    ]
+   },
+   {
+    "q": "Yürüyüş ne kadar?",
+    "options": [
+     "Yaklaşık bir buçuk saat",
+     "Yarım saat",
+     "Üç saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "skip": "B2",
+   "main": "B1",
+   "packed": "B2",
+   "coastal": "B1",
+   "caf": "?",
+   "tacos": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-058",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Yurt dışındaki arkadaştan",
+  "task": "Neden aradı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hey! It's Priya. I just heard you're coming to Delhi next month. That's amazing!"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You have to stay with us, at least for a few nights. We have a spare room."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Also, don't book a hotel tour of the old city. My brother can take you, he knows all the best food places."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Call me back when you know your dates."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne teklif ediyor?",
+    "options": [
+     "Evlerinde kalmayı",
+     "Otel ayarlamayı",
+     "Havalimanından almayı"
+    ]
+   },
+   {
+    "q": "Eski şehri kim gezdirecek?",
+    "options": [
+     "Kardeşi",
+     "Kendisi",
+     "Bir rehber"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "amazing": "B1",
+   "spare": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-059",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Turist dolandırıcılığı uyarısı",
+  "task": "Ne konusunda uyarıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Before you go out, a quick warning. Near the main square, people will try to put a bracelet on your wrist as a \"gift\"."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And then?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then they ask for money, quite aggressively. Just keep your hands in your pockets and walk on."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Good to know. Anything else?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Only use the official yellow taxis. The others charge three times as much."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bilekliğin amacı?",
+    "options": [
+     "Sonra para istemek",
+     "Hediye",
+     "Reklam"
+    ]
+   },
+   {
+    "q": "Hangi taksiler kullanılmalı?",
+    "options": [
+     "Resmi sarı taksiler",
+     "Herhangi biri",
+     "Siyah taksiler"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "warning": "B1",
+   "main": "B1",
+   "bracelet": "B1",
+   "wrist": "B1",
+   "aggressively": "B2",
+   "charge": "B1",
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-060",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uzun yol treni yataklı vagon",
+  "task": "Kompartıman nasıl?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This is your sleeper cabin. There are two beds, and the bathroom is at the end of the carriage."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What time do we arrive?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "At six forty tomorrow morning. I'll knock on your door at six."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Is breakfast included?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Coffee and a pastry, yes. They'll be served in the cabin."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Banyo nerede?",
+    "options": [
+     "Vagonun sonunda",
+     "Kabinde",
+     "Yan vagonda"
+    ]
+   },
+   {
+    "q": "Saat kaçta kapıyı çalacak?",
+    "options": [
+     "6:00",
+     "6:40",
+     "7:00"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cabin": "B1",
+   "carriage": "B1",
+   "pastry": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-061",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Otel restoranı",
+  "task": "Ne öğreniyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is the hotel restaurant open for dinner?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, from seven. But I'd recommend booking, it gets busy at weekends."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can I book for eight o'clock, two people?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Eight is full, I'm afraid. I can do seven thirty or nine."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Seven thirty, then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden rezervasyon öneriliyor?",
+    "options": [
+     "Hafta sonu kalabalık",
+     "Az masa var",
+     "Kural"
+    ]
+   },
+   {
+    "q": "Hangi saati aldı?",
+    "options": [
+     "19:30",
+     "20:00",
+     "21:00"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "recommend": "B1",
+   "booking": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-062",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Safari",
+  "task": "Ne görmeyi umuyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How early do we need to leave for the safari?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Five am. The animals are most active at sunrise, before it gets hot."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What are we likely to see?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Elephants and giraffes, almost certainly. Lions, if we're lucky. Nothing's guaranteed, they're wild."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden sabah 5?",
+    "options": [
+     "Hayvanlar gün doğumunda aktif",
+     "Trafik",
+     "Rehber meşgul"
+    ]
+   },
+   {
+    "q": "Ne kesin değil?",
+    "options": [
+     "Aslan görmek",
+     "Fil görmek",
+     "Zürafa görmek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "safari": "B1",
+   "active": "B1",
+   "sunrise": "B1",
+   "giraffes": "B1",
+   "guaranteed": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-063",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Tatil türü",
+  "task": "Kim ne tercih ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I want a holiday where I do absolutely nothing. A beach, a book, and a cocktail."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd go crazy after two days. I need to explore, see museums, walk around."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can do that at home."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Not really. Somewhere new makes me feel awake. Maybe we should go somewhere that has both."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Hiçbir şey yapmadan dinlenmek",
+     "Müze gezmek",
+     "Spor"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "İkisi de olan bir yer",
+     "Ayrı tatil",
+     "Evde kalmak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "absolutely": "B1",
+   "cocktail": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-064",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yurt dışında doktor",
+  "task": "Otel ne öneriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My son has a high temperature. Is there a doctor nearby?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There's a clinic two streets away, open until eight. Or the hotel can call a doctor to the room."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How much does that cost?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "About a hundred and fifty dollars. But keep the receipt for your insurance."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Klinik ne zamana kadar açık?",
+    "options": [
+     "20:00",
+     "18:00",
+     "22:00"
+    ]
+   },
+   {
+    "q": "Odaya doktor çağırmak ne kadar?",
+    "options": [
+     "Yaklaşık 150 dolar",
+     "50 dolar",
+     "Ücretsiz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "nearby": "B1",
+   "clinic": "B1",
+   "insurance": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-065",
+  "domain": "travel",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayıp kamera",
+  "task": "Kamera nerede kaldı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, I think I left my camera on the tour bus this afternoon."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Which tour were you on?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The two o'clock one to the caves."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let me check. Yes, the driver found a black camera under seat twelve. You can collect it at our office tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi tur?",
+    "options": [
+     "Saat 2'deki mağara turu",
+     "Sabah turu",
+     "Akşam turu"
+    ]
+   },
+   {
+    "q": "Kamera nerede bulundu?",
+    "options": [
+     "12 numaralı koltuğun altında",
+     "Mağarada",
+     "Otelde"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "caves": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-066",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Otel ücreti itirazı",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There's a charge on my bill for the minibar, but I didn't take anything from it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The system shows two bottles of water and a chocolate bar were removed on Tuesday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I moved them to make room for my medication, which needs to be kept cold. I put them back."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ah, the minibar has sensors. If items are lifted, it charges automatically. I'll remove it from your bill."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ücret neden çıkmış?",
+    "options": [
+     "Minibardaki sensör ürünlerin kaldırıldığını algılamış",
+     "Bir şey içilmiş",
+     "Hata"
+    ]
+   },
+   {
+    "q": "Ürünleri neden çıkarmış?",
+    "options": [
+     "İlacı için yer açmak",
+     "Yemek için",
+     "Yanlışlıkla"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "charge": "B1",
+   "minibar": "?",
+   "removed": "C1",
+   "medication": "B2",
+   "sensors": "?",
+   "lifted": "B1",
+   "charges": "B1",
+   "remove": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-067",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tur sözleşmesi değişikliği",
+  "task": "Müşteri ne istiyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We booked a seven-day tour with a stay in Florence, and now the itinerary says Florence has been replaced by Pisa."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, unfortunately the hotel in Florence cancelled our group booking."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Florence was the main reason we chose this tour. Pisa is not the same thing."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I completely understand. You can either take a partial refund for that part of the trip, or cancel the whole tour with a full refund."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd like to see the partial refund amount in writing before I decide."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne değişti?",
+    "options": [
+     "Floransa yerine Pisa",
+     "Tarihler",
+     "Otel kalitesi"
+    ]
+   },
+   {
+    "q": "Neden önemli?",
+    "options": [
+     "Turu Floransa için seçmişlerdi",
+     "Pisa pahalı",
+     "Uçuş değişti"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "itinerary": "C1",
+   "cancelled": "B1",
+   "booking": "B1",
+   "florence": "?",
+   "main": "B1",
+   "completely": "B1",
+   "partial": "B1",
+   "refund": "B1",
+   "cancel": "B1",
+   "amount": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-068",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Ev değişimi",
+  "task": "Ne öneriliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Mark. We've been matched with you on the home exchange website."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Our dates are flexible, but the last two weeks of January would be ideal. That's our summer holiday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "In return, we'd love to stay in your place in Istanbul sometime in spring."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Our house is near the beach, it sleeps four, and there's a car you'd be welcome to use."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne öneriliyor?",
+    "options": [
+     "Ev değişimi",
+     "Ev kiralama",
+     "Ev satışı"
+    ]
+   },
+   {
+    "q": "Hangi tarihler ideal?",
+    "options": [
+     "Ocak'ın son iki haftası",
+     "Şubat başı",
+     "Bahar"
+    ]
+   },
+   {
+    "q": "Ek olarak ne sunuluyor?",
+    "options": [
+     "Araba",
+     "Tekne",
+     "Bisiklet"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "flexible": "B2",
+   "sometime": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-069",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kalabalık turistik yer",
+  "task": "Rehber neyi açıklıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Why do we need a timed ticket? It's just a cathedral."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Last year they had over three million visitors. Without time slots, people were queuing for four hours in the sun."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Fair enough. What if we miss our slot?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You have a fifteen-minute window. After that, they may not let you in, so let's not stop for coffee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden saatli bilet?",
+    "options": [
+     "Çok kalabalık, uzun kuyruklar",
+     "Fiyat",
+     "Güvenlik"
+    ]
+   },
+   {
+    "q": "Ne kadar tolerans var?",
+    "options": [
+     "15 dakika",
+     "4 saat",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cathedral": "B2",
+   "slots": "B1",
+   "queuing": "B1",
+   "slot": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-070",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Aşırı turizm",
+  "task": "Hangi sorun tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In parts of Barcelona, locals have been protesting against tourists. Some people find that shocking."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I don't. Rents have gone through the roof because so many flats are now holiday lets."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But tourism brings in billions. Lots of locals depend on it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sure, but the benefits and the costs land on different people. Hotel owners get rich, and the teacher can't afford to live in the city."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kiraları ne artırmış?",
+    "options": [
+     "Dairelerin tatil kiralığına dönmesi",
+     "Yeni oteller",
+     "Enflasyon"
+    ]
+   },
+   {
+    "q": "B'nin asıl argümanı?",
+    "options": [
+     "Fayda ve maliyet farklı insanlara düşüyor",
+     "Turizm zararsız",
+     "Turistler kaba"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "protesting": "B1",
+   "shocking": "B1",
+   "tourism": "B1",
+   "billions": "B2",
+   "benefits": "B1",
+   "afford": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-071",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Uçuş kaçtı, otel lazım",
+  "task": "Ne oluyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We missed our connection because our first flight was late. The next one isn't until tomorrow afternoon."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, as it was the airline's delay, we'll provide a hotel and meals."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Our bags, though. They've been checked through to the final destination."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "They'll stay in the system. I'll give you an overnight kit with a toothbrush and a T-shirt."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's something, I suppose."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden bağlantıyı kaçırdılar?",
+    "options": [
+     "İlk uçuş gecikti",
+     "Geç geldiler",
+     "Kapı değişti"
+    ]
+   },
+   {
+    "q": "Bavullar ne olacak?",
+    "options": [
+     "Sistemde kalacak",
+     "Teslim edilecek",
+     "Kayıp"
+    ]
+   },
+   {
+    "q": "Ne verilecek?",
+    "options": [
+     "Gece seti: diş fırçası ve tişört",
+     "Para",
+     "Yeni bavul"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "connection": "B1",
+   "airline": "B1",
+   "destination": "B1",
+   "overnight": "B1",
+   "suppose": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-072",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Seyahat acentesi toplantısı",
+  "task": "Hangi değişim konuşuluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Bookings for big package holidays are down twelve percent this year."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What's growing?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Small group trips, under twelve people, with local guides. People want something that feels personal."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then let's pilot three of those this autumn. Portugal, Morocco and Vietnam."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Agreed. We'll need local partners in each place by the end of next month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Paket tatiller ne kadar düştü?",
+    "options": [
+     "Yüzde 12",
+     "Yüzde 20",
+     "Yüzde 2"
+    ]
+   },
+   {
+    "q": "Ne büyüyor?",
+    "options": [
+     "Yerel rehberli küçük grup turları",
+     "Lüks oteller",
+     "Gemi turları"
+    ]
+   },
+   {
+    "q": "Hangi ülkeler?",
+    "options": [
+     "Portekiz, Fas, Vietnam",
+     "İspanya, Mısır, Tayland",
+     "İtalya, Türkiye, Japonya"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "bookings": "B1",
+   "package": "B1",
+   "percent": "B1",
+   "growing": "B2",
+   "guides": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-073",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Otelde gürültü",
+  "task": "Misafir ne talep ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm in room four-twelve, and there's a party going on next door. It's one in the morning."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm so sorry. I'll send security up to speak to them right away."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's what you said an hour ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You're right, and I apologise. Would you like to move to a quieter room on the top floor? I can have the key ready in five minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes. And I'd like that noted on my bill."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. Tonight's stay will be complimentary."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Saat kaç?",
+    "options": [
+     "Gece 1",
+     "Gece 12",
+     "Sabah 2"
+    ]
+   },
+   {
+    "q": "Otel ne teklif ediyor?",
+    "options": [
+     "Üst katta sessiz oda ve bu gece ücretsiz",
+     "İndirim",
+     "Kulak tıkacı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "security": "B1",
+   "complimentary": "C1"
+  }
+ },
+ {
+  "id": "LIS-TRV-074",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gönüllü turizm",
+  "task": "Neden şüpheli?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm thinking of volunteering in an orphanage abroad for two weeks."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd be careful. Some of those programmes do more harm than good."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How can helping children be harmful?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Short-term volunteers come and go, and the kids get attached and then abandoned, again and again. Some places even keep kids there to attract paying volunteers."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I had no idea."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden uyarıyor?",
+    "options": [
+     "Bazı programlar zarar verebilir",
+     "Pahalı",
+     "Tehlikeli"
+    ]
+   },
+   {
+    "q": "Kısa süreli gönüllülüğün sorunu?",
+    "options": [
+     "Çocuklar bağlanıp tekrar terk ediliyor",
+     "Dil sorunu",
+     "Yorucu"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "volunteering": "B1",
+   "orphanage": "?",
+   "short-term": "B1",
+   "volunteers": "B1",
+   "attached": "B2",
+   "abandoned": "B2",
+   "attract": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-075",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Tren grevinde yolculuk",
+  "task": "Ne öğrendi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We were stuck in a small town in France because of a train strike. No trains for two days."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "At first I was furious. Then the owner of the guesthouse invited us to a village dinner that night."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We ended up staying three days, learning to make cheese from her neighbour."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It's the trip I talk about most, and none of it was planned."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden mahsur kaldılar?",
+    "options": [
+     "Tren grevi",
+     "Kar",
+     "Kayıp pasaport"
+    ]
+   },
+   {
+    "q": "Ne öğrendiler?",
+    "options": [
+     "Peynir yapmayı",
+     "Ekmek yapmayı",
+     "Şarap yapmayı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stuck": "B1",
+   "furious": "B2",
+   "guesthouse": "?",
+   "learning": "B2",
+   "none": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-076",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Bavul limitleri",
+  "task": "Havayolu ne istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your cabin bag is too big for this flight. It'll need to go in the hold."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It fit last time."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This is a smaller aircraft. The limit's different. There's a sixty-dollar fee."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sixty? Can I take some things out and put them in my backpack?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You can try, but the bag itself is too large, not too heavy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kabin bagajı çok büyük",
+     "Çok ağır",
+     "Yasak eşya"
+    ]
+   },
+   {
+    "q": "Neden önceki uçuşta sorun yoktu?",
+    "options": [
+     "Bu uçak daha küçük",
+     "Kural değişti",
+     "Görevli farklı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cabin": "B1",
+   "aircraft": "B2",
+   "limit": "B1",
+   "backpack": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-077",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Milli park uyarısı",
+  "task": "Ziyaretçiler ne yapmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Visitors are advised that due to extreme fire danger, all walking trails in the western section of the park are closed today."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The visitor centre, lookout points and the eastern loop remain open."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please carry at least three litres of water per person, and leave the park immediately if you see or smell smoke."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden yollar kapalı?",
+    "options": [
+     "Aşırı yangın tehlikesi",
+     "Sel",
+     "Bakım"
+    ]
+   },
+   {
+    "q": "Kişi başı ne kadar su?",
+    "options": [
+     "En az 3 litre",
+     "1 litre",
+     "5 litre"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "extreme": "B1",
+   "trails": "B1",
+   "western": "B2",
+   "lookout": "?",
+   "eastern": "B1",
+   "loop": "?",
+   "per": "B1",
+   "immediately": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-078",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kültürel hata",
+  "task": "Ne yanlış yaptı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think I offended our host last night."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What happened?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "When she served the food, I started eating straight away. Everyone else waited for the oldest person at the table to start."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ah. Small thing, but it matters here. Apologise lightly, and she'll appreciate that you noticed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne hata yaptı?",
+    "options": [
+     "En yaşlıdan önce yemeye başladı",
+     "Yemeği beğenmedi",
+     "Geç kaldı"
+    ]
+   },
+   {
+    "q": "B'nin tavsiyesi?",
+    "options": [
+     "Hafifçe özür dilemek",
+     "Hediye almak",
+     "Hiçbir şey yapmamak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "offended": "B2",
+   "lightly": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-079",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Uzun yol sürüşü planı",
+  "task": "Nasıl bir plan yapıyorlar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The drive from Sydney to Melbourne is about nine hours. Do you want to do it in one go?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'd rather not. Let's stop halfway, in Albury, and see a bit of the countryside."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, and we swap every two hours?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Definitely. And no driving after dark in the country. Kangaroos are a real danger at dusk."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sürüş kaç saat?",
+    "options": [
+     "Yaklaşık 9",
+     "6",
+     "12"
+    ]
+   },
+   {
+    "q": "Neden karanlıkta sürmüyorlar?",
+    "options": [
+     "Kangurular tehlike",
+     "Yollar karanlık",
+     "Yorgunluk"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "halfway": "?",
+   "swap": "C1",
+   "definitely": "B1",
+   "dusk": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-080",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Butik otel sahibi",
+  "task": "Sahip ne öneriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Welcome! Is this your first time in the valley?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It is. We've only got two days. What shouldn't we miss?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Honestly, skip the big wineries on the main road. They're like factories. Go to the small family ones up the hill. Call ahead, they're often the owners themselves."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Can you recommend one?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The Russo family. Tell them I sent you. They'll open something special."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi atlamalarını öneriyor?",
+    "options": [
+     "Ana yoldaki büyük şaraphaneleri",
+     "Küçük aileleri",
+     "Vadi turunu"
+    ]
+   },
+   {
+    "q": "Neden önceden aramalılar?",
+    "options": [
+     "Sahipleri kendisi olabiliyor",
+     "Kapalı olabilir",
+     "Pahalı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "honestly": "B1",
+   "skip": "B2",
+   "wineries": "?",
+   "main": "B1",
+   "recommend": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-081",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Havalimanında aile kavgası",
+  "task": "Neden tartışıyorlar?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I told you we should have left an hour earlier."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And I told you the traffic would be fine. Which it was, until the accident."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Well, now we've got twenty minutes and a security queue that goes round the building."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Let's ask if there's a fast track. Some airports let you through if your flight's about to close."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç kaldılar?",
+    "options": [
+     "Yolda kaza vardı",
+     "Uyuyakaldılar",
+     "Pasaport unutuldu"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Hızlı geçiş var mı diye sormak",
+     "Sonraki uçuşu beklemek",
+     "Taksiye binmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "security": "B1",
+   "queue": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-082",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kiralık evde gizli ücret",
+  "task": "Ne itiraz ediliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The listing said a hundred and twenty a night, but the total is nearly double."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That includes the cleaning fee, the service fee and local taxes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The cleaning fee is a hundred and fifty for a three-night stay. That's absurd."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I agree, it's high. A lot of guests have complained. You could message the host and ask if they'll reduce it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Gecelik ilan fiyatı?",
+    "options": [
+     "120",
+     "150",
+     "240"
+    ]
+   },
+   {
+    "q": "Temizlik ücreti?",
+    "options": [
+     "150",
+     "120",
+     "50"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "total": "B1",
+   "service": "B1",
+   "taxes": "B1",
+   "absurd": "B2",
+   "reduce": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-083",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Seyahat ve karbon",
+  "task": "Konuşmacılar nasıl ayrışıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've decided to stop flying for holidays. One long-haul trip wipes out a year of cycling to work."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Admirable, but isn't that a luxury position? You live in Europe. Everything's a train ride away."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's true, it's easier for me. But I'm not telling anyone else what to do."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Except you sort of are, by making it a moral stance. People with family on another continent can't just stop."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fair. I'd distinguish between visiting family and flying to Bali for a week because it's cheap."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden uçmayı bırakmış?",
+    "options": [
+     "Uzun yolculuğun karbon etkisi",
+     "Korku",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Avrupa'da yaşamak bir ayrıcalık",
+     "Trenler pahalı",
+     "Uçmak güvenli"
+    ]
+   },
+   {
+    "q": "A'nın ayrımı?",
+    "options": [
+     "Aile ziyareti ile ucuz tatil uçuşu",
+     "İş ve tatil",
+     "Kısa ve uzun"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "long-haul": "?",
+   "wipes": "B2",
+   "admirable": "B2",
+   "luxury": "B1",
+   "sort": "B1",
+   "moral": "B1",
+   "stance": "?",
+   "distinguish": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-084",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Otel müdürüyle şikâyet",
+  "task": "Müdür neyi kabul ediyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've stayed here eleven times, and this is the first time I've felt genuinely let down."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm sorry to hear that. What happened?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The spa was closed without notice, the restaurant was \"fully booked\" for residents, and the room I requested in advance went to someone else."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Individually, each of those has an explanation. Collectively, you're right, it's not the experience we promise."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I don't want explanations. I want to know it won't happen again."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then let me be straightforward. We've had staff shortages since the summer. I'm addressing it, but it's not fixed yet. For this stay, I'll waive the room charge."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaçıncı kez kalıyor?",
+    "options": [
+     "11",
+     "1",
+     "7"
+    ]
+   },
+   {
+    "q": "Müdür neyi itiraf ediyor?",
+    "options": [
+     "Yaz başından beri personel eksikliği",
+     "Sistem hatası",
+     "Hiçbir şey"
+    ]
+   },
+   {
+    "q": "Telafi?",
+    "options": [
+     "Oda ücretinden feragat",
+     "Spa kuponu",
+     "Gelecek konaklamada indirim"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "times": "B2",
+   "genuinely": "B2",
+   "spa": "B2",
+   "residents": "B1",
+   "advance": "B1",
+   "individually": "B1",
+   "straightforward": "B2",
+   "shortages": "B1",
+   "fixed": "B2",
+   "waive": "?",
+   "charge": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-085",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Yalnız seyahat",
+  "task": "Anlatıcının vardığı sonuç ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The first time I travelled alone, I was thirty-four, recently divorced, and slightly terrified."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For the first few days, I ate dinner with my phone propped up in front of me, like a shield."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Then one evening in Lisbon, the battery died. I had no choice but to look up, and an elderly couple at the next table started asking me about my trip."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I realised I'd been protecting myself from exactly the thing I'd come for."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk yolculukta yaş?",
+    "options": [
+     "34",
+     "43",
+     "24"
+    ]
+   },
+   {
+    "q": "Telefon ne işe yarıyordu?",
+    "options": [
+     "Kalkan gibi korunmaya",
+     "Harita olarak",
+     "Fotoğraf için"
+    ]
+   },
+   {
+    "q": "Ana fikir?",
+    "options": [
+     "Asıl aradığı şeyden kaçıyordu",
+     "Yalnız seyahat tehlikeli",
+     "Telefon gereksiz"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "divorced": "B1",
+   "slightly": "B1",
+   "terrified": "B1",
+   "propped": "C1",
+   "shield": "B2",
+   "protecting": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-086",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Turizm bakanlığı stratejisi",
+  "task": "Hangi gerilim var?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The data's clear. Visitors who stay longer spend less per day but more overall, and they spread their money further from the capital."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But the airlines and the big hotels want volume. More arrivals, shorter stays."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Which concentrates the pressure on three or four sites that are already at capacity."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "So what's your proposal? We can't tell people how long to stay."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No, but we can make it attractive. Regional rail passes, longer visa-free stays, marketing the smaller towns."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uzun kalan ziyaretçiler?",
+    "options": [
+     "Günlük az ama toplamda çok harcıyor",
+     "Daha az harcıyor",
+     "Sadece başkentte kalıyor"
+    ]
+   },
+   {
+    "q": "Kimler hacim istiyor?",
+    "options": [
+     "Havayolları ve büyük oteller",
+     "Küçük kasabalar",
+     "Bakanlık"
+    ]
+   },
+   {
+    "q": "A'nın önerisi?",
+    "options": [
+     "Bölgesel tren kartı, uzun vizesiz kalış, küçük kasabaların tanıtımı",
+     "Kota",
+     "Vergi"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "data": "B2",
+   "per": "B1",
+   "overall": "B2",
+   "airlines": "B1",
+   "volume": "B1",
+   "arrivals": "B1",
+   "capacity": "B1",
+   "proposal": "B1",
+   "rail": "B1",
+   "visa-free": "B1",
+   "marketing": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-087",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Yerel rehberle etik",
+  "task": "Rehber neyi ima ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can we take photos in the village?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of the landscape, of course. Of people, I'd ask first. Some are happy to, some find it uncomfortable."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Should we offer money?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a delicate one. It can turn every encounter into a transaction. If you want to give back, buy something from the cooperative. The money goes to everyone, not just whoever was photographed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İnsanların fotoğrafı için?",
+    "options": [
+     "Önce izin istemek",
+     "Serbest",
+     "Yasak"
+    ]
+   },
+   {
+    "q": "Neden para vermek sorunlu?",
+    "options": [
+     "Her karşılaşmayı alışverişe dönüştürebilir",
+     "Yasak",
+     "Hakaret"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Kooperatiften alışveriş yapmak",
+     "Bahşiş",
+     "Hediye"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "delicate": "B1",
+   "encounter": "B1",
+   "transaction": "?",
+   "cooperative": "B2",
+   "whoever": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-088",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Kayıp pasaport konsolosluk",
+  "task": "Mesajda ne bildiriliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Good afternoon, this is the consular section returning your call about your lost passport."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We can issue an emergency travel document, which is valid for a single journey home. It can usually be ready within forty-eight hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You'll need to bring a police report, two passport photos, and any form of ID you still have, even a photocopy."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please note, the emergency document may not be accepted for transit through some countries, so check your route carefully."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Acil belge ne için geçerli?",
+    "options": [
+     "Eve tek yolculuk",
+     "Tüm seyahatler",
+     "Altı ay"
+    ]
+   },
+   {
+    "q": "Ne getirilmeli?",
+    "options": [
+     "Polis raporu, iki fotoğraf, kimlik",
+     "Sadece fotoğraf",
+     "Uçak bileti"
+    ]
+   },
+   {
+    "q": "Dikkat edilmesi gereken?",
+    "options": [
+     "Bazı ülkelerden transitte kabul edilmeyebilir",
+     "Pahalı",
+     "Gecikebilir"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "consular": "?",
+   "passport": "B1",
+   "document": "B1",
+   "valid": "B2",
+   "photocopy": "B1",
+   "transit": "C1",
+   "route": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-089",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Seyahat yazarlığı",
+  "task": "Ne eleştiriliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've stopped reading most travel writing. It's either \"ten hidden gems\" listicles or rich people discovering themselves in poor countries."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's a bit harsh. There's still serious work being done."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There is, but it's buried. The algorithm rewards the listicle, not the six-thousand-word essay on how a fishing town is changing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "So the problem isn't the writers. It's what we choose to click on."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Both, probably. It's a feedback loop."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi eleştiriyor?",
+    "options": [
+     "Liste yazıları ve kendini keşfetme hikâyeleri",
+     "Rehber kitaplar",
+     "Fotoğraflar"
+    ]
+   },
+   {
+    "q": "B'nin vardığı sonuç?",
+    "options": [
+     "Sorun okuyucuların ne tıkladığı",
+     "Yazarlar kötü",
+     "İnternet kötü"
+    ]
+   },
+   {
+    "q": "A'nın son cümlesinin anlamı?",
+    "options": [
+     "İkisi birbirini besleyen bir döngü",
+     "Çözüm yok",
+     "Yazarlar suçlu"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "hidden": "B1",
+   "gems": "C1",
+   "listicles": "?",
+   "harsh": "?",
+   "serious": "B1",
+   "algorithm": "?",
+   "rewards": "B1",
+   "listicle": "?",
+   "feedback": "B2",
+   "loop": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-090",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Tur rehberi ve zor müşteri",
+  "task": "Rehber durumu nasıl yönetiyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I paid for a private tour, and we've spent forty minutes in a shop that obviously pays you commission."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I understand your frustration, and I'm sorry. The shop stop is part of the company's standard itinerary."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I didn't sign up for a standard itinerary."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You're right, you booked private. Let's skip the second shop entirely, and I'll add the old harbour, which isn't usually on the route. You'll have it practically to yourselves at this time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri neden kızgın?",
+    "options": [
+     "Komisyonlu dükkânda 40 dakika geçti",
+     "Rehber geç kaldı",
+     "Hava kötü"
+    ]
+   },
+   {
+    "q": "Rehberin çözümü?",
+    "options": [
+     "İkinci dükkânı atlayıp eski limanı eklemek",
+     "Para iadesi",
+     "Turu bitirmek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "obviously": "B1",
+   "commission": "B2",
+   "frustration": "B1",
+   "standard": "B1",
+   "itinerary": "C1",
+   "skip": "B2",
+   "entirely": "B1",
+   "harbour": "B1",
+   "route": "B2",
+   "practically": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-091",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Dijital göçebeler",
+  "task": "Hangi etki tartışılıyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Digital nomads are often presented as a win for cities like Lisbon or Mexico City. Spending, skills, culture."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "And for some businesses, they are. But they earn in dollars or euros and spend in local currency, which pushes up prices for everyone else."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's true of any wealthy migrant group, though."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The difference is speed and scale. A neighbourhood can change completely in three or four years, and local people have very little say in it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Göçebelerin sağladığı?",
+    "options": [
+     "Harcama, beceri, kültür",
+     "Ucuz iş gücü",
+     "Turizm vergisi"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Fiyatları herkes için artırıyorlar",
+     "Vergi ödemiyorlar",
+     "Kültürü bozuyorlar"
+    ]
+   },
+   {
+    "q": "Farkı ne?",
+    "options": [
+     "Hız ve ölçek",
+     "Gelir",
+     "Dil"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "digital": "B1",
+   "nomads": "B2",
+   "currency": "B1",
+   "wealthy": "B2",
+   "migrant": "?",
+   "neighbourhood": "B1",
+   "completely": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-092",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Antik alanda kural ihlali",
+  "task": "Görevli neyi açıklıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, sir, I need to ask you to step back behind the rope."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm only touching the wall. It's survived two thousand years."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It has, but it's survived two thousand years without ten thousand hands a day. The oils from skin wear away the carvings. You can see it on the lower sections."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I hadn't thought of that. Sorry."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ziyaretçi ne yapıyordu?",
+    "options": [
+     "Duvara dokunuyordu",
+     "Fotoğraf çekiyordu",
+     "Yemek yiyordu"
+    ]
+   },
+   {
+    "q": "Görevlinin açıklaması?",
+    "options": [
+     "Ellerdeki yağ oymaları aşındırıyor",
+     "Duvar düşebilir",
+     "Kural böyle"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "skin": "B1",
+   "carvings": "?",
+   "lower": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-093",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "overheard",
+  "title": "Kafede iki gezgin",
+  "task": "Hangi gerilim seziliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So you're really not coming to Vietnam with us?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I've been thinking about it, and I just need a bit of time on my own. Nothing personal."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It feels a bit personal, honestly. We planned this together."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I know. And I'm sorry. But if I come, I'll just be in a bad mood the whole time, which isn't fair on you either."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. I'm disappointed, but I'd rather you were honest."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne istiyor?",
+    "options": [
+     "Biraz yalnız kalmak",
+     "Başka yere gitmek",
+     "Eve dönmek"
+    ]
+   },
+   {
+    "q": "A'nın tepkisi?",
+    "options": [
+     "Hayal kırıklığı ama dürüstlüğe saygı",
+     "Öfke",
+     "Kayıtsızlık"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "honestly": "B1",
+   "honest": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-094",
+  "domain": "travel",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Otel zinciri yapay zekâ resepsiyon",
+  "task": "Hangi kaygı dile getiriliyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The automated check-in trial cut queue times by sixty percent. Guests rate it highly for speed."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "For speed, yes. But the comments about \"feeling welcomed\" dropped noticeably."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Which matters less for business travellers on a one-night stay."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Agreed, but it matters enormously for our leisure guests, and they're seventy percent of revenue."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then perhaps a hybrid. Automated by default, but a human always visible in the lobby."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kuyruk süresi ne kadar azaldı?",
+    "options": [
+     "Yüzde 60",
+     "Yüzde 70",
+     "Yüzde 16"
+    ]
+   },
+   {
+    "q": "B'nin kaygısı?",
+    "options": [
+     "\"Hoş karşılanma\" hissi azaldı",
+     "Maliyet",
+     "Teknik hatalar"
+    ]
+   },
+   {
+    "q": "Uzlaşma?",
+    "options": [
+     "Varsayılan otomatik, lobide her zaman bir insan",
+     "Tamamen otomatik",
+     "Eski sisteme dönmek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "automated": "C2",
+   "trial": "B2",
+   "queue": "B1",
+   "times": "B2",
+   "percent": "B1",
+   "highly": "B1",
+   "comments": "B1",
+   "noticeably": "?",
+   "enormously": "C1",
+   "revenue": "B2",
+   "hybrid": "B2",
+   "default": "?",
+   "visible": "B1",
+   "lobby": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRV-095",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Vize başvuru merkezi",
+  "task": "Randevu için ne yapılmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Welcome to the Visa Application Centre. Please note that we do not make decisions on visa applications. Decisions are made by the embassy."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "To book or change an appointment, please use our website. Appointments cannot be booked by phone."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "To track an application, press one and enter the fourteen-digit reference number."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For information about required documents, press two."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Randevu nasıl alınır?",
+    "options": [
+     "Web sitesinden",
+     "Telefonla",
+     "Elçilikten"
+    ]
+   },
+   {
+    "q": "Başvuru takibi için ne gerekli?",
+    "options": [
+     "14 haneli referans numarası",
+     "Pasaport",
+     "Randevu kodu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "decisions": "B1",
+   "visa": "B1",
+   "applications": "B1",
+   "embassy": "B2",
+   "cannot": "?",
+   "application": "B1",
+   "press": "B1",
+   "fourteen-digit": "?",
+   "reference": "B2",
+   "required": "B1",
+   "documents": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-096",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tekne kiralama",
+  "task": "Şirket neyi soruyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We'd like to rent a small boat for the day. Do we need a licence?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "For boats under fifteen horsepower, no. Anything bigger, yes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The smaller ones are fine. Are there places we can't go?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Stay inside the bay. Past the lighthouse the currents get strong, and the insurance doesn't cover you out there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ehliyet ne zaman gerekli?",
+    "options": [
+     "15 beygirden büyük teknelerde",
+     "Her zaman",
+     "Hiçbir zaman"
+    ]
+   },
+   {
+    "q": "Nereye gidilmemeli?",
+    "options": [
+     "Deniz fenerinin ötesine",
+     "Koya",
+     "Limana"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "horsepower": "?",
+   "bigger": "?",
+   "lighthouse": "?",
+   "currents": "B1",
+   "insurance": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-097",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Tur operatöründen sağlık uyarısı",
+  "task": "Yolcular ne yapmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Explore Asia with an important update for your trip next month."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Health authorities now recommend a vaccination against Japanese encephalitis for travellers spending time in rural areas, which includes days six to nine of your itinerary."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The vaccine requires two doses, twenty-eight days apart, so please speak to your doctor this week if you'd like to have it."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This is a recommendation, not a requirement."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne öneriliyor?",
+    "options": [
+     "Japon ensefaliti aşısı",
+     "Sıtma ilacı",
+     "Seyahat sigortası"
+    ]
+   },
+   {
+    "q": "Dozlar arası süre?",
+    "options": [
+     "28 gün",
+     "9 gün",
+     "6 gün"
+    ]
+   },
+   {
+    "q": "Zorunlu mu?",
+    "options": [
+     "Hayır, öneri",
+     "Evet",
+     "Sadece çocuklar için"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "update": "B1",
+   "authorities": "B1",
+   "recommend": "B1",
+   "vaccination": "?",
+   "encephalitis": "?",
+   "rural": "B2",
+   "itinerary": "C1",
+   "vaccine": "B2",
+   "requires": "B1",
+   "doses": "B2",
+   "recommendation": "B2",
+   "requirement": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRV-098",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Rehber kitap mı uygulama mı",
+  "task": "Kim neyi savunuyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I still buy a paper guidebook for every trip. People think I'm mad."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I just use apps and reviews. They're more up to date."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "More up to date, maybe, but they all send you to the same five places. Every café in the top ten is packed with tourists."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "True. Maybe the best tip is to walk two streets away from wherever the app tells you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Uygulamalar herkesi aynı yerlere gönderiyor",
+     "Kitap ucuz",
+     "İnternet yok"
+    ]
+   },
+   {
+    "q": "B'nin son önerisi?",
+    "options": [
+     "Uygulamanın dediği yerden iki sokak öteye gitmek",
+     "Kitap almak",
+     "Yerel rehber"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "apps": "?",
+   "caf": "?",
+   "packed": "B2",
+   "wherever": "B1",
+   "app": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-099",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Otel ve yanlış tarih",
+  "task": "Kim hata yapmış?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm sorry, but I don't have a reservation for you tonight. Your booking starts tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That can't be right. I booked for the fifth."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The confirmation email you received says the sixth. I can show you."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Oh no, you're right. I must have clicked the wrong date. Do you have anything for tonight?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Only a suite, I'm afraid, at two hundred and eighty."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'll take it. It's my own fault."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rezervasyon hangi gün başlıyor?",
+    "options": [
+     "6'sı",
+     "5'i",
+     "Bugün"
+    ]
+   },
+   {
+    "q": "Hata kimin?",
+    "options": [
+     "Misafirin",
+     "Otelin",
+     "Sitenin"
+    ]
+   },
+   {
+    "q": "Bu gece ne kalıyor?",
+    "options": [
+     "Sadece süit",
+     "Standart oda",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "reservation": "B1",
+   "booking": "B1",
+   "fifth": "B1",
+   "confirmation": "B1",
+   "sixth": "?",
+   "suite": "?"
+  }
+ },
+ {
+  "id": "LIS-TRV-100",
+  "domain": "travel",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gezide iklim uyarısı",
+  "task": "Rehber neyi değiştiriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Change of plan for this afternoon, I'm afraid. It's forty-one degrees, and the ruins have no shade at all."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So we're not going?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'll go at six, when it's cooler. The light's better for photos anyway. This afternoon, I'd suggest the museum. It's air-conditioned."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sıcaklık kaç?",
+    "options": [
+     "41",
+     "31",
+     "14"
+    ]
+   },
+   {
+    "q": "Harabelere ne zaman gidecekler?",
+    "options": [
+     "Saat 6'da",
+     "Hemen",
+     "Yarın sabah"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
  }
 ]

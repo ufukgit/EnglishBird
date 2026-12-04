@@ -1,0 +1,854 @@
+# Dinleme metinleri — 8: travel (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## travel
+@ A1 | dialogue | Otel odası anahtarı | Oda kaçıncı katta? | en-GB | slow | none
+A: Here is your key. You're in room two-oh-five.
+B: Is it on the second floor?
+A: Yes. The lift is on the left.
+B: Thank you. What time is breakfast?
+A: From seven to ten.
+? Oda numarası? | 205 | 250 | 25
+? Kahvaltı saat kaça kadar? | 10 | 7 | 11
+! 1
+
+@ A1 | dialogue | Müze bileti | Kaç bilet, ne kadar? | en-US | slow | none
+A: Two tickets, please. One adult and one child.
+B: That's twenty dollars for the adult and ten for the child.
+A: Here you are.
+B: Thank you. The museum closes at five.
+? Kaç bilet? | İki | Üç | Bir
+? Müze saat kaçta kapanıyor? | 5 | 6 | 7
+! 1
+
+@ A1 | dialogue | Döviz bürosu | Ne kadar para bozduruyor? | en-AU | slow | none
+A: I want to change some money, please.
+B: Sure. How much?
+A: Two hundred euros to dollars.
+B: Okay. That's three hundred and twenty dollars.
+? Ne kadar euro? | 200 | 320 | 100
+? Kaç dolar aldı? | 320 | 200 | 230
+! 3
+
+@ A1 | dialogue | Plajda şezlong | Şezlong ne kadar? | en-IN | slow | street
+A: How much is a sun bed?
+B(en-GB): Ten euros for the day.
+A: And an umbrella?
+B(en-GB): Five euros. So fifteen together.
+? Şezlong günlük ne kadar? | 10 euro | 15 euro | 5 euro
+? Toplam? | 15 euro | 10 euro | 20 euro
+! 1
+
+@ A1 | dialogue | Fotoğraf rica etmek | Ne rica ediyor? | en-GB | slow | street
+A: Excuse me, can you take a photo of us?
+B: Sure. Stand next to the fountain.
+A: Thank you!
+B: Smile! One, two, three.
+? Nerede duruyorlar? | Çeşmenin yanında | Kapının önünde | Köprüde
+! 1
+
+@ A1 | dialogue | Otel wifi | Şifre ne? | en-US | slow | none
+A: Excuse me, what's the wifi password?
+B: It's on your key card. "Sunshine" with a capital S.
+A: Thanks. Is it free?
+B: Yes, it's free for all guests.
+? Şifre nerede yazıyor? | Anahtar kartında | Odada | Resepsiyonda
+? Wifi ücretli mi? | Hayır | Evet | Sadece lobide ücretsiz
+! 2
+
+@ A1 | announcement | Tur otobüsü | Otobüs ne zaman kalkacak? | en-AU | slow | none
+A: Okay everyone, we're stopping here for forty minutes.
+A: Please be back at the bus at eleven thirty.
+A: There are toilets and a café near the car park.
+? Mola ne kadar? | 40 dakika | 14 dakika | 30 dakika
+? Saat kaçta otobüste olmalılar? | 11:30 | 11:00 | 12:30
+! 2
+
+@ A1 | dialogue | Kale gezisi | Nereden giriliyor? | en-IN | slow | none
+A: Where is the entrance to the castle?
+B: Go up these steps. The entrance is at the top.
+A: Is there a lift?
+B: Sorry, no lift. Only steps.
+? Giriş nerede? | Merdivenlerin tepesinde | Otoparkta | Arkada
+? Asansör var mı? | Hayır | Evet | Sadece hafta sonu
+! 2
+
+@ A1 | dialogue | Kartpostal | Ne alıyor? | en-GB | slow | none
+A: How much are the postcards?
+B: One pound each, or five for four pounds.
+A: Five, please. And stamps?
+B: Stamps for Turkey are two pounds each.
+? Beş kartpostal ne kadar? | 4 sterlin | 5 sterlin | 1 sterlin
+? Pul ne kadar? | 2 sterlin | 1 sterlin | 4 sterlin
+! 1
+
+@ A1 | dialogue | Hostelde oda | Kaç kişilik oda? | en-AU | slow | none
+A: Hi. Do you have a bed for tonight?
+B: Yes, in a room with six beds. It's thirty dollars.
+A: Is there a locker?
+B: Yes, but you need your own lock.
+? Odada kaç yatak? | Altı | Dört | Sekiz
+? Dolap için ne lazım? | Kendi kilidi | Anahtar | Para
+! 2
+
+@ A1 | dialogue | Tuvalet nerede | Tuvalet nerede? | en-US | slow | none
+A: Excuse me, where are the toilets?
+B: Downstairs, next to the gift shop.
+A: Thank you.
+? Tuvalet nerede? | Alt katta, hediyelik eşya dükkânının yanında | Üst katta | Dışarıda
+! 2
+
+@ A1 | dialogue | Hava durumu | Yarın hava nasıl? | en-GB | slow | none
+A: What's the weather like tomorrow?
+B: It's sunny in the morning, but it rains in the afternoon.
+A: So we can go to the beach in the morning?
+B: Yes, that's a good idea.
+? Öğleden sonra hava? | Yağmurlu | Güneşli | Rüzgârlı
+? Plaja ne zaman gidebilirler? | Sabah | Öğleden sonra | Akşam
+! 2
+
+@ A2 | dialogue | Otel odası sorunu | Ne sorun var? | en-GB | normal | none
+A: Hello, reception? The air conditioning in my room isn't working.
+B: I'm sorry. Which room are you in?
+A: Room three-one-four.
+B: I'll send someone up in ten minutes. If we can't fix it, we'll move you to another room.
+? Sorun ne? | Klima çalışmıyor | Duş bozuk | Oda kirli
+? Oda numarası? | 314 | 340 | 413
+! 4
+
+@ A2 | dialogue | Şehir turu | Tur ne zaman, nereden? | en-US | normal | street
+A: I'd like to book a city tour for tomorrow.
+B: We have a morning tour at nine and an afternoon tour at two.
+A: How long is it?
+B: Three hours. It starts outside the town hall.
+A: The morning one, please. Two people.
+? Hangi turu seçti? | Sabah 9 | Öğleden sonra 2 | Akşam
+? Tur nerede başlıyor? | Belediye binasının önünde | Otelde | Müzede
+! 2
+
+@ A2 | dialogue | Otelden çıkış | Bavul nerede bırakılır? | en-AU | normal | none
+A: We're checking out, but our flight isn't until the evening. Can we leave our bags here?
+B: Of course. We'll keep them in the luggage room.
+A: Thank you. Can we pick them up at five?
+B: Anytime before midnight. Here's your ticket.
+? Uçuş ne zaman? | Akşam | Sabah | Öğlen
+? Bavullar ne zamana kadar alınabilir? | Gece yarısına kadar | Saat 5'e kadar | Öğlene kadar
+! 1
+
+@ A2 | voicemail | Tur şirketinden | Tur neden değişti? | en-IN | normal | none
+A: Hello, this is Royal Tours. Your boat trip tomorrow is cancelled because of the weather.
+A: The sea will be too rough.
+A: You can come on Thursday instead, or we can give you your money back.
+A: Please call us before six this evening.
+? Neden iptal? | Deniz çok dalgalı olacak | Tekne bozuk | Az kişi var
+? Seçeneklerden biri? | Perşembe gitmek | Cuma gitmek | Otobüs turu
+! 2
+
+@ A2 | dialogue | Yerel yemek önerisi | Rehber ne öneriyor? | en-GB | normal | street
+A: We want to try some local food. Where should we go?
+B: Go to the market behind the cathedral. There are lots of small stalls.
+A: What should we try?
+B: The fish soup. It's famous here. And it's cheap.
+? Market nerede? | Katedralin arkasında | Limanda | İstasyonda
+? Ne önerildi? | Balık çorbası | Pizza | Tatlı
+! 1
+
+@ A2 | announcement | Müze kapanış | Kaç dakika kaldı? | en-US | normal | none
+A: Ladies and gentlemen, the museum will close in fifteen minutes.
+A: The gift shop will stay open until five thirty.
+A: Please make your way to the exit. Thank you for visiting.
+? Müze ne zaman kapanacak? | 15 dakika sonra | 50 dakika sonra | 5 dakika sonra
+? Hediye dükkânı saat kaça kadar açık? | 17:30 | 17:00 | 18:00
+! 1
+
+@ A2 | dialogue | Bisiklet turu | Tur kaç kilometre? | en-AU | normal | street
+A: How long is the bike tour?
+B: It's about twenty kilometres, along the river.
+A: Is it difficult? I don't ride very often.
+B: No, it's flat. And we stop for lunch halfway.
+? Tur kaç kilometre? | Yaklaşık 20 | 12 | 40
+? Zor mu? | Hayır, düz | Evet, çok tepe var | Orta
+! 1
+
+@ A2 | dialogue | Otel kahvaltısı | Kahvaltı odaya gelir mi? | en-IN | normal | none
+A: Can we have breakfast in our room tomorrow?
+B: Yes. Just fill in this card and hang it on your door before two am.
+A: Is it extra?
+B: There's a five-dollar charge for room service.
+? Kart ne zamana kadar asılmalı? | Gece 2'den önce | Sabah 7'den önce | Akşam
+? Ek ücret? | 5 dolar | Ücretsiz | 15 dolar
+! 2
+
+@ A2 | dialogue | Kamp alanı | Ne sorulmuş? | en-GB | normal | none
+A: Hi, we've booked a pitch for two nights.
+B: Welcome. You're number fourteen, near the showers.
+A: Great. Can we make a fire?
+B: Only in the fire pits. And please be quiet after ten.
+? Yer numarası? | 14 | 40 | 4
+? Ateş nerede yakılabilir? | Ateş çukurlarında | Her yerde | Hiçbir yerde
+! 2
+
+@ A2 | dialogue | Turist kartı | Kart neleri kapsıyor? | en-US | normal | none
+A: What's included in the city pass?
+B: Free entry to twelve museums and all buses and trams.
+A: How much is it?
+B: Forty-five dollars for two days, or sixty for three.
+? Kaç müzeye ücretsiz? | 12 | 20 | 2
+? Üç günlük ne kadar? | 60 dolar | 45 dolar | 50 dolar
+! 1
+
+@ A2 | dialogue | Yürüyüş rotası | Yol ne kadar sürer? | en-AU | normal | none
+A: Which walk do you recommend to the waterfall?
+B: The blue path. It's about two hours there and back.
+A: Do we need special shoes?
+B: Good trainers are fine, but take water. There's no shop.
+? Hangi patika? | Mavi | Kırmızı | Yeşil
+? Ne almalılar? | Su | Harita | Yemek
+! 2
+
+@ A2 | voicemail | Kiralık daire sahibi | Anahtar nerede? | en-GB | normal | none
+A: Hi, it's Anna, the owner of the flat. I'm sorry I can't meet you today.
+A: The key is in a small box next to the front door. The code is four-nine-two-one.
+A: The wifi password is on the fridge. Enjoy your stay!
+? Anahtar nerede? | Kapının yanındaki küçük kutuda | Komşuda | Paspasın altında
+? Kutu şifresi? | 4921 | 4912 | 9421
+! 2
+
+@ A2 | dialogue | Hediyelik eşya | Ne alıyor? | en-IN | normal | street
+A: How much is this little elephant?
+B: Twelve dollars. It's handmade.
+A: And the big one?
+B: Thirty. But for two, I can do thirty-five.
+A: Okay, two small ones, please.
+? Küçük fil ne kadar? | 12 dolar | 30 dolar | 35 dolar
+? Ne aldı? | İki küçük fil | Bir büyük fil | Bir küçük bir büyük
+! 1
+
+@ A2 | dialogue | Plaj güvenliği | Nerede yüzülmeli? | en-AU | normal | street
+A: Is it safe to swim here?
+B: Only between the red and yellow flags. The lifeguards watch that area.
+A: What about over there?
+B: No, there are strong currents. Please don't swim there.
+? Nerede yüzülmeli? | Kırmızı ve sarı bayraklar arasında | Her yerde | Kayalıklarda
+? Diğer yerde neden yüzülmez? | Güçlü akıntı var | Köpekbalığı | Kirli
+! 1
+
+@ A2 | dialogue | Gezi otobüsünde bilet | Bilet ne kadar geçerli? | en-GB | normal | street
+A: Is this the hop-on hop-off bus?
+B: Yes. Tickets are valid for twenty-four hours.
+A: Can I get off and get on again?
+B: As many times as you like. There are twelve stops.
+? Bilet ne kadar geçerli? | 24 saat | 12 saat | 2 gün
+? Kaç durak var? | 12 | 24 | 20
+! 2
+
+@ A2 | dialogue | Vize sorusu | Vize gerekli mi? | en-US | normal | office
+A: Do I need a visa to visit for two weeks?
+B: For Turkish passport holders, yes. You can apply online.
+A: How long does it take?
+B: Usually about ten days. Apply at least a month before you travel.
+? Vize nasıl alınır? | Online | Havalimanında | Gerekmez
+? Ne zaman başvurmalı? | En az bir ay önce | Bir hafta önce | Seyahat günü
+! 2
+
+@ A2 | announcement | Otel havuzu | Havuz ne zaman açık? | en-IN | normal | none
+A: Good morning, guests. The swimming pool is open from eight am to eight pm.
+A: Children under twelve must be with an adult.
+A: Towels are available at the pool bar.
+? Havuz saat kaça kadar açık? | 20:00 | 18:00 | 22:00
+? Kaç yaş altı çocuklar yetişkinle olmalı? | 12 | 10 | 16
+! 1
+
+@ A2 | dialogue | Tren istasyonundan otele | Otel ne kadar uzakta? | en-GB | normal | station
+A: Excuse me, how far is the Park Hotel from here?
+B: It's about a fifteen-minute walk, or two stops on the tram.
+A: Which tram?
+B: Number six. Get off at Rose Square.
+? Yürüyerek ne kadar? | 15 dakika | 50 dakika | 5 dakika
+? Hangi tramvay? | 6 | 2 | 16
+! 1
+
+@ A2 | dialogue | Tatil planı | Nereye, ne zaman? | en-AU | normal | none
+A: Where are you going on holiday this year?
+B: Bali, in July. Two weeks.
+A: Lucky you! Is it your first time?
+B: No, second. I loved it last time.
+? Nereye gidiyor? | Bali | Tayland | Fiji
+? Ne kadar süre? | İki hafta | Bir hafta | Bir ay
+! 1
+
+@ B1 | dialogue | Overbooking otelde | Otel ne teklif ediyor? | en-GB | normal | none
+A: I have a reservation for three nights under the name Kaya.
+B: I'm very sorry, Mr Kaya, but we've had a problem with our booking system and the hotel is full tonight.
+A: You're joking. I booked this two months ago.
+B: I know, and I apologise. We've arranged a room for you at our sister hotel, five minutes away, at no cost. Tomorrow you can come back here, and we'll upgrade you to a suite.
+? Sorun ne? | Rezervasyon sistemi hatası, otel dolu | Oda kirli | İsim yanlış
+? Telafi ne? | Bu gece kardeş otel, yarın süit | Para iadesi | İndirim
+! 4
+
+@ B1 | dialogue | Rehberli müze turu | Tur neyi kapsıyor? | en-US | normal | none
+A: Is there a guided tour in English today?
+B: Yes, at eleven and at three. It lasts about ninety minutes and covers the main collection.
+A: Does it include the special exhibition?
+B: No, that needs a separate ticket. But you can visit it on your own after the tour.
+? Tur ne kadar sürüyor? | Yaklaşık 90 dakika | 1 saat | 2 saat
+? Özel sergi turda var mı? | Hayır, ayrı bilet gerekli | Evet | Sadece sabah turunda
+! 2
+
+@ B1 | voicemail | Havalimanı oteli | Mesajın amacı ne? | en-AU | normal | none
+A: Hi, this is Sarah from the Airport Lodge. We see your flight lands at one in the morning.
+A: Just to let you know, our reception closes at midnight, but there's a self check-in machine in the lobby.
+A: You'll need the booking number and the card you paid with.
+A: If you have any problems, there's a phone next to the machine that connects to our night manager.
+? Resepsiyon ne zaman kapanıyor? | Gece yarısı | Sabah 1'de | 23:00'te
+? Makine için ne gerekli? | Rezervasyon numarası ve ödeme kartı | Pasaport | Kod
+! 2
+
+@ B1 | dialogue | Kayıp cüzdan tatilde | Ne yapmalı? | en-IN | normal | street
+A: I think my wallet was stolen on the beach. It had my cards and about a hundred euros.
+B: I'm sorry. First, call your bank and cancel the cards. Then go to the police station and get a report.
+A: Why do I need a police report?
+B: For your travel insurance. They won't pay without it.
+? Cüzdanda ne vardı? | Kartlar ve yaklaşık 100 euro | Pasaport | Telefon
+? Polis raporu neden gerekli? | Seyahat sigortası için | Banka için | Otel için
+! 2
+
+@ B1 | dialogue | Tatil yeri karşılaştırma | Hangisini seçiyorlar? | en-GB | normal | none
+A: So, Croatia or Portugal? I can't decide.
+B: Portugal's cheaper, and the food's amazing.
+A: But Croatia has those islands. We could do a boat trip between them.
+B: Flights to Croatia are almost double, though. Let's do Portugal this year and Croatia next year.
+? Portekiz'in avantajı? | Ucuz ve yemekler harika | Adalar | Tekne turları
+? Hırvatistan'ın dezavantajı? | Uçuşlar neredeyse iki kat pahalı | Sıcak | Kalabalık
+! 2
+
+@ B1 | dialogue | Kayak okulu | Nasıl bir ders? | en-US | normal | none
+A: I've never skied before. What lessons do you have for beginners?
+B: We have group lessons every morning, from nine to twelve. Maximum eight people.
+A: Do I need to bring anything?
+B: We can rent you skis, boots and a helmet. Just bring warm clothes and sunglasses.
+? Grup dersleri ne zaman? | 9–12 arası | 12–3 arası | Akşam
+? Grupta en fazla kaç kişi? | Sekiz | On | Altı
+! 2
+
+@ B1 | announcement | Rehberden önemli bilgi | Yarın program ne? | en-AU | normal | none
+A: Okay, everyone, a few things about tomorrow.
+A: We leave the hotel at seven thirty sharp, so please have breakfast before.
+A: Bring a hat and plenty of water. It's going to be over thirty-five degrees.
+A: And remember, at the temple, shoulders and knees must be covered.
+? Otelden saat kaçta çıkılacak? | 7:30 | 7:00 | 8:30
+? Tapınak için kural? | Omuzlar ve dizler kapalı | Ayakkabı çıkarmak | Sessiz olmak
+! 2
+
+@ B1 | dialogue | Kiralık ev şikâyeti | Ev sahibi ne diyor? | en-IN | normal | none
+A: Hi, we've just arrived at the apartment, but it hasn't been cleaned. There are dirty towels in the bathroom.
+B(en-GB): Oh no, I'm so sorry. The cleaner must have missed it. I'll send someone in an hour.
+A: We're quite tired. Is there anything you can do now?
+B(en-GB): There are clean towels and sheets in the wardrobe in the hall. And I'll refund one night for the trouble.
+? Sorun ne? | Ev temizlenmemiş | Anahtar yok | Wifi çalışmıyor
+? Telafi ne? | Bir gecelik ücret iadesi | İndirim kuponu | Başka ev
+! 1
+
+@ B1 | dialogue | Yerel festival | Festival hakkında ne öğreniyor? | en-GB | normal | street
+A: Why are all the streets decorated?
+B: It's the town festival. It starts tomorrow and goes on for five days.
+A: What happens?
+B: There's a parade on the first day, live music every night, and fireworks on the last night.
+A: Fireworks! When exactly?
+B: Saturday at midnight, over the harbour.
+? Festival kaç gün? | Beş | Üç | Yedi
+? Havai fişek ne zaman? | Cumartesi gece yarısı | Cuma akşamı | İlk gün
+! 4
+
+@ B1 | dialogue | Seyahat sigortası | Ne kapsanıyor? | en-US | normal | office
+A: Does this travel insurance cover medical costs abroad?
+B: Yes, up to two million dollars, including emergency flights home.
+A: What about if my bag is stolen?
+B: Belongings are covered up to fifteen hundred, but single items are limited to three hundred.
+? Tıbbi masraf sınırı? | 2 milyon dolar | 1,5 milyon | 300 bin
+? Tek bir eşya için sınır? | 300 dolar | 1.500 dolar | 3.000 dolar
+! 2
+
+@ B1 | overheard | Otel lobisinde turistler | Neden şikâyet ediyorlar? | en-AU | normal | none
+A: The photos online looked nothing like this. They said "sea view".
+B: Well, you can see the sea, technically. If you lean out of the window and look left.
+A: I'm going to ask for a different room.
+B: Good luck. The receptionist said they're fully booked.
+? Şikâyet ne? | Deniz manzarası yok sayılır | Oda küçük | Gürültü
+? Sorun ne? | Otel tamamen dolu | Resepsiyon kapalı | Fiyat yüksek
+! 1
+
+@ B1 | dialogue | Ada turuna kayıt | Tur neleri içeriyor? | en-IN | normal | none
+A: What's included in the island tour?
+B: The boat trip, lunch on the beach, and snorkelling equipment.
+A: Are drinks included?
+B: Water and soft drinks, yes. Alcoholic drinks you pay for on board.
+A: How long is the whole trip?
+B: About seven hours. We're back around five.
+? Turda olmayan? | Alkollü içecekler | Öğle yemeği | Şnorkel ekipmanı
+? Tur ne kadar sürüyor? | Yaklaşık 7 saat | 5 saat | 4 saat
+! 2
+
+@ B1 | dialogue | Otel oda yükseltmesi | Ne teklif ediliyor? | en-GB | normal | none
+A: I see it's your honeymoon. Congratulations!
+B: Thank you!
+A: We have a room with a balcony available. Normally it's an extra forty pounds a night, but I can give it to you for twenty.
+B: That's lovely. Yes, please.
+? Neden indirim? | Balayında oldukları için | Uzun kalıyorlar | Hata yapıldı
+? Ne kadar ek ödeyecekler? | Gecelik 20 sterlin | Gecelik 40 sterlin | Hiçbir şey
+! 3
+
+@ B1 | story | Kaybolma | Ne oldu? | en-US | normal | none
+A: On our trip to Venice, my phone died on the second day, so we had no map.
+A: We tried to find our hotel for over an hour. Every street looked the same, and every bridge too.
+A: In the end, we asked a woman selling fruit. She didn't speak English, but she walked us there herself.
+A: Now I always carry a paper map. Just in case.
+? Neden haritası yoktu? | Telefonun şarjı bitti | Haritayı kaybetti | İnternet yoktu
+? Kim yardım etti? | Meyve satan bir kadın | Polis | Otel çalışanı
+! 2
+
+@ B1 | instructions | Otelde yangın talimatı | Yangında ne yapılmalı? | en-GB | normal | none
+A: In case of fire, a loud alarm will sound throughout the building.
+A: Leave your room immediately. Don't stop to collect your belongings, and don't use the lifts.
+A: Follow the green signs to the nearest stairs. The meeting point is in the car park opposite the main entrance.
+A: Please report to a member of staff so we know you're safe.
+? Ne kullanılmamalı? | Asansör | Merdiven | Yan çıkış
+? Toplanma yeri? | Ana girişin karşısındaki otopark | Lobi | Havuz kenarı
+! 2
+
+@ B1 | phone-menu | Otel rezervasyon hattı | Mevcut rezervasyonu değiştirmek için? | en-US | normal | none
+A: Thank you for calling Seaside Resorts. For new reservations, press one.
+A: To change or cancel an existing reservation, press two. Please note that cancellations within forty-eight hours of arrival may be charged.
+A: For our spa and restaurant, press three.
+A: For directions to the resort, press four.
+? Değişiklik için? | 2 | 1 | 3
+? Hangi iptaller ücretli olabilir? | Varıştan 48 saat önceki | Bir hafta önceki | Hepsi
+! 2
+
+@ B1 | dialogue | Yerel rehber önerisi | Ne öneriyor? | en-AU | normal | street
+A: We've got one free day. What would you do?
+B: Skip the main beach, it's packed. Take the coastal walk to Little Bay instead.
+A: How far is it?
+B: About an hour and a half. There's a small café there that does the best fish tacos in town.
+? Neyi atlamalarını öneriyor? | Ana plajı | Kıyı yürüyüşünü | Kafeyi
+? Yürüyüş ne kadar? | Yaklaşık bir buçuk saat | Yarım saat | Üç saat
+! 2
+
+@ B1 | voicemail | Yurt dışındaki arkadaştan | Neden aradı? | en-IN | normal | none
+A: Hey! It's Priya. I just heard you're coming to Delhi next month. That's amazing!
+A: You have to stay with us, at least for a few nights. We have a spare room.
+A: Also, don't book a hotel tour of the old city. My brother can take you, he knows all the best food places.
+A: Call me back when you know your dates.
+? Ne teklif ediyor? | Evlerinde kalmayı | Otel ayarlamayı | Havalimanından almayı
+? Eski şehri kim gezdirecek? | Kardeşi | Kendisi | Bir rehber
+! 3
+
+@ B1 | dialogue | Turist dolandırıcılığı uyarısı | Ne konusunda uyarıyor? | en-GB | normal | none
+A: Before you go out, a quick warning. Near the main square, people will try to put a bracelet on your wrist as a "gift".
+B: And then?
+A: Then they ask for money, quite aggressively. Just keep your hands in your pockets and walk on.
+B: Good to know. Anything else?
+A: Only use the official yellow taxis. The others charge three times as much.
+? Bilekliğin amacı? | Sonra para istemek | Hediye | Reklam
+? Hangi taksiler kullanılmalı? | Resmi sarı taksiler | Herhangi biri | Siyah taksiler
+! 1
+
+@ B1 | dialogue | Uzun yol treni yataklı vagon | Kompartıman nasıl? | en-US | normal | station
+A: This is your sleeper cabin. There are two beds, and the bathroom is at the end of the carriage.
+B: What time do we arrive?
+A: At six forty tomorrow morning. I'll knock on your door at six.
+B: Is breakfast included?
+A: Coffee and a pastry, yes. They'll be served in the cabin.
+? Banyo nerede? | Vagonun sonunda | Kabinde | Yan vagonda
+? Saat kaçta kapıyı çalacak? | 6:00 | 6:40 | 7:00
+! 2
+
+@ B1 | dialogue | Otel restoranı | Ne öğreniyor? | en-IN | normal | none
+A: Is the hotel restaurant open for dinner?
+B: Yes, from seven. But I'd recommend booking, it gets busy at weekends.
+A: Can I book for eight o'clock, two people?
+B: Eight is full, I'm afraid. I can do seven thirty or nine.
+A: Seven thirty, then.
+? Neden rezervasyon öneriliyor? | Hafta sonu kalabalık | Az masa var | Kural
+? Hangi saati aldı? | 19:30 | 20:00 | 21:00
+! 2
+
+@ B1 | dialogue | Safari | Ne görmeyi umuyorlar? | en-AU | normal | none
+A: How early do we need to leave for the safari?
+B: Five am. The animals are most active at sunrise, before it gets hot.
+A: What are we likely to see?
+B: Elephants and giraffes, almost certainly. Lions, if we're lucky. Nothing's guaranteed, they're wild.
+? Neden sabah 5? | Hayvanlar gün doğumunda aktif | Trafik | Rehber meşgul
+? Ne kesin değil? | Aslan görmek | Fil görmek | Zürafa görmek
+! 2
+
+@ B1 | discussion | Tatil türü | Kim ne tercih ediyor? | en-GB | normal | none
+A: I want a holiday where I do absolutely nothing. A beach, a book, and a cocktail.
+B: I'd go crazy after two days. I need to explore, see museums, walk around.
+A: You can do that at home.
+B: Not really. Somewhere new makes me feel awake. Maybe we should go somewhere that has both.
+? A ne istiyor? | Hiçbir şey yapmadan dinlenmek | Müze gezmek | Spor
+? B'nin önerisi? | İkisi de olan bir yer | Ayrı tatil | Evde kalmak
+! 1
+
+@ B1 | dialogue | Yurt dışında doktor | Otel ne öneriyor? | en-US | normal | none
+A: My son has a high temperature. Is there a doctor nearby?
+B: There's a clinic two streets away, open until eight. Or the hotel can call a doctor to the room.
+A: How much does that cost?
+B: About a hundred and fifty dollars. But keep the receipt for your insurance.
+? Klinik ne zamana kadar açık? | 20:00 | 18:00 | 22:00
+? Odaya doktor çağırmak ne kadar? | Yaklaşık 150 dolar | 50 dolar | Ücretsiz
+! 2
+
+@ B1 | dialogue | Kayıp kamera | Kamera nerede kaldı? | en-IN | normal | none
+A: Hello, I think I left my camera on the tour bus this afternoon.
+B(en-AU): Which tour were you on?
+A: The two o'clock one to the caves.
+B(en-AU): Let me check. Yes, the driver found a black camera under seat twelve. You can collect it at our office tomorrow.
+? Hangi tur? | Saat 2'deki mağara turu | Sabah turu | Akşam turu
+? Kamera nerede bulundu? | 12 numaralı koltuğun altında | Mağarada | Otelde
+! 4
+
+@ B2 | dialogue | Otel ücreti itirazı | Ne tartışılıyor? | en-GB | normal | none
+A: There's a charge on my bill for the minibar, but I didn't take anything from it.
+B: The system shows two bottles of water and a chocolate bar were removed on Tuesday.
+A: I moved them to make room for my medication, which needs to be kept cold. I put them back.
+B: Ah, the minibar has sensors. If items are lifted, it charges automatically. I'll remove it from your bill.
+? Ücret neden çıkmış? | Minibardaki sensör ürünlerin kaldırıldığını algılamış | Bir şey içilmiş | Hata
+? Ürünleri neden çıkarmış? | İlacı için yer açmak | Yemek için | Yanlışlıkla
+! 3
+
+@ B2 | dialogue | Tur sözleşmesi değişikliği | Müşteri ne istiyor? | en-US | fast | office
+A: We booked a seven-day tour with a stay in Florence, and now the itinerary says Florence has been replaced by Pisa.
+B: Yes, unfortunately the hotel in Florence cancelled our group booking.
+A: Florence was the main reason we chose this tour. Pisa is not the same thing.
+B: I completely understand. You can either take a partial refund for that part of the trip, or cancel the whole tour with a full refund.
+A: I'd like to see the partial refund amount in writing before I decide.
+? Ne değişti? | Floransa yerine Pisa | Tarihler | Otel kalitesi
+? Neden önemli? | Turu Floransa için seçmişlerdi | Pisa pahalı | Uçuş değişti
+! 2
+
+@ B2 | voicemail | Ev değişimi | Ne öneriliyor? | en-AU | normal | none
+A: Hi, this is Mark. We've been matched with you on the home exchange website.
+A: Our dates are flexible, but the last two weeks of January would be ideal. That's our summer holiday.
+A: In return, we'd love to stay in your place in Istanbul sometime in spring.
+A: Our house is near the beach, it sleeps four, and there's a car you'd be welcome to use.
+? Ne öneriliyor? | Ev değişimi | Ev kiralama | Ev satışı
+? Hangi tarihler ideal? | Ocak'ın son iki haftası | Şubat başı | Bahar
+? Ek olarak ne sunuluyor? | Araba | Tekne | Bisiklet
+! 2
+
+@ B2 | dialogue | Kalabalık turistik yer | Rehber neyi açıklıyor? | en-IN | normal | none
+A: Why do we need a timed ticket? It's just a cathedral.
+B: Last year they had over three million visitors. Without time slots, people were queuing for four hours in the sun.
+A: Fair enough. What if we miss our slot?
+B: You have a fifteen-minute window. After that, they may not let you in, so let's not stop for coffee.
+? Neden saatli bilet? | Çok kalabalık, uzun kuyruklar | Fiyat | Güvenlik
+? Ne kadar tolerans var? | 15 dakika | 4 saat | 1 saat
+! 2
+
+@ B2 | discussion | Aşırı turizm | Hangi sorun tartışılıyor? | en-GB | normal | none
+A: In parts of Barcelona, locals have been protesting against tourists. Some people find that shocking.
+B: I don't. Rents have gone through the roof because so many flats are now holiday lets.
+A: But tourism brings in billions. Lots of locals depend on it.
+B: Sure, but the benefits and the costs land on different people. Hotel owners get rich, and the teacher can't afford to live in the city.
+? Kiraları ne artırmış? | Dairelerin tatil kiralığına dönmesi | Yeni oteller | Enflasyon
+? B'nin asıl argümanı? | Fayda ve maliyet farklı insanlara düşüyor | Turizm zararsız | Turistler kaba
+! 2
+
+@ B2 | dialogue | Uçuş kaçtı, otel lazım | Ne oluyor? | en-AU | fast | none
+A: We missed our connection because our first flight was late. The next one isn't until tomorrow afternoon.
+B: Okay, as it was the airline's delay, we'll provide a hotel and meals.
+A: Our bags, though. They've been checked through to the final destination.
+B: They'll stay in the system. I'll give you an overnight kit with a toothbrush and a T-shirt.
+A: That's something, I suppose.
+? Neden bağlantıyı kaçırdılar? | İlk uçuş gecikti | Geç geldiler | Kapı değişti
+? Bavullar ne olacak? | Sistemde kalacak | Teslim edilecek | Kayıp
+? Ne verilecek? | Gece seti: diş fırçası ve tişört | Para | Yeni bavul
+! 4
+
+@ B2 | meeting | Seyahat acentesi toplantısı | Hangi değişim konuşuluyor? | en-US | normal | office
+A: Bookings for big package holidays are down twelve percent this year.
+B: What's growing?
+A: Small group trips, under twelve people, with local guides. People want something that feels personal.
+B: Then let's pilot three of those this autumn. Portugal, Morocco and Vietnam.
+A: Agreed. We'll need local partners in each place by the end of next month.
+? Paket tatiller ne kadar düştü? | Yüzde 12 | Yüzde 20 | Yüzde 2
+? Ne büyüyor? | Yerel rehberli küçük grup turları | Lüks oteller | Gemi turları
+? Hangi ülkeler? | Portekiz, Fas, Vietnam | İspanya, Mısır, Tayland | İtalya, Türkiye, Japonya
+! 2
+
+@ B2 | dialogue | Otelde gürültü | Misafir ne talep ediyor? | en-GB | normal | none
+A: I'm in room four-twelve, and there's a party going on next door. It's one in the morning.
+B: I'm so sorry. I'll send security up to speak to them right away.
+A: That's what you said an hour ago.
+B: You're right, and I apologise. Would you like to move to a quieter room on the top floor? I can have the key ready in five minutes.
+A: Yes. And I'd like that noted on my bill.
+B: Of course. Tonight's stay will be complimentary.
+? Saat kaç? | Gece 1 | Gece 12 | Sabah 2
+? Otel ne teklif ediyor? | Üst katta sessiz oda ve bu gece ücretsiz | İndirim | Kulak tıkacı
+! 4
+
+@ B2 | dialogue | Gönüllü turizm | Neden şüpheli? | en-IN | normal | none
+A: I'm thinking of volunteering in an orphanage abroad for two weeks.
+B(en-GB): I'd be careful. Some of those programmes do more harm than good.
+A: How can helping children be harmful?
+B(en-GB): Short-term volunteers come and go, and the kids get attached and then abandoned, again and again. Some places even keep kids there to attract paying volunteers.
+A: I had no idea.
+? B neden uyarıyor? | Bazı programlar zarar verebilir | Pahalı | Tehlikeli
+? Kısa süreli gönüllülüğün sorunu? | Çocuklar bağlanıp tekrar terk ediliyor | Dil sorunu | Yorucu
+! 3
+
+@ B2 | story | Tren grevinde yolculuk | Ne öğrendi? | en-AU | normal | station
+A: We were stuck in a small town in France because of a train strike. No trains for two days.
+A: At first I was furious. Then the owner of the guesthouse invited us to a village dinner that night.
+A: We ended up staying three days, learning to make cheese from her neighbour.
+A: It's the trip I talk about most, and none of it was planned.
+? Neden mahsur kaldılar? | Tren grevi | Kar | Kayıp pasaport
+? Ne öğrendiler? | Peynir yapmayı | Ekmek yapmayı | Şarap yapmayı
+! 2
+
+@ B2 | dialogue | Bavul limitleri | Havayolu ne istiyor? | en-US | normal | none
+A: Your cabin bag is too big for this flight. It'll need to go in the hold.
+B: It fit last time.
+A: This is a smaller aircraft. The limit's different. There's a sixty-dollar fee.
+B: Sixty? Can I take some things out and put them in my backpack?
+A: You can try, but the bag itself is too large, not too heavy.
+? Sorun ne? | Kabin bagajı çok büyük | Çok ağır | Yasak eşya
+? Neden önceki uçuşta sorun yoktu? | Bu uçak daha küçük | Kural değişti | Görevli farklı
+! 3
+
+@ B2 | announcement | Milli park uyarısı | Ziyaretçiler ne yapmalı? | en-AU | normal | none
+A: Visitors are advised that due to extreme fire danger, all walking trails in the western section of the park are closed today.
+A: The visitor centre, lookout points and the eastern loop remain open.
+A: Please carry at least three litres of water per person, and leave the park immediately if you see or smell smoke.
+? Neden yollar kapalı? | Aşırı yangın tehlikesi | Sel | Bakım
+? Kişi başı ne kadar su? | En az 3 litre | 1 litre | 5 litre
+! 1
+
+@ B2 | dialogue | Kültürel hata | Ne yanlış yaptı? | en-GB | normal | none
+A: I think I offended our host last night.
+B: What happened?
+A: When she served the food, I started eating straight away. Everyone else waited for the oldest person at the table to start.
+B: Ah. Small thing, but it matters here. Apologise lightly, and she'll appreciate that you noticed.
+? Ne hata yaptı? | En yaşlıdan önce yemeye başladı | Yemeği beğenmedi | Geç kaldı
+? B'nin tavsiyesi? | Hafifçe özür dilemek | Hediye almak | Hiçbir şey yapmamak
+! 3
+
+@ B2 | dialogue | Uzun yol sürüşü planı | Nasıl bir plan yapıyorlar? | en-IN | normal | none
+A: The drive from Sydney to Melbourne is about nine hours. Do you want to do it in one go?
+B(en-AU): I'd rather not. Let's stop halfway, in Albury, and see a bit of the countryside.
+A: Okay, and we swap every two hours?
+B(en-AU): Definitely. And no driving after dark in the country. Kangaroos are a real danger at dusk.
+? Sürüş kaç saat? | Yaklaşık 9 | 6 | 12
+? Neden karanlıkta sürmüyorlar? | Kangurular tehlike | Yollar karanlık | Yorgunluk
+! 4
+
+@ B2 | dialogue | Butik otel sahibi | Sahip ne öneriyor? | en-US | normal | none
+A: Welcome! Is this your first time in the valley?
+B: It is. We've only got two days. What shouldn't we miss?
+A: Honestly, skip the big wineries on the main road. They're like factories. Go to the small family ones up the hill. Call ahead, they're often the owners themselves.
+B: Can you recommend one?
+A: The Russo family. Tell them I sent you. They'll open something special.
+? Neyi atlamalarını öneriyor? | Ana yoldaki büyük şaraphaneleri | Küçük aileleri | Vadi turunu
+? Neden önceden aramalılar? | Sahipleri kendisi olabiliyor | Kapalı olabilir | Pahalı
+! 3
+
+@ B2 | overheard | Havalimanında aile kavgası | Neden tartışıyorlar? | en-GB | fast | none
+A: I told you we should have left an hour earlier.
+B: And I told you the traffic would be fine. Which it was, until the accident.
+A: Well, now we've got twenty minutes and a security queue that goes round the building.
+B: Let's ask if there's a fast track. Some airports let you through if your flight's about to close.
+? Neden geç kaldılar? | Yolda kaza vardı | Uyuyakaldılar | Pasaport unutuldu
+? B'nin önerisi? | Hızlı geçiş var mı diye sormak | Sonraki uçuşu beklemek | Taksiye binmek
+! 3
+
+@ B2 | dialogue | Kiralık evde gizli ücret | Ne itiraz ediliyor? | en-AU | normal | none
+A: The listing said a hundred and twenty a night, but the total is nearly double.
+B: That includes the cleaning fee, the service fee and local taxes.
+A: The cleaning fee is a hundred and fifty for a three-night stay. That's absurd.
+B: I agree, it's high. A lot of guests have complained. You could message the host and ask if they'll reduce it.
+? Gecelik ilan fiyatı? | 120 | 150 | 240
+? Temizlik ücreti? | 150 | 120 | 50
+! 3
+
+@ C1 | discussion | Seyahat ve karbon | Konuşmacılar nasıl ayrışıyor? | en-GB | fast | none
+A: I've decided to stop flying for holidays. One long-haul trip wipes out a year of cycling to work.
+B: Admirable, but isn't that a luxury position? You live in Europe. Everything's a train ride away.
+A: That's true, it's easier for me. But I'm not telling anyone else what to do.
+B: Except you sort of are, by making it a moral stance. People with family on another continent can't just stop.
+A: Fair. I'd distinguish between visiting family and flying to Bali for a week because it's cheap.
+? A neden uçmayı bırakmış? | Uzun yolculuğun karbon etkisi | Korku | Pahalı
+? B'nin itirazı? | Avrupa'da yaşamak bir ayrıcalık | Trenler pahalı | Uçmak güvenli
+? A'nın ayrımı? | Aile ziyareti ile ucuz tatil uçuşu | İş ve tatil | Kısa ve uzun
+! 1
+
+@ C1 | dialogue | Otel müdürüyle şikâyet | Müdür neyi kabul ediyor? | en-US | fast | none
+A: I've stayed here eleven times, and this is the first time I've felt genuinely let down.
+B: I'm sorry to hear that. What happened?
+A: The spa was closed without notice, the restaurant was "fully booked" for residents, and the room I requested in advance went to someone else.
+B: Individually, each of those has an explanation. Collectively, you're right, it's not the experience we promise.
+A: I don't want explanations. I want to know it won't happen again.
+B: Then let me be straightforward. We've had staff shortages since the summer. I'm addressing it, but it's not fixed yet. For this stay, I'll waive the room charge.
+? Kaçıncı kez kalıyor? | 11 | 1 | 7
+? Müdür neyi itiraf ediyor? | Yaz başından beri personel eksikliği | Sistem hatası | Hiçbir şey
+? Telafi? | Oda ücretinden feragat | Spa kuponu | Gelecek konaklamada indirim
+! 3
+
+@ C1 | story | Yalnız seyahat | Anlatıcının vardığı sonuç ne? | en-IN | normal | none
+A: The first time I travelled alone, I was thirty-four, recently divorced, and slightly terrified.
+A: For the first few days, I ate dinner with my phone propped up in front of me, like a shield.
+A: Then one evening in Lisbon, the battery died. I had no choice but to look up, and an elderly couple at the next table started asking me about my trip.
+A: I realised I'd been protecting myself from exactly the thing I'd come for.
+? İlk yolculukta yaş? | 34 | 43 | 24
+? Telefon ne işe yarıyordu? | Kalkan gibi korunmaya | Harita olarak | Fotoğraf için
+? Ana fikir? | Asıl aradığı şeyden kaçıyordu | Yalnız seyahat tehlikeli | Telefon gereksiz
+! 4
+
+@ C1 | meeting | Turizm bakanlığı stratejisi | Hangi gerilim var? | en-AU | fast | office
+A: The data's clear. Visitors who stay longer spend less per day but more overall, and they spread their money further from the capital.
+B: But the airlines and the big hotels want volume. More arrivals, shorter stays.
+A: Which concentrates the pressure on three or four sites that are already at capacity.
+B: So what's your proposal? We can't tell people how long to stay.
+A: No, but we can make it attractive. Regional rail passes, longer visa-free stays, marketing the smaller towns.
+? Uzun kalan ziyaretçiler? | Günlük az ama toplamda çok harcıyor | Daha az harcıyor | Sadece başkentte kalıyor
+? Kimler hacim istiyor? | Havayolları ve büyük oteller | Küçük kasabalar | Bakanlık
+? A'nın önerisi? | Bölgesel tren kartı, uzun vizesiz kalış, küçük kasabaların tanıtımı | Kota | Vergi
+! 1
+
+@ C1 | dialogue | Yerel rehberle etik | Rehber neyi ima ediyor? | en-GB | normal | street
+A: Can we take photos in the village?
+B: Of the landscape, of course. Of people, I'd ask first. Some are happy to, some find it uncomfortable.
+A: Should we offer money?
+B: That's a delicate one. It can turn every encounter into a transaction. If you want to give back, buy something from the cooperative. The money goes to everyone, not just whoever was photographed.
+? İnsanların fotoğrafı için? | Önce izin istemek | Serbest | Yasak
+? Neden para vermek sorunlu? | Her karşılaşmayı alışverişe dönüştürebilir | Yasak | Hakaret
+? Öneri? | Kooperatiften alışveriş yapmak | Bahşiş | Hediye
+! 4
+
+@ C1 | voicemail | Kayıp pasaport konsolosluk | Mesajda ne bildiriliyor? | en-US | normal | office
+A: Good afternoon, this is the consular section returning your call about your lost passport.
+A: We can issue an emergency travel document, which is valid for a single journey home. It can usually be ready within forty-eight hours.
+A: You'll need to bring a police report, two passport photos, and any form of ID you still have, even a photocopy.
+A: Please note, the emergency document may not be accepted for transit through some countries, so check your route carefully.
+? Acil belge ne için geçerli? | Eve tek yolculuk | Tüm seyahatler | Altı ay
+? Ne getirilmeli? | Polis raporu, iki fotoğraf, kimlik | Sadece fotoğraf | Uçak bileti
+? Dikkat edilmesi gereken? | Bazı ülkelerden transitte kabul edilmeyebilir | Pahalı | Gecikebilir
+! 2
+
+@ C1 | discussion | Seyahat yazarlığı | Ne eleştiriliyor? | en-AU | normal | none
+A: I've stopped reading most travel writing. It's either "ten hidden gems" listicles or rich people discovering themselves in poor countries.
+B: That's a bit harsh. There's still serious work being done.
+A: There is, but it's buried. The algorithm rewards the listicle, not the six-thousand-word essay on how a fishing town is changing.
+B: So the problem isn't the writers. It's what we choose to click on.
+A: Both, probably. It's a feedback loop.
+? A neyi eleştiriyor? | Liste yazıları ve kendini keşfetme hikâyeleri | Rehber kitaplar | Fotoğraflar
+? B'nin vardığı sonuç? | Sorun okuyucuların ne tıkladığı | Yazarlar kötü | İnternet kötü
+? A'nın son cümlesinin anlamı? | İkisi birbirini besleyen bir döngü | Çözüm yok | Yazarlar suçlu
+! 1
+
+@ C1 | dialogue | Tur rehberi ve zor müşteri | Rehber durumu nasıl yönetiyor? | en-GB | fast | none
+A: I paid for a private tour, and we've spent forty minutes in a shop that obviously pays you commission.
+B: I understand your frustration, and I'm sorry. The shop stop is part of the company's standard itinerary.
+A: I didn't sign up for a standard itinerary.
+B: You're right, you booked private. Let's skip the second shop entirely, and I'll add the old harbour, which isn't usually on the route. You'll have it practically to yourselves at this time.
+? Müşteri neden kızgın? | Komisyonlu dükkânda 40 dakika geçti | Rehber geç kaldı | Hava kötü
+? Rehberin çözümü? | İkinci dükkânı atlayıp eski limanı eklemek | Para iadesi | Turu bitirmek
+! 4
+
+@ C1 | discussion | Dijital göçebeler | Hangi etki tartışılıyor? | en-IN | fast | none
+A: Digital nomads are often presented as a win for cities like Lisbon or Mexico City. Spending, skills, culture.
+B: And for some businesses, they are. But they earn in dollars or euros and spend in local currency, which pushes up prices for everyone else.
+A: That's true of any wealthy migrant group, though.
+B: The difference is speed and scale. A neighbourhood can change completely in three or four years, and local people have very little say in it.
+? Göçebelerin sağladığı? | Harcama, beceri, kültür | Ucuz iş gücü | Turizm vergisi
+? B'nin itirazı? | Fiyatları herkes için artırıyorlar | Vergi ödemiyorlar | Kültürü bozuyorlar
+? Farkı ne? | Hız ve ölçek | Gelir | Dil
+! 2
+
+@ C1 | dialogue | Antik alanda kural ihlali | Görevli neyi açıklıyor? | en-US | normal | none
+A: Excuse me, sir, I need to ask you to step back behind the rope.
+B: I'm only touching the wall. It's survived two thousand years.
+A: It has, but it's survived two thousand years without ten thousand hands a day. The oils from skin wear away the carvings. You can see it on the lower sections.
+B: I hadn't thought of that. Sorry.
+? Ziyaretçi ne yapıyordu? | Duvara dokunuyordu | Fotoğraf çekiyordu | Yemek yiyordu
+? Görevlinin açıklaması? | Ellerdeki yağ oymaları aşındırıyor | Duvar düşebilir | Kural böyle
+! 3
+
+@ C1 | overheard | Kafede iki gezgin | Hangi gerilim seziliyor? | en-AU | normal | cafe
+A: So you're really not coming to Vietnam with us?
+B: I've been thinking about it, and I just need a bit of time on my own. Nothing personal.
+A: It feels a bit personal, honestly. We planned this together.
+B: I know. And I'm sorry. But if I come, I'll just be in a bad mood the whole time, which isn't fair on you either.
+A: Okay. I'm disappointed, but I'd rather you were honest.
+? B ne istiyor? | Biraz yalnız kalmak | Başka yere gitmek | Eve dönmek
+? A'nın tepkisi? | Hayal kırıklığı ama dürüstlüğe saygı | Öfke | Kayıtsızlık
+! 4
+
+@ C1 | meeting | Otel zinciri yapay zekâ resepsiyon | Hangi kaygı dile getiriliyor? | en-GB | fast | office
+A: The automated check-in trial cut queue times by sixty percent. Guests rate it highly for speed.
+B: For speed, yes. But the comments about "feeling welcomed" dropped noticeably.
+A: Which matters less for business travellers on a one-night stay.
+B: Agreed, but it matters enormously for our leisure guests, and they're seventy percent of revenue.
+A: Then perhaps a hybrid. Automated by default, but a human always visible in the lobby.
+? Kuyruk süresi ne kadar azaldı? | Yüzde 60 | Yüzde 70 | Yüzde 16
+? B'nin kaygısı? | "Hoş karşılanma" hissi azaldı | Maliyet | Teknik hatalar
+? Uzlaşma? | Varsayılan otomatik, lobide her zaman bir insan | Tamamen otomatik | Eski sisteme dönmek
+! 2
+
+@ B2 | phone-menu | Vize başvuru merkezi | Randevu için ne yapılmalı? | en-IN | normal | none
+A: Welcome to the Visa Application Centre. Please note that we do not make decisions on visa applications. Decisions are made by the embassy.
+A: To book or change an appointment, please use our website. Appointments cannot be booked by phone.
+A: To track an application, press one and enter the fourteen-digit reference number.
+A: For information about required documents, press two.
+? Randevu nasıl alınır? | Web sitesinden | Telefonla | Elçilikten
+? Başvuru takibi için ne gerekli? | 14 haneli referans numarası | Pasaport | Randevu kodu
+! 2
+
+@ B2 | dialogue | Tekne kiralama | Şirket neyi soruyor? | en-US | normal | street
+A: We'd like to rent a small boat for the day. Do we need a licence?
+B(en-AU): For boats under fifteen horsepower, no. Anything bigger, yes.
+A: The smaller ones are fine. Are there places we can't go?
+B(en-AU): Stay inside the bay. Past the lighthouse the currents get strong, and the insurance doesn't cover you out there.
+? Ehliyet ne zaman gerekli? | 15 beygirden büyük teknelerde | Her zaman | Hiçbir zaman
+? Nereye gidilmemeli? | Deniz fenerinin ötesine | Koya | Limana
+! 4
+
+@ B2 | voicemail | Tur operatöründen sağlık uyarısı | Yolcular ne yapmalı? | en-GB | normal | none
+A: Hello, this is Explore Asia with an important update for your trip next month.
+A: Health authorities now recommend a vaccination against Japanese encephalitis for travellers spending time in rural areas, which includes days six to nine of your itinerary.
+A: The vaccine requires two doses, twenty-eight days apart, so please speak to your doctor this week if you'd like to have it.
+A: This is a recommendation, not a requirement.
+? Ne öneriliyor? | Japon ensefaliti aşısı | Sıtma ilacı | Seyahat sigortası
+? Dozlar arası süre? | 28 gün | 9 gün | 6 gün
+? Zorunlu mu? | Hayır, öneri | Evet | Sadece çocuklar için
+! 2
+
+@ B2 | discussion | Rehber kitap mı uygulama mı | Kim neyi savunuyor? | en-AU | normal | none
+A: I still buy a paper guidebook for every trip. People think I'm mad.
+B: I just use apps and reviews. They're more up to date.
+A: More up to date, maybe, but they all send you to the same five places. Every café in the top ten is packed with tourists.
+B: True. Maybe the best tip is to walk two streets away from wherever the app tells you.
+? A'nın argümanı? | Uygulamalar herkesi aynı yerlere gönderiyor | Kitap ucuz | İnternet yok
+? B'nin son önerisi? | Uygulamanın dediği yerden iki sokak öteye gitmek | Kitap almak | Yerel rehber
+! 3
+
+@ B2 | dialogue | Otel ve yanlış tarih | Kim hata yapmış? | en-IN | fast | none
+A: I'm sorry, but I don't have a reservation for you tonight. Your booking starts tomorrow.
+B: That can't be right. I booked for the fifth.
+A: The confirmation email you received says the sixth. I can show you.
+B: Oh no, you're right. I must have clicked the wrong date. Do you have anything for tonight?
+A: Only a suite, I'm afraid, at two hundred and eighty.
+B: I'll take it. It's my own fault.
+? Rezervasyon hangi gün başlıyor? | 6'sı | 5'i | Bugün
+? Hata kimin? | Misafirin | Otelin | Sitenin
+? Bu gece ne kalıyor? | Sadece süit | Standart oda | Hiçbir şey
+! 3
+
+@ B2 | dialogue | Gezide iklim uyarısı | Rehber neyi değiştiriyor? | en-GB | normal | none
+A: Change of plan for this afternoon, I'm afraid. It's forty-one degrees, and the ruins have no shade at all.
+B: So we're not going?
+A: We'll go at six, when it's cooler. The light's better for photos anyway. This afternoon, I'd suggest the museum. It's air-conditioned.
+? Sıcaklık kaç? | 41 | 31 | 14
+? Harabelere ne zaman gidecekler? | Saat 6'da | Hemen | Yarın sabah
+! 1
