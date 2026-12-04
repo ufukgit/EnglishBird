@@ -6,6 +6,19 @@ const BUILD = new Date().toLocaleString('tr-TR', { timeZone: 'Europe/Istanbul', 
 
 export default defineConfig({
   define: { __BUILD__: JSON.stringify(BUILD) },
+  build: {
+    rolldownOptions: {
+      output: {
+        // Büyük statik içerik (content/*.json) ayrı parçalara: uygulama kodu küçük kalır, içerik değişince yalnız o parça yenilenir.
+        advancedChunks: {
+          groups: [
+            { name: 'content-listening', test: /content[\\/]listening\.json/ },
+            { name: 'content', test: /content[\\/].*\.json/ },
+          ],
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     VitePWA({
@@ -33,6 +46,8 @@ export default defineConfig({
       },
       injectManifest: {
         globPatterns: ['**/*.{js,css,html,png,svg,json}'],
+        // İçerik büyüdükçe tek parça 2 MiB'ı aşabilir; çevrimdışı çalışma için hepsi önbelleğe girmeli.
+        maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
       },
       devOptions: { enabled: false },
     }),
