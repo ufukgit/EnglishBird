@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 12: conflict
+# Biçim için content/EXPANSION.md
+
+## conflict
+= Sinemada koltuğunda başkası oturuyor | Bilet sahibi | Koltuğunda oturan kişi | Biletini göster ve koltuğunu kibarca geri iste | rica, açıklama, nezaket
+- none | A1 | quick | Olay yok; kişi özür dileyip kalkar | slow | mahcup | en-US
+- misunderstanding | A2 | quick | Kişinin bileti de aynı koltuk için; farklı seanslar olduğu ortaya çıkar | normal | şaşkın | en-GB
+- difficult-person | B1 | quick | Kişi film başladığı için kalkmak istemez ve "Just sit there" diye boş bir koltuğu gösterir | normal | umursamaz | en-US
+= Birinin ayağına basmak | Yolcu | Ayağına bastığın kişi | Kalabalıkta birinin ayağına bastığında özür dile ve durumu yumuşat | özür, nezaket, küçük sohbet
+- none | A1 | quick | Olay yok; kişi "No worries" der | slow | rahat | en-AU
+- emotion | A2 | quick | Kişi canının çok yandığını söyler ve yüzünü buruşturur | normal | acı içinde | en-GB
+- cultural-trap | B1 | quick | Kişi sana çarptığı halde kendisi "Sorry!" der; İngilizlerin bu alışkanlığına uygun karşılık vermen gerekir | normal | kibar | en-GB
+= Otobüste yüksek sesle müzik dinleyen biri | Yolcu | Hoparlörden müzik dinleyen genç | Sesini kısmasını kibarca rica et | rica, nezaket, ısrar
+- none | A1 | quick | Olay yok; genç sesi kısar | slow | utangaç | en-GB
+- saying-no | A2 | quick | Genç "It's a free country" der ve kısmaz | normal | umursamaz | en-GB
+- grey-area | B1 | quick | Diğer yolcular da rahatsız ama kimse bir şey söylemiyor; şoföre mi söyleyeceğine kendin mi konuşacağına karar vermen gerekir | normal | gergin | en-AU
+= Kütüphanede gürültü yapan grup | Okuyucu | Yüksek sesle konuşan öğrenci grubu | Grubu sessiz olmaya kibarca davet et | rica, nezaket, kararlılık
+- none | A1 | quick | Olay yok; grup özür diler | slow | mahcup | en-US
+- misunderstanding | A2 | quick | Grup burasının grup çalışma alanı olduğunu söyler; tabelayı kontrol etmen gerekir | normal | şaşkın | en-US
+- difficult-person | B1 | quick | Gruptan biri seni taklit edip arkadaşlarını güldürür | normal | alaycı | en-GB
+= Yanlışlıkla başkasının şemsiyesini almak | Kafedeki müşteri | Şemsiyenin sahibi | Şemsiyeyi yanlışlıkla aldığını açıkla ve geri ver | özür, açıklama, nezaket
+- none | A1 | quick | Olay yok; sahibi gülüp teşekkür eder | slow | neşeli | en-GB
+- misunderstanding | A2 | quick | Sahibi seni hırsızlıkla suçlar gibi bakar; açıklaman gerekir | normal | şüpheci | en-GB
+- grey-area | B1 | quick | Seninki de aynı modeldi ve kendi şemsiyen ortada yok | normal | kafası karışık | en-AU
+= Çıkışını kapatan araba | Sürücü | Arabasını çıkışına park eden kişi | Arabasını çekmesini kibarca ama net iste | rica, açıklama, kararlılık
+- none | A1 | quick | Olay yok; kişi hemen çeker | slow | özür dileyen | en-US
+- vague-answer | A2 | quick | Kişi "Just five minutes" der ama hâlâ gelmiyor | normal | umursamaz | en-US
+- difficult-person | B1 | quick | Kişi sinirlenir ve yolun herkese ait olduğunu söyler | fast | saldırgan | en-AU
+= Kafede masanın alınması | Müşteri | Masana oturan kişi | Eşyalarını bırakıp sipariş vermeye gittiğin masaya oturan kişiyle konuş | açıklama, rica, uzlaşma
+- none | A1 | quick | Olay yok; kişi kalkar | slow | nazik | en-GB
+- cultural-trap | A2 | quick | Kişi eşya bırakarak yer tutmanın burada kabul görmediğini söyler | normal | kibar ama kararlı | en-GB
+- grey-area | B1 | quick | Kişinin yanında küçük bir çocuk var ve kafe çok kalabalık; masayı paylaşmayı önerebilirsin | normal | yorgun | en-AU
+= Komşu çocuğunun topu camı kırması | Ev sahibi | Çocuğun ebeveyni | Kırılan camı ve tamir masrafını sakin şekilde konuş | açıklama, pazarlık, uzlaşma
+- none | A1 | quick | Olay yok; ebeveyn özür dileyip masrafı karşılar | slow | mahcup | en-GB
+- vague-answer | A2 | quick | Ebeveyn "We'll sort it out" der ama ne zaman ve nasıl olduğu belli değil | normal | kaçamak | en-US
+- difficult-person | B1 | deep | Ebeveyn camın zaten çatlak olduğunu iddia eder | normal | savunmacı | en-US
+= Spor salonunda aleti bırakmayan biri | Spor salonu üyesi | Aleti uzun süredir kullanan kişi | Aletle dönüşümlü çalışmayı kibarca öner | rica, öneri, nezaket
+- none | A1 | quick | Olay yok; kişi iki set sonra bırakacağını söyler | slow | rahat | en-AU
+- cultural-trap | A2 | quick | Kişi "Do you want to work in?" der; ne anlama geldiğini anlaman gerekir | normal | samimi | en-US
+- difficult-person | B1 | quick | Kişi telefonuyla oynarken aletin başında oturuyor ve "I'm resting between sets" diyor | normal | umursamaz | en-US
+= Ödünç verilen kitabın geri gelmemesi | Arkadaş | Kitabı ödünç alan arkadaş | Aylar önce verdiğin kitabı geri iste | hatırlatma, rica, nezaket
+- none | A1 | quick | Olay yok; arkadaş yarın getireceğini söyler | slow | mahcup | en-US
+- your-mistake | A2 | quick | Arkadaş kitabı zaten geri verdiğini söyler; senin rafında olabilir | normal | şaşkın | en-GB
+- emotion | B1 | quick | Arkadaş kitabı kaybettiğini itiraf eder ve çok mahcup olur; kitap senin için değerli | slow | utangaç | en-GB
+= Bisiklet yolunda yürüyen yaya | Bisikletli | Bisiklet yolunda yürüyen turist | Yayayı tehlike konusunda kibarca uyar | uyarma, açıklama, nezaket
+- none | A2 | quick | Olay yok; turist teşekkür eder | normal | şaşkın | en-GB
+- misunderstanding | B1 | quick | Turist seni azarlıyor sanar ve sinirlenir | normal | savunmacı | en-US
+- difficult-person | B2 | quick | Yaya senin ona çarptığını iddia eder ve tazminat ister | fast | agresif | en-GB
+= Otoparkta arabana çarpıp gitmek üzere olan sürücü | Araç sahibi | Arabana çarpan sürücü | Sürücüyü durdur ve iletişim bilgilerini al | kararlılık, açıklama, bilgi değişimi
+- none | A2 | quick | Olay yok; sürücü özür diler ve bilgilerini verir | normal | mahcup | en-AU
+- vague-answer | B1 | quick | Sürücü hasarın zaten orada olduğunu söyler | normal | kaçamak | en-US
+- difficult-person | B2 | deep | Sürücü acelesi olduğunu söyleyip gitmeye çalışır ve nakit teklif eder | fast | sabırsız | en-US
+= Balkondan gelen sigara dumanı | Kiracı | Alt kattaki komşu | Balkondan gelen sigara dumanının seni rahatsız ettiğini kibarca söyle | şikâyet, rica, uzlaşma
+- none | A2 | quick | Olay yok; komşu özür diler | normal | anlayışlı | en-GB
+- saying-no | B1 | deep | Komşu kendi balkonunda istediğini yapabileceğini söyler | normal | savunmacı | en-GB
+- grey-area | B2 | deep | Komşu sadece akşamları içtiğini ve senin çamaşırlarını o saatte asmamanı önerir | normal | pazarlıkçı | en-AU
+= Ev arkadaşının kıyafetini izinsiz giymesi | Ev arkadaşı | Kıyafetini izinsiz giyen ev arkadaşı | İzin almadan kıyafetini giydiğini dile getir ve sınır koy | şikâyet, sınır koyma, nezaket
+- misunderstanding | A2 | quick | Ev arkadaşı kendi kıyafeti sandığını söyler; aynı ceketten iki tane varmış | normal | şaşkın | en-US
+- emotion | B1 | deep | Ev arkadaşı ceketi lekelediğini itiraf eder ve ağlamaklı olur | normal | mahcup | en-GB
+- difficult-person | B2 | deep | Ev arkadaşı "We share everything here" diyerek seni bencil gösterir | normal | alaycı | en-AU
+= Grup projesinde çalışmayan üye | Grup üyesi | Hiç katkı vermeyen grup arkadaşı | Görevini yapmasını iste ve son tarihi hatırlat | sınır koyma, hatırlatma, kararlılık
+- none | A2 | quick | Olay yok; arkadaş özür dileyip görevini üstlenir | normal | mahcup | en-US
+- vague-answer | B1 | deep | Arkadaş "I'll do it this weekend" der ama geçen hafta da aynısını söylemişti | normal | kaçamak | en-US
+- grey-area | B2 | deep | Arkadaş iki işte çalıştığını ve zamanı olmadığını söyler; adil bir çözüm bulman gerekir | slow | yorgun | en-GB
+= Uçakta koltuğunu tamamen yatıran yolcu | Yolcu | Öndeki yolcu | Koltuğunu biraz kaldırmasını kibarca iste | rica, açıklama, uzlaşma
+- none | A2 | quick | Olay yok; yolcu biraz kaldırır | normal | nazik | en-GB
+- saying-no | B1 | quick | Yolcu koltuğun yatabildiğini ve bunun hakkı olduğunu söyler | normal | inatçı | en-US
+- interruption | B2 | quick | Siz konuşurken kabin görevlisi gelir ve ikiniz de farklı hikâye anlatırsınız | fast | gergin | en-AU
+= Kötü puan verdiğin şoförün araması | Yolcu | Araç paylaşım şoförü | Neden düşük puan verdiğini açıkla ve tartışmayı sakin bitir | açıklama, sınır koyma, kararlılık
+- misunderstanding | A2 | quick | Şoför başka bir yolcuyla karıştırıyor | normal | şaşkın | en-IN
+- emotion | B1 | deep | Şoför puanının düşük olması yüzünden işini kaybedebileceğini söyler | slow | çaresiz | en-IN
+- difficult-person | B2 | deep | Şoför numaranı aldığını ve tekrar arayacağını söyleyerek seni rahatsız eder | fast | tehditkâr | en-US
+= Partide arkadaşının seni küçük düşürmesi | Arkadaş | Herkesin önünde senin İngilizcenle dalga geçen arkadaş | Ortamı germeden ama net şekilde rahatsızlığını belirt | sınır koyma, duygu ifade etme, mizah
+- none | A2 | quick | Olay yok; arkadaş hemen özür diler | normal | mahcup | en-US
+- cultural-trap | B1 | quick | Arkadaş bunun "just banter" olduğunu söyler; buradaki şakalaşma kültürünü anlaman gerekir | normal | şakacı | en-GB
+- difficult-person | B2 | deep | Arkadaş "You're too sensitive" diyerek tekrar dalga geçer | fast | alaycı | en-AU
+= Komşunun köpeğinin bahçeye pislemesi | Ev sahibi | Köpek sahibi komşu | Köpeğin bahçene pislediğini kibarca söyle | şikâyet, rica, nezaket
+- none | A2 | quick | Olay yok; komşu özür dileyip temizler | normal | mahcup | en-GB
+- vague-answer | B1 | quick | Komşu köpeğin onun olmadığından emin olmadığını söyler | normal | kaçamak | en-GB
+- grey-area | B2 | deep | Elinde kamera kaydı var ama komşu "Are you spying on us?" diye sorar | normal | savunmacı | en-US
+= Sürekli son dakika iptal eden arkadaş | Arkadaş | Planları sürekli iptal eden arkadaş | Bu davranışın seni nasıl etkilediğini dürüstçe anlat | duygu ifade etme, sınır koyma, uzlaşma
+- none | A2 | quick | Olay yok; arkadaş haklı olduğunu kabul eder | normal | mahcup | en-US
+- emotion | B1 | deep | Arkadaş depresyonla mücadele ettiğini ve kimseye söyleyemediğini söyler | slow | kırılgan | en-GB
+- difficult-person | B2 | deep | Arkadaş senin de geçen ay bir planı iptal ettiğini hatırlatıp suçu sana çevirir | normal | savunmacı | en-AU
+= Önyargılı davranan çalışan | Müşteri | Seni görmezden gelen mağaza çalışanı | Önyargılı davranıldığını hissettiğini sakin ama net dile getir | şikâyet, haklarını savunma, kararlılık
+- misunderstanding | B1 | deep | Çalışan seni başka bir müşteriyle karıştırdığını söyler | normal | savunmacı | en-US
+- difficult-person | B2 | deep | Çalışan aksanınla ilgili alaycı bir yorum yapar | normal | kibirli | en-GB
+- grey-area | C1 | deep | Müdür gelir ve çalışanı savunur, "She treats everyone the same" der; durumu kanıtlarla ve sakinlikle anlatman gerekir | normal | kurumsal | en-GB
+= İş arkadaşının fikrini sahiplenmesi | Çalışan | Fikrini kendi fikri gibi sunan iş arkadaşı | Fikrinin sana ait olduğunu toplantıdan sonra özel olarak konuş | sınır koyma, kanıt sunma, uzlaşma
+- vague-answer | B1 | deep | İş arkadaşı "We came up with it together" der | normal | kaçamak | en-GB
+- difficult-person | B2 | deep | İş arkadaşı "That's how teamwork works" diyerek seni küçümser | normal | kendinden emin | en-US
+- grey-area | C1 | deep | İş arkadaşı terfi beklediğini ve bu proje için ona destek olmanı ister; karşılığında bir şey önerir | normal | pazarlıkçı | en-AU
+= Yöneticinin herkesin önünde eleştirmesi | Çalışan | Yönetici | Herkesin önünde eleştirilmenin seni rahatsız ettiğini özel bir görüşmede dile getir | duygu ifade etme, sınır koyma, profesyonellik
+- emotion | B1 | deep | Yönetici sinirli olduğunu ve öyle demek istemediğini söyler | normal | mahcup | en-GB
+- difficult-person | B2 | deep | Yönetici eleştirinin haklı olduğunu ve "thick skin" sahibi olman gerektiğini söyler | fast | sert | en-US
+- topic-drift | C1 | deep | Yönetici konuyu senin performansındaki başka eksiklere çeker; asıl konuya geri dönmen gerekir | normal | savunmacı | en-US
+= Online satıcıyla anlaşmazlık | Alıcı | İkinci el eşya satıcısı | Tarif edildiği gibi gelmeyen ürün için iade ya da indirim iste | şikâyet, kanıt sunma, pazarlık
+- misunderstanding | B1 | deep | Satıcı ilandaki "good condition" ifadesini senden farklı yorumlar | normal | şaşkın | en-GB
+- saying-no | B2 | deep | Satıcı iade kabul etmediğini ve ilanda yazdığını söyler | normal | katı | en-US
+- difficult-person | C1 | deep | Satıcı platforma şikâyet edersen senin hakkında olumsuz yorum yazacağını söyler | fast | tehditkâr | en-AU
+= Öğretmenle veli toplantısında anlaşmazlık | Veli | Çocuğun öğretmeni | Çocuğuna verilen düşük notun gerekçesini sorgula | soru sorma, itiraz, uzlaşma
+- vague-answer | B1 | deep | Öğretmen "He needs to engage more" der ama somut örnek vermez | normal | yorgun | en-GB
+- cultural-trap | B2 | deep | Öğretmen çocuğun sınıfta çok sessiz olduğunu ve bunun not kaybına yol açtığını söyler; eğitim kültürü farkını konuşman gerekir | normal | profesyonel | en-US
+- difficult-person | C1 | deep | Öğretmen çocuğunun evde yeterince desteklenmediğini ima eder | normal | küçümseyen | en-GB
+= Arkadaş grubunda dedikodu öğrenmek | Arkadaş | Hakkında dedikodu yaptığını öğrendiğin arkadaş | Dedikoduyla ilgili duygularını doğrudan ama sakin şekilde konuş | duygu ifade etme, açıklama, sınır koyma
+- misunderstanding | B1 | deep | Arkadaş söylediklerinin çarpıtılarak sana ulaştığını söyler | normal | şaşkın | en-US
+- emotion | B2 | deep | Arkadaş ağlamaya başlar ve senin onu yanlış anladığını söyler | slow | kırgın | en-GB
+- grey-area | C1 | deep | Arkadaş söylediklerinin doğru olduğunu ama senin iyiliğin için başkalarına danıştığını savunur | normal | savunmacı | en-AU
+= Partnerle ev işleri tartışması | Partner | Partner | Ev işlerinin adil paylaşılmadığını konuş ve bir düzen öner | duygu ifade etme, öneri, uzlaşma
+- topic-drift | B1 | deep | Partner konuyu geçen ayki tatil planlarına getirir | normal | savunmacı | en-US
+- grey-area | B2 | deep | Partner daha uzun saatler çalıştığı için ev işlerini daha az yapmasının adil olduğunu söyler | normal | yorgun | en-GB
+- emotion | C1 | deep | Partner kendini takdir edilmediğini hissettiğini söyler; iki tarafın da duygularını ciddiye alan bir çözüm bulman gerekir | slow | kırgın | en-AU
+= Komşuyla otopark yeri kavgası | Bina sakini | Yerine park eden komşu | Sana ait park yerine sürekli park eden komşuyla konuş | şikâyet, kanıt sunma, kararlılık
+- vague-answer | B1 | quick | Komşu yerin kime ait olduğunu bilmediğini söyler | normal | kaçamak | en-GB
+- difficult-person | B2 | deep | Komşu senin misafirlerinin de onun yerine park ettiğini söyleyip karşı suçlamada bulunur | fast | öfkeli | en-US
+- grey-area | C1 | deep | Komşu engelli bir aile üyesine bakıyor ve kapıya yakın yere ihtiyaç duyuyor; hem haklarını hem empatiyi dengelemen gerekir | slow | çaresiz | en-AU
+= Sosyal medyada hakkında yanlış paylaşım | Kişi | Paylaşımı yapan tanıdık | Hakkında yazılan yanlış bilgiyi düzeltmesini ve paylaşımı kaldırmasını iste | açıklama, haklarını savunma, kararlılık
+- misunderstanding | B2 | deep | Tanıdık başka birinden duyduğunu yazdığını ve doğru sandığını söyler | normal | şaşkın | en-US
+- difficult-person | C1 | deep | Tanıdık ifade özgürlüğünü savunur ve paylaşımı kaldırmayı reddeder | fast | kibirli | en-GB
+- grey-area | C1 | deep | Tanıdık paylaşımı kaldırmayı kabul eder ama senin de onun hakkındaki eski bir yorumunu silmeni ister | normal | pazarlıkçı | en-AU
+= İş yerinde uygunsuz yorumu bildirmek | Çalışan | İnsan kaynakları uzmanı | Bir iş arkadaşının tekrarlayan uygunsuz yorumlarını resmi olarak bildir | açıklama, kanıt sunma, haklarını savunma
+- vague-answer | B2 | deep | Uzman "We'll have an informal chat with him" der; resmi süreç istemen gerekir | normal | kaçamak | en-GB
+- grey-area | C1 | deep | Uzman kişinin şirketin en iyi satışçısı olduğunu ve durumu "carefully" ele almak istediklerini ima eder | normal | kurumsal | en-US
+- emotion | C1 | deep | Anlatırken çok gerilirsin; uzman sana soğuk ve şüpheci sorular sorar | normal | şüpheci | en-US
+= Kardeşle anne bakımı anlaşmazlığı | Kardeş | Kardeş | Yaşlı annenizin bakımı ve masraflarının nasıl paylaşılacağını konuşun | duygu ifade etme, pazarlık, uzlaşma
+- grey-area | B2 | deep | Kardeş annenin yakınında yaşadığı için zaman veriyor ve senin daha fazla para ödemeni istiyor | normal | yorgun | en-GB
+- emotion | C1 | deep | Kardeş yıllardır yalnız taşıdığı yükü ve sana kırgınlığını anlatır | slow | kırgın | en-US
+- topic-drift | C1 | deep | Tartışma çocukluktaki eski kırgınlıklara döner; bugünkü karara geri dönmeniz gerekir | fast | öfkeli | en-AU

@@ -23584,5 +23584,2144 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-005-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sinemada koltuğunda başkası oturuyor",
+  "userRole": "Bilet sahibi",
+  "aiRole": "Koltuğunda oturan kişi",
+  "goal": "Biletini göster ve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Olay yok; kişi özür dileyip kalkar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-005-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sinemada koltuğunda başkası oturuyor",
+  "userRole": "Bilet sahibi",
+  "aiRole": "Koltuğunda oturan kişi",
+  "goal": "Biletini göster ve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Kişinin bileti de aynı koltuk için; farklı seanslar olduğu ortaya çıkar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-005-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sinemada koltuğunda başkası oturuyor",
+  "userRole": "Bilet sahibi",
+  "aiRole": "Koltuğunda oturan kişi",
+  "goal": "Biletini göster ve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Kişi film başladığı için kalkmak istemez ve \"Just sit there\" diye boş bir koltuğu gösterir",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-006-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Birinin ayağına basmak",
+  "userRole": "Yolcu",
+  "aiRole": "Ayağına bastığın kişi",
+  "goal": "Kalabalıkta birinin ayağına bastığında özür dile ve durumu yumuşat",
+  "functions": [
+   "özür",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; kişi \"No worries\" der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-006-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Birinin ayağına basmak",
+  "userRole": "Yolcu",
+  "aiRole": "Ayağına bastığın kişi",
+  "goal": "Kalabalıkta birinin ayağına bastığında özür dile ve durumu yumuşat",
+  "functions": [
+   "özür",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi canının çok yandığını söyler ve yüzünü buruşturur",
+  "twistType": "emotion",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "acı içinde",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-006-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Birinin ayağına basmak",
+  "userRole": "Yolcu",
+  "aiRole": "Ayağına bastığın kişi",
+  "goal": "Kalabalıkta birinin ayağına bastığında özür dile ve durumu yumuşat",
+  "functions": [
+   "özür",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi sana çarptığı halde kendisi \"Sorry!\" der; İngilizlerin bu alışkanlığına uygun karşılık vermen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-007-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otobüste yüksek sesle müzik dinleyen biri",
+  "userRole": "Yolcu",
+  "aiRole": "Hoparlörden müzik dinleyen genç",
+  "goal": "Sesini kısmasını kibarca rica et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "ısrar"
+  ],
+  "twist": "Olay yok; genç sesi kısar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "utangaç",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-007-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otobüste yüksek sesle müzik dinleyen biri",
+  "userRole": "Yolcu",
+  "aiRole": "Hoparlörden müzik dinleyen genç",
+  "goal": "Sesini kısmasını kibarca rica et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "ısrar"
+  ],
+  "twist": "Genç \"It's a free country\" der ve kısmaz",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-007-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otobüste yüksek sesle müzik dinleyen biri",
+  "userRole": "Yolcu",
+  "aiRole": "Hoparlörden müzik dinleyen genç",
+  "goal": "Sesini kısmasını kibarca rica et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "ısrar"
+  ],
+  "twist": "Diğer yolcular da rahatsız ama kimse bir şey söylemiyor; şoföre mi söyleyeceğine kendin mi konuşacağına karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "gergin",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-008-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kütüphanede gürültü yapan grup",
+  "userRole": "Okuyucu",
+  "aiRole": "Yüksek sesle konuşan öğrenci grubu",
+  "goal": "Grubu sessiz olmaya kibarca davet et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "kararlılık"
+  ],
+  "twist": "Olay yok; grup özür diler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-008-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kütüphanede gürültü yapan grup",
+  "userRole": "Okuyucu",
+  "aiRole": "Yüksek sesle konuşan öğrenci grubu",
+  "goal": "Grubu sessiz olmaya kibarca davet et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "kararlılık"
+  ],
+  "twist": "Grup burasının grup çalışma alanı olduğunu söyler; tabelayı kontrol etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-008-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kütüphanede gürültü yapan grup",
+  "userRole": "Okuyucu",
+  "aiRole": "Yüksek sesle konuşan öğrenci grubu",
+  "goal": "Grubu sessiz olmaya kibarca davet et",
+  "functions": [
+   "rica",
+   "nezaket",
+   "kararlılık"
+  ],
+  "twist": "Gruptan biri seni taklit edip arkadaşlarını güldürür",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "alaycı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-009-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yanlışlıkla başkasının şemsiyesini almak",
+  "userRole": "Kafedeki müşteri",
+  "aiRole": "Şemsiyenin sahibi",
+  "goal": "Şemsiyeyi yanlışlıkla aldığını açıkla ve geri ver",
+  "functions": [
+   "özür",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Olay yok; sahibi gülüp teşekkür eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-009-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yanlışlıkla başkasının şemsiyesini almak",
+  "userRole": "Kafedeki müşteri",
+  "aiRole": "Şemsiyenin sahibi",
+  "goal": "Şemsiyeyi yanlışlıkla aldığını açıkla ve geri ver",
+  "functions": [
+   "özür",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Sahibi seni hırsızlıkla suçlar gibi bakar; açıklaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-009-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yanlışlıkla başkasının şemsiyesini almak",
+  "userRole": "Kafedeki müşteri",
+  "aiRole": "Şemsiyenin sahibi",
+  "goal": "Şemsiyeyi yanlışlıkla aldığını açıkla ve geri ver",
+  "functions": [
+   "özür",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Seninki de aynı modeldi ve kendi şemsiyen ortada yok",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kafası karışık",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-010-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Çıkışını kapatan araba",
+  "userRole": "Sürücü",
+  "aiRole": "Arabasını çıkışına park eden kişi",
+  "goal": "Arabasını çekmesini kibarca ama net iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "kararlılık"
+  ],
+  "twist": "Olay yok; kişi hemen çeker",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "özür dileyen",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-010-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Çıkışını kapatan araba",
+  "userRole": "Sürücü",
+  "aiRole": "Arabasını çıkışına park eden kişi",
+  "goal": "Arabasını çekmesini kibarca ama net iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "kararlılık"
+  ],
+  "twist": "Kişi \"Just five minutes\" der ama hâlâ gelmiyor",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-010-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Çıkışını kapatan araba",
+  "userRole": "Sürücü",
+  "aiRole": "Arabasını çıkışına park eden kişi",
+  "goal": "Arabasını çekmesini kibarca ama net iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "kararlılık"
+  ],
+  "twist": "Kişi sinirlenir ve yolun herkese ait olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "saldırgan",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-011-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kafede masanın alınması",
+  "userRole": "Müşteri",
+  "aiRole": "Masana oturan kişi",
+  "goal": "Eşyalarını bırakıp sipariş vermeye gittiğin masaya oturan kişiyle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; kişi kalkar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-011-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kafede masanın alınması",
+  "userRole": "Müşteri",
+  "aiRole": "Masana oturan kişi",
+  "goal": "Eşyalarını bırakıp sipariş vermeye gittiğin masaya oturan kişiyle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Kişi eşya bırakarak yer tutmanın burada kabul görmediğini söyler",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar ama kararlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-011-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kafede masanın alınması",
+  "userRole": "Müşteri",
+  "aiRole": "Masana oturan kişi",
+  "goal": "Eşyalarını bırakıp sipariş vermeye gittiğin masaya oturan kişiyle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Kişinin yanında küçük bir çocuk var ve kafe çok kalabalık; masayı paylaşmayı önerebilirsin",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-012-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşu çocuğunun topu camı kırması",
+  "userRole": "Ev sahibi",
+  "aiRole": "Çocuğun ebeveyni",
+  "goal": "Kırılan camı ve tamir masrafını sakin şekilde konuş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; ebeveyn özür dileyip masrafı karşılar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-012-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşu çocuğunun topu camı kırması",
+  "userRole": "Ev sahibi",
+  "aiRole": "Çocuğun ebeveyni",
+  "goal": "Kırılan camı ve tamir masrafını sakin şekilde konuş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Ebeveyn \"We'll sort it out\" der ama ne zaman ve nasıl olduğu belli değil",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-012-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşu çocuğunun topu camı kırması",
+  "userRole": "Ev sahibi",
+  "aiRole": "Çocuğun ebeveyni",
+  "goal": "Kırılan camı ve tamir masrafını sakin şekilde konuş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Ebeveyn camın zaten çatlak olduğunu iddia eder",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-013-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Spor salonunda aleti bırakmayan biri",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Aleti uzun süredir kullanan kişi",
+  "goal": "Aletle dönüşümlü çalışmayı kibarca öner",
+  "functions": [
+   "rica",
+   "öneri",
+   "nezaket"
+  ],
+  "twist": "Olay yok; kişi iki set sonra bırakacağını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-013-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Spor salonunda aleti bırakmayan biri",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Aleti uzun süredir kullanan kişi",
+  "goal": "Aletle dönüşümlü çalışmayı kibarca öner",
+  "functions": [
+   "rica",
+   "öneri",
+   "nezaket"
+  ],
+  "twist": "Kişi \"Do you want to work in?\" der; ne anlama geldiğini anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-013-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Spor salonunda aleti bırakmayan biri",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Aleti uzun süredir kullanan kişi",
+  "goal": "Aletle dönüşümlü çalışmayı kibarca öner",
+  "functions": [
+   "rica",
+   "öneri",
+   "nezaket"
+  ],
+  "twist": "Kişi telefonuyla oynarken aletin başında oturuyor ve \"I'm resting between sets\" diyor",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-014-A1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ödünç verilen kitabın geri gelmemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitabı ödünç alan arkadaş",
+  "goal": "Aylar önce verdiğin kitabı geri iste",
+  "functions": [
+   "hatırlatma",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Olay yok; arkadaş yarın getireceğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-014-A2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ödünç verilen kitabın geri gelmemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitabı ödünç alan arkadaş",
+  "goal": "Aylar önce verdiğin kitabı geri iste",
+  "functions": [
+   "hatırlatma",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Arkadaş kitabı zaten geri verdiğini söyler; senin rafında olabilir",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-014-B1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ödünç verilen kitabın geri gelmemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitabı ödünç alan arkadaş",
+  "goal": "Aylar önce verdiğin kitabı geri iste",
+  "functions": [
+   "hatırlatma",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Arkadaş kitabı kaybettiğini itiraf eder ve çok mahcup olur; kitap senin için değerli",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "utangaç",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-015-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Bisiklet yolunda yürüyen yaya",
+  "userRole": "Bisikletli",
+  "aiRole": "Bisiklet yolunda yürüyen turist",
+  "goal": "Yayayı tehlike konusunda kibarca uyar",
+  "functions": [
+   "uyarma",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Olay yok; turist teşekkür eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-015-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Bisiklet yolunda yürüyen yaya",
+  "userRole": "Bisikletli",
+  "aiRole": "Bisiklet yolunda yürüyen turist",
+  "goal": "Yayayı tehlike konusunda kibarca uyar",
+  "functions": [
+   "uyarma",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Turist seni azarlıyor sanar ve sinirlenir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-015-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Bisiklet yolunda yürüyen yaya",
+  "userRole": "Bisikletli",
+  "aiRole": "Bisiklet yolunda yürüyen turist",
+  "goal": "Yayayı tehlike konusunda kibarca uyar",
+  "functions": [
+   "uyarma",
+   "açıklama",
+   "nezaket"
+  ],
+  "twist": "Yaya senin ona çarptığını iddia eder ve tazminat ister",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "agresif",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-016-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otoparkta arabana çarpıp gitmek üzere olan sürücü",
+  "userRole": "Araç sahibi",
+  "aiRole": "Arabana çarpan sürücü",
+  "goal": "Sürücüyü durdur ve iletişim bilgilerini al",
+  "functions": [
+   "kararlılık",
+   "açıklama",
+   "bilgi değişimi"
+  ],
+  "twist": "Olay yok; sürücü özür diler ve bilgilerini verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-016-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otoparkta arabana çarpıp gitmek üzere olan sürücü",
+  "userRole": "Araç sahibi",
+  "aiRole": "Arabana çarpan sürücü",
+  "goal": "Sürücüyü durdur ve iletişim bilgilerini al",
+  "functions": [
+   "kararlılık",
+   "açıklama",
+   "bilgi değişimi"
+  ],
+  "twist": "Sürücü hasarın zaten orada olduğunu söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-016-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Otoparkta arabana çarpıp gitmek üzere olan sürücü",
+  "userRole": "Araç sahibi",
+  "aiRole": "Arabana çarpan sürücü",
+  "goal": "Sürücüyü durdur ve iletişim bilgilerini al",
+  "functions": [
+   "kararlılık",
+   "açıklama",
+   "bilgi değişimi"
+  ],
+  "twist": "Sürücü acelesi olduğunu söyleyip gitmeye çalışır ve nakit teklif eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sabırsız",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-017-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Balkondan gelen sigara dumanı",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Balkondan gelen sigara dumanının seni rahatsız ettiğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; komşu özür diler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-017-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Balkondan gelen sigara dumanı",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Balkondan gelen sigara dumanının seni rahatsız ettiğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Komşu kendi balkonunda istediğini yapabileceğini söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-017-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Balkondan gelen sigara dumanı",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Balkondan gelen sigara dumanının seni rahatsız ettiğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Komşu sadece akşamları içtiğini ve senin çamaşırlarını o saatte asmamanı önerir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-018-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ev arkadaşının kıyafetini izinsiz giymesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Kıyafetini izinsiz giyen ev arkadaşı",
+  "goal": "İzin almadan kıyafetini giydiğini dile getir ve sınır koy",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "nezaket"
+  ],
+  "twist": "Ev arkadaşı kendi kıyafeti sandığını söyler; aynı ceketten iki tane varmış",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-018-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ev arkadaşının kıyafetini izinsiz giymesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Kıyafetini izinsiz giyen ev arkadaşı",
+  "goal": "İzin almadan kıyafetini giydiğini dile getir ve sınır koy",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "nezaket"
+  ],
+  "twist": "Ev arkadaşı ceketi lekelediğini itiraf eder ve ağlamaklı olur",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-018-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Ev arkadaşının kıyafetini izinsiz giymesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Kıyafetini izinsiz giyen ev arkadaşı",
+  "goal": "İzin almadan kıyafetini giydiğini dile getir ve sınır koy",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "nezaket"
+  ],
+  "twist": "Ev arkadaşı \"We share everything here\" diyerek seni bencil gösterir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "alaycı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-019-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Grup projesinde çalışmayan üye",
+  "userRole": "Grup üyesi",
+  "aiRole": "Hiç katkı vermeyen grup arkadaşı",
+  "goal": "Görevini yapmasını iste ve son tarihi hatırlat",
+  "functions": [
+   "sınır koyma",
+   "hatırlatma",
+   "kararlılık"
+  ],
+  "twist": "Olay yok; arkadaş özür dileyip görevini üstlenir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-019-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Grup projesinde çalışmayan üye",
+  "userRole": "Grup üyesi",
+  "aiRole": "Hiç katkı vermeyen grup arkadaşı",
+  "goal": "Görevini yapmasını iste ve son tarihi hatırlat",
+  "functions": [
+   "sınır koyma",
+   "hatırlatma",
+   "kararlılık"
+  ],
+  "twist": "Arkadaş \"I'll do it this weekend\" der ama geçen hafta da aynısını söylemişti",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-019-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Grup projesinde çalışmayan üye",
+  "userRole": "Grup üyesi",
+  "aiRole": "Hiç katkı vermeyen grup arkadaşı",
+  "goal": "Görevini yapmasını iste ve son tarihi hatırlat",
+  "functions": [
+   "sınır koyma",
+   "hatırlatma",
+   "kararlılık"
+  ],
+  "twist": "Arkadaş iki işte çalıştığını ve zamanı olmadığını söyler; adil bir çözüm bulman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-020-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Uçakta koltuğunu tamamen yatıran yolcu",
+  "userRole": "Yolcu",
+  "aiRole": "Öndeki yolcu",
+  "goal": "Koltuğunu biraz kaldırmasını kibarca iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; yolcu biraz kaldırır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-020-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Uçakta koltuğunu tamamen yatıran yolcu",
+  "userRole": "Yolcu",
+  "aiRole": "Öndeki yolcu",
+  "goal": "Koltuğunu biraz kaldırmasını kibarca iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Yolcu koltuğun yatabildiğini ve bunun hakkı olduğunu söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "inatçı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-020-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Uçakta koltuğunu tamamen yatıran yolcu",
+  "userRole": "Yolcu",
+  "aiRole": "Öndeki yolcu",
+  "goal": "Koltuğunu biraz kaldırmasını kibarca iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Siz konuşurken kabin görevlisi gelir ve ikiniz de farklı hikâye anlatırsınız",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-021-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kötü puan verdiğin şoförün araması",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım şoförü",
+  "goal": "Neden düşük puan verdiğini açıkla ve tartışmayı sakin bitir",
+  "functions": [
+   "açıklama",
+   "sınır koyma",
+   "kararlılık"
+  ],
+  "twist": "Şoför başka bir yolcuyla karıştırıyor",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-021-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kötü puan verdiğin şoförün araması",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım şoförü",
+  "goal": "Neden düşük puan verdiğini açıkla ve tartışmayı sakin bitir",
+  "functions": [
+   "açıklama",
+   "sınır koyma",
+   "kararlılık"
+  ],
+  "twist": "Şoför puanının düşük olması yüzünden işini kaybedebileceğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "çaresiz",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-021-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kötü puan verdiğin şoförün araması",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım şoförü",
+  "goal": "Neden düşük puan verdiğini açıkla ve tartışmayı sakin bitir",
+  "functions": [
+   "açıklama",
+   "sınır koyma",
+   "kararlılık"
+  ],
+  "twist": "Şoför numaranı aldığını ve tekrar arayacağını söyleyerek seni rahatsız eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "tehditkâr",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-022-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partide arkadaşının seni küçük düşürmesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Herkesin önünde senin İngilizcenle dalga geçen arkadaş",
+  "goal": "Ortamı germeden ama net şekilde rahatsızlığını belirt",
+  "functions": [
+   "sınır koyma",
+   "duygu ifade etme",
+   "mizah"
+  ],
+  "twist": "Olay yok; arkadaş hemen özür diler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-022-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partide arkadaşının seni küçük düşürmesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Herkesin önünde senin İngilizcenle dalga geçen arkadaş",
+  "goal": "Ortamı germeden ama net şekilde rahatsızlığını belirt",
+  "functions": [
+   "sınır koyma",
+   "duygu ifade etme",
+   "mizah"
+  ],
+  "twist": "Arkadaş bunun \"just banter\" olduğunu söyler; buradaki şakalaşma kültürünü anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-022-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partide arkadaşının seni küçük düşürmesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Herkesin önünde senin İngilizcenle dalga geçen arkadaş",
+  "goal": "Ortamı germeden ama net şekilde rahatsızlığını belirt",
+  "functions": [
+   "sınır koyma",
+   "duygu ifade etme",
+   "mizah"
+  ],
+  "twist": "Arkadaş \"You're too sensitive\" diyerek tekrar dalga geçer",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "alaycı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-023-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşunun köpeğinin bahçeye pislemesi",
+  "userRole": "Ev sahibi",
+  "aiRole": "Köpek sahibi komşu",
+  "goal": "Köpeğin bahçene pislediğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Olay yok; komşu özür dileyip temizler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-023-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşunun köpeğinin bahçeye pislemesi",
+  "userRole": "Ev sahibi",
+  "aiRole": "Köpek sahibi komşu",
+  "goal": "Köpeğin bahçene pislediğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Komşu köpeğin onun olmadığından emin olmadığını söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-023-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşunun köpeğinin bahçeye pislemesi",
+  "userRole": "Ev sahibi",
+  "aiRole": "Köpek sahibi komşu",
+  "goal": "Köpeğin bahçene pislediğini kibarca söyle",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "nezaket"
+  ],
+  "twist": "Elinde kamera kaydı var ama komşu \"Are you spying on us?\" diye sorar",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-024-A2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sürekli son dakika iptal eden arkadaş",
+  "userRole": "Arkadaş",
+  "aiRole": "Planları sürekli iptal eden arkadaş",
+  "goal": "Bu davranışın seni nasıl etkilediğini dürüstçe anlat",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; arkadaş haklı olduğunu kabul eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-024-B1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sürekli son dakika iptal eden arkadaş",
+  "userRole": "Arkadaş",
+  "aiRole": "Planları sürekli iptal eden arkadaş",
+  "goal": "Bu davranışın seni nasıl etkilediğini dürüstçe anlat",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş depresyonla mücadele ettiğini ve kimseye söyleyemediğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırılgan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-024-B2-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sürekli son dakika iptal eden arkadaş",
+  "userRole": "Arkadaş",
+  "aiRole": "Planları sürekli iptal eden arkadaş",
+  "goal": "Bu davranışın seni nasıl etkilediğini dürüstçe anlat",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş senin de geçen ay bir planı iptal ettiğini hatırlatıp suçu sana çevirir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-025-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Önyargılı davranan çalışan",
+  "userRole": "Müşteri",
+  "aiRole": "Seni görmezden gelen mağaza çalışanı",
+  "goal": "Önyargılı davranıldığını hissettiğini sakin ama net dile getir",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Çalışan seni başka bir müşteriyle karıştırdığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-025-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Önyargılı davranan çalışan",
+  "userRole": "Müşteri",
+  "aiRole": "Seni görmezden gelen mağaza çalışanı",
+  "goal": "Önyargılı davranıldığını hissettiğini sakin ama net dile getir",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Çalışan aksanınla ilgili alaycı bir yorum yapar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-025-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Önyargılı davranan çalışan",
+  "userRole": "Müşteri",
+  "aiRole": "Seni görmezden gelen mağaza çalışanı",
+  "goal": "Önyargılı davranıldığını hissettiğini sakin ama net dile getir",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Müdür gelir ve çalışanı savunur, \"She treats everyone the same\" der; durumu kanıtlarla ve sakinlikle anlatman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-026-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş arkadaşının fikrini sahiplenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Fikrini kendi fikri gibi sunan iş arkadaşı",
+  "goal": "Fikrinin sana ait olduğunu toplantıdan sonra özel olarak konuş",
+  "functions": [
+   "sınır koyma",
+   "kanıt sunma",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı \"We came up with it together\" der",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-026-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş arkadaşının fikrini sahiplenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Fikrini kendi fikri gibi sunan iş arkadaşı",
+  "goal": "Fikrinin sana ait olduğunu toplantıdan sonra özel olarak konuş",
+  "functions": [
+   "sınır koyma",
+   "kanıt sunma",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı \"That's how teamwork works\" diyerek seni küçümser",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-026-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş arkadaşının fikrini sahiplenmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Fikrini kendi fikri gibi sunan iş arkadaşı",
+  "goal": "Fikrinin sana ait olduğunu toplantıdan sonra özel olarak konuş",
+  "functions": [
+   "sınır koyma",
+   "kanıt sunma",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı terfi beklediğini ve bu proje için ona destek olmanı ister; karşılığında bir şey önerir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-027-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yöneticinin herkesin önünde eleştirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Herkesin önünde eleştirilmenin seni rahatsız ettiğini özel bir görüşmede dile getir",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "profesyonellik"
+  ],
+  "twist": "Yönetici sinirli olduğunu ve öyle demek istemediğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-027-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yöneticinin herkesin önünde eleştirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Herkesin önünde eleştirilmenin seni rahatsız ettiğini özel bir görüşmede dile getir",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "profesyonellik"
+  ],
+  "twist": "Yönetici eleştirinin haklı olduğunu ve \"thick skin\" sahibi olman gerektiğini söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sert",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-027-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Yöneticinin herkesin önünde eleştirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Herkesin önünde eleştirilmenin seni rahatsız ettiğini özel bir görüşmede dile getir",
+  "functions": [
+   "duygu ifade etme",
+   "sınır koyma",
+   "profesyonellik"
+  ],
+  "twist": "Yönetici konuyu senin performansındaki başka eksiklere çeker; asıl konuya geri dönmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-028-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Online satıcıyla anlaşmazlık",
+  "userRole": "Alıcı",
+  "aiRole": "İkinci el eşya satıcısı",
+  "goal": "Tarif edildiği gibi gelmeyen ürün için iade ya da indirim iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Satıcı ilandaki \"good condition\" ifadesini senden farklı yorumlar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-028-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Online satıcıyla anlaşmazlık",
+  "userRole": "Alıcı",
+  "aiRole": "İkinci el eşya satıcısı",
+  "goal": "Tarif edildiği gibi gelmeyen ürün için iade ya da indirim iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Satıcı iade kabul etmediğini ve ilanda yazdığını söyler",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-028-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Online satıcıyla anlaşmazlık",
+  "userRole": "Alıcı",
+  "aiRole": "İkinci el eşya satıcısı",
+  "goal": "Tarif edildiği gibi gelmeyen ürün için iade ya da indirim iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Satıcı platforma şikâyet edersen senin hakkında olumsuz yorum yazacağını söyler",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "tehditkâr",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-029-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Öğretmenle veli toplantısında anlaşmazlık",
+  "userRole": "Veli",
+  "aiRole": "Çocuğun öğretmeni",
+  "goal": "Çocuğuna verilen düşük notun gerekçesini sorgula",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Öğretmen \"He needs to engage more\" der ama somut örnek vermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-029-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Öğretmenle veli toplantısında anlaşmazlık",
+  "userRole": "Veli",
+  "aiRole": "Çocuğun öğretmeni",
+  "goal": "Çocuğuna verilen düşük notun gerekçesini sorgula",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Öğretmen çocuğun sınıfta çok sessiz olduğunu ve bunun not kaybına yol açtığını söyler; eğitim kültürü farkını konuşman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-029-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Öğretmenle veli toplantısında anlaşmazlık",
+  "userRole": "Veli",
+  "aiRole": "Çocuğun öğretmeni",
+  "goal": "Çocuğuna verilen düşük notun gerekçesini sorgula",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Öğretmen çocuğunun evde yeterince desteklenmediğini ima eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "küçümseyen",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-030-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Arkadaş grubunda dedikodu öğrenmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Hakkında dedikodu yaptığını öğrendiğin arkadaş",
+  "goal": "Dedikoduyla ilgili duygularını doğrudan ama sakin şekilde konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Arkadaş söylediklerinin çarpıtılarak sana ulaştığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-030-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Arkadaş grubunda dedikodu öğrenmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Hakkında dedikodu yaptığını öğrendiğin arkadaş",
+  "goal": "Dedikoduyla ilgili duygularını doğrudan ama sakin şekilde konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Arkadaş ağlamaya başlar ve senin onu yanlış anladığını söyler",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-030-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Arkadaş grubunda dedikodu öğrenmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Hakkında dedikodu yaptığını öğrendiğin arkadaş",
+  "goal": "Dedikoduyla ilgili duygularını doğrudan ama sakin şekilde konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Arkadaş söylediklerinin doğru olduğunu ama senin iyiliğin için başkalarına danıştığını savunur",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-031-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partnerle ev işleri tartışması",
+  "userRole": "Partner",
+  "aiRole": "Partner",
+  "goal": "Ev işlerinin adil paylaşılmadığını konuş ve bir düzen öner",
+  "functions": [
+   "duygu ifade etme",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Partner konuyu geçen ayki tatil planlarına getirir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-031-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partnerle ev işleri tartışması",
+  "userRole": "Partner",
+  "aiRole": "Partner",
+  "goal": "Ev işlerinin adil paylaşılmadığını konuş ve bir düzen öner",
+  "functions": [
+   "duygu ifade etme",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Partner daha uzun saatler çalıştığı için ev işlerini daha az yapmasının adil olduğunu söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-031-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Partnerle ev işleri tartışması",
+  "userRole": "Partner",
+  "aiRole": "Partner",
+  "goal": "Ev işlerinin adil paylaşılmadığını konuş ve bir düzen öner",
+  "functions": [
+   "duygu ifade etme",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Partner kendini takdir edilmediğini hissettiğini söyler; iki tarafın da duygularını ciddiye alan bir çözüm bulman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-032-B1-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşuyla otopark yeri kavgası",
+  "userRole": "Bina sakini",
+  "aiRole": "Yerine park eden komşu",
+  "goal": "Sana ait park yerine sürekli park eden komşuyla konuş",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "kararlılık"
+  ],
+  "twist": "Komşu yerin kime ait olduğunu bilmediğini söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-CNF-032-B2-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşuyla otopark yeri kavgası",
+  "userRole": "Bina sakini",
+  "aiRole": "Yerine park eden komşu",
+  "goal": "Sana ait park yerine sürekli park eden komşuyla konuş",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "kararlılık"
+  ],
+  "twist": "Komşu senin misafirlerinin de onun yerine park ettiğini söyleyip karşı suçlamada bulunur",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-032-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Komşuyla otopark yeri kavgası",
+  "userRole": "Bina sakini",
+  "aiRole": "Yerine park eden komşu",
+  "goal": "Sana ait park yerine sürekli park eden komşuyla konuş",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "kararlılık"
+  ],
+  "twist": "Komşu engelli bir aile üyesine bakıyor ve kapıya yakın yere ihtiyaç duyuyor; hem haklarını hem empatiyi dengelemen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "çaresiz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-033-B2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sosyal medyada hakkında yanlış paylaşım",
+  "userRole": "Kişi",
+  "aiRole": "Paylaşımı yapan tanıdık",
+  "goal": "Hakkında yazılan yanlış bilgiyi düzeltmesini ve paylaşımı kaldırmasını iste",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Tanıdık başka birinden duyduğunu yazdığını ve doğru sandığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-033-C1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sosyal medyada hakkında yanlış paylaşım",
+  "userRole": "Kişi",
+  "aiRole": "Paylaşımı yapan tanıdık",
+  "goal": "Hakkında yazılan yanlış bilgiyi düzeltmesini ve paylaşımı kaldırmasını iste",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Tanıdık ifade özgürlüğünü savunur ve paylaşımı kaldırmayı reddeder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kibirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-033-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Sosyal medyada hakkında yanlış paylaşım",
+  "userRole": "Kişi",
+  "aiRole": "Paylaşımı yapan tanıdık",
+  "goal": "Hakkında yazılan yanlış bilgiyi düzeltmesini ve paylaşımı kaldırmasını iste",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Tanıdık paylaşımı kaldırmayı kabul eder ama senin de onun hakkındaki eski bir yorumunu silmeni ister",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-034-B2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş yerinde uygunsuz yorumu bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları uzmanı",
+  "goal": "Bir iş arkadaşının tekrarlayan uygunsuz yorumlarını resmi olarak bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "haklarını savunma"
+  ],
+  "twist": "Uzman \"We'll have an informal chat with him\" der; resmi süreç istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-034-C1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş yerinde uygunsuz yorumu bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları uzmanı",
+  "goal": "Bir iş arkadaşının tekrarlayan uygunsuz yorumlarını resmi olarak bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "haklarını savunma"
+  ],
+  "twist": "Uzman kişinin şirketin en iyi satışçısı olduğunu ve durumu \"carefully\" ele almak istediklerini ima eder",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-034-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "İş yerinde uygunsuz yorumu bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları uzmanı",
+  "goal": "Bir iş arkadaşının tekrarlayan uygunsuz yorumlarını resmi olarak bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "haklarını savunma"
+  ],
+  "twist": "Anlatırken çok gerilirsin; uzman sana soğuk ve şüpheci sorular sorar",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-035-B2-a",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kardeşle anne bakımı anlaşmazlığı",
+  "userRole": "Kardeş",
+  "aiRole": "Kardeş",
+  "goal": "Yaşlı annenizin bakımı ve masraflarının nasıl paylaşılacağını konuşun",
+  "functions": [
+   "duygu ifade etme",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Kardeş annenin yakınında yaşadığı için zaman veriyor ve senin daha fazla para ödemeni istiyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-035-C1-b",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kardeşle anne bakımı anlaşmazlığı",
+  "userRole": "Kardeş",
+  "aiRole": "Kardeş",
+  "goal": "Yaşlı annenizin bakımı ve masraflarının nasıl paylaşılacağını konuşun",
+  "functions": [
+   "duygu ifade etme",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Kardeş yıllardır yalnız taşıdığı yükü ve sana kırgınlığını anlatır",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-CNF-035-C1-c",
+  "modality": "speaking",
+  "domain": "conflict",
+  "situation": "Kardeşle anne bakımı anlaşmazlığı",
+  "userRole": "Kardeş",
+  "aiRole": "Kardeş",
+  "goal": "Yaşlı annenizin bakımı ve masraflarının nasıl paylaşılacağını konuşun",
+  "functions": [
+   "duygu ifade etme",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Tartışma çocukluktaki eski kırgınlıklara döner; bugünkü karara geri dönmeniz gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]
