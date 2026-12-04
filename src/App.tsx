@@ -1,18 +1,19 @@
-import { useEffect, useState } from 'react';
-import SpeechTest from './test/SpeechTest';
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
 import Home from './screens/Home';
-import Session from './screens/Session';
-import Report from './screens/Report';
-import Library from './screens/Library';
-import ReviewMenu from './screens/ReviewMenu';
-import Listen from './screens/Listen';
-import LevelTest from './screens/LevelTest';
-import Weekly from './screens/Weekly';
-import Shadow from './screens/Shadow';
-import Micro from './screens/Micro';
-import Clips from './screens/Clips';
-import FreeTalk from './screens/FreeTalk';
-import Diag from './screens/Diag';
+// Ana ekran dışındaki ekranlar ayrı parçalar: açılışta yalnız ana ekranın kodu çalışır.
+const SpeechTest = lazy(() => import('./test/SpeechTest'));
+const Session = lazy(() => import('./screens/Session'));
+const Report = lazy(() => import('./screens/Report'));
+const Library = lazy(() => import('./screens/Library'));
+const ReviewMenu = lazy(() => import('./screens/ReviewMenu'));
+const Listen = lazy(() => import('./screens/Listen'));
+const LevelTest = lazy(() => import('./screens/LevelTest'));
+const Weekly = lazy(() => import('./screens/Weekly'));
+const Shadow = lazy(() => import('./screens/Shadow'));
+const Micro = lazy(() => import('./screens/Micro'));
+const Clips = lazy(() => import('./screens/Clips'));
+const FreeTalk = lazy(() => import('./screens/FreeTalk'));
+const Diag = lazy(() => import('./screens/Diag'));
 import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
@@ -34,7 +35,7 @@ function useHash() {
 
 const go = (h: string) => (location.hash = h);
 
-export default function App() {
+function Screens() {
   const hash = useHash();
 
   useEffect(() => {
@@ -80,8 +81,10 @@ export default function App() {
             start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : k === 'shadow' ? '#/shadow' : k === 'micro' ? '#/micro' : k === 'clips' ? '#/clips' : k === 'talk' ? '#/talk' : `#/session/${k}`)}
           />
         )}
-        {tab === 'report' && <Report />}
-        {tab === 'library' && <Library />}
+        <Suspense fallback={<Loading />}>
+          {tab === 'report' && <Report />}
+          {tab === 'library' && <Library />}
+        </Suspense>
       </div>
       <nav className="tabs">
         <button aria-pressed={tab === 'home'} onClick={() => go('#/')}>
@@ -98,5 +101,15 @@ export default function App() {
         </button>
       </nav>
     </>
+  );
+}
+
+const Loading = () => <div className="screen-loading" aria-label="Yükleniyor" />;
+
+export default function App(): ReactNode {
+  return (
+    <Suspense fallback={<Loading />}>
+      <Screens />
+    </Suspense>
   );
 }

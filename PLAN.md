@@ -445,3 +445,9 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Gösterilen: Groq sohbet (istek, ≈token / günlük 200 bin), Groq Whisper (istek, dakika ses / günlük 480 dk), Gemini Flash ve Flash-Lite (istek; günlük sınır hesaba göre değişir, AI Studio'da), yedekler, insan sesi (Worker'daki sayaç / bütçe). 429 alınan servis "⚠ Kota doldu (saat): yedek servise geçildi".
 - Sınırlar (Groq belgeleri, 2026): gpt-oss-120b 1.000 istek ve 200 bin token/gün; whisper-large-v3-turbo 2.000 istek ve 28.800 sn ses/gün.
 - Test: `tests/worker-clip.test.ts` (`fallbackTag`), `tests/e2e-diag.cjs`.
+
+## 31. Açılış hızı: içerik ve ekranlar tembel yüklenir
+- Açılışta çalışan JS ~3,2 MB'tan ~0,8 MB'a indi: ana ekran kodu (337 KB) + kelime/kalıp/müfredat (449 KB).
+- Ayrı parçalar, ilk gerektiklerinde: dinleme kataloğu (`loadListening`, 1,05 MB), senaryo kataloğu (`loadScenarios`, 0,6 MB; zayıf yön hesabı için ana ekran çizildikten sonra), temel alıştırmalar (`drills.ts`, 0,58 MB; ilk oturumda). Ana ekran dışındaki bütün ekranlar `React.lazy`.
+- Service worker hepsini yine önbelleğe alır: çevrimdışı çalışma değişmedi.
+- Ölçüm (masaüstü Chromium, 4× yavaş CPU, yerel ağ): ana ekran ~570 → ~470 ms. Asıl kazanç iPhone'da ilk açılışta ve güncellemeden sonra (indirilen/çözümlenen kod 4 kat az).

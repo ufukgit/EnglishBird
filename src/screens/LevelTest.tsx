@@ -179,11 +179,11 @@ export default function LevelTest({ onExit }: { onExit: () => void }) {
     return () => stopSpeaking();
   }, []);
 
-  const start = (p: Part) => {
+  const start = async (p: Part) => {
     setPart(p);
     startedAt.current = new Date().toISOString();
     if (p === 'speak') return beginSpeak();
-    const first = nextListening(aimFor(lTheta.current, 0, null), [], seen.current);
+    const first = await nextListening(aimFor(lTheta.current, 0, null), [], seen.current);
     setLItem(first);
     if (first) lUsed.current = [first.id];
     setPhase('listen');
@@ -205,7 +205,7 @@ export default function LevelTest({ onExit }: { onExit: () => void }) {
     }
     const n = lCount + 1;
     setLCount(n);
-    const next = n < N_LISTEN ? nextListening(aimFor(lTheta.current, n, score), lUsed.current, seen.current) : null;
+    const next = n < N_LISTEN ? await nextListening(aimFor(lTheta.current, n, score), lUsed.current, seen.current) : null;
     if (next) {
       lUsed.current.push(next.id);
       setLItem(next);
@@ -300,14 +300,14 @@ export default function LevelTest({ onExit }: { onExit: () => void }) {
         <p className="muted small center">İyi gidersen zorlaşır, zorlanırsan kolaylaşır. Bilmediğini geç, sorun değil.</p>
         {!hasAi && <p className="bad small center">Yapay zekâ bağlı değil: konuşma sonucu kaba tahmin olur.</p>}
         <div className="footer">
-          <button className="primary go" onClick={() => start('both')}>
+          <button className="primary go" onClick={() => void start('both')}>
             Başla
           </button>
           <div className="row center">
-            <button className="chip" onClick={() => start('listen')}>
+            <button className="chip" onClick={() => void start('listen')}>
               Sadece dinleme
             </button>
-            <button className="chip" onClick={() => start('speak')}>
+            <button className="chip" onClick={() => void start('speak')}>
               Sadece konuşma
             </button>
           </div>

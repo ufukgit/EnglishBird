@@ -2,13 +2,21 @@
 import wordsJson from '../../content/words.json';
 import patternsJson from '../../content/patterns.json';
 import curriculumJson from '../../content/curriculum.json';
-import scenariosJson from '../../content/scenarios.speaking.json';
 import type { CurriculumDay, PatternEntry, ScenarioSkeleton, WordEntry } from './types';
 
 export const WORDS = wordsJson as WordEntry[];
 export const PATTERNS = patternsJson as PatternEntry[];
 export const CURRICULUM = curriculumJson as CurriculumDay[];
-export const SPEAKING_SCENARIOS = scenariosJson as ScenarioSkeleton[];
+
+// Büyük katalog (~0,7 MB) açılışta yüklenmez: ilk gerektiğinde ayrı parça olarak gelir.
+let scenarios: Promise<ScenarioSkeleton[]> | null = null;
+let scenariosLoaded: ScenarioSkeleton[] | null = null;
+export function loadScenarios(): Promise<ScenarioSkeleton[]> {
+  scenarios ??= import('../../content/scenarios.speaking.json').then((m) => (scenariosLoaded = m.default as ScenarioSkeleton[]));
+  return scenarios;
+}
+/** Yüklendiyse katalog, yoksa boş (eşzamanlı kullanım için; önce loadScenarios çağrılmış olmalı) */
+export const loadedScenarios = () => scenariosLoaded ?? [];
 
 const wordById = new Map(WORDS.map((w) => [w.id, w]));
 const patternById = new Map(PATTERNS.map((p) => [p.id, p]));

@@ -2,7 +2,7 @@
 // zayıf yönleri çıkarır, sıralar ve her biri için somut bir eylem önerir.
 // Günün odağı (getFocus) seçicilere gider: yarının kelimeleri, senaryosu ve dinlemesi buna göre seçilir.
 import twistsJson from '../../content/twists.json';
-import { DOMAIN_TR, getWord, SPEAKING_SCENARIOS } from './content';
+import { DOMAIN_TR, getWord, loadScenarios } from './content';
 import { allItems, getMeta, setMeta, type ItemState } from './db';
 import { sessionDay } from './day';
 import { daysBetween, listenHistory, REASON_TR, type ListeningItem, type MissReason } from './listening';
@@ -118,7 +118,6 @@ const SKILL_TR: Record<string, { title: string; action: string }> = {
 
 // ---------------------------------------------------------------------------
 
-const SCN = new Map(SPEAKING_SCENARIOS.map((s) => [s.id, s]));
 
 function errorTagOf(it: ItemState): Tag {
   return normalizeTag(it.error?.tag, it.error?.kind ?? '', it.error?.whyTr);
@@ -134,6 +133,7 @@ export async function weaknesses(): Promise<Weakness[]> {
   };
 
   // 1) Senaryolar: alan ve beklenmedik olay türü
+  const SCN = new Map((await loadScenarios()).map((s) => [s.id, s]));
   const hist = ((await getMeta('scenarioHistory')) ?? []).filter((h) => recent(h.day) && SCN.has(h.id));
   const byDomain = new Map<string, { n: number; ok: number }>();
   const byTwist = new Map<string, { n: number; ok: number }>();

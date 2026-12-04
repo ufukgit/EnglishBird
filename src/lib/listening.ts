@@ -1,5 +1,4 @@
 // Dinleme: metinler, çok sesli oynatma, ortam gürültüsü, dikte karşılaştırma ve "neden kaçırdın" analizi.
-import listeningJson from '../../content/listening.json';
 import { getMeta, getSettings, setMeta, type Settings } from './db';
 import { sessionDay } from './day';
 import { normalize } from './match';
@@ -42,9 +41,12 @@ export interface ListeningItem {
   vocab: Record<string, string>; // B1 ve üstü ya da sözlükte olmayan kelimeler
 }
 
-export const LISTENING = listeningJson as ListeningItem[];
-const byId = new Map(LISTENING.map((x) => [x.id, x]));
-export const getListening = (id: string) => byId.get(id);
+// Dinleme kataloğu (~1,4 MB) açılışta yüklenmez: dinleme ekranları açılınca ayrı parça olarak gelir.
+let catalog: Promise<ListeningItem[]> | null = null;
+export function loadListening(): Promise<ListeningItem[]> {
+  catalog ??= import('../../content/listening.json').then((m) => m.default as ListeningItem[]);
+  return catalog;
+}
 
 export const FORMAT_TR: Record<ListeningFormat, string> = {
   dialogue: 'Konuşma',
@@ -307,7 +309,7 @@ export async function pickListening(n: number, level?: Cefr, exclude: string[] =
     const weak = (focus.listenDomain === x.domain ? -2.5 : 0) + (focus.listenReason && trainsReason(x, focus.listenReason, st.accent) ? -2 : 0);
     return lvlScore + weak + (recent.has(x.id) ? 20 : 0) + (seen.has(x.id) ? 4 : 0) + Math.random() * 2.5;
   };
-  const pool = LISTENING.filter((x) => !exclude.includes(x.id)).sort((a, b) => score(a) - score(b));
+  const pool = (await loadListening()).filter((x) => !exclude.includes(x.id)).sort((a, b) => score(a) - score(b));
   const out: ListeningItem[] = [];
   for (const x of pool) {
     if (out.length >= n) break;

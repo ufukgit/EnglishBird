@@ -1,4 +1,5 @@
 // Sesli senaryo: kart → karakterle sohbet → analiz ve düzeltme kartları → (isteğe bağlı) ikinci tur.
+import { loadScenarios } from '../lib/content';
 import { saveFluency, summarize, turnFluency, type FluencyMetrics } from '../lib/fluency';
 import { buddyPrompt, getBuddy, updateBuddy } from '../lib/buddy';
 import { logDiag } from '../lib/diag';
@@ -126,6 +127,8 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
     void (async () => {
       setHandsFree(!!(await getSettings()).handsFree);
       if (!(await workerConfigured())) return setPhase('nokey');
+      // İkinci tur (secondRound) için katalog hazır olsun
+      if (free !== 'chat') await loadScenarios();
       const s = preset ?? (await pickScenario(domains, level, length));
       setScenario(s);
       setTargets(await targetItems(todayIds));

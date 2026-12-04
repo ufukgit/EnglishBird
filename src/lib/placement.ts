@@ -7,7 +7,7 @@ import levelSpeakTpl from '../../content/prompts/level-speak.md?raw';
 import { getMeta, getSettings, setMeta, type Settings } from './db';
 import { sessionDay } from './day';
 import { chatJson, fill } from './llm';
-import { LISTENING, listenHistory, type ListeningItem, type ListenRecord } from './listening';
+import { loadListening, listenHistory, type ListeningItem, type ListenRecord } from './listening';
 import type { Cefr } from './types';
 
 export type Band = 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
@@ -110,7 +110,8 @@ export function listenScore(r: ListenRecord): number {
   return +(r.listens > 1 ? s * 0.88 : s).toFixed(3);
 }
 
-export function nextListening(theta: number, used: string[], seen: Set<string>): ListeningItem | null {
+export async function nextListening(theta: number, used: string[], seen: Set<string>): Promise<ListeningItem | null> {
+  const LISTENING = await loadListening();
   const pool = LISTENING.filter((x) => !used.includes(x.id));
   if (!pool.length) return null;
   const usedDomains = new Set(LISTENING.filter((x) => used.includes(x.id)).map((x) => x.domain));

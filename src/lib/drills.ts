@@ -5,8 +5,6 @@ import patternTpl from '../../content/prompts/drills-pattern.md?raw';
 import judgeTpl from '../../content/prompts/judge.md?raw';
 import guessTpl from '../../content/prompts/guess.md?raw';
 import writeTpl from '../../content/prompts/write-judge.md?raw';
-import staticWordDrills from '../../content/drills.words.json';
-import staticPatternDrills from '../../content/drills.patterns.json';
 import { getPattern, getWord } from './content';
 import { getDrillCache, getSettings, putDrillCache } from './db';
 import { sessionDay } from './day';
@@ -49,8 +47,11 @@ export interface PatternDrills {
   errorHunt: ErrorHunt[];
 }
 
-const STATIC_W = staticWordDrills as Record<string, Partial<WordDrills>>;
-const STATIC_P = staticPatternDrills as Record<string, Partial<PatternDrills>>;
+// Temel alıştırma seti (~0,8 MB) açılışta yüklenmez: ilk oturumda ayrı parça olarak gelir.
+let staticW: Promise<Record<string, Partial<WordDrills>>> | null = null;
+let staticP: Promise<Record<string, Partial<PatternDrills>>> | null = null;
+const STATIC_W = () => (staticW ??= import('../../content/drills.words.json').then((m) => m.default as Record<string, Partial<WordDrills>>));
+const STATIC_P = () => (staticP ??= import('../../content/drills.patterns.json').then((m) => m.default as Record<string, Partial<PatternDrills>>));
 
 const uniqBy = <T>(arr: T[], key: (x: T) => string) => {
   const seen = new Set<string>();
@@ -71,7 +72,7 @@ export async function wordDrills(id: string): Promise<WordDrills> {
   const cached = mem.get(id) as WordDrills | undefined;
   if (cached) return cached;
   const w = getWord(id);
-  const st = STATIC_W[id] ?? {};
+  const st = (await STATIC_W())[id] ?? {};
   const ai = ((await getDrillCache(id))?.drills ?? {}) as Partial<WordDrills>;
   const d: WordDrills = {
     sayIt: uniqBy([...(w?.sayIt ?? []), ...(st.sayIt ?? []), ...(ai.sayIt ?? [])], (x) => x.tr),
@@ -90,7 +91,7 @@ export async function patternDrills(id: string): Promise<PatternDrills> {
   const cached = mem.get(id) as PatternDrills | undefined;
   if (cached) return cached;
   const p = getPattern(id);
-  const st = STATIC_P[id] ?? {};
+  const st = (await STATIC_P())[id] ?? {};
   const ai = ((await getDrillCache(id))?.drills ?? {}) as Partial<PatternDrills>;
   const mini = p?.miniScene ?? [];
   const d: PatternDrills = {

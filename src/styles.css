@@ -717,3 +717,5 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .qm-fill { height: 100%; border-radius: 4px; background: var(--primary); }
 .qm-fill.warn { background: var(--warn); }
 .qm-fill.bad { background: var(--bad); }
+/* Ekran parçası yüklenirken (genelde anlık) */
+.screen-loading { min-height: 60vh; }

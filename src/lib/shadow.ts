@@ -3,7 +3,7 @@
 import { getPattern } from './content';
 import { getMeta, getSettings, setMeta } from './db';
 import { sessionDay } from './day';
-import { LISTENING, daysBetween } from './listening';
+import { daysBetween, loadListening } from './listening';
 import { sentenceType, tokens, type ProsodyResult, type SentenceType } from './prosody';
 import type { Cefr } from './types';
 
@@ -26,10 +26,12 @@ export interface ShadowRecord {
 const LEVELS: Cefr[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 /** Taklide uygun satırlar: 5–14 kelime, tam cümle, sayı ve isim yığını değil. */
-export const SHADOW_POOL: ShadowLine[] = (() => {
+let shadowPool: ShadowLine[] | null = null;
+async function SHADOW_POOL_LOAD(): Promise<ShadowLine[]> {
+  if (shadowPool) return shadowPool;
   const seen = new Set<string>();
   const out: ShadowLine[] = [];
-  for (const it of LISTENING)
+  for (const it of await loadListening())
     for (const l of it.lines) {
       const t = l.text.trim();
       const n = tokens(t).length;
@@ -37,8 +39,8 @@ export const SHADOW_POOL: ShadowLine[] = (() => {
       seen.add(t);
       out.push({ text: t, cefr: it.cefr, source: it.id });
     }
-  return out;
-})();
+  return (shadowPool = out);
+}
 
 export async function shadowHistory(): Promise<ShadowRecord[]> {
   return (await getMeta('shadowHistory')) ?? [];
@@ -57,6 +59,7 @@ export async function pickShadow(n = 5, patternId?: string, moreQuestions = fals
   const li = LEVELS.indexOf(st.level);
   const today = sessionDay();
   const recent = new Set((await shadowHistory()).filter((r) => daysBetween(r.day, today) < 10).map((r) => r.text));
+  const SHADOW_POOL = await SHADOW_POOL_LOAD();
   const fit = SHADOW_POOL.filter((x) => !recent.has(x.text) && Math.abs(LEVELS.indexOf(x.cefr) - li) <= 1);
   const pool = (fit.length >= n * 3 ? fit : SHADOW_POOL).map((x) => ({ x, r: Math.random() + (x.cefr === st.level ? 0 : 0.4) })).sort((a, b) => a.r - b.r).map((o) => o.x);
   const by = (t: SentenceType) => pool.filter((x) => sentenceType(x.text) === t);

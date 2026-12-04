@@ -5,7 +5,7 @@ import naturalTpl from '../../content/prompts/natural.md?raw';
 import analysisTpl from '../../content/prompts/analysis.md?raw';
 import levels from '../../content/prompts/levels.json';
 import twistsJson from '../../content/twists.json';
-import { getPattern, getWord, SPEAKING_SCENARIOS } from './content';
+import { getPattern, getWord, loadedScenarios, loadScenarios } from './content';
 import { allItems, getMeta, getSettings, setMeta, type ItemState, type Settings } from './db';
 import { neighbourBias } from './placement';
 import { getFocus } from './weakness';
@@ -47,12 +47,12 @@ export async function pickScenario(domains: string[], level: Cefr, length: 'quic
     if (exclude.includes(s.id)) sc -= 1000;
     return sc + Math.random() * 8;
   };
-  return [...SPEAKING_SCENARIOS].sort((a, b) => score(b) - score(a))[0];
+  return [...(await loadScenarios())].sort((a, b) => score(b) - score(a))[0];
 }
 
 /** İkinci tur: aynı temel durum, farklı olay */
 export function secondRound(s: ScenarioSkeleton): ScenarioSkeleton | null {
-  const same = SPEAKING_SCENARIOS.filter((x) => baseOf(x.id) === baseOf(s.id) && x.id !== s.id);
+  const same = loadedScenarios().filter((x) => baseOf(x.id) === baseOf(s.id) && x.id !== s.id);
   return same.sort((a, b) => Math.abs(CEFR.indexOf(a.cefr) - CEFR.indexOf(s.cefr)) - Math.abs(CEFR.indexOf(b.cefr) - CEFR.indexOf(s.cefr)))[0] ?? null;
 }
 

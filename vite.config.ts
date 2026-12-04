@@ -12,7 +12,11 @@ export default defineConfig({
         // Büyük statik içerik (content/*.json) ayrı parçalara: uygulama kodu küçük kalır, içerik değişince yalnız o parça yenilenir.
         advancedChunks: {
           groups: [
+            // Tembel yüklenenler (dinleme, senaryo kataloğu, temel alıştırmalar) ayrı; açılışta yalnız
+            // kelime/kalıp/müfredat parçası gelir.
             { name: 'content-listening', test: /content[\\/]listening\.json/ },
+            { name: 'content-scenarios', test: /content[\\/]scenarios\.speaking\.json/ },
+            { name: 'content-drills', test: /content[\\/]drills\.\w+\.json/ },
             { name: 'content', test: /content[\\/].*\.json/ },
           ],
         },
