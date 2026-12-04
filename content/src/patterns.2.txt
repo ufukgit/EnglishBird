@@ -1,0 +1,253 @@
+# Kalıp genişletme seti (patterns.txt ile aynı biçim). Bu dosyadaki kalıplar 67 temel kalıptan sonra "günün kalıbı" olur.
+
+@ Could I get…? | sipariş verme | casual | A2
+var: Can I get… / Could I have… / I'll have…
+err: Give me a latte. -> Could I get a latte, please? :: Emir kipi siparişte kaba duyulur; soru biçimi kibardır.
+sit: Kafede büyük boy latte istiyorsun / Restoranda hesabı istiyorsun / Barda bir bardak su istiyorsun
+scene: A: Hi, what can I get you? / B: Could I get a large latte with oat milk, please? / A: Sure, anything else?
+
+@ Do you have any…? | stok sorma | neutral | A2
+var: Have you got any… / Do you sell… / Are there any…
+err: Is there any batteries? -> Do you have any batteries? :: Çoğul isimle "is there" olmaz; "do you have any" en doğal soru.
+sit: Markette glutensiz ekmek arıyorsun / Otelde boş oda soruyorsun / Eczanede güneş kremi soruyorsun
+scene: A: Do you have any gluten-free bread? / B: Yes, it's on the bottom shelf, next to the rice cakes.
+
+@ I'm looking for… | arama ve yardım isteme | neutral | A2
+var: I'm trying to find… / Where can I find… / I'm after…
+err: I search a charger. -> I'm looking for a charger. :: "Search" bir yeri aramaktır; bir şeyi arıyorsan "look for".
+sit: Mağazada kırmızı bir mont arıyorsun / Otelde toplantı odasını arıyorsun / Kütüphanede bir kitabı arıyorsun
+scene: A: Can I help you? / B: Yes, I'm looking for a phone charger. / A: They're just over there, by the till.
+
+@ How much does it cost to…? | fiyat sorma | neutral | A2
+var: How much is it to… / How much would it be to… / What's the price of…
+err: How much money is it to send this? -> How much does it cost to send this? :: "Money" gereksiz; kalıp "How much does it cost to + fiil".
+sit: Postanede paket göndermenin fiyatını soruyorsun / Taksiciye havalimanına gitmenin fiyatını soruyorsun / Tamirciye ekran değiştirmenin fiyatını soruyorsun
+scene: A: How much does it cost to send this to Turkey? / B: By standard post, it's about fifteen pounds.
+
+@ Is there a… near here? | yer sorma | neutral | A2
+var: Is there a… around here? / Is there a… nearby? / Do you know if there's a… near here?
+err: Where is near here a pharmacy? -> Is there a pharmacy near here? :: Var mı sorusu "Is there…?" ile kurulur.
+sit: Sokakta birine yakında bankamatik olup olmadığını soruyorsun / Otel resepsiyonuna yakında süpermarket soruyorsun / Turistik bölgede tuvalet arıyorsun
+scene: A: Excuse me, is there a cash machine near here? / B: Yes, there's one outside the bank on the corner.
+
+@ How long does it take to…? | süre sorma | neutral | A2
+var: How long will it take to… / How long does it usually take… / How long is the…
+err: How much time it takes to get there? -> How long does it take to get there? :: Süre için "how long"; soru yardımcı fiili "does" unutulmaz.
+sit: Otelciye havalimanına gitmenin ne kadar sürdüğünü soruyorsun / Tamirciye arabanın ne zaman hazır olacağını soruyorsun / İş arkadaşına raporun ne kadar süreceğini soruyorsun
+scene: A: How long does it take to get to the airport? / B: About forty minutes by train, longer in a taxi at rush hour.
+
+@ What time does… ? | saat sorma | neutral | A2
+var: What time does… open? / When does… leave? / What time is the…
+err: What time the shop opens? -> What time does the shop open? :: Soru cümlesinde "does" gerekir; fiil yalın kalır.
+sit: Müzenin kaçta kapandığını soruyorsun / Son trenin kaçta kalktığını soruyorsun / Kahvaltının kaçta başladığını soruyorsun
+scene: A: What time does breakfast start? / B: From seven till ten, in the restaurant on the ground floor.
+
+@ I've just… | yeni olmuş şey | neutral | A2
+var: I've only just… / I've just this minute… / We've just…
+err: I just now arrived. -> I've just arrived. :: Yeni olmuş şey için "have + just + 3. hal" en doğal biçim.
+sit: Arkadaşına havalimanına yeni indiğini söylüyorsun / Ev arkadaşına yerleri yeni sildiğini söylüyorsun / Müşteriye e-postayı yeni gönderdiğini söylüyorsun
+scene: A: Where are you? / B: I've just landed. I'll call you once I'm through passport control.
+
+@ I haven't… yet. | henüz olmamış | neutral | A2
+var: I still haven't… / I haven't had a chance to… yet / Not yet, I'm afraid.
+err: I didn't finish yet. -> I haven't finished yet. :: "Yet" ile genellikle present perfect kullanılır.
+sit: Yöneticine raporu henüz bitirmediğini söylüyorsun / Arkadaşına filmi henüz izlemediğini söylüyorsun / Ev sahibine kirayı henüz ödemediğini söylüyorsun
+scene: A: Have you seen the new series? / B: No, I haven't watched it yet. No spoilers, please!
+
+@ Have you ever…? | deneyim sorma | casual | A2
+var: Have you ever been to… / Have you ever tried… / Did you ever…
+err: Did you ever go to London? -> Have you ever been to London? :: Hayat boyu deneyim için present perfect; "gone" değil "been".
+sit: Arkadaşına hiç Japon yemeği yiyip yemediğini soruyorsun / İş arkadaşına hiç yurt dışında yaşayıp yaşamadığını soruyorsun / Yeni tanıştığın birine hiç Türkiye'ye gelip gelmediğini soruyorsun
+scene: A: Have you ever been to Turkey? / B: Not yet, but I'd love to go. Is Istanbul a good place to start?
+
+@ I used to… | geçmiş alışkanlık | neutral | A2
+var: I didn't use to… / Did you use to… / I would always…
+err: I was used to play football. -> I used to play football. :: "Used to + yalın fiil" geçmiş alışkanlık; "be used to" alışkın olmak.
+sit: Arkadaşına eskiden sigara içtiğini söylüyorsun / Yeni tanıştığın birine eskiden İzmir'de yaşadığını söylüyorsun / İş arkadaşına eskiden işe bisikletle gittiğini söylüyorsun
+scene: A: Do you play any sports? / B: Not now, but I used to play basketball every weekend.
+
+@ I'm going to… | plan | casual | A2
+var: I'm gonna… / We're going to… / I'm planning to…
+err: I will visit my parents this weekend, I decided before. -> I'm going to visit my parents this weekend. :: Önceden verilmiş kararlar için "going to".
+sit: Arkadaşına hafta sonu ailene gideceğini söylüyorsun / İş arkadaşına yeni bir dil öğrenmeye karar verdiğini söylüyorsun / Ev arkadaşına yarın evi temizleyeceğini söylüyorsun
+scene: A: Any plans for the weekend? / B: I'm going to visit my parents. It's my dad's birthday.
+
+@ I'm supposed to… | beklenti ve yükümlülük | neutral | B1
+var: I'm not supposed to… / You're supposed to… / Weren't you supposed to…
+err: I must meet him at five but I'm late. -> I'm supposed to meet him at five, but I'm running late. :: Planlanmış ama aksayan yükümlülük için "be supposed to".
+sit: Arkadaşına aslında şu an çalışıyor olman gerektiğini söylüyorsun / Kardeşine doktorun şeker yemeni yasakladığını söylüyorsun / İş arkadaşına toplantının ikide başlaması gerektiğini söylüyorsun
+scene: A: Want to come for a drink? / B: I'd love to, but I'm supposed to be finishing a report tonight.
+
+@ I'm about to… | çok yakın gelecek | casual | B1
+var: I was about to… / We're just about to… / It's about to…
+err: I am near to leave. -> I'm about to leave. :: "Be about to + fiil" = birazdan yapmak üzere olmak.
+sit: Arkadaşına evden çıkmak üzere olduğunu söylüyorsun / Annene uçağa binmek üzere olduğunu söylüyorsun / İş arkadaşına toplantının başlamak üzere olduğunu söylüyorsun
+scene: A: Can you talk? / B: Only for a minute. I'm about to get on the train.
+
+@ I've got to… | zorunluluk | casual | B1
+var: I have to… / I've gotta… / We've got to…
+err: I must to go now. -> I've got to go now. :: "Must"tan sonra "to" olmaz; günlük konuşmada "I've got to" daha doğal.
+sit: Arkadaşına artık gitmen gerektiğini söylüyorsun / İş arkadaşına bugün erken çıkman gerektiğini söylüyorsun / Annene yarın erken kalkman gerektiğini söylüyorsun
+scene: A: Another coffee? / B: I'd love one, but I've got to pick up my son from school.
+
+@ You don't have to… | gereklilik yok | neutral | A2
+var: You don't need to… / There's no need to… / You needn't…
+err: You mustn't bring anything, it's fine. -> You don't have to bring anything. :: "Mustn't" yasak demek; gerek yok için "don't have to".
+sit: Misafirine hiçbir şey getirmesine gerek olmadığını söylüyorsun / Arkadaşına seni havalimanından almasına gerek olmadığını söylüyorsun / Yeni çalışana takım elbise giymesine gerek olmadığını söylüyorsun
+scene: A: What should I bring on Saturday? / B: Oh, you don't have to bring anything. Just come!
+
+@ You'd better… | uyarı | casual | B1
+var: You'd better not… / We'd better… / I'd better…
+err: You had better to hurry. -> You'd better hurry. :: "Had better" + yalın fiil; "to" yok.
+sit: Arkadaşına yağmur yağmadan şemsiye almasını tavsiye ediyorsun / Kardeşine geç kalırsa annenin kızacağını söylüyorsun / İş arkadaşına toplantıdan önce dosyayı kaydetmesini söylüyorsun
+scene: A: It's twenty to nine. / B: Really? I'd better go, or I'll miss the bus.
+
+@ Make sure you… | hatırlatma | neutral | B1
+var: Make sure (that)… / Be sure to… / Just make sure…
+err: Be sure that you will lock the door. -> Make sure you lock the door. :: "Make sure" sonrası geniş zaman gelir, "will" gelmez.
+sit: Ev arkadaşına çıkarken kapıyı kilitlemesini hatırlatıyorsun / Arkadaşına pasaportunu almasını hatırlatıyorsun / İş arkadaşına müşteriyi aramasını hatırlatıyorsun
+scene: A: I'm off to the airport. / B: Make sure you've got your passport! / A: It's right here.
+
+@ Don't forget to… | hatırlatma | casual | A2
+var: Remember to… / Don't forget about… / Try not to forget…
+err: Don't forget calling me. -> Don't forget to call me. :: Yapılacak iş için "forget to + fiil".
+sit: Arkadaşına varınca mesaj atmasını hatırlatıyorsun / Ev arkadaşına çöpü çıkarmasını hatırlatıyorsun / Çocuğuna öğle yemeğini almasını hatırlatıyorsun
+scene: A: Right, I'm going. / B: Don't forget to text me when you get there. / A: I won't.
+
+@ Let me know if… | açık kapı bırakma | neutral | B1
+var: Let me know when… / Just let me know… / Give me a shout if…
+err: Inform me if you need something. -> Let me know if you need anything. :: "Inform" çok resmî; günlük dilde "let me know".
+sit: Yeni iş arkadaşına bir şeye ihtiyacı olursa söylemesini istiyorsun / Arkadaşına gelemeyecekse haber vermesini istiyorsun / Müşteriye sorusu olursa yazmasını istiyorsun
+scene: A: Thanks for showing me around. / B: No problem. Let me know if you need anything else.
+
+@ Feel free to… | teşvik ve izin | neutral | B1
+var: Please feel free to… / Don't hesitate to… / You're welcome to…
+err: Be free to call me. -> Feel free to call me. :: Kalıp "feel free to + fiil".
+sit: Misafirine buzdolabından istediğini almasını söylüyorsun / Sunumdan sonra dinleyicilere soru sorabileceklerini söylüyorsun / Yeni komşuna bir şey lazım olursa kapını çalmasını söylüyorsun
+scene: A: Is it okay if I use the Wi-Fi? / B: Of course. Feel free to use anything you need.
+
+@ Sorry for…-ing | özür | neutral | A2
+var: Sorry about… / I'm sorry I… / Apologies for…
+err: Sorry for to be late. -> Sorry for being late. :: "For"dan sonra fiil -ing alır.
+sit: Arkadaşına geç kaldığın için özür diliyorsun / Müşteriye geç cevap verdiğin için özür diliyorsun / Komşuna gürültü yaptığınız için özür diliyorsun
+scene: A: Sorry for keeping you waiting. / B: Don't worry, I've only just got here myself.
+
+@ Thanks for…-ing | teşekkür | casual | A2
+var: Thanks so much for… / Thank you for… / Cheers for…
+err: Thank you for help me. -> Thank you for helping me. :: "For"dan sonra fiil -ing alır.
+sit: Arkadaşına seni eve bıraktığı için teşekkür ediyorsun / Ev sahibine davet ettiği için teşekkür ediyorsun / İş arkadaşına raporu kontrol ettiği için teşekkür ediyorsun
+scene: A: Thanks for having us. Dinner was amazing. / B: Thanks for coming! Get home safe.
+
+@ I really appreciate… | takdir etme | neutral | B1
+var: I really appreciate it. / I'd really appreciate… / I appreciate you…-ing
+err: I appreciate for your help. -> I really appreciate your help. :: "Appreciate" doğrudan nesne alır; "for" yok.
+sit: Yöneticine anlayışı için teşekkür ediyorsun / Komşuna kedine baktığı için minnettar olduğunu söylüyorsun / Arkadaşına zor günde yanında olduğu için teşekkür ediyorsun
+scene: A: I've finished checking your CV. / B: Thank you so much. I really appreciate you taking the time.
+
+@ It was really nice of you to… | iyiliğe teşekkür | neutral | B1
+var: It's so kind of you to… / That was really thoughtful of you. / It was good of you to…
+err: It was very nice from you to come. -> It was really nice of you to come. :: Kalıp "nice of you to + fiil".
+sit: Arkadaşına seni havalimanından aldığı için teşekkür ediyorsun / Komşuna çiçek getirdiği için teşekkür ediyorsun / İş arkadaşına seni toplantıda savunduğu için teşekkür ediyorsun
+scene: A: I brought you some soup. I heard you were ill. / B: Oh, it was really nice of you to think of me.
+
+@ I'm really looking forward to… | heyecan ve beklenti | neutral | B1
+var: I'm looking forward to… / I look forward to… / We're all looking forward to…
+err: I'm looking forward to see you. -> I'm looking forward to seeing you. :: Buradaki "to" edattır; fiil -ing alır.
+sit: Arkadaşına onu görmeyi dört gözle beklediğini söylüyorsun / Müşteriye birlikte çalışmayı beklediğini söylüyorsun / İş arkadaşına tatilini iple çektiğini söylüyorsun
+scene: A: So you start on Monday? / B: Yes, and I'm really looking forward to meeting the team.
+
+@ I can't wait to… | sabırsız heyecan | casual | A2
+var: I can't wait for… / I'm dying to… / We can't wait to…
+err: I can't wait for see you. -> I can't wait to see you. :: Fiille "can't wait to"; isimle "can't wait for".
+sit: Arkadaşına tatile gitmek için sabırsızlandığını söylüyorsun / Kuzenine düğünü için sabırsızlandığını söylüyorsun / Arkadaşına yeni filmi izlemek için sabırsızlandığını söylüyorsun
+scene: A: Only two weeks till the holiday! / B: I know! I can't wait to lie on the beach and do nothing.
+
+@ I'm a bit worried about… | endişe | neutral | B1
+var: I'm a bit worried that… / I'm concerned about… / What worries me is…
+err: I'm worry about the exam. -> I'm worried about the exam. :: Sıfat: "worried"; "worry" fiildir.
+sit: Arkadaşına yarınki sınav için endişeli olduğunu söylüyorsun / Yöneticine son teslim tarihi konusunda endişeni söylüyorsun / Doktora babanın sağlığı için endişeli olduğunu söylüyorsun
+scene: A: You look stressed. / B: I'm a bit worried about my presentation tomorrow. / A: You'll be fine.
+
+@ What if…? | olasılık sorma | casual | B1
+var: What if we… / But what if… / What happens if…
+err: What if it will rain? -> What if it rains? :: "What if" sonrası geniş zaman kullanılır.
+sit: Arkadaşına piknikte yağmur yağarsa ne olacağını soruyorsun / İş arkadaşına müşteri hayır derse ne yapacağınızı soruyorsun / Ev arkadaşına anahtarları kaybederseniz ne olacağını soruyorsun
+scene: A: Let's have the party in the garden. / B: What if it rains? / A: Then we'll move inside.
+
+@ What's it like…? | betimleme isteme | casual | B1
+var: What's … like? / What was it like? / What's it like being…
+err: How is London like? -> What's London like? :: "Like" ile soru "what" ile kurulur.
+sit: Arkadaşına yeni işinin nasıl olduğunu soruyorsun / Londra'da yaşayan birine orada yaşamanın nasıl olduğunu soruyorsun / Arkadaşına yeni ev arkadaşının nasıl biri olduğunu soruyorsun
+scene: A: I've just moved to Manchester. / B: Oh nice! What's it like living there? / A: Rainy, but I love it.
+
+@ What do you think of…? | fikir sorma | casual | A2
+var: What do you think about… / How do you feel about… / What's your take on…
+err: How do you think about my idea? -> What do you think of my idea? :: Fikir sorarken "what do you think", "how" değil.
+sit: Arkadaşına yeni saç kesimini nasıl bulduğunu soruyorsun / İş arkadaşına yeni planı ne düşündüğünü soruyorsun / Ev arkadaşına filmi beğenip beğenmediğini soruyorsun
+scene: A: What do you think of the new office? / B: It's bright, but the chairs are terrible.
+
+@ Have you tried…? | çözüm önerme | casual | B1
+var: Have you tried…-ing? / Did you try… / Why don't you try…
+err: Did you try to restart? -> Have you tried restarting it? :: Çözüm önerirken "try + -ing" = bir yöntemi denemek.
+sit: Telefonu donan arkadaşına yeniden başlatmayı öneriyorsun / Uyuyamayan arkadaşına bitki çayı denemesini öneriyorsun / Ev arkadaşına tıkalı lavabo için sıcak su denemesini öneriyorsun
+scene: A: My laptop keeps freezing. / B: Have you tried turning it off and on again? / A: Three times!
+
+@ It might be worth…-ing | yumuşak öneri | neutral | B2
+var: It might be worth… / It's probably worth… / It could be worth…
+err: It might worth to ask. -> It might be worth asking. :: "Be worth + -ing".
+sit: Arkadaşına bilet için önceden aramanın iyi olabileceğini söylüyorsun / İş arkadaşına müşteriye tekrar yazmanın faydalı olabileceğini söylüyorsun / Kiracı arkadaşına sözleşmeyi bir avukata göstermesini öneriyorsun
+scene: A: The website says it's sold out. / B: It might be worth calling the box office. They sometimes have returns.
+
+@ There's no point (in)…-ing | anlamsızlık | casual | B2
+var: There's no point… / It's pointless… / What's the point of…
+err: There is no meaning to wait. -> There's no point waiting. :: Kalıp "there's no point (in) + -ing".
+sit: Arkadaşına gelmeyecek otobüsü beklemenin anlamsız olduğunu söylüyorsun / Kardeşine geçmiş için tartışmanın anlamsız olduğunu söylüyorsun / İş arkadaşına bugün başlamanın anlamsız olduğunu, yarın başlamayı söylüyorsun
+scene: A: Should we wait for the next bus? / B: There's no point. It's quicker to walk.
+
+@ It's worth…-ing | değer | neutral | B1
+var: It's definitely worth… / It's not worth… / Is it worth…
+err: It worths to see. -> It's worth seeing. :: "Worth" fiil değil; "be worth + -ing".
+sit: Turiste müzeyi görmeye değer olduğunu söylüyorsun / Arkadaşına o kitabı okumaya değer olduğunu söylüyorsun / Arkadaşına tamir ettirmeye değmeyeceğini söylüyorsun
+scene: A: Is the castle worth visiting? / B: Definitely. The view from the top is amazing.
+
+@ It depends on… | koşula bağlılık | neutral | B1
+var: It depends. / That depends on whether… / It all depends on…
+err: It depends of the weather. -> It depends on the weather. :: "Depend" sonrası "on".
+sit: Arkadaşına pikniğin havaya bağlı olduğunu söylüyorsun / Müşteriye fiyatın miktara bağlı olduğunu söylüyorsun / Arkadaşına gelip gelmemenin işe bağlı olduğunu söylüyorsun
+scene: A: Are you coming to the beach on Sunday? / B: It depends on the weather. If it's sunny, yes.
+
+@ As long as… | koşul | neutral | B1
+var: So long as… / Provided that… / Only if…
+err: As long as you will tell me, it's fine. -> As long as you tell me, it's fine. :: Koşul cümlesinde "will" kullanılmaz.
+sit: Ev arkadaşına haber verdiği sürece misafir getirebileceğini söylüyorsun / Çocuğuna ödevini bitirdiği sürece oyun oynayabileceğini söylüyorsun / Arkadaşına geri getirdiği sürece arabanı kullanabileceğini söylüyorsun
+scene: A: Can I borrow your bike? / B: Sure, as long as you bring it back by six.
+
+@ Unless… | olumsuz koşul | neutral | B1
+var: …unless you… / Not unless… / …unless I'm wrong
+err: Unless you don't hurry, you'll miss it. -> Unless you hurry, you'll miss it. :: "Unless" zaten olumsuz; ikinci bir "not" eklenmez.
+sit: Arkadaşına acele etmezse treni kaçıracağını söylüyorsun / İş arkadaşına sen aramadıkça müşterinin gelmeyeceğini söylüyorsun / Arkadaşına yağmur yağmazsa yürüyeceğinizi söylüyorsun
+scene: A: Shall we take a taxi? / B: Let's walk, unless you're tired. / A: No, walking's fine.
+
+@ In case… | önlem | neutral | B1
+var: Just in case. / In case of… / …in case it…
+err: Take an umbrella if it will rain. -> Take an umbrella in case it rains. :: Önlem için "in case"; sonrasında geniş zaman.
+sit: Arkadaşına yağmur ihtimaline karşı şemsiye almasını söylüyorsun / Ev arkadaşına kilitli kalırsa diye yedek anahtar bıraktığını söylüyorsun / Arkadaşına acıkırsa diye atıştırmalık aldığını söylüyorsun
+scene: A: Why are you taking a jumper? It's hot. / B: Just in case it gets cold later.
+
+@ By the time… | zaman sınırı | neutral | B2
+var: By the time we… / By then… / By the time I'd…
+err: Until I arrived, the film started. -> By the time I arrived, the film had started. :: "By the time" ile önce olan iş past perfect olur.
+sit: Arkadaşına sen vardığında herkesin gittiğini söylüyorsun / İş arkadaşına sen döndüğünde raporun bitmiş olacağını söylüyorsun / Arkadaşına sinemaya vardığınızda filmin başlamış olduğunu söylüyorsun
+scene: A: Did you see the start of the match? / B: No, by the time I got home, they'd already scored twice.
+
+@ As soon as… | hemen sonra | neutral | B1
+var: As soon as I… / The moment I… / Right after I…
+err: I'll call you as soon as I will arrive. -> I'll call you as soon as I arrive. :: Zaman bağlacından sonra "will" kullanılmaz.
+sit: Annene varır varmaz arayacağını söylüyorsun / Müşteriye sonuçlar gelir gelmez yazacağını söylüyorsun / Arkadaşına işten çıkar çıkmaz geleceğini söylüyorsun
+scene: A: Let me know when you're home. / B: I'll text you as soon as I get in.
+
+@ Once you…, | ...dikten sonra | neutral | B1
+var: Once I've… / Once it's… / Once we…
+err: Once you will finish, call me. -> Once you've finished, call me. :: "Once" sonrası geniş zaman ya da present perfect.
+sit: Arkadaşına uygulamayı indirdikten sonra kaydolmasını söylüyorsun / Yeni çalışana formu doldurduktan sonra kart alacağını söylüyorsun / Kardeşine alıştıktan sonra işin kolaylaşacağını söylüyorsun
+scene: A: This new software is so confusing. / B: Once you get used to it, it's really quick.

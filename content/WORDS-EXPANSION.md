@@ -32,5 +32,5 @@ Kullanıcı kararı (04.12.2026): "Kelime ve kalıp havuzunu genişlet; işler b
 
 | Dosya | Durum |
 |---|---|
-| patterns.2.txt (1. yarı) | ⏳ |
+| patterns.2.txt (1. yarı) | ✅ |
 | patterns.2.txt (2. yarı) | ⏳ |

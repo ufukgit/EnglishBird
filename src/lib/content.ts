@@ -13,6 +13,12 @@ export const SPEAKING_SCENARIOS = scenariosJson as ScenarioSkeleton[];
 const wordById = new Map(WORDS.map((w) => [w.id, w]));
 const patternById = new Map(PATTERNS.map((p) => [p.id, p]));
 
+const CEFR_RANK = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+/** Günün kalıbı sırası (content/build.mjs müfredatıyla aynı): önce ilk set CEFR sırasıyla, sonra genişleme seti. */
+export const PATTERN_ORDER = [...PATTERNS].sort(
+  (a, b) => (a.batch ? 1 : 0) - (b.batch ? 1 : 0) || CEFR_RANK.indexOf(a.cefr) - CEFR_RANK.indexOf(b.cefr),
+);
+
 export const getWord = (id: string) => wordById.get(id);
 export const getPattern = (id: string) => patternById.get(id);
 

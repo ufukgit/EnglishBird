@@ -1295,7 +1295,7 @@
    "w-reasonable",
    "w-suits-you"
   ],
-  "pattern": "p-is-it-okay-if-i"
+  "pattern": "p-could-i-get"
  },
  {
   "day": 69,
@@ -1314,7 +1314,7 @@
    "w-walking-distance",
    "w-taxi-rank"
   ],
-  "pattern": "p-id-like-to"
+  "pattern": "p-do-you-have-any"
  },
  {
   "day": 70,
@@ -1333,7 +1333,7 @@
    "w-get-around",
    "w-whats-worth-seeing"
   ],
-  "pattern": "p-im-thinking-of"
+  "pattern": "p-im-looking-for"
  },
  {
   "day": 71,
@@ -1352,7 +1352,7 @@
    "w-walk-in-clinic",
    "w-a-e"
   ],
-  "pattern": "p-how-about"
+  "pattern": "p-how-much-does-it-cost-to"
  },
  {
   "day": 72,
@@ -1371,7 +1371,7 @@
    "w-neighbourhood",
    "w-house-rules"
   ],
-  "pattern": "p-why-dont-we"
+  "pattern": "p-is-there-a-near-here"
  },
  {
   "day": 73,
@@ -1390,7 +1390,7 @@
    "w-recorded-delivery",
    "w-courier"
   ],
-  "pattern": "p-it-looks-like"
+  "pattern": "p-how-long-does-it-take-to"
  },
  {
   "day": 74,
@@ -1409,7 +1409,7 @@
    "w-brainstorm",
    "w-sum-up"
   ],
-  "pattern": "p-sorry-to-bother-you-but"
+  "pattern": "p-what-time-does"
  },
  {
   "day": 75,
@@ -1428,7 +1428,7 @@
    "w-chat",
    "w-likewise"
   ],
-  "pattern": "p-im-afraid"
+  "pattern": "p-ive-just"
  },
  {
   "day": 76,
@@ -1447,7 +1447,7 @@
    "w-back-up",
    "w-reset"
   ],
-  "pattern": "p-the-problem-is"
+  "pattern": "p-i-havent-yet"
  },
  {
   "day": 77,
@@ -1466,7 +1466,7 @@
    "w-behind-my-back",
    "w-let-someone-down"
   ],
-  "pattern": "p-id-love-to-but"
+  "pattern": "p-have-you-ever"
  },
  {
   "day": 78,
@@ -1485,7 +1485,7 @@
    "w-then-again",
    "w-at-the-end-of-the-day"
   ],
-  "pattern": "p-let-me-think-about-it"
+  "pattern": "p-i-used-to"
  },
  {
   "day": 79,
@@ -1504,7 +1504,7 @@
    "w-recipe",
    "w-chop"
   ],
-  "pattern": "p-i-have-no-idea"
+  "pattern": "p-im-going-to"
  },
  {
   "day": 80,
@@ -1523,7 +1523,7 @@
    "w-shipping",
    "w-store-credit"
   ],
-  "pattern": "p-how-did-go"
+  "pattern": "p-you-dont-have-to"
  },
  {
   "day": 81,
@@ -1542,7 +1542,7 @@
    "w-pull-over",
    "w-tow"
   ],
-  "pattern": "p-that-sounds"
+  "pattern": "p-dont-forget-to"
  },
  {
   "day": 82,
@@ -1561,7 +1561,7 @@
    "w-overweight",
    "w-tourist-trap"
   ],
-  "pattern": "p-im-calling-about"
+  "pattern": "p-sorry-for-ing"
  },
  {
   "day": 83,
@@ -1580,7 +1580,7 @@
    "w-shiver",
    "w-anxious"
   ],
-  "pattern": "p-im-on-my-way"
+  "pattern": "p-thanks-for-ing"
  },
  {
   "day": 84,
@@ -1599,7 +1599,7 @@
    "w-dripping-tap",
    "w-handyman"
   ],
-  "pattern": "p-whats-the-best-way-to"
+  "pattern": "p-i-cant-wait-to"
  },
  {
   "day": 85,
@@ -1618,7 +1618,7 @@
    "w-get-a-quote",
    "w-enquiry"
   ],
-  "pattern": "p-dont-worry-about-it"
+  "pattern": "p-what-do-you-think-of"
  },
  {
   "day": 86,
@@ -1637,7 +1637,7 @@
    "w-performance-review",
    "w-multitask"
   ],
-  "pattern": "p-would-you-like-me-to"
+  "pattern": "p-im-supposed-to"
  },
  {
   "day": 87,
@@ -1656,7 +1656,7 @@
    "w-outgoing",
    "w-ex"
   ],
-  "pattern": "p-i-was-wondering-if"
+  "pattern": "p-im-about-to"
  },
  {
   "day": 88,
@@ -1675,7 +1675,7 @@
    "w-roaming",
    "w-pay-as-you-go"
   ],
-  "pattern": "p-would-you-mind"
+  "pattern": "p-ive-got-to"
  },
  {
   "day": 89,
@@ -1694,7 +1694,7 @@
    "w-overreact",
    "w-out-of-line"
   ],
-  "pattern": "p-do-you-happen-to-know"
+  "pattern": "p-youd-better"
  },
  {
   "day": 90,
@@ -1713,7 +1713,7 @@
    "w-rather-than",
    "w-the-way-i-see-it"
   ],
-  "pattern": "p-could-you-possibly"
+  "pattern": "p-make-sure-you"
  },
  {
   "day": 91,
@@ -1730,7 +1730,7 @@
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-is-there-any-way"
+  "pattern": "p-let-me-know-if"
  },
  {
   "day": 92,
@@ -1747,7 +1747,7 @@
    "w-stock-up-on",
    "w-genuine"
   ],
-  "pattern": "p-i-see-what-you-mean-but"
+  "pattern": "p-feel-free-to"
  },
  {
   "day": 93,
@@ -1764,7 +1764,7 @@
    "w-reverse",
    "w-dent"
   ],
-  "pattern": "p-im-not-sure-thats"
+  "pattern": "p-i-really-appreciate"
  },
  {
   "day": 94,
@@ -1781,7 +1781,7 @@
    "w-all-inclusive",
    "w-off-the-beaten-track"
   ],
-  "pattern": "p-thats-a-good-point-but"
+  "pattern": "p-it-was-really-nice-of-you-to"
  },
  {
   "day": 95,
@@ -1798,7 +1798,7 @@
    "w-feel-faint",
    "w-burnt-out"
   ],
-  "pattern": "p-i-was-going-to-but"
+  "pattern": "p-im-really-looking-forward-to"
  },
  {
   "day": 96,
@@ -1815,7 +1815,7 @@
    "w-air-the-room",
    "w-settle-in"
   ],
-  "pattern": "p-i-ended-up"
+  "pattern": "p-im-a-bit-worried-about"
  },
  {
   "day": 97,
@@ -1832,7 +1832,7 @@
    "w-extension",
    "w-certified-translation"
   ],
-  "pattern": "p-it-turns-out-that"
+  "pattern": "p-what-if"
  },
  {
   "day": 98,
@@ -1849,7 +1849,7 @@
    "w-loop-in",
    "w-delegate"
   ],
-  "pattern": "p-do-you-feel-like"
+  "pattern": "p-whats-it-like"
  },
  {
   "day": 99,
@@ -1866,7 +1866,7 @@
    "w-stand-someone-up",
    "w-acquaintance"
   ],
-  "pattern": "p-id-rather-than"
+  "pattern": "p-have-you-tried"
  },
  {
   "day": 100,
@@ -1883,7 +1883,7 @@
    "w-scam-call",
    "w-scroll"
   ],
-  "pattern": "p-if-i-were-you-id"
+  "pattern": "p-its-worth-ing"
  },
  {
   "day": 101,
@@ -1900,7 +1900,7 @@
    "w-snap-at",
    "w-water-under-the-bridge"
   ],
-  "pattern": "p-i-could-be-wrong-but"
+  "pattern": "p-it-depends-on"
  },
  {
   "day": 102,
@@ -1917,6 +1917,6 @@
    "w-im-torn",
    "w-on-balance"
   ],
-  "pattern": "p-im-used-to"
+  "pattern": "p-as-long-as"
  }
 ]

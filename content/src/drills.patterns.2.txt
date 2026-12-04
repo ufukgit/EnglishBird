@@ -1,0 +1,295 @@
+# Kalıp genişletme seti alıştırmaları (drills.patterns.txt ile aynı biçim)
+
+@ Could I get…?
+m: Could I get a large latte, please? / Could I get the bill, please? / Could I get a glass of water, please?
+t: Bir çay alabilir miyim, lütfen? => Could I get a tea, please?
+t: İki tane sandviç alabilir miyiz? => Could we get two sandwiches, please?
+g: What can I get for you? ## Could I get a cappuccino to take away, please?
+e: I want one coffee. ## Could I get a coffee, please? ## Hizmet ortamında "I want" kaba duyulur.
+
+@ Do you have any…?
+m: Do you have any gluten-free bread? / Do you have any rooms available tonight? / Do you have any sunscreen?
+t: Hiç vejetaryen yemeğiniz var mı? => Do you have any vegetarian dishes?
+t: Daha küçük bedeniniz var mı? => Do you have any smaller sizes?
+g: Hi there, can I help you? ## Yes, do you have any phone chargers?
+e: Do you have some milk? ## Do you have any milk? ## Sorularda genelde "any".
+
+@ I'm looking for…
+m: I'm looking for a red winter coat. / I'm looking for the meeting room. / I'm looking for a book called "The Road".
+t: Eczane arıyorum. => I'm looking for a pharmacy.
+t: Hediye arıyorum, annem için. => I'm looking for a present for my mum.
+g: Are you okay there? ## Yes, I'm looking for the changing rooms.
+e: I look for my keys. ## I'm looking for my keys. ## Şu an süren arama: present continuous.
+
+@ How much does it cost to…?
+m: How much does it cost to send this parcel? / How much does it cost to get to the airport? / How much does it cost to replace the screen?
+t: Arabayı bir günlüğüne kiralamak ne kadar? => How much does it cost to rent a car for a day?
+t: Bunu tamir ettirmek ne kadar tutar? => How much does it cost to get this fixed?
+g: We can deliver it tomorrow. ## Great. How much does it cost to deliver?
+e: How much is cost to park here? ## How much does it cost to park here? ## "Does it cost".
+
+@ Is there a… near here?
+m: Is there a cash machine near here? / Is there a supermarket near here? / Is there a toilet near here?
+t: Yakında iyi bir restoran var mı? => Is there a good restaurant near here?
+t: Buralarda metro istasyonu var mı? => Is there an underground station near here?
+g: Can I help you? You look lost. ## Yes, thanks. Is there a pharmacy near here?
+e: There is a bank near here? ## Is there a bank near here? ## Soru: is there.
+
+@ How long does it take to…?
+m: How long does it take to get to the airport? / How long does it take to fix the car? / How long does it take to finish the report?
+t: Oraya yürüyerek ne kadar sürer? => How long does it take to walk there?
+t: Vize çıkması ne kadar sürüyor? => How long does it take to get a visa?
+g: You can get there by train. ## Great. How long does it take?
+e: How long it takes to get there? ## How long does it take to get there? ## Soru yardımcı fiili.
+
+@ What time does… ?
+m: What time does the museum close? / What time does the last train leave? / What time does breakfast start?
+t: Banka kaçta açılıyor? => What time does the bank open?
+t: Film kaçta bitiyor? => What time does the film finish?
+g: The pool is open every day. ## Great. What time does it close?
+e: What time the train leaves? ## What time does the train leave? ## "Does" + yalın fiil.
+
+@ I've just…
+m: I've just landed. / I've just mopped the floor. / I've just sent you the email.
+t: Az önce uyandım. => I've just woken up.
+t: Raporu az önce bitirdim. => I've just finished the report.
+g: Have you had lunch? ## Yes, I've just eaten, thanks.
+e: I just now finished. ## I've just finished. ## Kalıp.
+
+@ I haven't… yet.
+m: I haven't finished the report yet. / I haven't seen the film yet. / I haven't paid the rent yet.
+t: Henüz karar vermedim. => I haven't decided yet.
+t: Henüz yemek yemedim. => I haven't eaten yet.
+g: Have you booked the hotel? ## Not yet. I haven't had time yet.
+e: I didn't call him yet. ## I haven't called him yet. ## "Yet" ile present perfect.
+
+@ Have you ever…?
+m: Have you ever tried Japanese food? / Have you ever lived abroad? / Have you ever been to Turkey?
+t: Hiç sörf yaptın mı? => Have you ever been surfing?
+t: Hiç ünlü biriyle tanıştın mı? => Have you ever met anyone famous?
+g: I love spicy food. ## Have you ever tried Turkish food?
+e: Have you ever gone to Paris? ## Have you ever been to Paris? ## Deneyim: been.
+
+@ I used to…
+m: I used to smoke. / I used to live in Izmir. / I used to cycle to work.
+t: Eskiden gitar çalardım. => I used to play the guitar.
+t: Eskiden kahve içmezdim. => I didn't use to drink coffee.
+g: You speak English really well. ## Thanks! I used to live in London.
+e: I use to go there. ## I used to go there. ## Geçmiş: used to.
+
+@ I'm going to…
+m: I'm going to visit my parents this weekend. / I'm going to learn Spanish. / I'm going to clean the flat tomorrow.
+t: Yeni bir araba alacağım. => I'm going to buy a new car.
+t: Bu akşam erken yatacağım. => I'm going to go to bed early tonight.
+g: What are you doing this summer? ## I'm going to travel around Italy.
+e: I will to see him tomorrow. ## I'm going to see him tomorrow. ## Plan: going to.
+
+@ I'm supposed to…
+m: I'm supposed to be working right now. / I'm not supposed to eat sugar. / The meeting's supposed to start at two.
+t: Saat altıda orada olmam gerekiyor. => I'm supposed to be there at six.
+t: Burada fotoğraf çekmemiz yasak. => We're not supposed to take photos here.
+g: Aren't you on holiday? ## I'm supposed to be, but my boss keeps calling.
+e: I'm suppose to call her. ## I'm supposed to call her. ## "Supposed" -ed ile.
+
+@ I'm about to…
+m: I'm about to leave the house. / I'm about to get on the plane. / The meeting's about to start.
+t: Tam çıkmak üzereydim. => I was about to leave.
+t: Film başlamak üzere, sessiz ol. => The film's about to start. Be quiet.
+g: Can I call you now? ## Actually, I'm about to go into a meeting.
+e: I'm about to leaving. ## I'm about to leave. ## About to + yalın.
+
+@ I've got to…
+m: I've got to go now. / I've got to leave early today. / I've got to get up early tomorrow.
+t: Bu akşam çalışmam lazım. => I've got to work tonight.
+t: Faturayı ödemem gerek. => I've got to pay the bill.
+g: Stay for dinner! ## I'd love to, but I've got to get home.
+e: I have got go. ## I've got to go. ## "To" gerekli.
+
+@ You don't have to…
+m: You don't have to bring anything. / You don't have to pick me up. / You don't have to wear a suit.
+t: Bana geri ödemene gerek yok. => You don't have to pay me back.
+t: Acele etmene gerek yok. => You don't have to rush.
+g: Shall I take my shoes off? ## No, you don't have to. It's fine.
+e: You mustn't come if you're tired. ## You don't have to come if you're tired. ## Gerek yok: don't have to.
+
+@ You'd better…
+m: You'd better take an umbrella. / You'd better not be late, or Mum will be angry. / You'd better save the file before the meeting.
+t: Gitsem iyi olacak. => I'd better go.
+t: Ona söylemesen iyi olur. => You'd better not tell her.
+g: The shop closes in ten minutes. ## We'd better hurry, then.
+e: You'd better to sleep. ## You'd better sleep. ## "To" yok.
+
+@ Make sure you…
+m: Make sure you lock the door. / Make sure you take your passport. / Make sure you call the client.
+t: Işıkları kapattığından emin ol. => Make sure you turn off the lights.
+t: Ödemeyi cumaya kadar yaptığından emin ol. => Make sure you pay by Friday.
+g: I'm off to the interview. ## Good luck! Make sure you're there early.
+e: Make sure you will call me. ## Make sure you call me. ## "Will" yok.
+
+@ Don't forget to…
+m: Don't forget to text me when you arrive. / Don't forget to take the bins out. / Don't forget to take your lunch.
+t: Kediyi beslemeyi unutma. => Don't forget to feed the cat.
+t: Anahtarlarını almayı unutma. => Don't forget to take your keys.
+g: See you tomorrow! ## Bye! Don't forget to bring the book.
+e: Don't forget buying milk. ## Don't forget to buy milk. ## Forget to + fiil.
+
+@ Let me know if…
+m: Let me know if you need anything. / Let me know if you can't come. / Let me know if you have any questions.
+t: Fikrini değiştirirsen bana haber ver. => Let me know if you change your mind.
+t: Vardığında haber ver. => Let me know when you get there.
+g: I might be a bit late tonight. ## No problem. Just let me know if you need a lift.
+e: Let me know if you will come. ## Let me know if you're coming. ## "Will" yok.
+
+@ Feel free to…
+m: Feel free to take anything from the fridge. / Feel free to ask questions. / Feel free to knock if you need anything.
+t: İstediğin zaman uğrayabilirsin. => Feel free to drop by anytime.
+t: Çekinmeden beni ara. => Feel free to call me.
+g: Can I sit anywhere? ## Sure, feel free to sit wherever you like.
+e: Feel free for ask. ## Feel free to ask. ## Feel free to + fiil.
+
+@ Sorry for…-ing
+m: Sorry for being late. / Sorry for replying so late. / Sorry for making so much noise.
+t: Seni beklettiğim için özür dilerim. => Sorry for keeping you waiting.
+t: Seni rahatsız ettiğim için özür dilerim. => Sorry for bothering you.
+g: Where were you? We started without you. ## Sorry for being late. The traffic was awful.
+e: Sorry for interrupt. ## Sorry for interrupting. ## -ing.
+
+@ Thanks for…-ing
+m: Thanks for giving me a lift home. / Thanks for inviting us. / Thanks for checking my report.
+t: Geldiğin için teşekkürler. => Thanks for coming.
+t: Bana haber verdiğin için teşekkürler. => Thanks for letting me know.
+g: Here's your umbrella. You left it here. ## Oh, thanks for keeping it!
+e: Thanks for call me. ## Thanks for calling me. ## -ing.
+
+@ I really appreciate…
+m: I really appreciate your understanding. / I really appreciate you looking after my cat. / I really appreciate you being there for me.
+t: Yardımın için gerçekten minnettarım. => I really appreciate your help.
+t: Bunu yapman beni çok mutlu etti, minnettarım. => I really appreciate you doing this.
+g: I've moved the meeting so you can make it. ## Thanks, I really appreciate that.
+e: I appreciate for this. ## I really appreciate this. ## "For" yok.
+
+@ It was really nice of you to…
+m: It was really nice of you to pick me up. / It was really nice of you to bring flowers. / It was really nice of you to stand up for me.
+t: Aramanız çok nazikti. => It was really nice of you to call.
+t: Beni hatırlaman çok inceydi. => It was really nice of you to remember me.
+g: I made you a birthday cake. ## Oh, that's so nice of you!
+e: It was kind from you. ## It was kind of you. ## "Of you".
+
+@ I'm really looking forward to…
+m: I'm really looking forward to seeing you. / I'm really looking forward to working together. / I'm really looking forward to my holiday.
+t: Hafta sonunu dört gözle bekliyorum. => I'm really looking forward to the weekend.
+t: Sizinle tanışmayı sabırsızlıkla bekliyorum. => I'm really looking forward to meeting you.
+g: See you at the conference next week. ## Great, I'm really looking forward to it.
+e: I'm looking forward to hear from you. ## I'm looking forward to hearing from you. ## -ing.
+
+@ I can't wait to…
+m: I can't wait to go on holiday. / I can't wait for your wedding. / I can't wait to see the new film.
+t: Eve gitmek için sabırsızlanıyorum. => I can't wait to go home.
+t: Yaz için sabırsızlanıyorum. => I can't wait for the summer.
+g: The concert's on Friday! ## I know, I can't wait!
+e: I can't wait to the party. ## I can't wait for the party. ## İsimle "for".
+
+@ I'm a bit worried about…
+m: I'm a bit worried about the exam tomorrow. / I'm a bit worried about the deadline. / I'm a bit worried about my dad's health.
+t: Paramın yetmemesinden biraz endişeliyim. => I'm a bit worried about money.
+t: Geç kalacağımızdan endişeliyim. => I'm a bit worried that we'll be late.
+g: You've been quiet today. ## Sorry, I'm a bit worried about my mum.
+e: I'm worry for the interview. ## I'm worried about the interview. ## Sıfat + about.
+
+@ What if…?
+m: What if it rains during the picnic? / What if the client says no? / What if we lose the keys?
+t: Ya otobüs gelmezse? => What if the bus doesn't come?
+t: Ya beğenmezse? => What if she doesn't like it?
+g: Let's just leave the door unlocked. ## What if someone comes in?
+e: What if he will say no? ## What if he says no? ## Geniş zaman.
+
+@ What's it like…?
+m: What's your new job like? / What's it like living in London? / What's your new flatmate like?
+t: Hava orada nasıl? => What's the weather like there?
+t: Patronun nasıl biri? => What's your boss like?
+g: I've just started at a new company. ## Oh nice! What's it like?
+e: How is your teacher like? ## What's your teacher like? ## What … like.
+
+@ What do you think of…?
+m: What do you think of my new haircut? / What do you think of the new plan? / What did you think of the film?
+t: Bu otel hakkında ne düşünüyorsun? => What do you think of this hotel?
+t: Yeni müdürü nasıl buldun? => What do you think of the new manager?
+g: I've just finished reading your book. ## Oh really? What did you think of it?
+e: How do you think about it? ## What do you think of it? ## "What".
+
+@ Have you tried…?
+m: Have you tried restarting your phone? / Have you tried herbal tea? / Have you tried pouring hot water down the sink?
+t: Onu aramayı denedin mi? => Have you tried calling her?
+t: Bu kafeyi denedin mi? => Have you tried this café?
+g: I just can't sleep at the moment. ## Have you tried turning off your phone an hour before bed?
+e: Did you try to switch off it? ## Have you tried switching it off? ## Try + -ing.
+
+@ It might be worth…-ing
+m: It might be worth calling them in advance. / It might be worth emailing the client again. / It might be worth showing the contract to a lawyer.
+t: Fiyatları karşılaştırmaya değebilir. => It might be worth comparing prices.
+t: Erken gitmek iyi olabilir. => It might be worth getting there early.
+g: My back keeps hurting. ## It might be worth seeing a physio.
+e: It might worth try. ## It might be worth trying. ## Be worth + -ing.
+
+@ There's no point (in)…-ing
+m: There's no point waiting for the bus. / There's no point arguing about the past. / There's no point starting today.
+t: Ona sormanın anlamı yok. => There's no point asking him.
+t: Şimdi endişelenmenin anlamı yok. => There's no point worrying now.
+g: Should I call her again? ## There's no point. She won't answer.
+e: There's no point to complain. ## There's no point complaining. ## -ing.
+
+@ It's worth…-ing
+m: The museum is worth seeing. / That book is worth reading. / It's not worth getting it repaired.
+t: Bu film izlemeye değer. => This film is worth watching.
+t: Beklemeye değmez. => It's not worth waiting.
+g: Should I go to the old town? ## Yes, it's worth seeing.
+e: It's worth to try. ## It's worth trying. ## -ing.
+
+@ It depends on…
+m: It depends on the weather. / It depends on how many you need. / It depends on work.
+t: Fiyata bağlı. => It depends on the price.
+t: Trafiğe bağlı. => It depends on the traffic.
+g: Are you going to take the job? ## It depends on the salary.
+e: It depends to you. ## It depends on you. ## Depend on.
+
+@ As long as…
+m: You can bring guests, as long as you tell me. / You can play, as long as you finish your homework. / You can borrow the car, as long as you bring it back.
+t: Sessiz olduğun sürece kalabilirsin. => You can stay, as long as you're quiet.
+t: Zamanında geldiği sürece sorun yok. => It's fine, as long as he's on time.
+g: Can I work from home tomorrow? ## Sure, as long as you join the meeting online.
+e: As long as you will help, I'll do it. ## As long as you help, I'll do it. ## "Will" yok.
+
+@ Unless…
+m: You'll miss the train unless you hurry. / The client won't come unless you call. / We'll walk, unless it rains.
+t: Bir sorun olmadıkça yarın görüşürüz. => See you tomorrow, unless there's a problem.
+t: Sen istemedikçe gitmem. => I won't go unless you want me to.
+g: Is the meeting still on? ## Yes, unless you hear otherwise.
+e: Unless you don't call, I'll come. ## Unless you call, I'll come. ## Çift olumsuz yok.
+
+@ In case…
+m: Take an umbrella in case it rains. / I've left a spare key in case you get locked out. / I bought some snacks in case you get hungry.
+t: Kaybolursak diye haritayı al. => Take the map in case we get lost.
+t: Her ihtimale karşı numaramı yazayım. => I'll write down my number, just in case.
+g: Why are you bringing cash? ## In case they don't take cards.
+e: Take a coat if it will be cold. ## Take a coat in case it gets cold. ## In case + geniş zaman.
+
+@ By the time…
+m: By the time I got there, everyone had left. / By the time you get back, the report will be done. / By the time we arrived, the film had started.
+t: Eve vardığımda çok yorgundum. => By the time I got home, I was exhausted.
+t: Sen uyandığında ben gitmiş olacağım. => By the time you wake up, I'll have left.
+g: Did you get any cake? ## No, by the time I got there, it had all gone.
+e: Until I came, they left. ## By the time I came, they'd left. ## Past perfect.
+
+@ As soon as…
+m: I'll call you as soon as I arrive. / I'll write as soon as the results come in. / I'll come as soon as I finish work.
+t: Haber alır almaz sana söylerim. => I'll tell you as soon as I hear anything.
+t: Eve girer girmez uyudum. => I fell asleep as soon as I got home.
+g: Let me know about the job. ## I'll call you as soon as I hear.
+e: As soon as I will know, I tell you. ## As soon as I know, I'll tell you. ## "Will" ana cümlede.
+
+@ Once you…,
+m: Once you've downloaded the app, sign up. / Once you've filled in the form, you'll get a card. / Once you get used to it, it's easy.
+t: Bir kez alıştın mı çok kolay. => Once you get used to it, it's really easy.
+t: Bitirdikten sonra bana gönder. => Once you've finished, send it to me.
+g: How do I get to the hotel? ## Once you're off the train, it's a five-minute walk.
+e: Once you will see it, you'll love it. ## Once you see it, you'll love it. ## "Will" yok.

@@ -95,11 +95,13 @@ const words = buildWords();
 write('words.json', words);
 
 // ---------- Kalıplar ----------
+const srcFiles = (base) => [`src/${base}.txt`, ...listDir(join(here, 'src')).filter((f) => new RegExp(`^${base.replace('.', '\\.')}\\.\\d+\\.txt$`).test(f)).sort((a, b) => parseInt(a.split('.').at(-2)) - parseInt(b.split('.').at(-2))).map((f) => 'src/' + f)];
 function buildPatterns() {
-  const blocks = read('src/patterns.txt').split(/\n(?=@ )/).filter((b) => b.startsWith('@ '));
   const out = [];
   const seen = new Set();
-  for (const b of blocks) {
+  for (const file of srcFiles('patterns'))
+  for (const b of read(file).split(/\n(?=@ )/).filter((b) => b.startsWith('@ '))) {
+    const batch = file === 'src/patterns.txt' ? {} : { batch: 2 };
     const lines = b.split('\n').map((l) => l.trim()).filter(Boolean);
     const [text, fn, register, level] = lines[0].slice(2).split(' | ').map((s) => s.trim());
     const get = (k) => lines.find((l) => l.startsWith(k + ':'))?.slice(k.length + 1).trim();
@@ -122,6 +124,7 @@ function buildPatterns() {
       turkishMistake: { wrong: wrong.trim(), right: right?.trim(), why: why?.trim() },
       situations,
       miniScene: scene.split(' / ').map((l) => { const m = l.match(/^([AB]):\s*(.*)$/); return { speaker: m?.[1] ?? '?', line: m?.[2] ?? l }; }),
+      ...batch,
     });
   }
   return out;
@@ -215,7 +218,8 @@ function buildCurriculum() {
     if (!queues[di].length) continue;
     extra.push({ domains: [DOMAINS[di]], items: queues[di].splice(0, 10) });
   }
-  const pats = [...patterns].sort((a, b) => CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr));
+  // Günün kalıbı sırası: önce ilk set (CEFR sırasıyla; ilk günler değişmez), sonra genişleme seti. src/lib/content.ts PATTERN_ORDER ile aynı.
+  const pats = [...patterns].sort((a, b) => (a.batch ? 1 : 0) - (b.batch ? 1 : 0) || CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr));
   return [...packs[0], ...packs[1], ...merged, ...extra].map((p, i) => ({
     day: i + 1,
     domains: p.domains,
@@ -275,7 +279,7 @@ console.log(`kelime alıştırması: ${Object.keys(wordDrills).length}/${words.l
 function buildPatternDrills() {
   const byText = new Map(patterns.map((p) => [p.text, p]));
   const out = {};
-  const blocks = read('src/drills.patterns.txt').split(/\n(?=@ )/).filter((b) => b.startsWith('@ '));
+  const blocks = srcFiles('drills.patterns').flatMap((f) => read(f).split(/\n(?=@ )/).filter((b) => b.startsWith('@ ')));
   for (const b of blocks) {
     const lines = b.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
     const head = lines[0].slice(2).trim();

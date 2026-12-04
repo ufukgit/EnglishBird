@@ -2142,5 +2142,1427 @@
     "line": "It's no big deal. Happy to help."
    }
   ]
+ },
+ {
+  "id": "p-could-i-get",
+  "text": "Could I get…?",
+  "function": "sipariş verme",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "Can I get…",
+   "Could I have…",
+   "I'll have…"
+  ],
+  "turkishMistake": {
+   "wrong": "Give me a latte.",
+   "right": "Could I get a latte, please?",
+   "why": "Emir kipi siparişte kaba duyulur; soru biçimi kibardır."
+  },
+  "situations": [
+   "Kafede büyük boy latte istiyorsun",
+   "Restoranda hesabı istiyorsun",
+   "Barda bir bardak su istiyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Hi, what can I get you?"
+   },
+   {
+    "speaker": "B",
+    "line": "Could I get a large latte with oat milk, please?"
+   },
+   {
+    "speaker": "A",
+    "line": "Sure, anything else?"
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-do-you-have-any",
+  "text": "Do you have any…?",
+  "function": "stok sorma",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "Have you got any…",
+   "Do you sell…",
+   "Are there any…"
+  ],
+  "turkishMistake": {
+   "wrong": "Is there any batteries?",
+   "right": "Do you have any batteries?",
+   "why": "Çoğul isimle \"is there\" olmaz; \"do you have any\" en doğal soru."
+  },
+  "situations": [
+   "Markette glutensiz ekmek arıyorsun",
+   "Otelde boş oda soruyorsun",
+   "Eczanede güneş kremi soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Do you have any gluten-free bread?"
+   },
+   {
+    "speaker": "B",
+    "line": "Yes, it's on the bottom shelf, next to the rice cakes."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-looking-for",
+  "text": "I'm looking for…",
+  "function": "arama ve yardım isteme",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "I'm trying to find…",
+   "Where can I find…",
+   "I'm after…"
+  ],
+  "turkishMistake": {
+   "wrong": "I search a charger.",
+   "right": "I'm looking for a charger.",
+   "why": "\"Search\" bir yeri aramaktır; bir şeyi arıyorsan \"look for\"."
+  },
+  "situations": [
+   "Mağazada kırmızı bir mont arıyorsun",
+   "Otelde toplantı odasını arıyorsun",
+   "Kütüphanede bir kitabı arıyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Can I help you?"
+   },
+   {
+    "speaker": "B",
+    "line": "Yes, I'm looking for a phone charger."
+   },
+   {
+    "speaker": "A",
+    "line": "They're just over there, by the till."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-how-much-does-it-cost-to",
+  "text": "How much does it cost to…?",
+  "function": "fiyat sorma",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "How much is it to…",
+   "How much would it be to…",
+   "What's the price of…"
+  ],
+  "turkishMistake": {
+   "wrong": "How much money is it to send this?",
+   "right": "How much does it cost to send this?",
+   "why": "\"Money\" gereksiz; kalıp \"How much does it cost to + fiil\"."
+  },
+  "situations": [
+   "Postanede paket göndermenin fiyatını soruyorsun",
+   "Taksiciye havalimanına gitmenin fiyatını soruyorsun",
+   "Tamirciye ekran değiştirmenin fiyatını soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "How much does it cost to send this to Turkey?"
+   },
+   {
+    "speaker": "B",
+    "line": "By standard post, it's about fifteen pounds."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-is-there-a-near-here",
+  "text": "Is there a… near here?",
+  "function": "yer sorma",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "Is there a… around here?",
+   "Is there a… nearby?",
+   "Do you know if there's a… near here?"
+  ],
+  "turkishMistake": {
+   "wrong": "Where is near here a pharmacy?",
+   "right": "Is there a pharmacy near here?",
+   "why": "Var mı sorusu \"Is there…?\" ile kurulur."
+  },
+  "situations": [
+   "Sokakta birine yakında bankamatik olup olmadığını soruyorsun",
+   "Otel resepsiyonuna yakında süpermarket soruyorsun",
+   "Turistik bölgede tuvalet arıyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Excuse me, is there a cash machine near here?"
+   },
+   {
+    "speaker": "B",
+    "line": "Yes, there's one outside the bank on the corner."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-how-long-does-it-take-to",
+  "text": "How long does it take to…?",
+  "function": "süre sorma",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "How long will it take to…",
+   "How long does it usually take…",
+   "How long is the…"
+  ],
+  "turkishMistake": {
+   "wrong": "How much time it takes to get there?",
+   "right": "How long does it take to get there?",
+   "why": "Süre için \"how long\"; soru yardımcı fiili \"does\" unutulmaz."
+  },
+  "situations": [
+   "Otelciye havalimanına gitmenin ne kadar sürdüğünü soruyorsun",
+   "Tamirciye arabanın ne zaman hazır olacağını soruyorsun",
+   "İş arkadaşına raporun ne kadar süreceğini soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "How long does it take to get to the airport?"
+   },
+   {
+    "speaker": "B",
+    "line": "About forty minutes by train, longer in a taxi at rush hour."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-what-time-does",
+  "text": "What time does… ?",
+  "function": "saat sorma",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "What time does… open?",
+   "When does… leave?",
+   "What time is the…"
+  ],
+  "turkishMistake": {
+   "wrong": "What time the shop opens?",
+   "right": "What time does the shop open?",
+   "why": "Soru cümlesinde \"does\" gerekir; fiil yalın kalır."
+  },
+  "situations": [
+   "Müzenin kaçta kapandığını soruyorsun",
+   "Son trenin kaçta kalktığını soruyorsun",
+   "Kahvaltının kaçta başladığını soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "What time does breakfast start?"
+   },
+   {
+    "speaker": "B",
+    "line": "From seven till ten, in the restaurant on the ground floor."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-ive-just",
+  "text": "I've just…",
+  "function": "yeni olmuş şey",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "I've only just…",
+   "I've just this minute…",
+   "We've just…"
+  ],
+  "turkishMistake": {
+   "wrong": "I just now arrived.",
+   "right": "I've just arrived.",
+   "why": "Yeni olmuş şey için \"have + just + 3. hal\" en doğal biçim."
+  },
+  "situations": [
+   "Arkadaşına havalimanına yeni indiğini söylüyorsun",
+   "Ev arkadaşına yerleri yeni sildiğini söylüyorsun",
+   "Müşteriye e-postayı yeni gönderdiğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Where are you?"
+   },
+   {
+    "speaker": "B",
+    "line": "I've just landed. I'll call you once I'm through passport control."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-i-havent-yet",
+  "text": "I haven't… yet.",
+  "function": "henüz olmamış",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "I still haven't…",
+   "I haven't had a chance to… yet",
+   "Not yet, I'm afraid."
+  ],
+  "turkishMistake": {
+   "wrong": "I didn't finish yet.",
+   "right": "I haven't finished yet.",
+   "why": "\"Yet\" ile genellikle present perfect kullanılır."
+  },
+  "situations": [
+   "Yöneticine raporu henüz bitirmediğini söylüyorsun",
+   "Arkadaşına filmi henüz izlemediğini söylüyorsun",
+   "Ev sahibine kirayı henüz ödemediğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Have you seen the new series?"
+   },
+   {
+    "speaker": "B",
+    "line": "No, I haven't watched it yet. No spoilers, please!"
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-have-you-ever",
+  "text": "Have you ever…?",
+  "function": "deneyim sorma",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "Have you ever been to…",
+   "Have you ever tried…",
+   "Did you ever…"
+  ],
+  "turkishMistake": {
+   "wrong": "Did you ever go to London?",
+   "right": "Have you ever been to London?",
+   "why": "Hayat boyu deneyim için present perfect; \"gone\" değil \"been\"."
+  },
+  "situations": [
+   "Arkadaşına hiç Japon yemeği yiyip yemediğini soruyorsun",
+   "İş arkadaşına hiç yurt dışında yaşayıp yaşamadığını soruyorsun",
+   "Yeni tanıştığın birine hiç Türkiye'ye gelip gelmediğini soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Have you ever been to Turkey?"
+   },
+   {
+    "speaker": "B",
+    "line": "Not yet, but I'd love to go. Is Istanbul a good place to start?"
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-i-used-to",
+  "text": "I used to…",
+  "function": "geçmiş alışkanlık",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "I didn't use to…",
+   "Did you use to…",
+   "I would always…"
+  ],
+  "turkishMistake": {
+   "wrong": "I was used to play football.",
+   "right": "I used to play football.",
+   "why": "\"Used to + yalın fiil\" geçmiş alışkanlık; \"be used to\" alışkın olmak."
+  },
+  "situations": [
+   "Arkadaşına eskiden sigara içtiğini söylüyorsun",
+   "Yeni tanıştığın birine eskiden İzmir'de yaşadığını söylüyorsun",
+   "İş arkadaşına eskiden işe bisikletle gittiğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Do you play any sports?"
+   },
+   {
+    "speaker": "B",
+    "line": "Not now, but I used to play basketball every weekend."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-going-to",
+  "text": "I'm going to…",
+  "function": "plan",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "I'm gonna…",
+   "We're going to…",
+   "I'm planning to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I will visit my parents this weekend, I decided before.",
+   "right": "I'm going to visit my parents this weekend.",
+   "why": "Önceden verilmiş kararlar için \"going to\"."
+  },
+  "situations": [
+   "Arkadaşına hafta sonu ailene gideceğini söylüyorsun",
+   "İş arkadaşına yeni bir dil öğrenmeye karar verdiğini söylüyorsun",
+   "Ev arkadaşına yarın evi temizleyeceğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Any plans for the weekend?"
+   },
+   {
+    "speaker": "B",
+    "line": "I'm going to visit my parents. It's my dad's birthday."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-supposed-to",
+  "text": "I'm supposed to…",
+  "function": "beklenti ve yükümlülük",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "I'm not supposed to…",
+   "You're supposed to…",
+   "Weren't you supposed to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I must meet him at five but I'm late.",
+   "right": "I'm supposed to meet him at five, but I'm running late.",
+   "why": "Planlanmış ama aksayan yükümlülük için \"be supposed to\"."
+  },
+  "situations": [
+   "Arkadaşına aslında şu an çalışıyor olman gerektiğini söylüyorsun",
+   "Kardeşine doktorun şeker yemeni yasakladığını söylüyorsun",
+   "İş arkadaşına toplantının ikide başlaması gerektiğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Want to come for a drink?"
+   },
+   {
+    "speaker": "B",
+    "line": "I'd love to, but I'm supposed to be finishing a report tonight."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-about-to",
+  "text": "I'm about to…",
+  "function": "çok yakın gelecek",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "I was about to…",
+   "We're just about to…",
+   "It's about to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I am near to leave.",
+   "right": "I'm about to leave.",
+   "why": "\"Be about to + fiil\" = birazdan yapmak üzere olmak."
+  },
+  "situations": [
+   "Arkadaşına evden çıkmak üzere olduğunu söylüyorsun",
+   "Annene uçağa binmek üzere olduğunu söylüyorsun",
+   "İş arkadaşına toplantının başlamak üzere olduğunu söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Can you talk?"
+   },
+   {
+    "speaker": "B",
+    "line": "Only for a minute. I'm about to get on the train."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-ive-got-to",
+  "text": "I've got to…",
+  "function": "zorunluluk",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "I have to…",
+   "I've gotta…",
+   "We've got to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I must to go now.",
+   "right": "I've got to go now.",
+   "why": "\"Must\"tan sonra \"to\" olmaz; günlük konuşmada \"I've got to\" daha doğal."
+  },
+  "situations": [
+   "Arkadaşına artık gitmen gerektiğini söylüyorsun",
+   "İş arkadaşına bugün erken çıkman gerektiğini söylüyorsun",
+   "Annene yarın erken kalkman gerektiğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Another coffee?"
+   },
+   {
+    "speaker": "B",
+    "line": "I'd love one, but I've got to pick up my son from school."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-you-dont-have-to",
+  "text": "You don't have to…",
+  "function": "gereklilik yok",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "You don't need to…",
+   "There's no need to…",
+   "You needn't…"
+  ],
+  "turkishMistake": {
+   "wrong": "You mustn't bring anything, it's fine.",
+   "right": "You don't have to bring anything.",
+   "why": "\"Mustn't\" yasak demek; gerek yok için \"don't have to\"."
+  },
+  "situations": [
+   "Misafirine hiçbir şey getirmesine gerek olmadığını söylüyorsun",
+   "Arkadaşına seni havalimanından almasına gerek olmadığını söylüyorsun",
+   "Yeni çalışana takım elbise giymesine gerek olmadığını söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "What should I bring on Saturday?"
+   },
+   {
+    "speaker": "B",
+    "line": "Oh, you don't have to bring anything. Just come!"
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-youd-better",
+  "text": "You'd better…",
+  "function": "uyarı",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "You'd better not…",
+   "We'd better…",
+   "I'd better…"
+  ],
+  "turkishMistake": {
+   "wrong": "You had better to hurry.",
+   "right": "You'd better hurry.",
+   "why": "\"Had better\" + yalın fiil; \"to\" yok."
+  },
+  "situations": [
+   "Arkadaşına yağmur yağmadan şemsiye almasını tavsiye ediyorsun",
+   "Kardeşine geç kalırsa annenin kızacağını söylüyorsun",
+   "İş arkadaşına toplantıdan önce dosyayı kaydetmesini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "It's twenty to nine."
+   },
+   {
+    "speaker": "B",
+    "line": "Really? I'd better go, or I'll miss the bus."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-make-sure-you",
+  "text": "Make sure you…",
+  "function": "hatırlatma",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "Make sure (that)…",
+   "Be sure to…",
+   "Just make sure…"
+  ],
+  "turkishMistake": {
+   "wrong": "Be sure that you will lock the door.",
+   "right": "Make sure you lock the door.",
+   "why": "\"Make sure\" sonrası geniş zaman gelir, \"will\" gelmez."
+  },
+  "situations": [
+   "Ev arkadaşına çıkarken kapıyı kilitlemesini hatırlatıyorsun",
+   "Arkadaşına pasaportunu almasını hatırlatıyorsun",
+   "İş arkadaşına müşteriyi aramasını hatırlatıyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "I'm off to the airport."
+   },
+   {
+    "speaker": "B",
+    "line": "Make sure you've got your passport!"
+   },
+   {
+    "speaker": "A",
+    "line": "It's right here."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-dont-forget-to",
+  "text": "Don't forget to…",
+  "function": "hatırlatma",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "Remember to…",
+   "Don't forget about…",
+   "Try not to forget…"
+  ],
+  "turkishMistake": {
+   "wrong": "Don't forget calling me.",
+   "right": "Don't forget to call me.",
+   "why": "Yapılacak iş için \"forget to + fiil\"."
+  },
+  "situations": [
+   "Arkadaşına varınca mesaj atmasını hatırlatıyorsun",
+   "Ev arkadaşına çöpü çıkarmasını hatırlatıyorsun",
+   "Çocuğuna öğle yemeğini almasını hatırlatıyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Right, I'm going."
+   },
+   {
+    "speaker": "B",
+    "line": "Don't forget to text me when you get there."
+   },
+   {
+    "speaker": "A",
+    "line": "I won't."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-let-me-know-if",
+  "text": "Let me know if…",
+  "function": "açık kapı bırakma",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "Let me know when…",
+   "Just let me know…",
+   "Give me a shout if…"
+  ],
+  "turkishMistake": {
+   "wrong": "Inform me if you need something.",
+   "right": "Let me know if you need anything.",
+   "why": "\"Inform\" çok resmî; günlük dilde \"let me know\"."
+  },
+  "situations": [
+   "Yeni iş arkadaşına bir şeye ihtiyacı olursa söylemesini istiyorsun",
+   "Arkadaşına gelemeyecekse haber vermesini istiyorsun",
+   "Müşteriye sorusu olursa yazmasını istiyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Thanks for showing me around."
+   },
+   {
+    "speaker": "B",
+    "line": "No problem. Let me know if you need anything else."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-feel-free-to",
+  "text": "Feel free to…",
+  "function": "teşvik ve izin",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "Please feel free to…",
+   "Don't hesitate to…",
+   "You're welcome to…"
+  ],
+  "turkishMistake": {
+   "wrong": "Be free to call me.",
+   "right": "Feel free to call me.",
+   "why": "Kalıp \"feel free to + fiil\"."
+  },
+  "situations": [
+   "Misafirine buzdolabından istediğini almasını söylüyorsun",
+   "Sunumdan sonra dinleyicilere soru sorabileceklerini söylüyorsun",
+   "Yeni komşuna bir şey lazım olursa kapını çalmasını söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Is it okay if I use the Wi-Fi?"
+   },
+   {
+    "speaker": "B",
+    "line": "Of course. Feel free to use anything you need."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-sorry-for-ing",
+  "text": "Sorry for…-ing",
+  "function": "özür",
+  "register": "neutral",
+  "cefr": "A2",
+  "variations": [
+   "Sorry about…",
+   "I'm sorry I…",
+   "Apologies for…"
+  ],
+  "turkishMistake": {
+   "wrong": "Sorry for to be late.",
+   "right": "Sorry for being late.",
+   "why": "\"For\"dan sonra fiil -ing alır."
+  },
+  "situations": [
+   "Arkadaşına geç kaldığın için özür diliyorsun",
+   "Müşteriye geç cevap verdiğin için özür diliyorsun",
+   "Komşuna gürültü yaptığınız için özür diliyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Sorry for keeping you waiting."
+   },
+   {
+    "speaker": "B",
+    "line": "Don't worry, I've only just got here myself."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-thanks-for-ing",
+  "text": "Thanks for…-ing",
+  "function": "teşekkür",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "Thanks so much for…",
+   "Thank you for…",
+   "Cheers for…"
+  ],
+  "turkishMistake": {
+   "wrong": "Thank you for help me.",
+   "right": "Thank you for helping me.",
+   "why": "\"For\"dan sonra fiil -ing alır."
+  },
+  "situations": [
+   "Arkadaşına seni eve bıraktığı için teşekkür ediyorsun",
+   "Ev sahibine davet ettiği için teşekkür ediyorsun",
+   "İş arkadaşına raporu kontrol ettiği için teşekkür ediyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Thanks for having us. Dinner was amazing."
+   },
+   {
+    "speaker": "B",
+    "line": "Thanks for coming! Get home safe."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-i-really-appreciate",
+  "text": "I really appreciate…",
+  "function": "takdir etme",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "I really appreciate it.",
+   "I'd really appreciate…",
+   "I appreciate you…-ing"
+  ],
+  "turkishMistake": {
+   "wrong": "I appreciate for your help.",
+   "right": "I really appreciate your help.",
+   "why": "\"Appreciate\" doğrudan nesne alır; \"for\" yok."
+  },
+  "situations": [
+   "Yöneticine anlayışı için teşekkür ediyorsun",
+   "Komşuna kedine baktığı için minnettar olduğunu söylüyorsun",
+   "Arkadaşına zor günde yanında olduğu için teşekkür ediyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "I've finished checking your CV."
+   },
+   {
+    "speaker": "B",
+    "line": "Thank you so much. I really appreciate you taking the time."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-it-was-really-nice-of-you-to",
+  "text": "It was really nice of you to…",
+  "function": "iyiliğe teşekkür",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "It's so kind of you to…",
+   "That was really thoughtful of you.",
+   "It was good of you to…"
+  ],
+  "turkishMistake": {
+   "wrong": "It was very nice from you to come.",
+   "right": "It was really nice of you to come.",
+   "why": "Kalıp \"nice of you to + fiil\"."
+  },
+  "situations": [
+   "Arkadaşına seni havalimanından aldığı için teşekkür ediyorsun",
+   "Komşuna çiçek getirdiği için teşekkür ediyorsun",
+   "İş arkadaşına seni toplantıda savunduğu için teşekkür ediyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "I brought you some soup. I heard you were ill."
+   },
+   {
+    "speaker": "B",
+    "line": "Oh, it was really nice of you to think of me."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-really-looking-forward-to",
+  "text": "I'm really looking forward to…",
+  "function": "heyecan ve beklenti",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "I'm looking forward to…",
+   "I look forward to…",
+   "We're all looking forward to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I'm looking forward to see you.",
+   "right": "I'm looking forward to seeing you.",
+   "why": "Buradaki \"to\" edattır; fiil -ing alır."
+  },
+  "situations": [
+   "Arkadaşına onu görmeyi dört gözle beklediğini söylüyorsun",
+   "Müşteriye birlikte çalışmayı beklediğini söylüyorsun",
+   "İş arkadaşına tatilini iple çektiğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "So you start on Monday?"
+   },
+   {
+    "speaker": "B",
+    "line": "Yes, and I'm really looking forward to meeting the team."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-i-cant-wait-to",
+  "text": "I can't wait to…",
+  "function": "sabırsız heyecan",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "I can't wait for…",
+   "I'm dying to…",
+   "We can't wait to…"
+  ],
+  "turkishMistake": {
+   "wrong": "I can't wait for see you.",
+   "right": "I can't wait to see you.",
+   "why": "Fiille \"can't wait to\"; isimle \"can't wait for\"."
+  },
+  "situations": [
+   "Arkadaşına tatile gitmek için sabırsızlandığını söylüyorsun",
+   "Kuzenine düğünü için sabırsızlandığını söylüyorsun",
+   "Arkadaşına yeni filmi izlemek için sabırsızlandığını söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Only two weeks till the holiday!"
+   },
+   {
+    "speaker": "B",
+    "line": "I know! I can't wait to lie on the beach and do nothing."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-im-a-bit-worried-about",
+  "text": "I'm a bit worried about…",
+  "function": "endişe",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "I'm a bit worried that…",
+   "I'm concerned about…",
+   "What worries me is…"
+  ],
+  "turkishMistake": {
+   "wrong": "I'm worry about the exam.",
+   "right": "I'm worried about the exam.",
+   "why": "Sıfat: \"worried\"; \"worry\" fiildir."
+  },
+  "situations": [
+   "Arkadaşına yarınki sınav için endişeli olduğunu söylüyorsun",
+   "Yöneticine son teslim tarihi konusunda endişeni söylüyorsun",
+   "Doktora babanın sağlığı için endişeli olduğunu söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "You look stressed."
+   },
+   {
+    "speaker": "B",
+    "line": "I'm a bit worried about my presentation tomorrow."
+   },
+   {
+    "speaker": "A",
+    "line": "You'll be fine."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-what-if",
+  "text": "What if…?",
+  "function": "olasılık sorma",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "What if we…",
+   "But what if…",
+   "What happens if…"
+  ],
+  "turkishMistake": {
+   "wrong": "What if it will rain?",
+   "right": "What if it rains?",
+   "why": "\"What if\" sonrası geniş zaman kullanılır."
+  },
+  "situations": [
+   "Arkadaşına piknikte yağmur yağarsa ne olacağını soruyorsun",
+   "İş arkadaşına müşteri hayır derse ne yapacağınızı soruyorsun",
+   "Ev arkadaşına anahtarları kaybederseniz ne olacağını soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Let's have the party in the garden."
+   },
+   {
+    "speaker": "B",
+    "line": "What if it rains?"
+   },
+   {
+    "speaker": "A",
+    "line": "Then we'll move inside."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-whats-it-like",
+  "text": "What's it like…?",
+  "function": "betimleme isteme",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "What's … like?",
+   "What was it like?",
+   "What's it like being…"
+  ],
+  "turkishMistake": {
+   "wrong": "How is London like?",
+   "right": "What's London like?",
+   "why": "\"Like\" ile soru \"what\" ile kurulur."
+  },
+  "situations": [
+   "Arkadaşına yeni işinin nasıl olduğunu soruyorsun",
+   "Londra'da yaşayan birine orada yaşamanın nasıl olduğunu soruyorsun",
+   "Arkadaşına yeni ev arkadaşının nasıl biri olduğunu soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "I've just moved to Manchester."
+   },
+   {
+    "speaker": "B",
+    "line": "Oh nice! What's it like living there?"
+   },
+   {
+    "speaker": "A",
+    "line": "Rainy, but I love it."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-what-do-you-think-of",
+  "text": "What do you think of…?",
+  "function": "fikir sorma",
+  "register": "casual",
+  "cefr": "A2",
+  "variations": [
+   "What do you think about…",
+   "How do you feel about…",
+   "What's your take on…"
+  ],
+  "turkishMistake": {
+   "wrong": "How do you think about my idea?",
+   "right": "What do you think of my idea?",
+   "why": "Fikir sorarken \"what do you think\", \"how\" değil."
+  },
+  "situations": [
+   "Arkadaşına yeni saç kesimini nasıl bulduğunu soruyorsun",
+   "İş arkadaşına yeni planı ne düşündüğünü soruyorsun",
+   "Ev arkadaşına filmi beğenip beğenmediğini soruyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "What do you think of the new office?"
+   },
+   {
+    "speaker": "B",
+    "line": "It's bright, but the chairs are terrible."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-have-you-tried",
+  "text": "Have you tried…?",
+  "function": "çözüm önerme",
+  "register": "casual",
+  "cefr": "B1",
+  "variations": [
+   "Have you tried…-ing?",
+   "Did you try…",
+   "Why don't you try…"
+  ],
+  "turkishMistake": {
+   "wrong": "Did you try to restart?",
+   "right": "Have you tried restarting it?",
+   "why": "Çözüm önerirken \"try + -ing\" = bir yöntemi denemek."
+  },
+  "situations": [
+   "Telefonu donan arkadaşına yeniden başlatmayı öneriyorsun",
+   "Uyuyamayan arkadaşına bitki çayı denemesini öneriyorsun",
+   "Ev arkadaşına tıkalı lavabo için sıcak su denemesini öneriyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "My laptop keeps freezing."
+   },
+   {
+    "speaker": "B",
+    "line": "Have you tried turning it off and on again?"
+   },
+   {
+    "speaker": "A",
+    "line": "Three times!"
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-it-might-be-worth-ing",
+  "text": "It might be worth…-ing",
+  "function": "yumuşak öneri",
+  "register": "neutral",
+  "cefr": "B2",
+  "variations": [
+   "It might be worth…",
+   "It's probably worth…",
+   "It could be worth…"
+  ],
+  "turkishMistake": {
+   "wrong": "It might worth to ask.",
+   "right": "It might be worth asking.",
+   "why": "\"Be worth + -ing\"."
+  },
+  "situations": [
+   "Arkadaşına bilet için önceden aramanın iyi olabileceğini söylüyorsun",
+   "İş arkadaşına müşteriye tekrar yazmanın faydalı olabileceğini söylüyorsun",
+   "Kiracı arkadaşına sözleşmeyi bir avukata göstermesini öneriyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "The website says it's sold out."
+   },
+   {
+    "speaker": "B",
+    "line": "It might be worth calling the box office. They sometimes have returns."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-theres-no-point-in-ing",
+  "text": "There's no point (in)…-ing",
+  "function": "anlamsızlık",
+  "register": "casual",
+  "cefr": "B2",
+  "variations": [
+   "There's no point…",
+   "It's pointless…",
+   "What's the point of…"
+  ],
+  "turkishMistake": {
+   "wrong": "There is no meaning to wait.",
+   "right": "There's no point waiting.",
+   "why": "Kalıp \"there's no point (in) + -ing\"."
+  },
+  "situations": [
+   "Arkadaşına gelmeyecek otobüsü beklemenin anlamsız olduğunu söylüyorsun",
+   "Kardeşine geçmiş için tartışmanın anlamsız olduğunu söylüyorsun",
+   "İş arkadaşına bugün başlamanın anlamsız olduğunu, yarın başlamayı söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Should we wait for the next bus?"
+   },
+   {
+    "speaker": "B",
+    "line": "There's no point. It's quicker to walk."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-its-worth-ing",
+  "text": "It's worth…-ing",
+  "function": "değer",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "It's definitely worth…",
+   "It's not worth…",
+   "Is it worth…"
+  ],
+  "turkishMistake": {
+   "wrong": "It worths to see.",
+   "right": "It's worth seeing.",
+   "why": "\"Worth\" fiil değil; \"be worth + -ing\"."
+  },
+  "situations": [
+   "Turiste müzeyi görmeye değer olduğunu söylüyorsun",
+   "Arkadaşına o kitabı okumaya değer olduğunu söylüyorsun",
+   "Arkadaşına tamir ettirmeye değmeyeceğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Is the castle worth visiting?"
+   },
+   {
+    "speaker": "B",
+    "line": "Definitely. The view from the top is amazing."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-it-depends-on",
+  "text": "It depends on…",
+  "function": "koşula bağlılık",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "It depends.",
+   "That depends on whether…",
+   "It all depends on…"
+  ],
+  "turkishMistake": {
+   "wrong": "It depends of the weather.",
+   "right": "It depends on the weather.",
+   "why": "\"Depend\" sonrası \"on\"."
+  },
+  "situations": [
+   "Arkadaşına pikniğin havaya bağlı olduğunu söylüyorsun",
+   "Müşteriye fiyatın miktara bağlı olduğunu söylüyorsun",
+   "Arkadaşına gelip gelmemenin işe bağlı olduğunu söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Are you coming to the beach on Sunday?"
+   },
+   {
+    "speaker": "B",
+    "line": "It depends on the weather. If it's sunny, yes."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-as-long-as",
+  "text": "As long as…",
+  "function": "koşul",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "So long as…",
+   "Provided that…",
+   "Only if…"
+  ],
+  "turkishMistake": {
+   "wrong": "As long as you will tell me, it's fine.",
+   "right": "As long as you tell me, it's fine.",
+   "why": "Koşul cümlesinde \"will\" kullanılmaz."
+  },
+  "situations": [
+   "Ev arkadaşına haber verdiği sürece misafir getirebileceğini söylüyorsun",
+   "Çocuğuna ödevini bitirdiği sürece oyun oynayabileceğini söylüyorsun",
+   "Arkadaşına geri getirdiği sürece arabanı kullanabileceğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Can I borrow your bike?"
+   },
+   {
+    "speaker": "B",
+    "line": "Sure, as long as you bring it back by six."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-unless",
+  "text": "Unless…",
+  "function": "olumsuz koşul",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "…unless you…",
+   "Not unless…",
+   "…unless I'm wrong"
+  ],
+  "turkishMistake": {
+   "wrong": "Unless you don't hurry, you'll miss it.",
+   "right": "Unless you hurry, you'll miss it.",
+   "why": "\"Unless\" zaten olumsuz; ikinci bir \"not\" eklenmez."
+  },
+  "situations": [
+   "Arkadaşına acele etmezse treni kaçıracağını söylüyorsun",
+   "İş arkadaşına sen aramadıkça müşterinin gelmeyeceğini söylüyorsun",
+   "Arkadaşına yağmur yağmazsa yürüyeceğinizi söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Shall we take a taxi?"
+   },
+   {
+    "speaker": "B",
+    "line": "Let's walk, unless you're tired."
+   },
+   {
+    "speaker": "A",
+    "line": "No, walking's fine."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-in-case",
+  "text": "In case…",
+  "function": "önlem",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "Just in case.",
+   "In case of…",
+   "…in case it…"
+  ],
+  "turkishMistake": {
+   "wrong": "Take an umbrella if it will rain.",
+   "right": "Take an umbrella in case it rains.",
+   "why": "Önlem için \"in case\"; sonrasında geniş zaman."
+  },
+  "situations": [
+   "Arkadaşına yağmur ihtimaline karşı şemsiye almasını söylüyorsun",
+   "Ev arkadaşına kilitli kalırsa diye yedek anahtar bıraktığını söylüyorsun",
+   "Arkadaşına acıkırsa diye atıştırmalık aldığını söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Why are you taking a jumper? It's hot."
+   },
+   {
+    "speaker": "B",
+    "line": "Just in case it gets cold later."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-by-the-time",
+  "text": "By the time…",
+  "function": "zaman sınırı",
+  "register": "neutral",
+  "cefr": "B2",
+  "variations": [
+   "By the time we…",
+   "By then…",
+   "By the time I'd…"
+  ],
+  "turkishMistake": {
+   "wrong": "Until I arrived, the film started.",
+   "right": "By the time I arrived, the film had started.",
+   "why": "\"By the time\" ile önce olan iş past perfect olur."
+  },
+  "situations": [
+   "Arkadaşına sen vardığında herkesin gittiğini söylüyorsun",
+   "İş arkadaşına sen döndüğünde raporun bitmiş olacağını söylüyorsun",
+   "Arkadaşına sinemaya vardığınızda filmin başlamış olduğunu söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Did you see the start of the match?"
+   },
+   {
+    "speaker": "B",
+    "line": "No, by the time I got home, they'd already scored twice."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-as-soon-as",
+  "text": "As soon as…",
+  "function": "hemen sonra",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "As soon as I…",
+   "The moment I…",
+   "Right after I…"
+  ],
+  "turkishMistake": {
+   "wrong": "I'll call you as soon as I will arrive.",
+   "right": "I'll call you as soon as I arrive.",
+   "why": "Zaman bağlacından sonra \"will\" kullanılmaz."
+  },
+  "situations": [
+   "Annene varır varmaz arayacağını söylüyorsun",
+   "Müşteriye sonuçlar gelir gelmez yazacağını söylüyorsun",
+   "Arkadaşına işten çıkar çıkmaz geleceğini söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "Let me know when you're home."
+   },
+   {
+    "speaker": "B",
+    "line": "I'll text you as soon as I get in."
+   }
+  ],
+  "batch": 2
+ },
+ {
+  "id": "p-once-you",
+  "text": "Once you…,",
+  "function": "...dikten sonra",
+  "register": "neutral",
+  "cefr": "B1",
+  "variations": [
+   "Once I've…",
+   "Once it's…",
+   "Once we…"
+  ],
+  "turkishMistake": {
+   "wrong": "Once you will finish, call me.",
+   "right": "Once you've finished, call me.",
+   "why": "\"Once\" sonrası geniş zaman ya da present perfect."
+  },
+  "situations": [
+   "Arkadaşına uygulamayı indirdikten sonra kaydolmasını söylüyorsun",
+   "Yeni çalışana formu doldurduktan sonra kart alacağını söylüyorsun",
+   "Kardeşine alıştıktan sonra işin kolaylaşacağını söylüyorsun"
+  ],
+  "miniScene": [
+   {
+    "speaker": "A",
+    "line": "This new software is so confusing."
+   },
+   {
+    "speaker": "B",
+    "line": "Once you get used to it, it's really quick."
+   }
+  ],
+  "batch": 2
  }
 ]

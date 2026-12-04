@@ -69,6 +69,7 @@ export interface PatternEntry {
   turkishMistake: { wrong: string; right: string; why: string };
   situations: string[]; // kalıbı gerektiren 3 durum
   miniScene: { speaker: string; line: string }[];
+  batch?: number; // genişleme seti (patterns.N.txt)
 }
 
 /** Statik içerik: senaryo iskeleti (diyalog metni yok; her oynanışta AI üretir) */

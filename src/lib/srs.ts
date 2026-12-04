@@ -2,7 +2,7 @@
 import { getFocus, orderByDomain } from './weakness';
 import { logLevels } from './placement';
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Grade } from 'ts-fsrs';
-import { CURRICULUM, getWord } from './content';
+import { CURRICULUM, PATTERN_ORDER, getWord } from './content';
 import { allItems, getItem, getMeta, putItem, setMeta, type Attempt, type DayPlan, type ExerciseKind, type ItemState } from './db';
 import { endOfSessionDay, sessionDay } from './day';
 import type { Rung } from './types';
@@ -121,7 +121,8 @@ export async function getTodayPlan(): Promise<DayPlan> {
     dayNumber: dayCount,
     newIds: queue.slice(0, quota),
     introduced: [],
-    patternId: CURRICULUM[(dayCount - 1) % CURRICULUM.length].pattern,
+    // Müfredat günleriyle aynı sıra; müfredat bitince de bütün kalıplar sırayla döner.
+    patternId: PATTERN_ORDER[(dayCount - 1) % PATTERN_ORDER.length].id,
     reducedLoad,
   };
   await setMeta('queue', queue.slice(quota));
