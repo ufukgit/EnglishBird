@@ -12,7 +12,7 @@ import { isStandalone } from '../lib/speech';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 
-type StartKind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips' | 'talk' | 'cards';
+type StartKind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips' | 'talk' | 'cards' | 'diary';
 
 interface HomeData {
   usable: number;
@@ -22,6 +22,7 @@ interface HomeData {
   remainingNew: number;
   due: number;
   cards: number;
+  diary: boolean;
   focus: string | null;
   weak: string | null;
   weekReady: boolean;
@@ -63,6 +64,7 @@ export default function Home({ start }: { start: (kind: StartKind) => void }) {
         due: (await dueItems()).length,
         // Deste her gün kendiliğinden büyür (havuzdan yeni kartlar, derste öğrenilenler)
         cards: todaysCards(await syncDeck()).length,
+        diary: ((await getMeta('diary')) ?? []).some((e) => e.day === sessionDay()),
         focus: last?.reportLines.find((l) => l.startsWith('Yarın')) ?? null,
         weak: (await getFocus()).top?.title ?? null,
         weekReady: await weeklyUnseen(),
@@ -180,6 +182,11 @@ export default function Home({ start }: { start: (kind: StartKind) => void }) {
           <small>Dizi ve film</small>
         </button>
       </div>
+
+      <button className={`diary-line${d.diary ? ' done' : ''}`} onClick={() => start('diary')}>
+        <span>🎙️ Günün 1 dakikası</span>
+        {d.diary ? <b className="ok-mark">✓</b> : <Icon name="mic" size={18} />}
+      </button>
 
       {/* 3. Daha fazla */}
       <button className="more-toggle" aria-expanded={more} onClick={toggleMore}>

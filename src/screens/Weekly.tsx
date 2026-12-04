@@ -6,6 +6,8 @@ import { stepLabel } from '../lib/placement';
 import { markWeekSeen, weekLabel, weeklyReport, type WeeklyReport, type WeekStats } from '../lib/weekly';
 import { StepBar } from './LevelTest';
 import { fluencyHistory, weeklyTrend, type FluencyMetrics } from '../lib/fluency';
+import { firstAndLatest, type DiaryEntry } from '../lib/diary';
+import { PlayDay } from './Diary';
 
 const mins = (ms: number) => Math.round(ms / 60000);
 
@@ -57,6 +59,7 @@ export default function Weekly({ offset: start = 0, onExit }: { offset?: number;
   const [offset, setOffset] = useState(start);
   const [r, setR] = useState<WeeklyReport | null>(null);
   const [trend, setTrend] = useState<{ key: string; m: FluencyMetrics }[]>([]);
+  const [voice, setVoice] = useState<{ first: DiaryEntry; latest: DiaryEntry } | null>(null);
 
   useEffect(() => {
     setR(null);
@@ -64,6 +67,8 @@ export default function Weekly({ offset: start = 0, onExit }: { offset?: number;
       const rep = await weeklyReport(offset);
       setR(rep);
       setTrend(weeklyTrend(await fluencyHistory(), rep.week.key));
+      // Bu haftanın sonuna kadarki son günlük kaydı, ilk kayıtla
+      setVoice(await firstAndLatest(new Date(Date.parse(rep.week.key) + 6 * 86400000).toISOString().slice(0, 10)));
       if (offset < 0) await markWeekSeen(rep.week.key);
     })();
   }, [offset]);
@@ -151,6 +156,7 @@ export default function Weekly({ offset: start = 0, onExit }: { offset?: number;
       )}
 
       <Fluency trend={trend} />
+      {voice && <VoiceCompare {...voice} />}
 
       <h2>Bu haftanın 3 zayıf yönü</h2>
       {r.top.length === 0 ? (
@@ -255,6 +261,30 @@ function Fluency({ trend }: { trend: { key: string; m: FluencyMetrics }[] }) {
           <span>bu hafta</span>
         </div>
         <p className="muted small">Hız ve tur uzunluğu artarken duraklama ve yardım azalıyorsa akıcılaşıyorsun. Ana dili İngilizce olanlar sohbette dakikada ~120–160 kelime konuşur.</p>
+      </div>
+    </>
+  );
+}
+
+/** Günün 1 dakikası: ilk kayıt ile en son kayıt yan yana — gelişimi kulağınla duy */
+function VoiceCompare({ first, latest }: { first: DiaryEntry; latest: DiaryEntry }) {
+  const dm = (d: string) => `${d.slice(8, 10)}.${d.slice(5, 7)}`;
+  const col = (e: DiaryEntry, t: string) => (
+    <div className="vc-col">
+      <span className="label">{t}</span>
+      <b>{dm(e.day)}</b>
+      <span className="muted small">
+        {e.words} kelime{e.wpm != null ? ` · ${e.wpm}/dk` : ''}
+      </span>
+      <PlayDay day={e.day} label="Dinle" />
+    </div>
+  );
+  return (
+    <>
+      <h2>Sesin: ilk gün ve şimdi</h2>
+      <div className="card voice-compare">
+        {col(first, 'İlk kayıt')}
+        {col(latest, 'Son kayıt')}
       </div>
     </>
   );

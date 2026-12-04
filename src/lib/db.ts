@@ -123,6 +123,8 @@ interface MetaMap {
   buddy: import('./buddy').BuddyMemory; // serbest sohbet arkadaşının hafızası
   deck: import('./deck').Deck; // çevrilebilir kartlar
   retells: import('./retell').RetellRecord[]; // "Anlat bakalım" sonuçları
+  diary: import('./diary').DiaryEntry[]; // Günün 1 dakikası
+  [audio: `diaryAudio:${string}`]: Blob; // günlük ses kaydı (yedeğe girmez)
 }
 
 export interface DrillCache {
@@ -183,7 +185,8 @@ export async function exportAll() {
   const d = await db();
   const metaKeys = await d.getAllKeys('meta');
   const meta: Record<string, unknown> = {};
-  for (const k of metaKeys) meta[String(k)] = await d.get('meta', k);
+  // Ses kayıtları büyük ve JSON'a girmez: yedek dışında, cihazda kalır
+  for (const k of metaKeys) if (!String(k).startsWith('diaryAudio:')) meta[String(k)] = await d.get('meta', k);
   return {
     app: 'englishbird',
     version: 1,
@@ -201,7 +204,9 @@ export async function importAll(data: Awaited<ReturnType<typeof exportAll>>) {
   if (data?.app !== 'englishbird') throw new Error('Bu dosya EnglishBird yedeği değil.');
   const d = await db();
   const tx = d.transaction(['items', 'sessions', 'meta'], 'readwrite');
-  await Promise.all([tx.objectStore('items').clear(), tx.objectStore('sessions').clear(), tx.objectStore('meta').clear()]);
+  await Promise.all([tx.objectStore('items').clear(), tx.objectStore('sessions').clear()]);
+  // Cihazdaki günlük ses kayıtları korunur (yedekte yoklar)
+  for (const k of await tx.objectStore('meta').getAllKeys()) if (!String(k).startsWith('diaryAudio:')) await tx.objectStore('meta').delete(k);
   for (const it of data.items) await tx.objectStore('items').put({ ...it, card: reviveCard(it.card) });
   for (const s of data.sessions) await tx.objectStore('sessions').put(s);
   for (const [k, v] of Object.entries(data.meta)) await tx.objectStore('meta').put(v, k);

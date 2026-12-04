@@ -472,3 +472,12 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Düzeltmeler hata kartı olarak tekrara girer (`src/lib/errors.ts`, senaryo analiziyle ortak). Anlatım akıcılık ölçümüne de eklenir (kaynak `retell`); sonuçlar meta `retells`.
 - "Tekrar anlat" ile yeniden denenir; seviye testinde gösterilmez.
 - Test: `tests/e2e-retell.cjs`.
+
+## 35. Günün 1 dakikası (ses günlüğü, `#/diary`)
+- Ana ekranda tek satır: "🎙️ Günün 1 dakikası" (bugün yapıldıysa ✓). Her gün sırayla bir soru (30 soru: günün, yemek, plan, his…; "Başka soru" ile değişir).
+- ~1 dk konuşursun (dokun-başlat / dokun-bitir; 8 kelimeden kısaysa "Biraz daha anlat"). Yapay zekâ: iyi yaptığın bir şey, en fazla 3 düzeltme (hata kartı olur), söylediğinin doğal hali (dokununca okunur). Kelime, hız (kelime/dk), süre; akıcılık kaydına da girer (kaynak `diary`).
+- Ses kaydı cihazda (meta `diaryAudio:<gün>`): ilk kayıt hep, diğerleri 30 gün saklanır. Yedek dosyasına/buluta girmez (büyük); yedek yüklenince cihazdaki sesler silinmez. Yazılı kayıtlar (meta `diary`) yedeğe girer.
+- Sonuç ekranında "▶ Kaydım" ve "▶ İlk kaydım"; "Önceki kayıtlar" listesi. Aynı gün "Yeniden kaydet" bugünkünü değiştirir.
+- Haftalık rapor: "Sesin: ilk gün ve şimdi" — ilk kayıt ile o haftanın sonuna kadarki son kayıt yan yana (kelime, hız, dinle).
+- Ses yalnızca Whisper ses tanımada kaydedilir (Safari tanımasında kayıt dosyası yok).
+- Test: `tests/e2e-diary.cjs`.
