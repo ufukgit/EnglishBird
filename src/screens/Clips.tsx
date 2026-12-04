@@ -13,7 +13,7 @@ import {
   isDue,
   lineRange,
   listClips,
-  MAX_CLIP,
+  MAX_RANGE,
   parseTime,
   parseYouTube,
   prepareFromTranscript,
@@ -23,6 +23,7 @@ import {
   sortClips,
   suggestScenes,
   type Clip,
+  type PrepareError,
   type Prepared,
   type Scene,
 } from '../lib/clips';
@@ -319,9 +320,11 @@ function AddClip({ scene, onSaved, onCancel }: { scene: Scene | null; onSaved: (
   const [to, setTo] = useState('');
   const [manual, setManual] = useState(false);
   const [transcript, setTranscript] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [err, setErr] = useState<string | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+  const [err, setErr] = useState<PrepareError | null>(null);
   const [hasWorker, setHasWorker] = useState(false);
+  const [duration, setDuration] = useState<number | null>(null);
+  const player = useRef<YouTubeHandle>(null);
   useEffect(() => {
     void workerConfigured().then((ok) => {
       setHasWorker(ok);
@@ -331,30 +334,49 @@ function AddClip({ scene, onSaved, onCancel }: { scene: Scene | null; onSaved: (
 
   const yt = parseYouTube(link);
   useEffect(() => {
+    setDuration(null);
     if (yt?.t != null && !from) setFrom(fmtTime(yt.t));
-  }, [link]); // eslint-disable-line react-hooks/exhaustive-deps
-  const start = parseTime(from) ?? yt?.t ?? 0;
-  const endRaw = parseTime(to);
-  const end = endRaw ?? start + 60;
-  const rangeErr = end <= start ? 'Bitiş başlangıçtan sonra olmalı.' : end - start > MAX_CLIP ? 'En çok 3 dakika.' : null;
+  }, [yt?.videoId]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Boş bırakılırsa: baştan sona (süre oynatıcıdan gelir)
+  const start = parseTime(from) ?? 0;
+  const end = parseTime(to) ?? duration;
+  const badFrom = from.trim() !== '' && parseTime(from) === null;
+  const badTo = to.trim() !== '' && parseTime(to) === null;
+  const rangeErr =
+    badFrom || badTo
+      ? 'Zamanı 1.57 ya da 1:57 gibi yaz.'
+      : end === null
+        ? null
+        : end <= start
+          ? 'Bitiş başlangıçtan sonra olmalı.'
+          : end - start > MAX_RANGE
+            ? 'En çok 30 dakika: başlangıç ve bitiş seç.'
+            : null;
 
   const paste = async () => {
     try {
       setLink(await navigator.clipboard.readText());
     } catch {
-      setErr('Panoya erişilemedi; bağlantıyı elle yapıştır.');
+      setErr({ error: 'Panoya erişilemedi; bağlantıyı elle yapıştır.' });
     }
   };
 
+  const mark = (which: 'from' | 'to') => {
+    const t = fmtTime(player.current?.currentTime() ?? 0);
+    if (which === 'from') setFrom(t);
+    else setTo(t);
+  };
+
   const prepare = async () => {
-    if (!yt || rangeErr) return;
-    setBusy(true);
+    if (!yt || rangeErr || end === null) return;
+    setBusy('Hazırlanıyor…');
     setErr(null);
-    const p: Prepared | { error: string } = manual ? await prepareFromTranscript(transcript, start, end) : await prepareFromVideo(yt.videoId, start, end);
-    setBusy(false);
+    const p: Prepared | PrepareError = manual
+      ? await prepareFromTranscript(transcript, start, end)
+      : await prepareFromVideo(yt.videoId, start, end, (d, n) => n > 1 && setBusy(`Hazırlanıyor… ${Math.min(d + 1, n)}/${n}`));
+    setBusy(null);
     if ('error' in p) {
-      setErr(p.error);
-      if (!manual) setManual(true);
+      setErr(p);
       return;
     }
     const c: Clip = {
@@ -372,6 +394,7 @@ function AddClip({ scene, onSaved, onCancel }: { scene: Scene | null; onSaved: (
     onSaved(c);
   };
 
+  const whole = !from.trim() && !to.trim();
   return (
     <div className="step">
       <Coach mood="idle" say={scene ? `${scene.tr}: bağlantıyı yapıştır` : 'Sahnenin bağlantısını yapıştır'} />
@@ -386,18 +409,36 @@ function AddClip({ scene, onSaved, onCancel }: { scene: Scene | null; onSaved: (
           </div>
         </label>
         {link && !yt && <p className="bad small">Bu bir YouTube bağlantısı değil.</p>}
+        {yt && (
+          <div className="clip-preview">
+            <YouTube key={yt.videoId} ref={player} videoId={yt.videoId} start={yt.t ?? 0} controls onDuration={(d) => setDuration(Math.floor(d))} />
+            <div className="row clip-mark">
+              <button className="chip" onClick={() => mark('from')}>
+                ⏱ Buradan başla
+              </button>
+              <button className="chip" onClick={() => mark('to')}>
+                ⏱ Burada bitir
+              </button>
+            </div>
+          </div>
+        )}
         <div className="row clip-times">
           <label className="field">
-            <span>Başlangıç</span>
-            <input value={from} placeholder="0:00" inputMode="numeric" onChange={(e) => setFrom(e.target.value)} />
+            <span>Başlangıç (dk.sn)</span>
+            <input value={from} placeholder="Baştan" inputMode="decimal" onChange={(e) => setFrom(e.target.value)} />
           </label>
           <label className="field">
-            <span>Bitiş</span>
-            <input value={to} placeholder={fmtTime(start + 60)} inputMode="numeric" onChange={(e) => setTo(e.target.value)} />
+            <span>Bitiş (dk.sn)</span>
+            <input value={to} placeholder="Sona kadar" inputMode="decimal" onChange={(e) => setTo(e.target.value)} />
           </label>
         </div>
         <p className="muted small">
-          {fmtTime(start)} – {fmtTime(end)} · {Math.max(0, Math.round(end - start))} sn {rangeErr && <b className="bad">· {rangeErr}</b>}
+          {end === null
+            ? yt
+              ? 'Video süresi alınıyor…'
+              : 'Boş bırakırsan videonun tamamı alınır.'
+            : `${fmtTime(start)} – ${fmtTime(end)} · ${whole ? 'videonun tamamı' : `${fmtTime(end - start)}`}`}
+          {rangeErr && <b className="bad"> · {rangeErr}</b>}
         </p>
         {manual && (
           <label className="field">
@@ -405,19 +446,30 @@ function AddClip({ scene, onSaved, onCancel }: { scene: Scene | null; onSaved: (
             <textarea className="write-box clip-transcript-box" rows={6} value={transcript} placeholder={'0:12\nWhere were you last night?\n0:15\nI told you, I was working late.'} onChange={(e) => setTranscript(e.target.value)} />
           </label>
         )}
+        {err && (
+          <div className="clip-err">
+            <p className="bad small">{err.error}</p>
+            {!manual && <p className="muted small">Tekrar deneyebilir ya da aynı sahnenin başka bir yüklemesini seçebilirsin.</p>}
+            {err.details && (
+              <details className="muted small">
+                <summary>Ayrıntı</summary>
+                {err.details}
+              </details>
+            )}
+          </div>
+        )}
         {hasWorker && (
-          <button className="link" onClick={() => setManual((m) => !m)}>
+          <button className="link small" onClick={() => setManual((m) => !m)}>
             {manual ? 'Otomatik hazırla (yapay zekâ videoyu izlesin)' : 'Transkripti kendim yapıştıracağım'}
           </button>
         )}
-        {err && <p className="bad small">{err}</p>}
       </div>
       <div className="footer">
         <button className="secondary" onClick={onCancel}>
           Vazgeç
         </button>
-        <button className="primary" disabled={!yt || !!rangeErr || busy || (manual && transcript.trim().length < 20)} onClick={() => void prepare()}>
-          {busy ? 'Hazırlanıyor…' : 'Hazırla'}
+        <button className="primary" disabled={!yt || !!rangeErr || end === null || !!busy || (manual && transcript.trim().length < 20)} onClick={() => void prepare()}>
+          {busy ?? (err && !manual ? 'Tekrar dene' : 'Hazırla')}
         </button>
       </div>
     </div>

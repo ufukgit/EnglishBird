@@ -23,7 +23,7 @@ export interface Clip {
   questions: { q: string; options: string[] }[]; // ilk seçenek doğru
   dictation: number;
   vocab: Record<string, string>; // kelime → Türkçe
-  source: 'ai' | 'transcript-ai' | 'transcript';
+  source: 'ai' | 'transcript-ai' | 'transcript' | 'captions';
   addedAt: string;
   practiced: number;
   lastDay?: string;
@@ -55,10 +55,12 @@ export function parseYouTube(input: string): { videoId: string; t: number | null
   return { videoId: id, t: tp ? parseTime(tp) : null };
 }
 
-/** "83", "1:23", "01:02:03", "1m23s", "83s" → saniye */
+/** "83", "1:23", "1.23", "1,23", "01:02:03", "1m23s", "83s" → saniye ("1.23" = 1 dk 23 sn: iPhone sayı klavyesinde ":" yok) */
 export function parseTime(v: string): number | null {
   const s = v.trim().toLowerCase();
   if (!s) return null;
+  const dot = s.match(/^(?:(\d+)[.,])?(\d+)[.,](\d{1,2})$/);
+  if (dot) return +(dot[1] ?? 0) * 3600 + +dot[2] * 60 + +dot[3];
   if (/^\d+(\.\d+)?s?$/.test(s)) return Math.floor(parseFloat(s));
   const hms = s.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/);
   if (hms && (hms[1] || hms[2] || hms[3])) return +(hms[1] ?? 0) * 3600 + +(hms[2] ?? 0) * 60 + +(hms[3] ?? 0);
@@ -74,7 +76,8 @@ export const fmtTime = (sec: number) => {
   return h ? `${h}:${String(m).padStart(2, '0')}:${r}` : `${m}:${r}`;
 };
 
-export const MAX_CLIP = 180;
+export const MAX_RANGE = 30 * 60; // bir kesitte en çok 30 dk
+export const CHUNK = 600; // yapay zekâya tek seferde en çok 10 dk
 
 // ---------------------------------------------------------------------------
 // Transkript (YouTube "Transkripti göster" kopyası ya da düz metin)
@@ -215,28 +218,88 @@ function normalizeAi(j: AiClip, source: Prepared['source'], fallbackLines?: Clip
   };
 }
 
-/** Worker'daki Gemini videoyu izler. Başarısızsa { error } döner. */
-export async function prepareFromVideo(videoId: string, start: number, end: number): Promise<Prepared | { error: string }> {
+interface ClipResponse extends AiClip {
+  details?: string[];
+  captions?: { t: number; text: string }[];
+  duration?: number;
+}
+
+export interface PrepareError {
+  error: string;
+  details?: string; // teşhis için (ekranda küçük yazıyla)
+}
+
+/**
+ * Worker'daki Gemini videoyu izler. Uzun aralık 10 dakikalık parçalara bölünür ve sırayla hazırlanır.
+ * Gemini izleyemezse Worker YouTube'un İngilizce altyazısını döndürür; sorular o metinden üretilir.
+ */
+export async function prepareFromVideo(videoId: string, start: number, end: number, onProgress?: (done: number, total: number) => void): Promise<Prepared | PrepareError> {
   const s = await getSettings();
-  if (!s.workerUrl || !s.secret) return { error: 'Otomatik hazırlama için Ayarlar’da Worker gerekli. Transkripti yapıştırarak devam edebilirsin.' };
-  try {
-    const res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/clip', {
-      method: 'POST',
-      headers: { authorization: `Bearer ${s.secret}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ videoId, start, end }),
-    });
-    const j = (await res.json().catch(() => ({}))) as AiClip;
-    if (!res.ok || j.ok === false) return { error: j.reason ?? 'Video izlenemedi. Transkripti yapıştırarak devam edebilirsin.' };
-    return normalizeAi(j, 'ai') ?? { error: 'Kesitte yeterli İngilizce konuşma bulunamadı.' };
-  } catch {
-    return { error: 'Sunucuya ulaşılamadı. Transkripti yapıştırarak devam edebilirsin.' };
+  if (!s.workerUrl || !s.secret) return { error: 'Otomatik hazırlama için Ayarlar’da Worker gerekli.' };
+  const chunks: [number, number][] = [];
+  for (let a = start; a < end - 1; a += CHUNK) chunks.push([a, Math.min(end, a + CHUNK)]);
+  const parts: Prepared[] = [];
+  const captionLines: ClipLine[] = [];
+  const reasons: string[] = [];
+  const details: string[] = [];
+  for (let i = 0; i < chunks.length; i++) {
+    onProgress?.(i, chunks.length);
+    const [a, b] = chunks[i];
+    try {
+      const res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/clip', {
+        method: 'POST',
+        headers: { authorization: `Bearer ${s.secret}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ videoId, start: a, end: b }),
+      });
+      const j = (await res.json().catch(() => ({}))) as ClipResponse;
+      if (res.ok && j.ok !== false) {
+        const p = normalizeAi(j, 'ai');
+        if (p) parts.push(p);
+        else reasons.push('Kesitte yeterli İngilizce konuşma bulunamadı.');
+        continue;
+      }
+      reasons.push(j.reason ?? `Sunucu hatası (${res.status}).`);
+      details.push(...(j.details ?? []));
+      for (const c of j.captions ?? []) captionLines.push({ t: c.t, s: 'A', text: c.text });
+    } catch {
+      reasons.push('Sunucuya ulaşılamadı.');
+    }
   }
+  onProgress?.(chunks.length, chunks.length);
+  if (!parts.length && captionLines.length >= 2) {
+    const p = await prepareFromLines(captionLines);
+    return { ...p, source: p.source === 'transcript-ai' ? 'captions' : p.source };
+  }
+  if (!parts.length) return { error: [...new Set(reasons)].join(' ') || 'Video izlenemedi.', details: details.join(' | ').slice(0, 600) || undefined };
+  if (parts.length === 1 && !captionLines.length) return parts[0];
+  return mergeParts(parts, captionLines);
+}
+
+/** Parçaları tek kesitte birleştirir: satırlar zamana göre, her parçadan en çok 2 soru (toplam 6), sözcükler 12. */
+export function mergeParts(parts: Prepared[], extraLines: ClipLine[] = []): Prepared {
+  const lines = [...parts.flatMap((p) => p.lines), ...extraLines].sort((x, y) => (x.t ?? 0) - (y.t ?? 0));
+  const rank = (c: Cefr) => CEFRS.indexOf(c);
+  return {
+    title: parts[0].title,
+    task: parts[0].task,
+    cefr: parts.map((p) => p.cefr).sort((x, y) => rank(y) - rank(x))[0],
+    lines,
+    questions: parts.flatMap((p) => p.questions.slice(0, 2)).slice(0, 6),
+    dictation: pickDictation(lines),
+    vocab: Object.fromEntries(parts.flatMap((p) => Object.entries(p.vocab)).slice(0, 12)),
+    source: 'ai',
+  };
 }
 
 /** Yapıştırılan transkriptten: Worker varsa Türkçe sorular yapay zekâdan, yoksa cihazda boşluk doldurma. */
-export async function prepareFromTranscript(raw: string, start: number, end: number): Promise<Prepared | { error: string }> {
+export async function prepareFromTranscript(raw: string, start: number, end: number): Promise<Prepared | PrepareError> {
   const lines = parseTranscript(raw, start, end);
   if (lines.length < 2) return { error: 'En az iki İngilizce satır gerekli.' };
+  return prepareFromLines(lines);
+}
+
+/** Hazır satırlardan (yapıştırılan transkript ya da YouTube altyazısı): sorular yapay zekâdan, olmazsa cihazda. */
+async function prepareFromLines(lines: ClipLine[]): Promise<Prepared> {
   const d = pickDictation(lines);
   const s = await getSettings();
   if (s.workerUrl && s.secret) {

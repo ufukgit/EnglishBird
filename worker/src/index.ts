@@ -2,7 +2,8 @@
 //  POST /api/chat          LLM zinciri (Groq → Gemini → OpenRouter → Workers AI)
 //  POST /api/transcribe    Ses → metin (Groq Whisper, iPhone B planı)
 //  POST /api/tts           Metin → insan sesi MP3 (Workers AI Deepgram Aura; günlük bütçe aşılınca MeloTTS), KV önbellekli
-//  POST /api/clip          YouTube kesiti → transkript + Türkçe sorular (Gemini videoyu doğrudan izler)
+//  POST /api/clip          YouTube kesiti → transkript + Türkçe sorular (Gemini videoyu doğrudan izler; olmazsa
+//                          YouTube altyazısı döner, sorular uygulamada metinden üretilir)
 //  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV); her gün ayrı kopya (40 gün), küçülmede eskisi saklanır
 //  GET  /api/backups       Bulut yedeklerinin listesi (tarih, öğe sayısı); GET /api/backup?key=… biri
 //  GET  /api/push/key      VAPID genel anahtarı
@@ -380,7 +381,7 @@ async function pronounce(env: Env, request: Request): Promise<Response> {
 // ---------------------------------------------------------------------------
 // Dizi/film kesiti: Gemini YouTube bağlantısını (yalnız verilen aralığı) izleyip alıştırma üretir.
 
-const CLIP_PROMPT = (start: number, end: number) => `You are preparing a listening exercise for a Turkish learner of English from a short video clip
+const CLIP_PROMPT = (start: number, end: number) => `You are preparing a listening exercise for a Turkish learner of English from a video clip
 (the part of the video between ${start}s and ${end}s).
 
 Return ONLY JSON:
@@ -400,45 +401,161 @@ Rules:
 - vocab: up to 8 items, only B1+ words, idioms or slang that appear in the clip.
 - If you cannot watch the video, or there is almost no English speech in the range, return {"ok": false, "reason": "short Turkish explanation"}.`;
 
+const CLIP_MAX = 600; // tek istekte en çok 10 dk (uygulama uzun aralığı parçalara böler)
+
+/** Gemini hata cevabını kısa Türkçe açıklamaya çevirir. */
+function geminiReason(status: number, body: string): string {
+  const b = body.toLowerCase();
+  if (status === 429 || b.includes('resource_exhausted') || b.includes('quota')) return 'Gemini ücretsiz kotası doldu (dakikalık ya da günlük).';
+  if (b.includes('private') || b.includes('not accessible') || b.includes('unavailable') || b.includes('permission'))
+    return 'Video yapay zekâya kapalı (gizli, yaş sınırlı ya da bölge kısıtlı olabilir).';
+  if (status === 400 && (b.includes('too long') || b.includes('token'))) return 'Aralık yapay zekâ için çok uzun.';
+  if (status === 403 || status === 401) return 'Gemini anahtarı geçersiz ya da yetkisiz.';
+  if (status >= 500) return 'Gemini şu an yanıt vermiyor.';
+  return `Gemini hatası (${status}).`;
+}
+
 async function clip(env: Env, request: Request): Promise<Response> {
-  if (!env.GEMINI_API_KEY) return json({ ok: false, reason: 'Sunucuda Gemini anahtarı yok.' }, 200);
   const { videoId, start, end } = (await request.json()) as { videoId?: string; start?: number; end?: number };
   if (!videoId || !/^[\w-]{11}$/.test(videoId)) return json({ ok: false, reason: 'Geçersiz video.' }, 400);
   const s = Math.max(0, Math.floor(start ?? 0));
-  const e = Math.max(s + 5, Math.min(s + 180, Math.ceil(end ?? s + 60)));
-  const body = JSON.stringify({
-    contents: [
-      {
-        parts: [
-          { fileData: { fileUri: `https://www.youtube.com/watch?v=${videoId}` }, videoMetadata: { startOffset: `${s}s`, endOffset: `${e}s` } },
-          { text: CLIP_PROMPT(s, e) },
-        ],
-      },
-    ],
-    generationConfig: { responseMimeType: 'application/json', temperature: 0.2, mediaResolution: 'MEDIA_RESOLUTION_LOW' },
-  });
+  const e = Math.max(s + 5, Math.min(s + CLIP_MAX, Math.ceil(end ?? s + 60)));
   const errors: string[] = [];
-  // Önce Flash (transkript doğruluğu önemli), olmazsa Flash-Lite
-  for (const model of [env.GEMINI_MODEL, env.GEMINI_LITE_MODEL]) {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${env.GEMINI_API_KEY}`, {
-      method: 'POST',
-      headers: { 'content-type': 'application/json' },
-      body,
+  const reasons: string[] = [];
+
+  if (env.GEMINI_API_KEY) {
+    const body = JSON.stringify({
+      contents: [
+        {
+          parts: [
+            { fileData: { fileUri: `https://www.youtube.com/watch?v=${videoId}` }, videoMetadata: { startOffset: `${s}s`, endOffset: `${e}s` } },
+            { text: CLIP_PROMPT(s, e) },
+          ],
+        },
+      ],
+      generationConfig: { responseMimeType: 'application/json', temperature: 0.2, mediaResolution: 'MEDIA_RESOLUTION_LOW' },
     });
-    if (res.ok) {
-      const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
-      const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
-      try {
-        const out = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
-        return json({ ...out, provider: model });
-      } catch {
-        errors.push(`${model}: cevap okunamadı`);
-        continue;
+    // Önce Flash (transkript doğruluğu önemli), olmazsa Flash-Lite. Kota/sunucu hatasında bir kez bekleyip yeniden dene.
+    models: for (const model of [env.GEMINI_MODEL, env.GEMINI_LITE_MODEL]) {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        let res: Response;
+        try {
+          res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${env.GEMINI_API_KEY}`, {
+            method: 'POST',
+            headers: { 'content-type': 'application/json' },
+            body,
+          });
+        } catch (err) {
+          errors.push(`${model}: ${String(err)}`);
+          continue models;
+        }
+        if (res.ok) {
+          const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] }; finishReason?: string }[] };
+          const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+          try {
+            const out = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1)) as { ok?: boolean; reason?: string };
+            if (out.ok === false) {
+              reasons.push(out.reason ?? 'Yapay zekâ videoyu izleyemedi.');
+              errors.push(`${model}: ok=false ${out.reason ?? ''}`);
+              break models; // model videoyu göremediğini söylüyor: diğer model de büyük olasılıkla göremez
+            }
+            return json({ ...out, provider: model });
+          } catch {
+            errors.push(`${model}: cevap okunamadı (${j.candidates?.[0]?.finishReason ?? '?'})`);
+            continue models;
+          }
+        }
+        const t = await res.text();
+        errors.push(`${model}: ${res.status} ${t.slice(0, 200)}`);
+        reasons.push(geminiReason(res.status, t));
+        if ((res.status === 429 || res.status >= 500) && attempt === 0) {
+          await scheduler.wait(res.status === 429 ? 6000 : 2000);
+          continue;
+        }
+        continue models;
       }
     }
-    errors.push(`${model}: ${res.status} ${(await res.text()).slice(0, 150)}`);
+  } else reasons.push('Sunucuda Gemini anahtarı yok.');
+
+  // Yedek: YouTube'un kendi altyazısı (varsa). Sorular uygulamada metinden üretilir.
+  let captions: { t: number; text: string }[] = [];
+  let duration: number | undefined;
+  try {
+    const c = await youtubeCaptions(videoId, s, e);
+    captions = c.lines;
+    duration = c.duration;
+    if (!captions.length) errors.push(`captions: ${c.note}`);
+  } catch (err) {
+    errors.push(`captions: ${String(err)}`);
   }
-  return json({ ok: false, reason: 'Video izlenemedi. Transkripti yapıştırarak devam edebilirsin.', details: errors }, 200);
+  return json({ ok: false, reason: [...new Set(reasons)].join(' ') || 'Video izlenemedi.', details: errors, captions, duration }, 200);
+}
+
+// ---------------------------------------------------------------------------
+// YouTube altyazısı (İngilizce; elle yazılmış olan önce, yoksa otomatik). Android istemcisi gibi
+// oynatıcı bilgisini ister, altyazı dosyasını (XML) okur ve aralıktaki satırları cümlelere toplar.
+
+export async function youtubeCaptions(videoId: string, start: number, end: number): Promise<{ lines: { t: number; text: string }[]; duration?: number; note: string }> {
+  const res = await fetch('https://www.youtube.com/youtubei/v1/player?prettyPrint=false', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json', 'user-agent': 'com.google.android.youtube/20.10.38 (Linux; U; Android 14) gzip' },
+    body: JSON.stringify({ context: { client: { clientName: 'ANDROID', clientVersion: '20.10.38', androidSdkVersion: 34, hl: 'en', gl: 'US' } }, videoId }),
+  });
+  if (!res.ok) return { lines: [], note: `player ${res.status}` };
+  const j = (await res.json()) as {
+    playabilityStatus?: { status?: string; reason?: string };
+    videoDetails?: { lengthSeconds?: string };
+    captions?: { playerCaptionsTracklistRenderer?: { captionTracks?: { baseUrl: string; languageCode?: string; kind?: string }[] } };
+  };
+  const duration = Number(j.videoDetails?.lengthSeconds) || undefined;
+  const tracks = (j.captions?.playerCaptionsTracklistRenderer?.captionTracks ?? []).filter((t) => t.languageCode?.startsWith('en'));
+  const track = tracks.find((t) => t.kind !== 'asr') ?? tracks[0];
+  if (!track) return { lines: [], duration, note: `no english captions (${j.playabilityStatus?.status ?? '?'} ${j.playabilityStatus?.reason ?? ''})` };
+  const xr = await fetch(track.baseUrl.replace(/&fmt=[^&]*/g, ''));
+  if (!xr.ok) return { lines: [], duration, note: `timedtext ${xr.status}` };
+  const cues = parseTimedText(await xr.text());
+  return { lines: mergeCues(cues.filter((c) => c.t >= start - 0.5 && c.t < end), track.kind === 'asr'), duration, note: `${cues.length} cues` };
+}
+
+const decodeXml = (s: string) =>
+  s
+    .replace(/<[^>]+>/g, '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n))
+    .replace(/\s+/g, ' ')
+    .trim();
+
+/** İki biçim: <text start="1.2" dur="2">…</text> ve srv3 <p t="1200" d="2000">…</p> */
+export function parseTimedText(xml: string): { t: number; d: number; text: string }[] {
+  const out: { t: number; d: number; text: string }[] = [];
+  for (const m of xml.matchAll(/<text start="([\d.]+)"(?: dur="([\d.]+)")?[^>]*>([\s\S]*?)<\/text>/g)) out.push({ t: +m[1], d: +(m[2] ?? 0), text: decodeXml(m[3]) });
+  if (!out.length) for (const m of xml.matchAll(/<p t="(\d+)"(?: d="(\d+)")?[^>]*>([\s\S]*?)<\/p>/g)) out.push({ t: +m[1] / 1000, d: +(m[2] ?? 0) / 1000, text: decodeXml(m[3]) });
+  return out.filter((c) => c.text && !/^\[.*\]$/.test(c.text)); // [Music], [Applause]
+}
+
+/** Otomatik altyazı parçalarını cümlelere toplar (noktalama, 1,2 sn+ boşluk ya da 16 kelime). */
+export function mergeCues(cues: { t: number; d: number; text: string }[], asr: boolean): { t: number; text: string }[] {
+  const out: { t: number; text: string }[] = [];
+  let cur: { t: number; text: string; end: number } | null = null;
+  for (const c of cues) {
+    const gap = cur ? c.t - cur.end : 0;
+    const words = cur ? cur.text.split(' ').length : 0;
+    if (cur && (!asr || /[.!?]["']?$/.test(cur.text) || gap > 1.2 || words >= 16)) {
+      out.push({ t: cur.t, text: cur.text });
+      cur = null;
+    }
+    if (!cur) cur = { t: c.t, text: c.text, end: c.t + c.d };
+    else {
+      cur.text += ' ' + c.text;
+      cur.end = c.t + c.d;
+    }
+  }
+  if (cur) out.push({ t: cur.t, text: cur.text });
+  return out.map((l) => ({ t: Math.round(l.t * 10) / 10, text: l.text.replace(/^- /, '') }));
 }
 
 async function transcribe(env: Env, request: Request): Promise<Response> {

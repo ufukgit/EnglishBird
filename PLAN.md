@@ -397,3 +397,18 @@ Test: `tests/e2e-clips.cjs` (sahte YT oynatıcı + yapıştırılmış transkrip
 - Elle: Ayarlar → Yedeği indir / Yedeği yükle (JSON dosyası).
 - Uygulama ana ekrandan silinirse Worker adresi ve gizli anahtar da gider; kullanıcı bunları ayrıca saklamalı.
 - Testler: `tests/worker-backup.test.ts`, `tests/e2e-backup.cjs`.
+
+## 25. Kesit ekleme iyileştirmesi (04.12.2026, kullanıcı geri bildirimi)
+
+Sorunlar: bitiş zorunluydu (en çok 3 dk), iPhone sayı klavyesinde ":" yok, 5 videodan 4'ünde otomatik hazırlama
+başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
+- Bağlantı yapıştırılınca video önizlemesi açılır (YouTube düğmeleriyle). Zaman alanları boşsa **videonun tamamı**
+  (süre oynatıcıdan); "⏱ Buradan başla / Burada bitir" o anki konumu yazar. Elle yazımda `1.57`, `1,57`, `1:57`
+  kabul edilir (`inputmode=decimal`). Bir kesit en çok 30 dk.
+- Uzun aralık 10 dakikalık parçalara bölünüp sırayla hazırlanır ("Hazırlanıyor… 2/3"), sonra birleştirilir
+  (satırlar zamana göre, parça başına 2 soru, en çok 6; sözcükler 12; seviye en zoru).
+- Worker `/api/clip`: Gemini kota/sunucu hatasında bekleyip bir kez yeniden dener, sonra Flash-Lite. Gemini
+  izleyemezse YouTube'un İngilizce altyazısını (elle yazılmış önce, yoksa otomatik) döndürür; sorular uygulamada
+  bu metinden üretilir. Hata sebebi Türkçe (kota, video kapalı, anahtar…) ve "Ayrıntı" ile gösterilir; elle
+  transkripte zorlanmaz, düğme "Tekrar dene" olur.
+- Testler: `tests/worker-clip.test.ts`, `tests/e2e-clipprep.cjs`, `tests/clips.test.ts` (zaman biçimi, birleştirme).

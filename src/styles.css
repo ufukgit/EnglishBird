@@ -665,3 +665,7 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .topic-grid .chip[aria-pressed='true'], .chip.hands-free.on { background: var(--mint); color: #fff; border-color: var(--mint-dark); }
 .hands-free-card { margin-top: 14px; text-align: center; }
 .hands-free-card p { margin: 6px 0 0; }
+.clip-preview { margin: 10px 0 4px; }
+.clip-mark { gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+.clip-mark .chip { flex: 1; justify-content: center; }
+.clip-err details { margin-top: 4px; word-break: break-word; }

@@ -7,6 +7,7 @@ interface YTPlayer {
   seekTo(s: number, allowSeekAhead: boolean): void;
   setPlaybackRate(r: number): void;
   getCurrentTime(): number;
+  getDuration(): number;
   getPlayerState(): number;
   destroy(): void;
 }
@@ -44,6 +45,8 @@ export interface YouTubeHandle {
   /** from–to aralığını oynatır; bitince (ya da durdurulunca) çözülür. */
   playRange(from: number, to: number, rate?: number): Promise<void>;
   stop(): void;
+  /** Oynatıcının o anki konumu (sn). */
+  currentTime(): number;
 }
 
 const ERR_TR: Record<number, string> = {
@@ -57,21 +60,23 @@ const ERR_TR: Record<number, string> = {
 interface Props {
   videoId: string;
   start: number;
-  end: number;
+  end?: number; // yoksa videonun sonuna kadar
   hideSubs?: boolean; // alttaki gömülü altyazı bandını örter
   onPlaying?: (playing: boolean) => void;
   onTime?: (t: number) => void;
+  onDuration?: (sec: number) => void; // video yüklenince süresi
+  controls?: boolean; // önizlemede YouTube düğmeleri
 }
 
-const YouTube = forwardRef<YouTubeHandle, Props>(function YouTube({ videoId, start, end, hideSubs, onPlaying, onTime }, ref) {
+const YouTube = forwardRef<YouTubeHandle, Props>(function YouTube({ videoId, start, end, hideSubs, onPlaying, onTime, onDuration, controls }, ref) {
   const host = useRef<HTMLDivElement>(null);
   const player = useRef<YTPlayer | null>(null);
   const ready = useRef<Promise<void> | null>(null);
   const run = useRef<{ timer: number; resolve: () => void } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [tapHint, setTapHint] = useState(false);
-  const cb = useRef({ onPlaying, onTime });
-  cb.current = { onPlaying, onTime };
+  const cb = useRef({ onPlaying, onTime, onDuration });
+  cb.current = { onPlaying, onTime, onDuration };
 
   useEffect(() => {
     let alive = true;
@@ -86,9 +91,29 @@ const YouTube = forwardRef<YouTubeHandle, Props>(function YouTube({ videoId, sta
             host: 'https://www.youtube-nocookie.com',
             width: '100%',
             height: '100%',
-            playerVars: { playsinline: 1, start: Math.floor(start), end: Math.ceil(end), rel: 0, modestbranding: 1, cc_load_policy: 0, iv_load_policy: 3, fs: 0, disablekb: 1 },
+            playerVars: {
+              playsinline: 1,
+              start: Math.floor(start),
+              ...(end ? { end: Math.ceil(end) } : {}),
+              rel: 0,
+              modestbranding: 1,
+              cc_load_policy: 0,
+              iv_load_policy: 3,
+              fs: 0,
+              disablekb: controls ? 0 : 1,
+            },
             events: {
-              onReady: () => resolve(),
+              onReady: () => {
+                resolve();
+                // Süre bazen hemen gelmez: birkaç kez dene
+                let n = 0;
+                const poll = () => {
+                  const d = player.current?.getDuration?.() ?? 0;
+                  if (d > 0) cb.current.onDuration?.(d);
+                  else if (n++ < 20) setTimeout(poll, 300);
+                };
+                poll();
+              },
               onError: (e: { data: number }) => setError(ERR_TR[e.data] ?? 'Video oynatılamadı.'),
               onStateChange: (e: { data: number }) => {
                 if (e.data === 1) setTapHint(false);
@@ -150,6 +175,13 @@ const YouTube = forwardRef<YouTubeHandle, Props>(function YouTube({ videoId, sta
       });
     },
     stop: finish,
+    currentTime: () => {
+      try {
+        return player.current?.getCurrentTime() ?? 0;
+      } catch {
+        return 0;
+      }
+    },
   }));
 
   return (

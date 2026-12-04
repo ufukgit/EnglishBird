@@ -34,6 +34,7 @@ Because you get jealous about everything, that's why.`;
       seekTo(s) { this.t = s; this.since = Date.now(); window.__yt.push(['seek', s]); }
       setPlaybackRate(r) { this.rate = r; }
       getCurrentTime() { return this.cur(); }
+      getDuration() { return window.__dur ?? 600; }
       getPlayerState() { return this.state; }
       destroy() {}
     }
@@ -63,6 +64,7 @@ Because you get jealous about everything, that's why.`;
   await p.getByRole('button', { name: 'Hazırla' }).click();
 
   // İzle
+  await p.getByRole('button', { name: 'İzle', exact: true }).waitFor();
   await p.waitForSelector('.fake-yt');
   if (!(await p.locator('.yt-subcover').count())) throw new Error('altyazı bandı yok');
   await p.getByRole('button', { name: 'İzle', exact: true }).click();

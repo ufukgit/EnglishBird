@@ -1,4 +1,4 @@
-import { addDays, lineRange, offlineQuestions, parseTime, parseTranscript, parseYouTube, pickDictation, SCENES, suggestScenes, type Clip } from '../src/lib/clips';
+import { addDays, lineRange, mergeParts, offlineQuestions, parseTime, parseTranscript, parseYouTube, pickDictation, SCENES, suggestScenes, type Clip } from '../src/lib/clips';
 
 let fail = 0;
 const eq = (name: string, a: unknown, b: unknown) => {
@@ -23,6 +23,23 @@ eq('mm:ss', parseTime('1:23'), 83);
 eq('h:mm:ss', parseTime('1:02:03'), 3723);
 eq('1m23s', parseTime('1m23s'), 83);
 eq('empty', parseTime(''), null);
+eq('1.57 (iPhone sayı klavyesi)', parseTime('1.57'), 117);
+eq('1,57', parseTime('1,57'), 117);
+eq('0.5 → 0:05 (iki nokta gibi)', parseTime('0.5'), 5);
+eq('1.02.03 → saat', parseTime('1.02.03'), 3723);
+eq('yanlış', parseTime('abc'), null);
+{
+  const part = (t: number, cefr: 'B1' | 'B2', q: string) => ({
+    title: 'T' + t, task: 'x', cefr, source: 'ai' as const, dictation: 0, vocab: { ['w' + t]: 'k' },
+    lines: [{ t, s: 'A', text: 'I told you I was working late at the office' }, { t: t + 5, s: 'B', text: 'Sure you were' }],
+    questions: [{ q: q + '1', options: ['a', 'b'] }, { q: q + '2', options: ['a', 'b'] }, { q: q + '3', options: ['a', 'b'] }],
+  });
+  const m = mergeParts([part(0, 'B1', 'p'), part(600, 'B2', 'r')], [{ t: 300, s: 'A', text: 'caption line' }]);
+  eq('birleşik satırlar zamana göre', m.lines.map((l) => l.t), [0, 5, 300, 600, 605]);
+  eq('birleşik sorular (parça başına 2)', m.questions.map((q) => q.q), ['p1', 'p2', 'r1', 'r2']);
+  eq('birleşik seviye en zor', m.cefr, 'B2');
+  eq('birleşik sözcükler', Object.keys(m.vocab), ['w0', 'w600']);
+}
 
 // Transkript: ayrı satır zaman damgası, baştaki zaman damgası, konuşmacı etiketi, efekt notları
 const raw = `0:58
