@@ -4521,6 +4521,1978 @@
    }
   ]
  },
+ "w-open-an-account": {
+  "sayIt": [
+   {
+    "tr": "Bankaya öğrenci hesabı açmak istediğini söyle.",
+    "en": "I'd like to open a student account."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'd like to open an account.",
+    "bad": "I'd like to make an account.",
+    "whyTr": "Hesap açmak = open an account."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I want to ___ a bank account.",
+    "options": [
+     "open",
+     "make",
+     "build"
+    ],
+    "answer": "open",
+    "whyTr": "Open."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to make a bank account.",
+    "right": "I'd like to open a bank account.",
+    "whyTr": "Open."
+   }
+  ]
+ },
+ "w-debit-card": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere banka kartının reddedildiğini, tekrar denemek istediğini söyle.",
+    "en": "My debit card was declined. Can I try again?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll pay by card.",
+    "bad": "I'll pay with card by.",
+    "whyTr": "Pay by card."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I pay ___ debit card?",
+    "options": [
+     "by",
+     "with the",
+     "on"
+    ],
+    "answer": "by",
+    "whyTr": "Pay by card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I pay with bank card.",
+    "right": "I'll pay by debit card.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-credit-card": {
+  "sayIt": [
+   {
+    "tr": "Otel resepsiyonuna kredi kartı bilgisini telefonda vermek istemediğini söyle.",
+    "en": "I'd rather not give my credit card details over the phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Do you take credit cards?",
+    "bad": "Do you accept credit card?",
+    "whyTr": "Kart kabul etmek = take cards."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They don't ___ credit cards here.",
+    "options": [
+     "take",
+     "get",
+     "receive"
+    ],
+    "answer": "take",
+    "whyTr": "Take cards."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you work with credit card?",
+    "right": "Do you take credit cards?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-block-my-card": {
+  "sayIt": [
+   {
+    "tr": "Bankaya kartından şüpheli harcama olduğunu ve bloke etmelerini söyle.",
+    "en": "There's a suspicious payment on my card. Can you block it?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Please block my card.",
+    "bad": "Please close my card.",
+    "whyTr": "Bloke etmek = block/cancel/freeze."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ my card? It's been stolen.",
+    "options": [
+     "block",
+     "close",
+     "stop up"
+    ],
+    "answer": "block",
+    "whyTr": "Block."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Close my card please.",
+    "right": "Please block my card.",
+    "whyTr": "Block."
+   }
+  ]
+ },
+ "w-statement": {
+  "sayIt": [
+   {
+    "tr": "Bankaya hesap dökümünde tanımadığın bir ödeme olduğunu söyle.",
+    "en": "There's a payment on my statement I don't recognise."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's on my statement.",
+    "bad": "It's in my account paper.",
+    "whyTr": "Hesap dökümü = statement."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll check my bank ___.",
+    "options": [
+     "statement",
+     "state",
+     "extract"
+    ],
+    "answer": "statement",
+    "whyTr": "Statement."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I need my account extract.",
+    "right": "I need a bank statement.",
+    "whyTr": "\"Extract\" (hesap özeti) BrE'de yok."
+   }
+  ]
+ },
+ "w-overdraft": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ay sonunda ek hesaba düştüğünü söyle.",
+    "en": "I'm always in my overdraft at the end of the month."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm overdrawn.",
+    "bad": "I'm in minus.",
+    "whyTr": "Eksiye düşmek = be overdrawn / in my overdraft."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm in my ___ again.",
+    "options": [
+     "overdraft",
+     "overdraw",
+     "minus"
+    ],
+    "answer": "overdraft",
+    "whyTr": "Overdraft."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My account is in minus.",
+    "right": "I'm overdrawn.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-balance": {
+  "sayIt": [
+   {
+    "tr": "Görevliye hesabındaki bakiyeyi öğrenmek istediğini söyle.",
+    "en": "Could you tell me my balance?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Check your balance.",
+    "bad": "Check your remaining money.",
+    "whyTr": "Bakiye = balance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What's my current ___?",
+    "options": [
+     "balance",
+     "rest",
+     "remain"
+    ],
+    "answer": "balance",
+    "whyTr": "Balance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much money stays in my account?",
+    "right": "What's my balance?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-direct-debit": {
+  "sayIt": [
+   {
+    "tr": "Kiracıya kirayı otomatik ödeme talimatıyla ödeyebileceğini söyle.",
+    "en": "You can pay the rent by direct debit."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's paid by direct debit.",
+    "bad": "It's paid by automatic order.",
+    "whyTr": "Otomatik ödeme = direct debit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Set up a direct ___ for the gym.",
+    "options": [
+     "debit",
+     "pay",
+     "order"
+    ],
+    "answer": "debit",
+    "whyTr": "Direct debit."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have automatic payment order.",
+    "right": "I pay by direct debit.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-interest-rate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına faiz oranlarının çok yüksek olduğunu söyle.",
+    "en": "Interest rates are really high at the moment."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The interest rate is 5%.",
+    "bad": "The interest is 5% rate.",
+    "whyTr": "Faiz oranı = interest rate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Interest ___ have gone up again.",
+    "options": [
+     "rates",
+     "rate",
+     "percent"
+    ],
+    "answer": "rates",
+    "whyTr": "Interest rates."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The faiz is high.",
+    "right": "The interest rate is high.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-loan": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına araba almak için kredi çektiğini söyle.",
+    "en": "I took out a loan to buy a car."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I took out a loan.",
+    "bad": "I pulled a credit.",
+    "whyTr": "Kredi çekmek = take out a loan."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ out a loan for the car.",
+    "options": [
+     "took",
+     "pulled",
+     "drew"
+    ],
+    "answer": "took",
+    "whyTr": "Take out a loan."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I pulled credit from the bank.",
+    "right": "I took out a loan.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-mortgage": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konut kredisinin yirmi beş yıllık olduğunu söyle.",
+    "en": "Our mortgage is for twenty-five years."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We pay the mortgage monthly.",
+    "bad": "We pay the house credit monthly.",
+    "whyTr": "Konut kredisi = mortgage."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They got a ___ to buy the flat.",
+    "options": [
+     "mortgage",
+     "house loan credit",
+     "morgage"
+    ],
+    "answer": "mortgage",
+    "whyTr": "Mortgage (t okunmaz)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We took house credit.",
+    "right": "We got a mortgage.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-savings": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına birikimini ev peşinatı için kullanacağını söyle.",
+    "en": "I'm using my savings for a deposit on a flat."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got some savings.",
+    "bad": "I've got some saved money.",
+    "whyTr": "Birikim = savings."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She keeps her ___ in a separate account.",
+    "options": [
+     "savings",
+     "saving",
+     "saves"
+    ],
+    "answer": "savings",
+    "whyTr": "Savings (çoğul)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have a saving.",
+    "right": "I've got some savings.",
+    "whyTr": "Çoğul."
+   }
+  ]
+ },
+ "w-proof-of-address": {
+  "sayIt": [
+   {
+    "tr": "Görevliye adres belgesi olarak kira sözleşmesini getirip getiremeyeceğini sor.",
+    "en": "Can I use my tenancy agreement as proof of address?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need proof of address.",
+    "bad": "I need an address paper.",
+    "whyTr": "Adres belgesi = proof of address."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Bring ID and proof of ___.",
+    "options": [
+     "address",
+     "living",
+     "home"
+    ],
+    "answer": "address",
+    "whyTr": "Proof of address."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I need a document for my address prove.",
+    "right": "I need proof of address.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-utility-bill": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu ay faturaların çok yüksek geldiğini söyle.",
+    "en": "The utility bills were really high this month."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Bring a recent utility bill.",
+    "bad": "Bring a recent home invoice.",
+    "whyTr": "Fatura = (utility) bill."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A gas ___ is fine as proof.",
+    "options": [
+     "bill",
+     "invoice",
+     "receipt"
+    ],
+    "answer": "bill",
+    "whyTr": "Bill."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The electric invoice came.",
+    "right": "The electricity bill came.",
+    "whyTr": "Ev faturası: bill."
+   }
+  ]
+ },
+ "w-photocopy": {
+  "sayIt": [
+   {
+    "tr": "Görevliye belgenin aslı yerine fotokopisini verip veremeyeceğini sor.",
+    "en": "Can I give you a photocopy instead of the original?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Here's a photocopy.",
+    "bad": "Here's a fotokopi.",
+    "whyTr": "Fotokopi = photocopy (copy)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Could you ___ this for me?",
+    "options": [
+     "photocopy",
+     "photo",
+     "copy out"
+    ],
+    "answer": "photocopy",
+    "whyTr": "Fiil olarak da."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you take a photocopy?",
+    "right": "Can you make a photocopy?",
+    "whyTr": "Make a copy."
+   }
+  ]
+ },
+ "w-send-a-parcel": {
+  "sayIt": [
+   {
+    "tr": "Görevliye koliyi en ucuz yolla göndermek istediğini söyle.",
+    "en": "What's the cheapest way to send this parcel?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm sending a parcel.",
+    "bad": "I'm posting a package box.",
+    "whyTr": "Koli = parcel (AmE package)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd like to ___ this parcel.",
+    "options": [
+     "send",
+     "give",
+     "post up"
+    ],
+    "answer": "send",
+    "whyTr": "Send."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to post this koli.",
+    "right": "I'd like to send this parcel.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-recorded-delivery": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önemli belgeleri taahhütlü göndermesini öner.",
+    "en": "Send important documents by recorded delivery."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It went recorded delivery.",
+    "bad": "It went registered post delivery.",
+    "whyTr": "Taahhütlü = recorded delivery (registered post)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I sent it by ___ delivery.",
+    "options": [
+     "recorded",
+     "registered",
+     "tracked in"
+    ],
+    "answer": "recorded",
+    "whyTr": "Recorded delivery."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I sent it with signature post.",
+    "right": "I sent it by recorded delivery.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-stamp": {
+  "sayIt": [
+   {
+    "tr": "Görevliye üç kartpostal için pul istediğini söyle.",
+    "en": "Could I have stamps for three postcards?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "First-class stamp, please.",
+    "bad": "One stamp of first class, please.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't forget to put a ___ on it.",
+    "options": [
+     "stamp",
+     "pul",
+     "seal"
+    ],
+    "answer": "stamp",
+    "whyTr": "Stamp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much is one pul?",
+    "right": "How much is a stamp?",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-postcode": {
+  "sayIt": [
+   {
+    "tr": "Kuryeye posta kodunun doğru olup olmadığını teyit et.",
+    "en": "Can you check the postcode is right?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's the postcode?",
+    "bad": "What's the post number?",
+    "whyTr": "Posta kodu = postcode (AmE zip code)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Enter your ___ to find the address.",
+    "options": [
+     "postcode",
+     "post number",
+     "mail code"
+    ],
+    "answer": "postcode",
+    "whyTr": "Postcode."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My post code number is...",
+    "right": "My postcode is...",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-collect": {
+  "sayIt": [
+   {
+    "tr": "Görevliye koliyi senin yerine arkadaşının alıp alamayacağını sor.",
+    "en": "Can my friend collect the parcel for me?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "You can collect it after 2.",
+    "bad": "You can take it back after 2.",
+    "whyTr": "Teslim almak = collect / pick up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "When can I ___ my parcel?",
+    "options": [
+     "collect",
+     "receive",
+     "take"
+    ],
+    "answer": "collect",
+    "whyTr": "Collect."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I came to take my package.",
+    "right": "I'm here to collect my parcel.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-missed-delivery": {
+  "sayIt": [
+   {
+    "tr": "Firmaya kaçırılan teslimatı yeniden ayarlamak istediğini söyle.",
+    "en": "I'd like to rearrange a missed delivery."
+   }
+  ],
+  "natural": [
+   {
+    "good": "They left a missed delivery card.",
+    "bad": "They left a not-home card.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I got a ___ delivery note.",
+    "options": [
+     "missed",
+     "lost",
+     "failed missed"
+    ],
+    "answer": "missed",
+    "whyTr": "Missed delivery."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The courier came, I wasn't home, they left paper.",
+    "right": "I got a missed delivery card.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-courier": {
+  "sayIt": [
+   {
+    "tr": "Kuryeye paketi kapının önüne bırakmasını söyle.",
+    "en": "Could you leave it outside the door?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The courier's here.",
+    "bad": "The kurye's here.",
+    "whyTr": "Kurye = courier / delivery driver."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll send it by ___.",
+    "options": [
+     "courier",
+     "curry",
+     "carrier man"
+    ],
+    "answer": "courier",
+    "whyTr": "Courier."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The kurye is coming.",
+    "right": "The courier's on the way.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-out-for-delivery": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına paketin dağıtıma çıktığını söyle.",
+    "en": "My parcel's out for delivery."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's out for delivery.",
+    "bad": "It's on the delivery road.",
+    "whyTr": "Dağıtımda = out for delivery."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Your order is ___ for delivery.",
+    "options": [
+     "out",
+     "on",
+     "in"
+    ],
+    "answer": "out",
+    "whyTr": "Out for delivery."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The package is in distribution.",
+    "right": "It's out for delivery.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-broadband": {
+  "sayIt": [
+   {
+    "tr": "İnternet şirketine daha hızlı bir pakete geçmek istediğini söyle.",
+    "en": "I'd like to switch to faster broadband."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The broadband's down.",
+    "bad": "The home internet is fallen.",
+    "whyTr": "İnternet gitti = it's down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Our ___ keeps cutting out.",
+    "options": [
+     "broadband",
+     "wideband",
+     "Wi-Fi band"
+    ],
+    "answer": "broadband",
+    "whyTr": "Broadband."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The internet fell.",
+    "right": "The internet's down.",
+    "whyTr": "Down."
+   }
+  ]
+ },
+ "w-router": {
+  "sayIt": [
+   {
+    "tr": "Teknik desteğe modemi zaten yeniden başlattığını söyle.",
+    "en": "I've already restarted the router."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Turn the router off and on.",
+    "bad": "Close and open the modem.",
+    "whyTr": "Kapat-aç = turn off and on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Restart the ___.",
+    "options": [
+     "router",
+     "modem box",
+     "rooter"
+    ],
+    "answer": "router",
+    "whyTr": "Router."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I closed and opened the modem.",
+    "right": "I turned the router off and on again.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-technician": {
+  "sayIt": [
+   {
+    "tr": "Şirkete teknisyenin hangi saatler arasında geleceğini sor.",
+    "en": "What time will the technician arrive?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They're sending a technician.",
+    "bad": "They're sending a technic.",
+    "whyTr": "Teknisyen = technician."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ fixed the line.",
+    "options": [
+     "technician",
+     "technic",
+     "technical"
+    ],
+    "answer": "technician",
+    "whyTr": "Technician."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The technic man came.",
+    "right": "The technician came.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-set-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni telefonunu kurmasına yardım edip edemeyeceğini sor.",
+    "en": "Could you help me set up my new phone?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's all set up.",
+    "bad": "It's all installed up.",
+    "whyTr": "Kurmak = set up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll ___ up the printer.",
+    "options": [
+     "set",
+     "put",
+     "build"
+    ],
+    "answer": "set",
+    "whyTr": "Set up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you install my phone?",
+    "right": "Can you help me set up my phone?",
+    "whyTr": "Set up."
+   }
+  ]
+ },
+ "w-cancel": {
+  "sayIt": [
+   {
+    "tr": "Firmaya otomatik yenilemeyi iptal etmek istediğini söyle.",
+    "en": "I'd like to cancel the automatic renewal."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I want to cancel.",
+    "bad": "I want to make cancel.",
+    "whyTr": "İptal etmek = cancel."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I ___ my order?",
+    "options": [
+     "cancel",
+     "cancellation",
+     "close"
+    ],
+    "answer": "cancel",
+    "whyTr": "Fiil."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to do cancellation.",
+    "right": "I'd like to cancel.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-notice-period": {
+  "sayIt": [
+   {
+    "tr": "İK'ya işten ayrılma için ihbar süresini sor.",
+    "en": "What's my notice period?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I have to give a month's notice.",
+    "bad": "I have to give one month notice time.",
+    "whyTr": "Kalıp: give notice."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The notice ___ is four weeks.",
+    "options": [
+     "period",
+     "time",
+     "term"
+    ],
+    "answer": "period",
+    "whyTr": "Notice period."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How long is the warning time?",
+    "right": "How long is the notice period?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-renew": {
+  "sayIt": [
+   {
+    "tr": "Spor salonuna üyeliği yenilemek istemediğini söyle.",
+    "en": "I don't want to renew my membership."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It renews automatically.",
+    "bad": "It makes new automatically.",
+    "whyTr": "Yenilemek = renew."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I need to ___ my visa.",
+    "options": [
+     "renew",
+     "renewal",
+     "new"
+    ],
+    "answer": "renew",
+    "whyTr": "Fiil."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to make new my passport.",
+    "right": "I need to renew my passport.",
+    "whyTr": "Renew."
+   }
+  ]
+ },
+ "w-terms-and-conditions": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iade koşullarının sözleşmede yazdığını söyle.",
+    "en": "The return rules are in the terms and conditions."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I accept the terms and conditions.",
+    "bad": "I accept the rules and conditions.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Read the terms ___ conditions.",
+    "options": [
+     "and",
+     "or",
+     "of"
+    ],
+    "answer": "and",
+    "whyTr": "Terms and conditions."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I read the conditions and terms.",
+    "right": "I read the terms and conditions.",
+    "whyTr": "Sıra."
+   }
+  ]
+ },
+ "w-small-print": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iptal ücretinin küçük puntolu kısımda yazdığını söyle.",
+    "en": "The cancellation fee was in the small print."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Read the small print.",
+    "bad": "Read the little writing.",
+    "whyTr": "İnce ayrıntı = the small print."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's hidden in the small ___.",
+    "options": [
+     "print",
+     "letter",
+     "text"
+    ],
+    "answer": "print",
+    "whyTr": "Small print."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It was in the tiny letters.",
+    "right": "It was in the small print.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hidden-charges": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ucuz uçuşta gizli ücretler olduğunu söyle.",
+    "en": "That cheap flight had loads of hidden charges."
+   }
+  ],
+  "natural": [
+   {
+    "good": "No hidden charges.",
+    "bad": "No secret prices.",
+    "whyTr": "Gizli ücret = hidden charges/fees."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Watch out for ___ charges.",
+    "options": [
+     "hidden",
+     "secret",
+     "closed"
+    ],
+    "answer": "hidden",
+    "whyTr": "Hidden."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There are secret fees.",
+    "right": "There are hidden charges.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-a-quote": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına üç farklı firmadan fiyat teklifi almasını öner.",
+    "en": "Get quotes from three different companies."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I get a quote?",
+    "bad": "Can I get a price offer?",
+    "whyTr": "Fiyat teklifi = quote."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ three quotes for the roof.",
+    "options": [
+     "got",
+     "took",
+     "made"
+    ],
+    "answer": "got",
+    "whyTr": "Get a quote."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you give me a price offer?",
+    "right": "Can you give me a quote?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-estimate": {
+  "sayIt": [
+   {
+    "tr": "Tamirciye tahmini fiyatın kesin fiyat olup olmadığını sor.",
+    "en": "Is that an estimate or a fixed price?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's just an estimate.",
+    "bad": "It's just a guess price.",
+    "whyTr": "Tahmini fiyat = estimate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you give me a rough ___?",
+    "options": [
+     "estimate",
+     "estimation guess",
+     "esteem"
+    ],
+    "answer": "estimate",
+    "whyTr": "Estimate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Approximately how much it will be?",
+    "right": "Can you give me a rough estimate?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-confirmation-email": {
+  "sayIt": [
+   {
+    "tr": "Otel resepsiyonuna onay e-postasını telefonda gösterebileceğini söyle.",
+    "en": "I've got the confirmation email on my phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got a confirmation email.",
+    "bad": "I got an approval mail.",
+    "whyTr": "Onay e-postası = confirmation email."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Check your inbox for a ___ email.",
+    "options": [
+     "confirmation",
+     "confirm",
+     "approval"
+    ],
+    "answer": "confirmation",
+    "whyTr": "Confirmation."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The confirm mail didn't come.",
+    "right": "I didn't get a confirmation email.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-enquiry": {
+  "sayIt": [
+   {
+    "tr": "Firmaya e-postayla gönderdiğin bilgi talebine cevap alamadığını söyle.",
+    "en": "I sent an enquiry last week but haven't heard back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I have an enquiry.",
+    "bad": "I have an information request.",
+    "whyTr": "Bilgi talebi = enquiry."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Thanks for your ___.",
+    "options": [
+     "enquiry",
+     "enquire",
+     "question ask"
+    ],
+    "answer": "enquiry",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to ask an information.",
+    "right": "I have an enquiry.",
+    "whyTr": "\"Information\" sayılamaz."
+   }
+  ]
+ },
+ "w-take-a-number": {
+  "sayIt": [
+   {
+    "tr": "Bankada görevliye numara makinesinin nerede olduğunu sor.",
+    "en": "Where do I take a number?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take a ticket and wait.",
+    "bad": "Take a queue and wait.",
+    "whyTr": "Sıra numarası = (take) a number/ticket."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please ___ a number.",
+    "options": [
+     "take",
+     "get on",
+     "make"
+    ],
+    "answer": "take",
+    "whyTr": "Take a number."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where can I take queue number?",
+    "right": "Where do I take a number?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-counter": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına üç numaralı gişede beklediğini söyle.",
+    "en": "I'm waiting at counter three."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Go to the counter.",
+    "bad": "Go to the gişe.",
+    "whyTr": "Gişe = counter."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please pay at the ___.",
+    "options": [
+     "counter",
+     "desk table",
+     "box"
+    ],
+    "answer": "counter",
+    "whyTr": "Counter."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Go to window number 3.",
+    "right": "Go to counter 3.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hairdresser": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iyi bir kuaför bilip bilmediğini sor.",
+    "en": "Do you know a good hairdresser?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm going to the hairdresser's.",
+    "bad": "I'm going to hairdresser.",
+    "whyTr": "The hairdresser('s)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My ___ is really good.",
+    "options": [
+     "hairdresser",
+     "hair doctor",
+     "barber shop"
+    ],
+    "answer": "hairdresser",
+    "whyTr": "Hairdresser."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I go to kuaför.",
+    "right": "I'm going to the hairdresser's.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-haircut": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşının yeni saç kesimini beğendiğini söyle.",
+    "en": "I love your new haircut!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I had a haircut.",
+    "bad": "I cut my hair at the hairdresser.",
+    "whyTr": "Saç kestirmek = have/get a haircut."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I need to get a ___.",
+    "options": [
+     "haircut",
+     "hair cut me",
+     "cutting"
+    ],
+    "answer": "haircut",
+    "whyTr": "Get a haircut."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I cut my hair yesterday.",
+    "right": "I had my hair cut yesterday. / I got a haircut.",
+    "whyTr": "Kendin kesmedin."
+   }
+  ]
+ },
+ "w-trim": {
+  "sayIt": [
+   {
+    "tr": "Berbere sakalını da biraz düzeltmesini rica et.",
+    "en": "Could you trim my beard as well?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Just a trim.",
+    "bad": "Just a little cut ends.",
+    "whyTr": "Uçlarını almak = a trim."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Just a ___, please.",
+    "options": [
+     "trim",
+     "short",
+     "cutting"
+    ],
+    "answer": "trim",
+    "whyTr": "Trim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Only take the ends.",
+    "right": "Just a trim, please.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dry-cleaners": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ceketini kuru temizlemeden alacağını söyle.",
+    "en": "I'll pick up my jacket from the dry cleaner's."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's at the dry cleaner's.",
+    "bad": "It's at the dry washer.",
+    "whyTr": "Kuru temizleme = the dry cleaner's."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take it to the dry ___.",
+    "options": [
+     "cleaner's",
+     "wash",
+     "cleaning"
+    ],
+    "answer": "cleaner's",
+    "whyTr": "Dry cleaner's."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I gave it to dry washing.",
+    "right": "I took it to the dry cleaner's.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-repair-shop": {
+  "sayIt": [
+   {
+    "tr": "Tamirciye cihazın ne zaman hazır olacağını sor.",
+    "en": "When will it be ready?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's in the repair shop.",
+    "bad": "It's in the fixing shop.",
+    "whyTr": "Tamirhane = repair shop."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My laptop's at the ___ shop.",
+    "options": [
+     "repair",
+     "fix",
+     "mend"
+    ],
+    "answer": "repair",
+    "whyTr": "Repair shop."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I gave my phone to the technic service.",
+    "right": "My phone's at the repair shop.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cracked-screen": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunu düşürüp ekranını çatlattığını söyle.",
+    "en": "I dropped my phone and cracked the screen."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My screen's cracked.",
+    "bad": "My screen's broken glass.",
+    "whyTr": "Çatlak = cracked."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've got a ___ screen.",
+    "options": [
+     "cracked",
+     "broke",
+     "crashed"
+    ],
+    "answer": "cracked",
+    "whyTr": "Cracked."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My screen is crashed.",
+    "right": "My screen's cracked.",
+    "whyTr": "\"Crashed\" = çöktü."
+   }
+  ]
+ },
+ "w-under-warranty": {
+  "sayIt": [
+   {
+    "tr": "Mağazaya ürün garantideyse ücretsiz tamir edilip edilmeyeceğini sor.",
+    "en": "If it's under warranty, is the repair free?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's still under warranty.",
+    "bad": "It's still in guarantee time.",
+    "whyTr": "Garantide = under warranty."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The phone is ___ warranty.",
+    "options": [
+     "under",
+     "in",
+     "on"
+    ],
+    "answer": "under",
+    "whyTr": "Under warranty."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's inside warranty.",
+    "right": "It's under warranty.",
+    "whyTr": "Under."
+   }
+  ]
+ },
+ "w-council": {
+  "sayIt": [
+   {
+    "tr": "Belediyeye sokak lambasının yanmadığını bildir.",
+    "en": "I'd like to report a broken street light."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Contact the council.",
+    "bad": "Contact the municipality office.",
+    "whyTr": "Belediye = the council."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ collects the rubbish on Tuesdays.",
+    "options": [
+     "council",
+     "counsel",
+     "municipal"
+    ],
+    "answer": "council",
+    "whyTr": "Council."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I called the municipality.",
+    "right": "I called the council.",
+    "whyTr": "BrE: council."
+   }
+  ]
+ },
+ "w-apply-for": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir işe başvurduğunu söyle.",
+    "en": "I've applied for a new job."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm applying for a job.",
+    "bad": "I'm applying to a job.",
+    "whyTr": "Apply for + şey."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She applied ___ a visa.",
+    "options": [
+     "for",
+     "to",
+     "at"
+    ],
+    "answer": "for",
+    "whyTr": "Apply for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made application to the job.",
+    "right": "I applied for the job.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-application": {
+  "sayIt": [
+   {
+    "tr": "Görevliye başvurunu internetten takip edip edemeyeceğini sor.",
+    "en": "Can I track my application online?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "My application was rejected.",
+    "bad": "My application was refused back.",
+    "whyTr": "Reddedilmek = be rejected."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Fill in the ___ form.",
+    "options": [
+     "application",
+     "apply",
+     "applying"
+    ],
+    "answer": "application",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I gave my apply.",
+    "right": "I sent my application.",
+    "whyTr": "İsim."
+   }
+  ]
+ },
+ "w-permit": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çalışma izninin onaylandığını söyle.",
+    "en": "My work permit's been approved!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "You need a permit.",
+    "bad": "You need a permission paper.",
+    "whyTr": "İzin belgesi = permit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do I need a parking ___?",
+    "options": [
+     "permit",
+     "permission",
+     "allow"
+    ],
+    "answer": "permit",
+    "whyTr": "Permit (belge)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took my work permission.",
+    "right": "I got my work permit.",
+    "whyTr": "Belge: permit."
+   }
+  ]
+ },
+ "w-processing-time": {
+  "sayIt": [
+   {
+    "tr": "Görevliye işlem süresini hızlandırmanın bir yolu olup olmadığını sor.",
+    "en": "Is there any way to speed up the processing time?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Processing takes six weeks.",
+    "bad": "Processing makes six weeks.",
+    "whyTr": "Sürmek = take."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The processing ___ is about a month.",
+    "options": [
+     "time",
+     "period long",
+     "duration time"
+    ],
+    "answer": "time",
+    "whyTr": "Processing time."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How long the process takes?",
+    "right": "How long does processing take?",
+    "whyTr": "Soru yapısı."
+   }
+  ]
+ },
+ "w-documents": {
+  "sayIt": [
+   {
+    "tr": "Görevliye belgelerin aslını getirmen gerekip gerekmediğini sor.",
+    "en": "Do I need to bring the original documents?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Here are my documents.",
+    "bad": "Here are my papers documents.",
+    "whyTr": "Belgeler = documents."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please bring the following ___.",
+    "options": [
+     "documents",
+     "documentation papers",
+     "docs paper"
+    ],
+    "answer": "documents",
+    "whyTr": "Documents."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I brought all my evrak.",
+    "right": "I've brought all my documents.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-certified-translation": {
+  "sayIt": [
+   {
+    "tr": "Tercümana diplomanın yeminli tercümesinin fiyatını sor.",
+    "en": "How much is a certified translation of my diploma?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It needs a certified translation.",
+    "bad": "It needs a sworn translate.",
+    "whyTr": "Yeminli tercüme = certified translation."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They want a ___ translation.",
+    "options": [
+     "certified",
+     "certificate",
+     "sworn in"
+    ],
+    "answer": "certified",
+    "whyTr": "Certified."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I need oath translation.",
+    "right": "I need a certified translation.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-waiting-list": {
+  "sayIt": [
+   {
+    "tr": "Doktora bekleme listesinde kaçıncı olduğunu sor.",
+    "en": "Where am I on the waiting list?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on the waiting list.",
+    "bad": "I'm in the waiting list.",
+    "whyTr": "On the waiting list."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a long waiting ___.",
+    "options": [
+     "list",
+     "line",
+     "queue"
+    ],
+    "answer": "list",
+    "whyTr": "Waiting list."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm in the waiting list.",
+    "right": "I'm on the waiting list.",
+    "whyTr": "On."
+   }
+  ]
+ },
+ "w-pay-online": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cezayı internetten ödediğini söyle.",
+    "en": "I paid the fine online."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You can pay online.",
+    "bad": "You can pay from internet.",
+    "whyTr": "İnternetten = online."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's easier to pay ___.",
+    "options": [
+     "online",
+     "on internet",
+     "in line"
+    ],
+    "answer": "online",
+    "whyTr": "Online."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I paid from the internet.",
+    "right": "I paid online.",
+    "whyTr": "Online."
+   }
+  ]
+ },
+ "w-automated-message": {
+  "sayIt": [
+   {
+    "tr": "Firmaya sürekli otomatik mesaja yönlendirildiğini, bir insanla konuşmak istediğini söyle.",
+    "en": "I keep getting an automated message. Can I speak to a real person?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's just an automated message.",
+    "bad": "It's just a robot message.",
+    "whyTr": "Otomatik mesaj = automated message."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "An ___ message said the line was busy.",
+    "options": [
+     "automated",
+     "automatic",
+     "auto"
+    ],
+    "answer": "automated",
+    "whyTr": "Automated."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "A robot answered.",
+    "right": "I got an automated message.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-extension": {
+  "sayIt": [
+   {
+    "tr": "Arayan kişiye senin dahili numaranı ver.",
+    "en": "My extension is 315."
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's your extension?",
+    "bad": "What's your inside number?",
+    "whyTr": "Dahili = extension."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please dial ___ 204.",
+    "options": [
+     "extension",
+     "extend",
+     "inner"
+    ],
+    "answer": "extension",
+    "whyTr": "Extension."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My inner number is 315.",
+    "right": "My extension is 315.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-get-back-to-you": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye konuyu kontrol edip ona dönüş yapacağını söyle.",
+    "en": "Let me check and get back to you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll get back to you.",
+    "bad": "I'll return to you.",
+    "whyTr": "Dönüş yapmak = get back to."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you get back ___ me by Friday?",
+    "options": [
+     "to",
+     "at",
+     "for"
+    ],
+    "answer": "to",
+    "whyTr": "Get back to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll give you return.",
+    "right": "I'll get back to you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {

@@ -13954,5 +13954,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-open-an-account",
+  "text": "open an account",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "hesap açmak",
+  "examples": [
+   "I'd like to open an account.",
+   "What do I need to open an account?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya hesap açmak için neler gerektiğini sor.",
+    "en": "What do I need to open an account?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-debit-card",
+  "text": "debit card",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "banka kartı",
+  "examples": [
+   "Can I pay by debit card?",
+   "My debit card was declined."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kasiyere banka kartıyla ödeyip ödeyemeyeceğini sor.",
+    "en": "Can I pay by debit card?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-credit-card",
+  "text": "credit card",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "kredi kartı",
+  "examples": [
+   "Do you take credit cards?",
+   "I paid with my credit card."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona kredi kartı alıp almadıklarını sor.",
+    "en": "Do you take credit cards?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-block-my-card",
+  "text": "block my card",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "kartı bloke ettirmek",
+  "examples": [
+   "I need to block my card.",
+   "Can you block my card right away?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankayı arayıp kartını kaybettiğini ve bloke ettirmek istediğini söyle.",
+    "en": "I've lost my card. Can you block it, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-statement",
+  "text": "statement",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "hesap dökümü",
+  "examples": [
+   "I need a bank statement.",
+   "Check your statement."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya son üç ayın hesap dökümünü iste.",
+    "en": "Could I get statements for the last three months?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overdraft",
+  "text": "overdraft",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "ek hesap",
+  "examples": [
+   "I'm in my overdraft.",
+   "Is there an overdraft fee?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya ek hesap limitini sor.",
+    "en": "What's my overdraft limit?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-balance",
+  "text": "balance",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "bakiye",
+  "examples": [
+   "Can I check my balance?",
+   "My balance is low."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankamatiğin bakiyeni göstermediğini söyle.",
+    "en": "The machine won't show my balance."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-direct-debit",
+  "text": "direct debit",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "otomatik ödeme talimatı",
+  "examples": [
+   "I pay my rent by direct debit.",
+   "Cancel the direct debit."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya otomatik ödeme talimatı vermek istediğini söyle.",
+    "en": "I'd like to set up a direct debit."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-interest-rate",
+  "text": "interest rate",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "faiz oranı",
+  "examples": [
+   "What's the interest rate?",
+   "Interest rates have gone up."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya kredinin faiz oranını sor.",
+    "en": "What's the interest rate on the loan?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-loan",
+  "text": "loan",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "kredi, borç",
+  "examples": [
+   "I took out a loan.",
+   "Can I apply for a loan?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya kredi başvurusu yapmak istediğini söyle.",
+    "en": "I'd like to apply for a loan."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-mortgage",
+  "text": "mortgage",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "konut kredisi",
+  "examples": [
+   "We got a mortgage.",
+   "The mortgage is huge."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konut kredisi çektiğinizi söyle.",
+    "en": "We've just got a mortgage."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-savings",
+  "text": "savings",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "birikim",
+  "examples": [
+   "I spent all my savings.",
+   "A savings account."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tüm birikimini tatile harcadığını söyle.",
+    "en": "I spent all my savings on the trip."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-proof-of-address",
+  "text": "proof of address",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "adres belgesi",
+  "examples": [
+   "Do you need proof of address?",
+   "A bill works as proof of address."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bankaya adres belgesi olarak ne kabul ettiklerini sor.",
+    "en": "What can I use as proof of address?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-utility-bill",
+  "text": "utility bill",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "fatura (elektrik, su)",
+  "examples": [
+   "Bring a utility bill.",
+   "My utility bills are in my flatmate's name."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye faturaların ev arkadaşının adına olduğunu söyle.",
+    "en": "The utility bills are in my flatmate's name."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-photocopy",
+  "text": "photocopy",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "fotokopi",
+  "examples": [
+   "Can I have a photocopy?",
+   "Bring a photocopy of your passport."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye pasaportunun fotokopisini çekip çekemeyeceğini sor.",
+    "en": "Could you make a photocopy of my passport?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-send-a-parcel",
+  "text": "send a parcel",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "koli göndermek",
+  "examples": [
+   "I'd like to send a parcel to Turkey.",
+   "How much is it to send a parcel?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Postanede Türkiye'ye koli göndermek istediğini söyle.",
+    "en": "I'd like to send this parcel to Turkey."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-recorded-delivery",
+  "text": "recorded delivery",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "taahhütlü gönderi",
+  "examples": [
+   "Send it by recorded delivery.",
+   "I'd like it recorded delivery."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye mektubu taahhütlü göndermek istediğini söyle.",
+    "en": "Could I send this by recorded delivery?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stamp",
+  "text": "stamp",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "pul",
+  "examples": [
+   "Two stamps, please.",
+   "How much is a stamp to Europe?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye Avrupa'ya pulun kaç olduğunu sor.",
+    "en": "How much is a stamp to Europe?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-postcode",
+  "text": "postcode",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "posta kodu",
+  "examples": [
+   "What's your postcode?",
+   "I put the wrong postcode."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye posta kodunu yanlış yazdığını söyle.",
+    "en": "I think I put the wrong postcode."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-collect",
+  "text": "collect",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "teslim almak",
+  "examples": [
+   "I'm here to collect a parcel.",
+   "You can collect it tomorrow."
+  ],
+  "sayIt": [
+   {
+    "tr": "Postanede koli teslim almaya geldiğini söyle.",
+    "en": "Hi, I'm here to collect a parcel."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-missed-delivery",
+  "text": "missed delivery",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "kaçırılmış teslimat",
+  "examples": [
+   "I got a missed delivery card.",
+   "Rearrange a missed delivery."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye teslimat kartı bırakıldığını söyle.",
+    "en": "I got a missed delivery card yesterday."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-courier",
+  "text": "courier",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "kurye",
+  "examples": [
+   "The courier left it with my neighbour.",
+   "I'll send it by courier."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kuryenin paketi komşuya bıraktığını söyle.",
+    "en": "The courier left it with my neighbour."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-out-for-delivery",
+  "text": "out for delivery",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "dağıtımda",
+  "examples": [
+   "Your parcel is out for delivery.",
+   "It's been out for delivery all day."
+  ],
+  "sayIt": [
+   {
+    "tr": "Firmaya paketin bütün gün dağıtımda göründüğünü söyle.",
+    "en": "It's been out for delivery all day."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-broadband",
+  "text": "broadband",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "ev interneti",
+  "examples": [
+   "Our broadband is so slow.",
+   "Which broadband provider do you use?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İnternet şirketine bağlantının çok yavaş olduğunu söyle.",
+    "en": "Our broadband has been really slow all week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-router",
+  "text": "router",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "modem",
+  "examples": [
+   "Have you tried restarting the router?",
+   "The router's lights are red."
+  ],
+  "sayIt": [
+   {
+    "tr": "Teknik desteğe modemin ışıklarının kırmızı yandığını söyle.",
+    "en": "The lights on the router are red."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-technician",
+  "text": "technician",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "teknisyen",
+  "examples": [
+   "A technician will come on Tuesday.",
+   "The technician didn't show up."
+  ],
+  "sayIt": [
+   {
+    "tr": "Şirkete teknisyenin gelmediğini söyle.",
+    "en": "The technician didn't turn up."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-set-up",
+  "text": "set up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "kurmak, ayarlamak",
+  "examples": [
+   "Can you help me set up the Wi-Fi?",
+   "Setting up an account takes five minutes."
+  ],
+  "sayIt": [
+   {
+    "tr": "İnternet şirketine kurulumun ne kadar süreceğini sor.",
+    "en": "How long will it take to set it up?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cancel",
+  "text": "cancel",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "iptal etmek",
+  "examples": [
+   "I'd like to cancel my subscription.",
+   "Can I cancel my booking?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Spor salonuna üyeliğini iptal etmek istediğini söyle.",
+    "en": "I'd like to cancel my membership."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-notice-period",
+  "text": "notice period",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "ihbar süresi",
+  "examples": [
+   "There's a one-month notice period.",
+   "What's the notice period?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Şirkete iptal için ihbar süresini sor.",
+    "en": "What's the notice period if I cancel?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-renew",
+  "text": "renew",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "yenilemek",
+  "examples": [
+   "I need to renew my passport.",
+   "Your contract renews automatically."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye oturma iznini yenilemek istediğini söyle.",
+    "en": "I need to renew my residence permit."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-terms-and-conditions",
+  "text": "terms and conditions",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "şartlar ve koşullar",
+  "examples": [
+   "Read the terms and conditions.",
+   "It's in the terms and conditions."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sözleşme şartlarını okumasını söyle.",
+    "en": "Read the terms and conditions first."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-small-print",
+  "text": "small print",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "ince ayrıntı (sözleşme)",
+  "examples": [
+   "Always read the small print.",
+   "It was hidden in the small print."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına küçük puntolu kısmı okumasını söyle.",
+    "en": "Check the small print before you sign."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hidden-charges",
+  "text": "hidden charges",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "gizli ücretler",
+  "examples": [
+   "Are there any hidden charges?",
+   "Watch out for hidden charges."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya gizli ücret olup olmadığını sor.",
+    "en": "Are there any hidden charges?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-a-quote",
+  "text": "get a quote",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "fiyat teklifi almak",
+  "examples": [
+   "We got three quotes.",
+   "Can I get a quote for the job?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Tamirciden iş için fiyat teklifi iste.",
+    "en": "Could I get a quote for the work?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-estimate",
+  "text": "estimate",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "tahmini fiyat",
+  "examples": [
+   "Can you give me an estimate?",
+   "It's only a rough estimate."
+  ],
+  "sayIt": [
+   {
+    "tr": "Tamirciye kabaca bir fiyat tahmini isteğini söyle.",
+    "en": "Can you give me a rough estimate?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-confirmation-email",
+  "text": "confirmation email",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "onay e-postası",
+  "examples": [
+   "I didn't get a confirmation email.",
+   "Check your confirmation email."
+  ],
+  "sayIt": [
+   {
+    "tr": "Firmaya onay e-postası almadığını söyle.",
+    "en": "I haven't received a confirmation email."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-enquiry",
+  "text": "enquiry",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "bilgi talebi",
+  "examples": [
+   "I'm calling with an enquiry.",
+   "Thanks for your enquiry."
+  ],
+  "sayIt": [
+   {
+    "tr": "Firmayı arayıp bir konuda bilgi almak istediğini söyle.",
+    "en": "Hi, I'm calling with an enquiry about my order."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-a-number",
+  "text": "take a number",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "sıra numarası almak",
+  "examples": [
+   "Please take a number.",
+   "Take a number and wait."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önce sıra numarası alması gerektiğini söyle.",
+    "en": "You need to take a number first."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-counter",
+  "text": "counter",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "gişe, tezgâh",
+  "examples": [
+   "Go to counter three.",
+   "Ask at the counter."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye hangi gişeye gitmen gerektiğini sor.",
+    "en": "Which counter should I go to?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hairdresser",
+  "text": "hairdresser",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "kuaför",
+  "examples": [
+   "I'm going to the hairdresser.",
+   "My hairdresser is fully booked."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına öğleden sonra kuaföre gideceğini söyle.",
+    "en": "I've got the hairdresser this afternoon."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-haircut",
+  "text": "haircut",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "saç kesimi",
+  "examples": [
+   "I need a haircut.",
+   "Nice haircut!"
+  ],
+  "sayIt": [
+   {
+    "tr": "Berbere sadece kısa bir saç kesimi istediğini söyle.",
+    "en": "Just a short haircut, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-trim",
+  "text": "trim",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "uçlarını almak",
+  "examples": [
+   "Just a trim, please.",
+   "I need a trim."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kuaföre sadece uçlarını almasını söyle.",
+    "en": "Just a trim, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dry-cleaners",
+  "text": "dry cleaner's",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "kuru temizleme",
+  "examples": [
+   "I took my suit to the dry cleaner's.",
+   "The dry cleaner's closes at six."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına takımını kuru temizlemeye verdiğini söyle.",
+    "en": "I took my suit to the dry cleaner's."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-repair-shop",
+  "text": "repair shop",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "tamirhane",
+  "examples": [
+   "Take it to a repair shop.",
+   "The repair shop said it's not worth fixing."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonu tamirhaneye götürmesini öner.",
+    "en": "You should take it to a repair shop."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cracked-screen",
+  "text": "cracked screen",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "çatlak ekran",
+  "examples": [
+   "I've got a cracked screen.",
+   "How much to fix a cracked screen?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Tamirciye çatlak ekranı değiştirmenin fiyatını sor.",
+    "en": "How much is it to fix a cracked screen?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-under-warranty",
+  "text": "under warranty",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "garanti kapsamında",
+  "examples": [
+   "Is it still under warranty?",
+   "It's under warranty for two years."
+  ],
+  "sayIt": [
+   {
+    "tr": "Tamirciye ürünün hâlâ garantide olup olmadığını sor.",
+    "en": "Is it still under warranty?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-council",
+  "text": "council",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "belediye",
+  "examples": [
+   "Call the council about the rubbish.",
+   "The council fixed the road."
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşuna çöp sorunu için belediyeyi aramayı öner.",
+    "en": "We should call the council about the rubbish."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-apply-for",
+  "text": "apply for",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "başvurmak",
+  "examples": [
+   "I'm applying for a visa.",
+   "Apply for it online."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye oturma iznine nasıl başvurulacağını sor.",
+    "en": "How do I apply for a residence permit?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-application",
+  "text": "application",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "başvuru",
+  "examples": [
+   "My application was approved.",
+   "How's your application going?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye başvurunun durumunu sor.",
+    "en": "Could you tell me the status of my application?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-permit",
+  "text": "permit",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "izin belgesi",
+  "examples": [
+   "You need a parking permit.",
+   "My work permit expires soon."
+  ],
+  "sayIt": [
+   {
+    "tr": "Belediyeye park izni almak için ne gerektiğini sor.",
+    "en": "What do I need to get a parking permit?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-processing-time",
+  "text": "processing time",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "işlem süresi",
+  "examples": [
+   "What's the processing time?",
+   "The processing time is six weeks."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye başvurunun işlem süresini sor.",
+    "en": "What's the processing time for the application?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-documents",
+  "text": "documents",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "belgeler",
+  "examples": [
+   "Bring all your documents.",
+   "Which documents do I need?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye hangi belgeleri getirmen gerektiğini sor.",
+    "en": "Which documents do I need to bring?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-certified-translation",
+  "text": "certified translation",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "services"
+  ],
+  "tr": "yeminli tercüme",
+  "examples": [
+   "You need a certified translation.",
+   "Is a certified translation expensive?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye diplomanın yeminli tercümesi gerekip gerekmediğini sor.",
+    "en": "Do I need a certified translation of my diploma?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-waiting-list",
+  "text": "waiting list",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "bekleme listesi",
+  "examples": [
+   "I'm on the waiting list.",
+   "The waiting list is six months."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye bekleme listesine yazılıp yazılamayacağını sor.",
+    "en": "Can you put me on the waiting list?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pay-online",
+  "text": "pay online",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "services"
+  ],
+  "tr": "internetten ödemek",
+  "examples": [
+   "You can pay online.",
+   "Can I pay online instead?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye internetten ödeme yapıp yapamayacağını sor.",
+    "en": "Can I pay online?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-automated-message",
+  "text": "automated message",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "otomatik mesaj",
+  "examples": [
+   "I keep getting an automated message.",
+   "The automated message said to call back."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli otomatik mesaja düştüğünü söyle.",
+    "en": "I just keep getting an automated message."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-extension",
+  "text": "extension",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "services"
+  ],
+  "tr": "dahili numara",
+  "examples": [
+   "What's your extension?",
+   "Call extension 204."
+  ],
+  "sayIt": [
+   {
+    "tr": "Santrale 204 numaralı dahiliyi istediğini söyle.",
+    "en": "Could you put me through to extension 204?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-back-to-you",
+  "text": "get back to you",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "services"
+  ],
+  "tr": "sana dönüş yapmak",
+  "examples": [
+   "I'll get back to you tomorrow.",
+   "Can you get back to me by Friday?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye yarın dönüş yapacağını söyle.",
+    "en": "I'll get back to you tomorrow."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

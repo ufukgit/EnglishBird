@@ -692,6 +692,25 @@
  {
   "day": 37,
   "domains": [
+   "services"
+  ],
+  "items": [
+   "w-credit-card",
+   "w-send-a-parcel",
+   "w-stamp",
+   "w-cancel",
+   "w-hairdresser",
+   "w-haircut",
+   "w-pay-online",
+   "w-open-an-account",
+   "w-debit-card",
+   "w-block-my-card"
+  ],
+  "pattern": "p-do-you-mind-if-i"
+ },
+ {
+  "day": 38,
+  "domains": [
    "food"
   ],
   "items": [
@@ -706,10 +725,10 @@
    "w-on-a-diet",
    "w-to-share"
   ],
-  "pattern": "p-do-you-mind-if-i"
+  "pattern": "p-sorry-i-didnt-catch-that"
  },
  {
-  "day": 38,
+  "day": 39,
   "domains": [
    "shopping"
   ],
@@ -725,10 +744,10 @@
    "w-waste-money",
    "w-price-tag"
   ],
-  "pattern": "p-sorry-i-didnt-catch-that"
+  "pattern": "p-what-do-you-mean-by"
  },
  {
-  "day": 39,
+  "day": 40,
   "domains": [
    "transport"
   ],
@@ -744,10 +763,10 @@
    "w-meter",
    "w-slow-down"
   ],
-  "pattern": "p-what-do-you-mean-by"
+  "pattern": "p-so-what-youre-saying-is"
  },
  {
-  "day": 40,
+  "day": 41,
   "domains": [
    "travel"
   ],
@@ -763,10 +782,10 @@
    "w-fully-booked",
    "w-visa"
   ],
-  "pattern": "p-so-what-youre-saying-is"
+  "pattern": "p-just-to-be-clear"
  },
  {
-  "day": 41,
+  "day": 42,
   "domains": [
    "health"
   ],
@@ -782,10 +801,10 @@
    "w-blocked-nose",
    "w-sneeze"
   ],
-  "pattern": "p-just-to-be-clear"
+  "pattern": "p-thanks-but-im-good"
  },
  {
-  "day": 42,
+  "day": 43,
   "domains": [
    "home"
   ],
@@ -801,10 +820,29 @@
    "w-iron",
    "w-fold"
   ],
-  "pattern": "p-thanks-but-im-good"
+  "pattern": "p-what-i-mean-is"
  },
  {
-  "day": 43,
+  "day": 44,
+  "domains": [
+   "services"
+  ],
+  "items": [
+   "w-balance",
+   "w-loan",
+   "w-savings",
+   "w-photocopy",
+   "w-postcode",
+   "w-collect",
+   "w-missed-delivery",
+   "w-out-for-delivery",
+   "w-set-up",
+   "w-estimate"
+  ],
+  "pattern": "p-as-far-as-i-know"
+ },
+ {
+  "day": 45,
   "domains": [
    "food"
   ],
@@ -820,10 +858,10 @@
    "w-rare",
    "w-sour"
   ],
-  "pattern": "p-what-i-mean-is"
+  "pattern": "p-i-wish-i-could"
  },
  {
-  "day": 44,
+  "day": 46,
   "domains": [
    "shopping"
   ],
@@ -839,10 +877,10 @@
    "w-loyalty-card",
    "w-voucher"
   ],
-  "pattern": "p-as-far-as-i-know"
+  "pattern": "p-i-should-have"
  },
  {
-  "day": 45,
+  "day": 47,
   "domains": [
    "transport"
   ],
@@ -858,10 +896,10 @@
    "w-strike",
    "w-in-time"
   ],
-  "pattern": "p-i-wish-i-could"
+  "pattern": "p-its-up-to-you"
  },
  {
-  "day": 46,
+  "day": 48,
   "domains": [
    "travel"
   ],
@@ -877,10 +915,10 @@
    "w-currency",
    "w-exchange-rate"
   ],
-  "pattern": "p-i-should-have"
+  "pattern": "p-what-have-you-been-up-to"
  },
  {
-  "day": 47,
+  "day": 49,
   "domains": [
    "health"
   ],
@@ -896,10 +934,10 @@
    "w-contact-lenses",
    "w-eye-test"
   ],
-  "pattern": "p-its-up-to-you"
+  "pattern": "p-i-cant-believe"
  },
  {
-  "day": 48,
+  "day": 50,
   "domains": [
    "home"
   ],
@@ -915,10 +953,29 @@
    "w-freezing",
    "w-power-cut"
   ],
-  "pattern": "p-what-have-you-been-up-to"
+  "pattern": "p-speaking-of"
  },
  {
-  "day": 49,
+  "day": 51,
+  "domains": [
+   "services"
+  ],
+  "items": [
+   "w-confirmation-email",
+   "w-take-a-number",
+   "w-counter",
+   "w-repair-shop",
+   "w-cracked-screen",
+   "w-under-warranty",
+   "w-apply-for",
+   "w-application",
+   "w-documents",
+   "w-waiting-list"
+  ],
+  "pattern": "p-would-it-be-possible-to"
+ },
+ {
+  "day": 52,
   "domains": [
    "food"
   ],
@@ -934,10 +991,10 @@
    "w-dig-in",
    "w-food-poisoning"
   ],
-  "pattern": "p-i-cant-believe"
+  "pattern": "p-im-not-really-into"
  },
  {
-  "day": 50,
+  "day": 53,
   "domains": [
    "shopping"
   ],
@@ -953,10 +1010,10 @@
    "w-reasonable",
    "w-suits-you"
   ],
-  "pattern": "p-speaking-of"
+  "pattern": "p-the-good-thing-is"
  },
  {
-  "day": 51,
+  "day": 54,
   "domains": [
    "transport"
   ],
@@ -972,10 +1029,10 @@
    "w-walking-distance",
    "w-taxi-rank"
   ],
-  "pattern": "p-would-it-be-possible-to"
+  "pattern": "p-its-no-big-deal"
  },
  {
-  "day": 52,
+  "day": 55,
   "domains": [
    "travel"
   ],
@@ -991,10 +1048,10 @@
    "w-get-around",
    "w-whats-worth-seeing"
   ],
-  "pattern": "p-im-not-really-into"
+  "pattern": "p-its-not-that-its-just-that"
  },
  {
-  "day": 53,
+  "day": 56,
   "domains": [
    "health"
   ],
@@ -1010,10 +1067,10 @@
    "w-walk-in-clinic",
    "w-a-e"
   ],
-  "pattern": "p-the-good-thing-is"
+  "pattern": "p-to-be-fair"
  },
  {
-  "day": 54,
+  "day": 57,
   "domains": [
    "home"
   ],
@@ -1029,10 +1086,29 @@
    "w-neighbourhood",
    "w-house-rules"
   ],
-  "pattern": "p-its-no-big-deal"
+  "pattern": "p-no-wonder"
  },
  {
-  "day": 55,
+  "day": 58,
+  "domains": [
+   "services"
+  ],
+  "items": [
+   "w-get-back-to-you",
+   "w-statement",
+   "w-overdraft",
+   "w-direct-debit",
+   "w-interest-rate",
+   "w-mortgage",
+   "w-proof-of-address",
+   "w-utility-bill",
+   "w-recorded-delivery",
+   "w-courier"
+  ],
+  "pattern": "p-ive-been-meaning-to"
+ },
+ {
+  "day": 59,
   "domains": [
    "food"
   ],
@@ -1048,10 +1124,10 @@
    "w-recipe",
    "w-chop"
   ],
-  "pattern": "p-its-not-that-its-just-that"
+  "pattern": "p-are-you-up-for"
  },
  {
-  "day": 56,
+  "day": 60,
   "domains": [
    "shopping"
   ],
@@ -1067,10 +1143,10 @@
    "w-shipping",
    "w-store-credit"
   ],
-  "pattern": "p-to-be-fair"
+  "pattern": "p-you-might-want-to"
  },
  {
-  "day": 57,
+  "day": 61,
   "domains": [
    "transport"
   ],
@@ -1086,10 +1162,10 @@
    "w-pull-over",
    "w-tow"
   ],
-  "pattern": "p-no-wonder"
+  "pattern": "p-i-cant-help"
  },
  {
-  "day": 58,
+  "day": 62,
   "domains": [
    "travel"
   ],
@@ -1105,10 +1181,10 @@
    "w-overweight",
    "w-tourist-trap"
   ],
-  "pattern": "p-ive-been-meaning-to"
+  "pattern": "p-let-me-get-this-straight"
  },
  {
-  "day": 59,
+  "day": 63,
   "domains": [
    "health"
   ],
@@ -1124,10 +1200,10 @@
    "w-shiver",
    "w-anxious"
   ],
-  "pattern": "p-are-you-up-for"
+  "pattern": "p-i-think-ill-pass"
  },
  {
-  "day": 60,
+  "day": 64,
   "domains": [
    "home"
   ],
@@ -1143,10 +1219,29 @@
    "w-dripping-tap",
    "w-handyman"
   ],
-  "pattern": "p-you-might-want-to"
+  "pattern": "p-can-i-get-back-to-you-on-that"
  },
  {
-  "day": 61,
+  "day": 65,
+  "domains": [
+   "services"
+  ],
+  "items": [
+   "w-broadband",
+   "w-router",
+   "w-technician",
+   "w-notice-period",
+   "w-renew",
+   "w-terms-and-conditions",
+   "w-small-print",
+   "w-hidden-charges",
+   "w-get-a-quote",
+   "w-enquiry"
+  ],
+  "pattern": "p-is-it-just-me-or"
+ },
+ {
+  "day": 66,
   "domains": [
    "food"
   ],
@@ -1160,10 +1255,10 @@
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-i-cant-help"
+  "pattern": "p-dont-get-me-wrong"
  },
  {
-  "day": 62,
+  "day": 67,
   "domains": [
    "shopping"
   ],
@@ -1177,10 +1272,10 @@
    "w-stock-up-on",
    "w-genuine"
   ],
-  "pattern": "p-let-me-get-this-straight"
+  "pattern": "p-not-to-mention"
  },
  {
-  "day": 63,
+  "day": 68,
   "domains": [
    "transport"
   ],
@@ -1194,10 +1289,10 @@
    "w-reverse",
    "w-dent"
   ],
-  "pattern": "p-i-think-ill-pass"
+  "pattern": "p-is-it-okay-if-i"
  },
  {
-  "day": 64,
+  "day": 69,
   "domains": [
    "travel"
   ],
@@ -1211,10 +1306,10 @@
    "w-all-inclusive",
    "w-off-the-beaten-track"
   ],
-  "pattern": "p-can-i-get-back-to-you-on-that"
+  "pattern": "p-id-like-to"
  },
  {
-  "day": 65,
+  "day": 70,
   "domains": [
    "health"
   ],
@@ -1228,10 +1323,10 @@
    "w-feel-faint",
    "w-burnt-out"
   ],
-  "pattern": "p-is-it-just-me-or"
+  "pattern": "p-im-thinking-of"
  },
  {
-  "day": 66,
+  "day": 71,
   "domains": [
    "home"
   ],
@@ -1245,6 +1340,23 @@
    "w-air-the-room",
    "w-settle-in"
   ],
-  "pattern": "p-dont-get-me-wrong"
+  "pattern": "p-how-about"
+ },
+ {
+  "day": 72,
+  "domains": [
+   "services"
+  ],
+  "items": [
+   "w-trim",
+   "w-dry-cleaners",
+   "w-council",
+   "w-permit",
+   "w-processing-time",
+   "w-automated-message",
+   "w-extension",
+   "w-certified-translation"
+  ],
+  "pattern": "p-why-dont-we"
  }
 ]
