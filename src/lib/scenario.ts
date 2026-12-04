@@ -12,7 +12,7 @@ import { getFocus } from './weakness';
 import { sessionDay } from './day';
 import { chatJson, fill, type ChatMessage } from './llm';
 import { ensureItem, newItemState, putItem, recordAttempt } from './srs';
-import type { Cefr, ScenarioSkeleton, TwistInfo, TurnNotes } from './types';
+import type { Cefr, Domain, ScenarioSkeleton, TwistInfo, TurnNotes } from './types';
 
 const TWISTS = twistsJson as TwistInfo[];
 const CEFR: Cefr[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -96,6 +96,34 @@ export function systemPrompt(s: ScenarioSkeleton, level: Cefr, targets: string[]
     pattern: getPattern(patternId)?.text ?? '',
     levelRules: (levels as Record<string, string>)[level] ?? '',
   });
+}
+
+// ---------------------------------------------------------------------------
+// Serbest konuşma: tur sınırı yok; "sohbet" modunda olaysız, arkadaşça bir konuşma.
+
+export const FREE_RULES = `
+
+FREE PRACTICE MODE
+- There is no turn limit. Do not end the conversation on your own: keep it going with a follow-up question,
+  a short story of your own or a new related angle when it slows down.
+- Set "done": true only if the learner clearly says goodbye or asks to stop.`;
+
+export function freeChat(domain: Domain, topicEn: string, topicTr: string, level: Cefr, accent: ScenarioSkeleton['persona']['accent']): ScenarioSkeleton {
+  return {
+    id: `FREE-${domain}-${Date.now().toString(36)}`,
+    modality: 'speaking',
+    domain,
+    situation: `İki arkadaş arasında rahat sohbet (topic: ${topicEn})`,
+    userRole: 'kendin',
+    aiRole: 'a friendly, curious English-speaking friend',
+    goal: `${topicTr} hakkında doğal sohbet et: deneyimini ve fikrini anlat, sen de soru sor.`,
+    twist: 'None. Just keep the conversation flowing naturally.',
+    twistType: 'none',
+    cefr: level,
+    functions: [],
+    persona: { speed: 'normal', mood: 'warm and curious', accent },
+    length: 'deep',
+  };
 }
 
 export const OPENING: ChatMessage = {

@@ -657,3 +657,11 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .t-time { display: block; color: var(--muted); font-size: 12px; }
 .weak-dot.k-clip { background: var(--sun); }
 .clip-how .more-scenes { margin-top: 10px; }
+/* Serbest konuşma ve eller serbest */
+.talk-free-btn { border-color: var(--mint-dark); color: var(--mint-dark); margin-bottom: 12px; }
+.free-title { font-weight: 800; font-size: 17px; }
+.free-talk h2 { margin: 14px 0 4px; font-size: 17px; }
+.topic-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+.topic-grid .chip[aria-pressed='true'], .chip.hands-free.on { background: var(--mint); color: #fff; border-color: var(--mint-dark); }
+.hands-free-card { margin-top: 14px; text-align: center; }
+.hands-free-card p { margin: 6px 0 0; }

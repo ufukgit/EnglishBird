@@ -80,6 +80,7 @@ export interface Settings {
   live: boolean; // konuşurken canlı yazı (Whisper'a ara istekler)
   pron: boolean; // telaffuz değerlendirmesi (Gemini, sesin kendisi)
   micMode: 'hold' | 'tap';
+  handsFree?: boolean; // sohbette eller serbest: susunca gönder, cevaptan sonra kendiliğinden dinle
   voice?: 'human' | 'device'; // seslendirme: insan sesi (Worker, Aura) ya da iPhone sesi; yoksa insan sesi
   accent: 'en-US' | 'en-GB' | 'en-AU' | 'en-IN';
   workerUrl: string;

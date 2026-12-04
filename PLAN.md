@@ -114,7 +114,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
 | **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor ✅ | Rapordaki zayıf yönler gözlemle örtüşüyor |
 | **3 · Derinleşme** | Shadowing ✅, perde eğrisi ✅, mikro beceriler ✅, katalog 1.200+ / 1.200+ ✅ (konuşma 1.209 senaryo, dinleme 1.200 metin; 04.12.2026) | — |
-| **4 · Genişleme** | Dizi/film kesitleri ✅ (YouTube gömülü oynatıcı, sahne kataloğu + kesit kütüphanesi; §21) | Worker yeniden dağıtılınca otomatik hazırlama açılır |
+| **4 · Genişleme** | Dizi/film kesitleri ✅ (YouTube gömülü oynatıcı, sahne kataloğu + kesit kütüphanesi; §21), insan sesi ✅ (§22), serbest konuşma + eller serbest ✅ (§23) | Worker yeniden dağıtılınca otomatik hazırlama açılır |
 
 ### Aşama 0 durumu
 
@@ -370,3 +370,18 @@ Test: `tests/e2e-clips.cjs` (sahte YT oynatıcı + yapıştırılmış transkrip
 - Ayarlar → Seslendirme: İnsan sesi (varsayılan) / iPhone sesi, "▶ Sesi dene".
 - Testler: `tests/worker-tts.test.ts` (önbellek, bütçe, MeloTTS, yetki), `tests/e2e-tts.cjs` (çalma, cihaz önbelleği,
   iPhone sesi modu, dinlemede konuşmacı başına ses, hata → iPhone sesi ve bekleme).
+
+## 23. Serbest konuşma ve eller serbest mod (04.12.2026, kullanıcı isteği)
+
+- **Ana ekran → Serbest konuşma** (`#/talk`, `src/screens/FreeTalk.tsx`): tür (Sohbet / Senaryo), konu (12 alan +
+  "Kendi konum"), seviye (A1–C1). **Sohbet:** olaysız arkadaş sohbeti (`freeChat`, senaryo geçmişine yazılmaz);
+  **Senaryo:** seçilen alandan katalog senaryosu. İkisinde de tur sınırı yok (`FREE_RULES`: yapay zekâ konuşmayı
+  kendisi bitirmez, yeni açı/soru getirir). Bitir → analiz, en fazla 3 düzeltme kartı (tekrar kuyruğuna girer).
+- **Eller serbest** (sohbet ekranında ve senaryo kartında, `settings.handsFree`): karşı taraf susunca mikrofon
+  kendiliğinden açılır, sen susunca (1,7 sn) kayıt gönderilir. Whisper'da ses düzeyi Web Audio ile ölçülür
+  (`src/lib/vad.ts`: ilk 0,4 sn ortam gürültüsü, eşik ×3; ≥0,2 sn ses = konuşma); Safari motorunda ara yazı izlenir.
+  9 sn hiç konuşma yoksa kayıt gönderilmeden durur ("Duyamadım. Hazır olunca mikrofona dokun"), kendiliğinden
+  yeniden başlamaz. Ses ölçülemiyorsa (hep sıfır) kayıt yine gönderilir. Yardım istenince dinleme bırakılır,
+  yardım (ve 3–4. kademede seslendirmesi) bitince yeniden dinler. Eller serbestte mikrofon dokun-başlat/bitir.
+- Test: `tests/e2e-free.cjs` (dokunmadan 3 tur, sessizlikte durma, dokununca yine sessizlikle bitme, yardımda
+  duraklama, kapatma, düzeltme kartı, senaryo türü).

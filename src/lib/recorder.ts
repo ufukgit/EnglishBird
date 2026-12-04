@@ -214,6 +214,12 @@ export class WhisperListener {
     })();
   }
 
+  /** Kayıt başladıktan sonra mikrofon akışı (eller serbest modda sessizlik ölçümü için). */
+  async stream(): Promise<MediaStream | null> {
+    await this.starting;
+    return this.recorder ? shared : null;
+  }
+
   async stop(): Promise<HeardResult> {
     await this.starting;
     this.stopped = true;

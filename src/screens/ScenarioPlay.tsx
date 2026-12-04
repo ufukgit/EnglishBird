@@ -11,6 +11,7 @@ import {
   applyAnalysis,
   askHelp,
   askNatural,
+  FREE_RULES,
   OPENING,
   pickScenario,
   rememberScenario,
@@ -22,6 +23,8 @@ import {
 } from '../lib/scenario';
 import { trackPractice } from '../lib/placement';
 import { sfx } from '../lib/sfx';
+import { getSettings, setMeta } from '../lib/db';
+import { primeVad } from '../lib/vad';
 import { humanVoiceForLine, speak, stopSpeaking, type Accent, type HeardResult } from '../lib/voice';
 import { prefetchSpeech } from '../lib/tts';
 import type { Cefr, ScenarioSkeleton, TurnNotes } from '../lib/types';
@@ -46,6 +49,9 @@ interface Props {
   patternId: string;
   length: 'quick' | 'deep';
   onDone: (o: ScenarioOutcome) => void;
+  /** Serbest konuşma: hazır senaryo (sohbet ya da seçilen alandan senaryo), tur sınırı yok. */
+  preset?: ScenarioSkeleton;
+  free?: 'chat' | 'scene';
 }
 
 type Phase = 'loading' | 'nokey' | 'card' | 'chat' | 'analysing' | 'result' | 'error';
@@ -83,7 +89,7 @@ function useSpeechQueue(accent: Accent, setTalking: (b: boolean) => void) {
   return { feed, reset, done };
 }
 
-export default function ScenarioPlay({ level, micMode, domains, todayIds, patternId, length, onDone }: Props) {
+export default function ScenarioPlay({ level, micMode, domains, todayIds, patternId, length, onDone, preset, free }: Props) {
   const [phase, setPhase] = useState<Phase>('loading');
   const [scenario, setScenario] = useState<ScenarioSkeleton | null>(null);
   const [targets, setTargets] = useState<string[]>([]);
@@ -98,6 +104,8 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   const [analysis, setAnalysis] = useState<Analysis | null>(null);
   const [applied, setApplied] = useState<{ spontaneous: string[]; rungUps: number } | null>(null);
   const [error, setError] = useState('');
+  const [handsFree, setHandsFree] = useState(false);
+  const [ready, setReady] = useState(0); // eller serbest: karşı taraf sustu → dinlemeye başla
   const messages = useRef<ChatMessage[]>([]);
   const logRef = useRef<HTMLDivElement>(null);
   const rounds = useRef<ScenarioOutcome['rounds']>([]);
@@ -105,13 +113,14 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   const played = useRef<string[]>([]);
   const accent = (scenario?.persona.accent ?? 'en-US') as Accent;
   const q = useSpeechQueue(accent, setAiTalking);
-  const maxTurns = length === 'deep' ? 12 : 6;
+  const maxTurns = free ? Infinity : length === 'deep' ? 12 : 6;
   const userTurns = turns.filter((t) => t.speaker === 'L').length;
 
   useEffect(() => {
     void (async () => {
+      setHandsFree(!!(await getSettings()).handsFree);
       if (!(await workerConfigured())) return setPhase('nokey');
-      const s = await pickScenario(domains, level, length);
+      const s = preset ?? (await pickScenario(domains, level, length));
       setScenario(s);
       setTargets(await targetItems(todayIds));
       setPhase('card');
@@ -149,6 +158,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
       }
       setAiText(reply);
       q.feed(reply, true);
+      void q.done().then(() => setReady((k) => k + 1));
       messages.current.push({ role: 'assistant', content: JSON.stringify({ reply }) });
       setTurns((ts) => {
         const copy = [...ts];
@@ -172,7 +182,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   async function start() {
     if (!scenario) return;
     played.current.push(scenario.id);
-    messages.current = [{ role: 'system', content: systemPrompt(scenario, level, targets, patternId) }, OPENING];
+    messages.current = [{ role: 'system', content: systemPrompt(scenario, level, targets, patternId) + (free ? FREE_RULES : '') }, OPENING];
     setTurns([]);
     setDone(false);
     setPhase('chat');
@@ -207,10 +217,11 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
       const lastAi = [...turns].reverse().find((t) => t.speaker === 'A')?.text ?? '';
       const text = await askHelp(scenario, level, lvl, lastAi, turkish);
       setHelp({ level: lvl, text, loading: false });
-      if (lvl >= 3) void speak(text, { accent });
+      if (lvl >= 3) await speak(text, { accent });
     } catch (e) {
       setHelp({ level: lvl, text: (e as Error).message, loading: false });
     }
+    setReady((k) => k + 1); // eller serbest: yardımdan sonra yeniden dinle
   }
 
   async function moreNatural(i: number) {
@@ -250,7 +261,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
         setApplied(r);
         if (a.goalAchieved) sfx.correct();
       }
-      await rememberScenario(scenario, !!a?.goalAchieved, a?.twistHandled, ls.filter((t) => t.help > 0).length);
+      if (free !== 'chat') await rememberScenario(scenario, !!a?.goalAchieved, a?.twistHandled, ls.filter((t) => t.help > 0).length);
       if (a) await trackPractice('speak', a.goalAchieved ? 1 : 0);
       setAnalysis(a);
       setPhase('result');
@@ -284,6 +295,13 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
     setApplied(null);
     setNatural({});
     setPhase('card');
+  }
+
+  async function toggleHandsFree(on: boolean) {
+    primeVad(); // dokunuş anında: iOS'ta ses ölçümü için bağlamı aç
+    setHandsFree(on);
+    if (on && !waiting && !aiTalking) setReady((k) => k + 1); // açınca hemen dinlemeye başla
+    await setMeta('settings', { ...(await getSettings()), handsFree: on });
   }
 
   // ---------- Görünüm ----------
@@ -327,7 +345,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   if (phase === 'card')
     return (
       <div className="step">
-        <Bird mood="happy" size={64} say={rounds.current.length ? 'İkinci tur!' : 'Senaryo!'} />
+        <Bird mood="happy" size={64} say={free === 'chat' ? 'Sohbet!' : rounds.current.length ? 'İkinci tur!' : 'Senaryo!'} />
         <div className="scenario-card pop">
           <Character seed={scenario.aiRole} prop={prop} size={96} />
           <div>
@@ -341,7 +359,11 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
             <p className="value">{scenario.aiRole}</p>
           </div>
         </div>
-        <p className="muted small center">Bilmediğin bir şey olacak. Dinle ve uyum sağla.</p>
+        <p className="muted small center">
+          {free === 'chat' ? 'Tur sınırı yok: istediğin kadar konuş, bitince "Bitir"e bas.' : 'Bilmediğin bir şey olacak. Dinle ve uyum sağla.'}
+          {free === 'scene' && ' Tur sınırı yok.'}
+        </p>
+        <HandsFreeToggle on={handsFree} set={toggleHandsFree} />
         <div className="footer">
           <button className="primary go" onClick={() => void start()}>
             Başla
@@ -411,13 +433,24 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
         )}
 
         <div className="footer">
-          {!done && !askTurkish && <TalkButton mode={micMode} onResult={(h) => void onHeard(h)} disabled={waiting} />}
+          {!done && !askTurkish && (
+            <TalkButton
+              mode={handsFree ? 'tap' : micMode}
+              onResult={(h) => void onHeard(h)}
+              disabled={waiting}
+              auto={handsFree ? ready : 0}
+              pause={help.loading}
+            />
+          )}
           <div className="row center">
             {!done && help.level < 4 && !askTurkish && (
               <button className="chip" onClick={() => void nextHelp()} disabled={waiting || help.loading}>
                 <Icon name="bulb" size={18} /> {['İpucu', 'Başlangıç', 'Türkçe söyle', 'Tam cümle'][help.level]}
               </button>
             )}
+            <button className={`chip hands-free${handsFree ? ' on' : ''}`} aria-pressed={handsFree} onClick={() => toggleHandsFree(!handsFree)}>
+              🎧 Eller serbest
+            </button>
             <button className={done ? 'primary go' : 'chip'} onClick={() => void finish()} disabled={waiting}>
               {done ? 'Sonucu gör' : 'Bitir'}
             </button>
@@ -436,11 +469,15 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
 
   // result
   const a = analysis;
-  const canSecond = rounds.current.length < 2 && !!secondRound(scenario);
+  const canSecond = free !== 'chat' && rounds.current.length < 2 && !!secondRound(scenario);
   const r = rounds.current;
   return (
     <div className="step">
-      <Bird mood={a?.goalAchieved ? 'happy' : 'sad'} size={72} say={a?.goalAchieved ? 'Amaç tamam!' : 'Amaç olmadı'} />
+      {free === 'chat' ? (
+        <Bird mood="happy" size={72} say={`${turns.filter((t) => t.speaker === 'L').length} kez konuştun!`} />
+      ) : (
+        <Bird mood={a?.goalAchieved ? 'happy' : 'sad'} size={72} say={a?.goalAchieved ? 'Amaç tamam!' : 'Amaç olmadı'} />
+      )}
       {r.length === 2 && (
         <div className="card small">
           <b>1. tur → 2. tur:</b> {Math.round(r[0].speakingMs / 1000)} sn → {Math.round(r[1].speakingMs / 1000)} sn konuşma · yardım {r[0].helpTurns} → {r[1].helpTurns}
@@ -484,6 +521,17 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
           Devam
         </button>
       </div>
+    </div>
+  );
+}
+
+function HandsFreeToggle({ on, set }: { on: boolean; set: (on: boolean) => void }) {
+  return (
+    <div className="hands-free-card">
+      <button className={`chip hands-free${on ? ' on' : ''}`} aria-pressed={on} onClick={() => set(!on)}>
+        🎧 Eller serbest: {on ? 'açık' : 'kapalı'}
+      </button>
+      <p className="muted small">Açıkken düğmeye basmazsın: sen susunca gönderilir, cevaptan sonra mikrofon kendiliğinden açılır.</p>
     </div>
   );
 }

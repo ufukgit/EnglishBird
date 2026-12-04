@@ -8,6 +8,7 @@ export interface ListenerLike {
   start(): void;
   stop(): Promise<HeardResult>;
   abort(): void;
+  stream?(): Promise<MediaStream | null>; // yalnızca Whisper
 }
 
 let engine: AsrEngine = 'safari';

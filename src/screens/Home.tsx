@@ -27,7 +27,7 @@ interface HomeData {
   listen: string;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips' | 'talk') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -130,6 +130,11 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
           <small>~12 dk</small>
         </button>
       )}
+      <button className="secondary listen-btn talk-free-btn" onClick={() => start('talk')}>
+        <Icon name="mic" size={28} />
+        Serbest konuşma
+        <small>tur sınırı yok</small>
+      </button>
       <div className="ear-row">
         <button className="secondary listen-btn" onClick={() => start('listen')}>
           <Icon name="ear" size={28} />
