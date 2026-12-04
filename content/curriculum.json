@@ -768,6 +768,25 @@
  {
   "day": 41,
   "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-rude",
+   "w-shout",
+   "w-argue",
+   "w-argument",
+   "w-calm-down",
+   "w-hurt-my-feelings",
+   "w-thats-not-what-i-meant",
+   "w-i-didnt-mean-to",
+   "w-forgive",
+   "w-take-responsibility"
+  ],
+  "pattern": "p-just-to-be-clear"
+ },
+ {
+  "day": 42,
+  "domains": [
    "food"
   ],
   "items": [
@@ -782,10 +801,10 @@
    "w-on-a-diet",
    "w-to-share"
   ],
-  "pattern": "p-just-to-be-clear"
+  "pattern": "p-thanks-but-im-good"
  },
  {
-  "day": 42,
+  "day": 43,
   "domains": [
    "shopping"
   ],
@@ -801,10 +820,10 @@
    "w-waste-money",
    "w-price-tag"
   ],
-  "pattern": "p-thanks-but-im-good"
+  "pattern": "p-what-i-mean-is"
  },
  {
-  "day": 43,
+  "day": 44,
   "domains": [
    "transport"
   ],
@@ -820,10 +839,10 @@
    "w-meter",
    "w-slow-down"
   ],
-  "pattern": "p-what-i-mean-is"
+  "pattern": "p-as-far-as-i-know"
  },
  {
-  "day": 44,
+  "day": 45,
   "domains": [
    "travel"
   ],
@@ -839,10 +858,10 @@
    "w-fully-booked",
    "w-visa"
   ],
-  "pattern": "p-as-far-as-i-know"
+  "pattern": "p-i-wish-i-could"
  },
  {
-  "day": 45,
+  "day": 46,
   "domains": [
    "health"
   ],
@@ -858,10 +877,10 @@
    "w-blocked-nose",
    "w-sneeze"
   ],
-  "pattern": "p-i-wish-i-could"
+  "pattern": "p-i-should-have"
  },
  {
-  "day": 46,
+  "day": 47,
   "domains": [
    "home"
   ],
@@ -877,10 +896,10 @@
    "w-iron",
    "w-fold"
   ],
-  "pattern": "p-i-should-have"
+  "pattern": "p-its-up-to-you"
  },
  {
-  "day": 47,
+  "day": 48,
   "domains": [
    "services"
   ],
@@ -896,10 +915,10 @@
    "w-set-up",
    "w-estimate"
   ],
-  "pattern": "p-its-up-to-you"
+  "pattern": "p-what-have-you-been-up-to"
  },
  {
-  "day": 48,
+  "day": 49,
   "domains": [
    "work"
   ],
@@ -915,10 +934,10 @@
    "w-trial-period",
    "w-client"
   ],
-  "pattern": "p-what-have-you-been-up-to"
+  "pattern": "p-i-cant-believe"
  },
  {
-  "day": 49,
+  "day": 50,
   "domains": [
    "social"
   ],
@@ -934,10 +953,10 @@
    "w-grab-a-coffee",
    "w-get-together"
   ],
-  "pattern": "p-i-cant-believe"
+  "pattern": "p-speaking-of"
  },
  {
-  "day": 50,
+  "day": 51,
   "domains": [
    "phone"
   ],
@@ -953,10 +972,29 @@
    "w-username",
    "w-sign-up"
   ],
-  "pattern": "p-speaking-of"
+  "pattern": "p-would-it-be-possible-to"
  },
  {
-  "day": 51,
+  "day": 52,
+  "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-none-of-your-business",
+   "w-let-me-finish",
+   "w-interrupt",
+   "w-trust",
+   "w-row",
+   "w-fall-out",
+   "w-make-up",
+   "w-get-on-my-nerves",
+   "w-fed-up",
+   "w-lose-my-temper"
+  ],
+  "pattern": "p-im-not-really-into"
+ },
+ {
+  "day": 53,
   "domains": [
    "food"
   ],
@@ -972,10 +1010,10 @@
    "w-rare",
    "w-sour"
   ],
-  "pattern": "p-would-it-be-possible-to"
+  "pattern": "p-the-good-thing-is"
  },
  {
-  "day": 52,
+  "day": 54,
   "domains": [
    "shopping"
   ],
@@ -991,10 +1029,10 @@
    "w-loyalty-card",
    "w-voucher"
   ],
-  "pattern": "p-im-not-really-into"
+  "pattern": "p-its-no-big-deal"
  },
  {
-  "day": 53,
+  "day": 55,
   "domains": [
    "transport"
   ],
@@ -1010,10 +1048,10 @@
    "w-strike",
    "w-in-time"
   ],
-  "pattern": "p-the-good-thing-is"
+  "pattern": "p-its-not-that-its-just-that"
  },
  {
-  "day": 54,
+  "day": 56,
   "domains": [
    "travel"
   ],
@@ -1029,10 +1067,10 @@
    "w-currency",
    "w-exchange-rate"
   ],
-  "pattern": "p-its-no-big-deal"
+  "pattern": "p-to-be-fair"
  },
  {
-  "day": 55,
+  "day": 57,
   "domains": [
    "health"
   ],
@@ -1048,10 +1086,10 @@
    "w-contact-lenses",
    "w-eye-test"
   ],
-  "pattern": "p-its-not-that-its-just-that"
+  "pattern": "p-no-wonder"
  },
  {
-  "day": 56,
+  "day": 58,
   "domains": [
    "home"
   ],
@@ -1067,10 +1105,10 @@
    "w-freezing",
    "w-power-cut"
   ],
-  "pattern": "p-to-be-fair"
+  "pattern": "p-ive-been-meaning-to"
  },
  {
-  "day": 57,
+  "day": 59,
   "domains": [
    "services"
   ],
@@ -1086,10 +1124,10 @@
    "w-documents",
    "w-waiting-list"
   ],
-  "pattern": "p-no-wonder"
+  "pattern": "p-are-you-up-for"
  },
  {
-  "day": 58,
+  "day": 60,
   "domains": [
    "work"
   ],
@@ -1105,10 +1143,10 @@
    "w-target",
    "w-achieve"
   ],
-  "pattern": "p-ive-been-meaning-to"
+  "pattern": "p-you-might-want-to"
  },
  {
-  "day": 59,
+  "day": 61,
   "domains": [
    "social"
   ],
@@ -1124,10 +1162,10 @@
    "w-engaged",
    "w-gossip"
   ],
-  "pattern": "p-are-you-up-for"
+  "pattern": "p-i-cant-help"
  },
  {
-  "day": 60,
+  "day": 62,
   "domains": [
    "phone"
   ],
@@ -1143,10 +1181,29 @@
    "w-bluetooth",
    "w-mobile-data"
   ],
-  "pattern": "p-you-might-want-to"
+  "pattern": "p-let-me-get-this-straight"
  },
  {
-  "day": 61,
+  "day": 63,
+  "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-take-it-personally",
+   "w-my-bad",
+   "w-i-take-it-back",
+   "w-apology-accepted",
+   "w-talk-it-through",
+   "w-meet-halfway",
+   "w-give-in",
+   "w-stand-up-for",
+   "w-criticize",
+   "w-accuse"
+  ],
+  "pattern": "p-i-think-ill-pass"
+ },
+ {
+  "day": 64,
   "domains": [
    "food"
   ],
@@ -1162,10 +1219,10 @@
    "w-dig-in",
    "w-food-poisoning"
   ],
-  "pattern": "p-i-cant-help"
+  "pattern": "p-can-i-get-back-to-you-on-that"
  },
  {
-  "day": 62,
+  "day": 65,
   "domains": [
    "shopping"
   ],
@@ -1181,10 +1238,10 @@
    "w-reasonable",
    "w-suits-you"
   ],
-  "pattern": "p-let-me-get-this-straight"
+  "pattern": "p-is-it-just-me-or"
  },
  {
-  "day": 63,
+  "day": 66,
   "domains": [
    "transport"
   ],
@@ -1200,10 +1257,10 @@
    "w-walking-distance",
    "w-taxi-rank"
   ],
-  "pattern": "p-i-think-ill-pass"
+  "pattern": "p-dont-get-me-wrong"
  },
  {
-  "day": 64,
+  "day": 67,
   "domains": [
    "travel"
   ],
@@ -1219,10 +1276,10 @@
    "w-get-around",
    "w-whats-worth-seeing"
   ],
-  "pattern": "p-can-i-get-back-to-you-on-that"
+  "pattern": "p-not-to-mention"
  },
  {
-  "day": 65,
+  "day": 68,
   "domains": [
    "health"
   ],
@@ -1238,10 +1295,10 @@
    "w-walk-in-clinic",
    "w-a-e"
   ],
-  "pattern": "p-is-it-just-me-or"
+  "pattern": "p-is-it-okay-if-i"
  },
  {
-  "day": 66,
+  "day": 69,
   "domains": [
    "home"
   ],
@@ -1257,10 +1314,10 @@
    "w-neighbourhood",
    "w-house-rules"
   ],
-  "pattern": "p-dont-get-me-wrong"
+  "pattern": "p-id-like-to"
  },
  {
-  "day": 67,
+  "day": 70,
   "domains": [
    "services"
   ],
@@ -1276,10 +1333,10 @@
    "w-recorded-delivery",
    "w-courier"
   ],
-  "pattern": "p-not-to-mention"
+  "pattern": "p-im-thinking-of"
  },
  {
-  "day": 68,
+  "day": 71,
   "domains": [
    "work"
   ],
@@ -1295,10 +1352,10 @@
    "w-brainstorm",
    "w-sum-up"
   ],
-  "pattern": "p-is-it-okay-if-i"
+  "pattern": "p-how-about"
  },
  {
-  "day": 69,
+  "day": 72,
   "domains": [
    "social"
   ],
@@ -1314,10 +1371,10 @@
    "w-chat",
    "w-likewise"
   ],
-  "pattern": "p-id-like-to"
+  "pattern": "p-why-dont-we"
  },
  {
-  "day": 70,
+  "day": 73,
   "domains": [
    "phone"
   ],
@@ -1333,10 +1390,29 @@
    "w-back-up",
    "w-reset"
   ],
-  "pattern": "p-im-thinking-of"
+  "pattern": "p-it-looks-like"
  },
  {
-  "day": 71,
+  "day": 74,
+  "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-deny",
+   "w-keep-out-of-it",
+   "w-cross-the-line",
+   "w-i-hear-you",
+   "w-that-came-out-wrong",
+   "w-hear-me-out",
+   "w-raise-your-voice",
+   "w-tense",
+   "w-behind-my-back",
+   "w-let-someone-down"
+  ],
+  "pattern": "p-sorry-to-bother-you-but"
+ },
+ {
+  "day": 75,
   "domains": [
    "food"
   ],
@@ -1352,10 +1428,10 @@
    "w-recipe",
    "w-chop"
   ],
-  "pattern": "p-how-about"
+  "pattern": "p-im-afraid"
  },
  {
-  "day": 72,
+  "day": 76,
   "domains": [
    "shopping"
   ],
@@ -1371,10 +1447,10 @@
    "w-shipping",
    "w-store-credit"
   ],
-  "pattern": "p-why-dont-we"
+  "pattern": "p-the-problem-is"
  },
  {
-  "day": 73,
+  "day": 77,
   "domains": [
    "transport"
   ],
@@ -1390,10 +1466,10 @@
    "w-pull-over",
    "w-tow"
   ],
-  "pattern": "p-it-looks-like"
+  "pattern": "p-id-love-to-but"
  },
  {
-  "day": 74,
+  "day": 78,
   "domains": [
    "travel"
   ],
@@ -1409,10 +1485,10 @@
    "w-overweight",
    "w-tourist-trap"
   ],
-  "pattern": "p-sorry-to-bother-you-but"
+  "pattern": "p-let-me-think-about-it"
  },
  {
-  "day": 75,
+  "day": 79,
   "domains": [
    "health"
   ],
@@ -1428,10 +1504,10 @@
    "w-shiver",
    "w-anxious"
   ],
-  "pattern": "p-im-afraid"
+  "pattern": "p-i-have-no-idea"
  },
  {
-  "day": 76,
+  "day": 80,
   "domains": [
    "home"
   ],
@@ -1447,10 +1523,10 @@
    "w-dripping-tap",
    "w-handyman"
   ],
-  "pattern": "p-the-problem-is"
+  "pattern": "p-how-did-go"
  },
  {
-  "day": 77,
+  "day": 81,
   "domains": [
    "services"
   ],
@@ -1466,10 +1542,10 @@
    "w-get-a-quote",
    "w-enquiry"
   ],
-  "pattern": "p-id-love-to-but"
+  "pattern": "p-that-sounds"
  },
  {
-  "day": 78,
+  "day": 82,
   "domains": [
    "work"
   ],
@@ -1485,10 +1561,10 @@
    "w-performance-review",
    "w-multitask"
   ],
-  "pattern": "p-let-me-think-about-it"
+  "pattern": "p-im-calling-about"
  },
  {
-  "day": 79,
+  "day": 83,
   "domains": [
    "social"
   ],
@@ -1504,10 +1580,10 @@
    "w-outgoing",
    "w-ex"
   ],
-  "pattern": "p-i-have-no-idea"
+  "pattern": "p-im-on-my-way"
  },
  {
-  "day": 80,
+  "day": 84,
   "domains": [
    "phone"
   ],
@@ -1523,10 +1599,29 @@
    "w-roaming",
    "w-pay-as-you-go"
   ],
-  "pattern": "p-how-did-go"
+  "pattern": "p-whats-the-best-way-to"
  },
  {
-  "day": 81,
+  "day": 85,
+  "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-keep-your-word",
+   "w-unacceptable",
+   "w-resolve",
+   "w-regret",
+   "w-grumpy",
+   "w-moody",
+   "w-walk-out",
+   "w-cool-off",
+   "w-overreact",
+   "w-out-of-line"
+  ],
+  "pattern": "p-dont-worry-about-it"
+ },
+ {
+  "day": 86,
   "domains": [
    "food"
   ],
@@ -1540,10 +1635,10 @@
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-that-sounds"
+  "pattern": "p-would-you-like-me-to"
  },
  {
-  "day": 82,
+  "day": 87,
   "domains": [
    "shopping"
   ],
@@ -1557,10 +1652,10 @@
    "w-stock-up-on",
    "w-genuine"
   ],
-  "pattern": "p-im-calling-about"
+  "pattern": "p-i-was-wondering-if"
  },
  {
-  "day": 83,
+  "day": 88,
   "domains": [
    "transport"
   ],
@@ -1574,10 +1669,10 @@
    "w-reverse",
    "w-dent"
   ],
-  "pattern": "p-im-on-my-way"
+  "pattern": "p-would-you-mind"
  },
  {
-  "day": 84,
+  "day": 89,
   "domains": [
    "travel"
   ],
@@ -1591,10 +1686,10 @@
    "w-all-inclusive",
    "w-off-the-beaten-track"
   ],
-  "pattern": "p-whats-the-best-way-to"
+  "pattern": "p-do-you-happen-to-know"
  },
  {
-  "day": 85,
+  "day": 90,
   "domains": [
    "health"
   ],
@@ -1608,10 +1703,10 @@
    "w-feel-faint",
    "w-burnt-out"
   ],
-  "pattern": "p-dont-worry-about-it"
+  "pattern": "p-could-you-possibly"
  },
  {
-  "day": 86,
+  "day": 91,
   "domains": [
    "home"
   ],
@@ -1625,10 +1720,10 @@
    "w-air-the-room",
    "w-settle-in"
   ],
-  "pattern": "p-would-you-like-me-to"
+  "pattern": "p-is-there-any-way"
  },
  {
-  "day": 87,
+  "day": 92,
   "domains": [
    "services"
   ],
@@ -1642,10 +1737,10 @@
    "w-extension",
    "w-certified-translation"
   ],
-  "pattern": "p-i-was-wondering-if"
+  "pattern": "p-i-see-what-you-mean-but"
  },
  {
-  "day": 88,
+  "day": 93,
   "domains": [
    "work"
   ],
@@ -1659,10 +1754,10 @@
    "w-loop-in",
    "w-delegate"
   ],
-  "pattern": "p-would-you-mind"
+  "pattern": "p-im-not-sure-thats"
  },
  {
-  "day": 89,
+  "day": 94,
   "domains": [
    "social"
   ],
@@ -1676,10 +1771,10 @@
    "w-stand-someone-up",
    "w-acquaintance"
   ],
-  "pattern": "p-do-you-happen-to-know"
+  "pattern": "p-thats-a-good-point-but"
  },
  {
-  "day": 90,
+  "day": 95,
   "domains": [
    "phone"
   ],
@@ -1693,6 +1788,23 @@
    "w-scam-call",
    "w-scroll"
   ],
-  "pattern": "p-could-you-possibly"
+  "pattern": "p-i-was-going-to-but"
+ },
+ {
+  "day": 96,
+  "domains": [
+   "conflict"
+  ],
+  "items": [
+   "w-hold-a-grudge",
+   "w-clear-the-air",
+   "w-back-down",
+   "w-with-all-due-respect",
+   "w-heated",
+   "w-escalate",
+   "w-snap-at",
+   "w-water-under-the-bridge"
+  ],
+  "pattern": "p-i-ended-up"
  }
 ]

@@ -12409,6 +12409,1978 @@
    }
   ]
  },
+ "w-argue": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına küçük şeyler için tartışmanın anlamsız olduğunu söyle.",
+    "en": "There's no point arguing about little things."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's not argue.",
+    "bad": "Let's not make argue.",
+    "whyTr": "Tartışmak = argue."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They always ___ about money.",
+    "options": [
+     "argue",
+     "discuss",
+     "fight about"
+    ],
+    "answer": "argue",
+    "whyTr": "Argue about."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We discussed very angry.",
+    "right": "We argued.",
+    "whyTr": "Discuss = görüşmek (sakin)."
+   }
+  ]
+ },
+ "w-argument": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tartışmanın nasıl başladığını hatırlamadığını söyle.",
+    "en": "I can't even remember how the argument started."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We had an argument.",
+    "bad": "We made an argument.",
+    "whyTr": "Tartışma yaşamak = have an argument."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ a big argument.",
+    "options": [
+     "had",
+     "made",
+     "did"
+    ],
+    "answer": "had",
+    "whyTr": "Have an argument."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We did a fight with words.",
+    "right": "We had an argument.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-row": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dünkü kavgayı unutmayı önerdiğini söyle.",
+    "en": "Let's forget about yesterday's row."
+   }
+  ],
+  "natural": [
+   {
+    "good": "They had a row.",
+    "bad": "They had a raw.",
+    "whyTr": "Row (kavga) \"rau\" diye okunur."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What was the ___ about?",
+    "options": [
+     "row",
+     "raw",
+     "roll"
+    ],
+    "answer": "row",
+    "whyTr": "Row."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "They made a big fight words.",
+    "right": "They had a big row.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-fall-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iki iş arkadaşının neden küstüğünü sor.",
+    "en": "Why did those two fall out?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We fell out.",
+    "bad": "We fell down.",
+    "whyTr": "Araları bozulmak = fall out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They fell ___ over the will.",
+    "options": [
+     "out",
+     "off",
+     "down"
+    ],
+    "answer": "out",
+    "whyTr": "Fall out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We are angry with each other since months.",
+    "right": "We fell out months ago.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-make-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kavgadan sonra barıştığınızı söyle.",
+    "en": "We had a row, but we've made up now."
+   }
+  ],
+  "natural": [
+   {
+    "good": "They've made up.",
+    "bad": "They've made peace up.",
+    "whyTr": "Barışmak = make up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you two made ___?",
+    "options": [
+     "up",
+     "it",
+     "peace"
+    ],
+    "answer": "up",
+    "whyTr": "Make up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made peace with my sister.",
+    "right": "My sister and I made up.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-on-my-nerves": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli telefona bakmasının sinirini bozduğunu söyle.",
+    "en": "It gets on my nerves when you're always on your phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's getting on my nerves.",
+    "bad": "It's touching my nerves.",
+    "whyTr": "Sinir bozmak = get on my nerves."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "His jokes get ___ my nerves.",
+    "options": [
+     "on",
+     "to",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "Get on my nerves."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He is touching my nerve.",
+    "right": "He's getting on my nerves.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-fed-up": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına bulaşıkları hep senin yıkamandan bıktığını söyle.",
+    "en": "I'm fed up with always doing the dishes."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm fed up with it.",
+    "bad": "I'm fed up from it.",
+    "whyTr": "Fed up with."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm fed up ___ waiting.",
+    "options": [
+     "with",
+     "of",
+     "from"
+    ],
+    "answer": "with",
+    "whyTr": "Fed up with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm bored of this situation angry.",
+    "right": "I'm fed up with this.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-lose-my-temper": {
+  "sayIt": [
+   {
+    "tr": "Çocuğuna bağırdığın için, öfkeni kaybettiğin için özür dile.",
+    "en": "I'm sorry I lost my temper with you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I lost my temper.",
+    "bad": "I lost my nerves.",
+    "whyTr": "Öfkeyi kaybetmek = lose your temper."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't ___ your temper.",
+    "options": [
+     "lose",
+     "loose",
+     "miss"
+    ],
+    "answer": "lose",
+    "whyTr": "Lose."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I lost my control angry.",
+    "right": "I lost my temper.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-calm-down": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bağırmanın işe yaramayacağını, sakin olmasını söyle.",
+    "en": "Shouting won't help. Try to calm down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's calm down.",
+    "bad": "Let's make calm.",
+    "whyTr": "Sakinleşmek = calm down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take a breath and calm ___.",
+    "options": [
+     "down",
+     "up",
+     "off"
+    ],
+    "answer": "down",
+    "whyTr": "Calm down."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Be calm down.",
+    "right": "Calm down.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-overreact": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aşırı tepki vermediğini, haklı olduğunu söyle.",
+    "en": "I'm not overreacting. I've got every right to be upset."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You're overreacting.",
+    "bad": "You're over-reacting too much.",
+    "whyTr": "Aşırı tepki = overreact."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I think you're ___ a bit.",
+    "options": [
+     "overreacting",
+     "overacting",
+     "reacting over"
+    ],
+    "answer": "overreacting",
+    "whyTr": "Overreact."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You give too much reaction.",
+    "right": "You're overreacting.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-take-it-personally": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına geri bildirimin kişisel olmadığını söyle.",
+    "en": "It's not personal. Please don't take it personally."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't take it personally.",
+    "bad": "Don't take it personal on you.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Try not to take it ___.",
+    "options": [
+     "personally",
+     "personal",
+     "person"
+    ],
+    "answer": "personally",
+    "whyTr": "Zarf."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't take it to yourself.",
+    "right": "Don't take it personally.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hurt-my-feelings": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onun kalbini kırmak istemediğini söyle.",
+    "en": "I never wanted to hurt your feelings."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You hurt my feelings.",
+    "bad": "You broke my heart feelings.",
+    "whyTr": "Kalp kırmak = hurt someone's feelings."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He really ___ her feelings.",
+    "options": [
+     "hurt",
+     "broke",
+     "damaged"
+    ],
+    "answer": "hurt",
+    "whyTr": "Hurt (geçmiş de hurt)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You broke my heart with that word.",
+    "right": "You hurt my feelings.",
+    "whyTr": "Kalp kırmak (gündelik) = hurt feelings."
+   }
+  ]
+ },
+ "w-rude": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onun sözünü kestiğin için kaba olduğunu düşündüğünü ve özür dilediğini söyle.",
+    "en": "Sorry, that was rude of me to interrupt."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That was rude of him.",
+    "bad": "That was rude from him.",
+    "whyTr": "Rude of."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's ___ to stare.",
+    "options": [
+     "rude",
+     "rudeness",
+     "rudely"
+    ],
+    "answer": "rude",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He is very impolite man rude.",
+    "right": "He's really rude.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-out-of-line": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dün gece haddini aştığını kabul ettiğini söyle.",
+    "en": "I was out of line last night. I'm sorry."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That was out of line.",
+    "bad": "That was off line.",
+    "whyTr": "Haddi aşmak = out of line."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Your comment was way out of ___.",
+    "options": [
+     "line",
+     "place",
+     "order"
+    ],
+    "answer": "line",
+    "whyTr": "Out of line."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You passed your limit.",
+    "right": "You were out of line.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-thats-not-what-i-meant": {
+  "sayIt": [
+   {
+    "tr": "Toplantıda sözlerinin yanlış anlaşıldığını, öyle demek istemediğini söyle.",
+    "en": "Sorry, that's not what I meant. Let me explain."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's not what I meant.",
+    "bad": "That's not what I wanted to say mean.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's not what I ___.",
+    "options": [
+     "meant",
+     "mean",
+     "said meant"
+    ],
+    "answer": "meant",
+    "whyTr": "Meant."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I didn't want to say this.",
+    "right": "That's not what I meant.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-didnt-mean-to": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşının bardağını kırınca bilerek yapmadığını söyle.",
+    "en": "Sorry! I didn't mean to."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I didn't mean to.",
+    "bad": "I didn't want it to.",
+    "whyTr": "Kasıtsız = didn't mean to."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I didn't mean ___ hurt you.",
+    "options": [
+     "to",
+     "for",
+     "that"
+    ],
+    "answer": "to",
+    "whyTr": "Mean to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I didn't do it with purpose.",
+    "right": "I didn't mean to. / I didn't do it on purpose.",
+    "whyTr": "On purpose."
+   }
+  ]
+ },
+ "w-my-bad": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış kişiye mesaj attığın için \"benim hatam\" de.",
+    "en": "My bad, that message wasn't for you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My bad!",
+    "bad": "My wrong!",
+    "whyTr": "Samimi: my bad."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Oops, my ___!",
+    "options": [
+     "bad",
+     "mistake bad",
+     "fault bad"
+    ],
+    "answer": "bad",
+    "whyTr": "My bad."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's my mistake bad.",
+    "right": "My bad.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-take-it-back": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aptalca dediğin için sözünü geri aldığını söyle.",
+    "en": "I take back what I said. It wasn't stupid."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I take it back.",
+    "bad": "I get it back.",
+    "whyTr": "Sözü geri almak = take back."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I take ___ what I said.",
+    "options": [
+     "back",
+     "off",
+     "away"
+    ],
+    "answer": "back",
+    "whyTr": "Take back."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I return my word.",
+    "right": "I take it back.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-apology-accepted": {
+  "sayIt": [
+   {
+    "tr": "Özür dileyen iş arkadaşına özrünü kabul ettiğini ve sorun olmadığını söyle.",
+    "en": "Apology accepted. Don't worry about it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Apology accepted.",
+    "bad": "Sorry accepted.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Apology ___.",
+    "options": [
+     "accepted",
+     "taken",
+     "received"
+    ],
+    "answer": "accepted",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I accept your sorry.",
+    "right": "Apology accepted.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-forgive": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni affedip affedemeyeceğini sor.",
+    "en": "Can you ever forgive me?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Forgive me.",
+    "bad": "Excuse me for.",
+    "whyTr": "Affetmek = forgive."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll never ___ him for that.",
+    "options": [
+     "forgive",
+     "forget",
+     "excuse"
+    ],
+    "answer": "forgive",
+    "whyTr": "Forgive for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Sorry me.",
+    "right": "Forgive me.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hold-a-grudge": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yıllar önceki olay için hâlâ kin tutmamasını söyle.",
+    "en": "Don't hold a grudge about something from years ago."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She holds grudges.",
+    "bad": "She keeps hate.",
+    "whyTr": "Kin tutmak = hold a grudge."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's still ___ a grudge.",
+    "options": [
+     "holding",
+     "keeping in",
+     "taking"
+    ],
+    "answer": "holding",
+    "whyTr": "Hold a grudge."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I keep anger to him.",
+    "right": "I'm holding a grudge against him.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-clear-the-air": {
+  "sayIt": [
+   {
+    "tr": "Ekibe toplantıdaki gerginlikten sonra konuşup havayı temizlemeyi öner.",
+    "en": "After that tense meeting, we should clear the air."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's clear the air.",
+    "bad": "Let's clean the air.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We had a chat to clear the ___.",
+    "options": [
+     "air",
+     "sky",
+     "room"
+    ],
+    "answer": "air",
+    "whyTr": "Clear the air."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's clean the bad mood.",
+    "right": "Let's clear the air.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-talk-it-through": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesajla değil yüz yüze konuşarak çözmeyi öner.",
+    "en": "Let's talk it through face to face, not by text."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We talked it through.",
+    "bad": "We talked it over through.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's talk it ___.",
+    "options": [
+     "through",
+     "over to",
+     "out off"
+    ],
+    "answer": "through",
+    "whyTr": "Talk it through."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's solve it with talking.",
+    "right": "Let's talk it through.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-meet-halfway": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına temizlik konusunda ortada buluşmayı öner.",
+    "en": "Can we meet halfway on the cleaning?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's meet halfway.",
+    "bad": "Let's meet in the half.",
+    "whyTr": "Uzlaşmak = meet halfway."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll meet you ___.",
+    "options": [
+     "halfway",
+     "half",
+     "middle"
+    ],
+    "answer": "halfway",
+    "whyTr": "Halfway."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's find middle point.",
+    "right": "Let's meet halfway.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-give-in": {
+  "sayIt": [
+   {
+    "tr": "Çocuğuna ağlasa da pes etmeyeceğini söyle.",
+    "en": "Crying won't work. I'm not giving in."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I gave in.",
+    "bad": "I gave up in.",
+    "whyTr": "Boyun eğmek = give in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "In the end, she gave ___.",
+    "options": [
+     "in",
+     "up to",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "Give in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I accepted to lose.",
+    "right": "I gave in.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-stand-up-for": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kendini savunması gerektiğini söyle.",
+    "en": "You need to stand up for yourself."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Stand up for yourself.",
+    "bad": "Stand up yourself.",
+    "whyTr": "Stand up for."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She stood up ___ her friend.",
+    "options": [
+     "for",
+     "to",
+     "with"
+    ],
+    "answer": "for",
+    "whyTr": "Stand up for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Defend for yourself.",
+    "right": "Stand up for yourself.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-back-down": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış olduğunu bilse bile geri adım atmadığını söyle.",
+    "en": "He never backs down, even when he's wrong."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He won't back down.",
+    "bad": "He won't step back down.",
+    "whyTr": "Geri adım = back down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Neither side will back ___.",
+    "options": [
+     "down",
+     "off",
+     "up"
+    ],
+    "answer": "down",
+    "whyTr": "Back down."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I won't take a step back.",
+    "right": "I won't back down.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-criticize": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eleştirisini yapıcı yapmasını rica et.",
+    "en": "Could you criticize it a bit more constructively?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't criticize me.",
+    "bad": "Don't critic me.",
+    "whyTr": "Fiil: criticize; isim: criticism."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's always ___ my cooking.",
+    "options": [
+     "criticizing",
+     "critic",
+     "criticism"
+    ],
+    "answer": "criticizing",
+    "whyTr": "Criticize."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He makes critic to me.",
+    "right": "He criticizes me.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-accuse": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu yalan söylemekle suçlamadığını söyle.",
+    "en": "I'm not accusing you of lying."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She accused me of lying.",
+    "bad": "She accused me for lying.",
+    "whyTr": "Accuse of."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you accusing me ___ stealing?",
+    "options": [
+     "of",
+     "for",
+     "with"
+    ],
+    "answer": "of",
+    "whyTr": "Accuse of."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He blamed me of lying.",
+    "right": "He accused me of lying.",
+    "whyTr": "Accuse of."
+   }
+  ]
+ },
+ "w-deny": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kardeşinin pastayı yediğini inkâr ettiğini söyle.",
+    "en": "My brother denied eating the cake."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He denied it.",
+    "bad": "He refused it.",
+    "whyTr": "İnkâr etmek = deny."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She denied ___ the money.",
+    "options": [
+     "taking",
+     "to take",
+     "take"
+    ],
+    "answer": "taking",
+    "whyTr": "Deny + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He refused that he did it.",
+    "right": "He denied doing it.",
+    "whyTr": "Deny."
+   }
+  ]
+ },
+ "w-take-responsibility": {
+  "sayIt": [
+   {
+    "tr": "Ekibe projedeki gecikmenin sorumluluğunu aldığını söyle.",
+    "en": "I take responsibility for the delay."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I take full responsibility.",
+    "bad": "I take full responsible.",
+    "whyTr": "İsim: responsibility."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You need to take responsibility ___ it.",
+    "options": [
+     "for",
+     "of",
+     "about"
+    ],
+    "answer": "for",
+    "whyTr": "Take responsibility for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I accept the responsible.",
+    "right": "I take responsibility.",
+    "whyTr": "İsim."
+   }
+  ]
+ },
+ "w-none-of-your-business": {
+  "sayIt": [
+   {
+    "tr": "Kardeşine maaşının onu ilgilendirmediğini şakayla söyle.",
+    "en": "My salary? That's none of your business!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Mind your own business.",
+    "bad": "Look your own business.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's none ___ your business.",
+    "options": [
+     "of",
+     "for",
+     "to"
+    ],
+    "answer": "of",
+    "whyTr": "None of."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's not your problem area.",
+    "right": "It's none of your business.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-keep-out-of-it": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onların tartışmasına karışmayacağını söyle.",
+    "en": "I'm keeping out of their argument."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Keep out of it.",
+    "bad": "Keep away from it inside.",
+    "whyTr": "Karışmamak = keep out of it."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd rather keep ___ of it.",
+    "options": [
+     "out",
+     "off",
+     "away"
+    ],
+    "answer": "out",
+    "whyTr": "Keep out of."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't enter this topic.",
+    "right": "Keep out of it.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cross-the-line": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına özel hayatını ifşa etmenin sınırı aştığını söyle.",
+    "en": "Sharing my private stuff crossed the line."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You crossed the line.",
+    "bad": "You passed the line.",
+    "whyTr": "Haddi aşmak = cross the line."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That ___ the line.",
+    "options": [
+     "crossed",
+     "passed",
+     "went"
+    ],
+    "answer": "crossed",
+    "whyTr": "Cross the line."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You passed the limit.",
+    "right": "You crossed the line.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-with-all-due-respect": {
+  "sayIt": [
+   {
+    "tr": "Müdüre saygıyla bu planın işe yaramayacağını düşündüğünü söyle.",
+    "en": "With all due respect, I don't think this plan will work."
+   }
+  ],
+  "natural": [
+   {
+    "good": "With all due respect…",
+    "bad": "With all respects due…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "With all ___ respect, that's wrong.",
+    "options": [
+     "due",
+     "my",
+     "the"
+    ],
+    "answer": "due",
+    "whyTr": "With all due respect."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Respectfully to you, I disagree.",
+    "right": "With all due respect, I disagree.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-hear-you": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına endişesini anladığını ama kararının değişmediğini söyle.",
+    "en": "I hear you, but my decision's the same."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I hear you.",
+    "bad": "I listen you.",
+    "whyTr": "Seni anlıyorum = I hear you."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ you, but I still disagree.",
+    "options": [
+     "hear",
+     "listen",
+     "heard"
+    ],
+    "answer": "hear",
+    "whyTr": "I hear you."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I understand you, I listen you.",
+    "right": "I hear you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-that-came-out-wrong": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına söylediğinin kötü anlaşıldığını, başka türlü kastettiğini söyle.",
+    "en": "Sorry, that came out wrong. I meant it as a compliment."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That came out wrong.",
+    "bad": "That went out wrong.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Sorry, that came ___ wrong.",
+    "options": [
+     "out",
+     "off",
+     "up"
+    ],
+    "answer": "out",
+    "whyTr": "Come out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My words got out bad.",
+    "right": "That came out wrong.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hear-me-out": {
+  "sayIt": [
+   {
+    "tr": "Partnerine kızmadan önce seni sonuna kadar dinlemesini rica et.",
+    "en": "Before you get angry, just hear me out."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Hear me out.",
+    "bad": "Listen me out.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Just hear me ___.",
+    "options": [
+     "out",
+     "up",
+     "through"
+    ],
+    "answer": "out",
+    "whyTr": "Hear me out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Listen to me until end.",
+    "right": "Hear me out.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-let-me-finish": {
+  "sayIt": [
+   {
+    "tr": "Toplantıda sözünü kesen iş arkadaşına cümleni bitirmek istediğini söyle.",
+    "en": "Sorry, could I just finish my point?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let me finish.",
+    "bad": "Let me to finish.",
+    "whyTr": "Let + yalın fiil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let me ___, please.",
+    "options": [
+     "finish",
+     "to finish",
+     "finishing"
+    ],
+    "answer": "finish",
+    "whyTr": "Let + yalın."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let me to finish.",
+    "right": "Let me finish.",
+    "whyTr": "\"To\" yok."
+   }
+  ]
+ },
+ "w-interrupt": {
+  "sayIt": [
+   {
+    "tr": "Konuşan birine söz kestiğin için özür dileyerek soru sor.",
+    "en": "Sorry to interrupt, but can I ask something?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sorry to interrupt.",
+    "bad": "Sorry to cut you.",
+    "whyTr": "Söz kesmek = interrupt."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please don't ___ me.",
+    "options": [
+     "interrupt",
+     "cut",
+     "stop in"
+    ],
+    "answer": "interrupt",
+    "whyTr": "Interrupt."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't cut my word.",
+    "right": "Don't interrupt me.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-raise-your-voice": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye sesini yükseltmeden konuşmasını kibarca rica et.",
+    "en": "I'm trying to help, so please don't raise your voice."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't raise your voice.",
+    "bad": "Don't rise your voice.",
+    "whyTr": "Raise (bir şeyi kaldırmak)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's no need to ___ your voice.",
+    "options": [
+     "raise",
+     "rise",
+     "lift"
+    ],
+    "answer": "raise",
+    "whyTr": "Raise."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't up your voice.",
+    "right": "Don't raise your voice.",
+    "whyTr": "Raise."
+   }
+  ]
+ },
+ "w-shout": {
+  "sayIt": [
+   {
+    "tr": "Çocuğuna bağırdığın için pişman olduğunu söyle.",
+    "en": "I'm sorry I shouted at you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't shout at me.",
+    "bad": "Don't shout to me.",
+    "whyTr": "Shout at = kızgınca."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Stop shouting ___ me!",
+    "options": [
+     "at",
+     "to",
+     "for"
+    ],
+    "answer": "at",
+    "whyTr": "Shout at."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He shouted to me angrily.",
+    "right": "He shouted at me.",
+    "whyTr": "At."
+   }
+  ]
+ },
+ "w-tense": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iki iş arkadaşı arasında ortamın gergin olduğunu söyle.",
+    "en": "It's really tense between those two."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It was a tense moment.",
+    "bad": "It was a tension moment.",
+    "whyTr": "Gergin = tense."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The atmosphere was ___.",
+    "options": [
+     "tense",
+     "tension",
+     "tensed"
+    ],
+    "answer": "tense",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The mood was tension.",
+    "right": "It was tense.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-heated": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına siyaset konuşmasının hararetlendiğini söyle.",
+    "en": "The political chat got a bit heated."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It got heated.",
+    "bad": "It got hot.",
+    "whyTr": "Hararetli = heated."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They had a ___ debate.",
+    "options": [
+     "heated",
+     "hot",
+     "heating"
+    ],
+    "answer": "heated",
+    "whyTr": "Heated."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The discussion became hot.",
+    "right": "The discussion got heated.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-behind-my-back": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir sorunu varsa arkandan değil yüzüne söylemesini iste.",
+    "en": "If you've got a problem, tell me to my face, not behind my back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't go behind my back.",
+    "bad": "Don't go to my back.",
+    "whyTr": "Arkamdan = behind my back."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They laughed ___ my back.",
+    "options": [
+     "behind",
+     "after",
+     "at"
+    ],
+    "answer": "behind",
+    "whyTr": "Behind my back."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He talks back of me.",
+    "right": "He talks about me behind my back.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-trust": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onun gizliliğine güvenebileceğini söyle.",
+    "en": "You can trust me. I won't tell anyone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I trust you.",
+    "bad": "I trust to you.",
+    "whyTr": "Trust + kişi."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I ___ you with a secret?",
+    "options": [
+     "trust",
+     "believe",
+     "rely"
+    ],
+    "answer": "trust",
+    "whyTr": "Trust with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I trust to you.",
+    "right": "I trust you.",
+    "whyTr": "\"To\" yok."
+   }
+  ]
+ },
+ "w-let-someone-down": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partiye gelmeyerek onu hayal kırıklığına uğrattığın için özür dile.",
+    "en": "I'm sorry I let you down by not coming."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You let me down.",
+    "bad": "You put me down.",
+    "whyTr": "Hayal kırıklığına uğratmak = let down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't let me ___.",
+    "options": [
+     "down",
+     "off",
+     "out"
+    ],
+    "answer": "down",
+    "whyTr": "Let down."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You made me disappoint.",
+    "right": "You let me down.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-keep-your-word": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sözünü tutacağını söyle.",
+    "en": "I'll keep my word, don't worry."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She kept her word.",
+    "bad": "She held her word.",
+    "whyTr": "Sözünü tutmak = keep your word."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He always ___ his word.",
+    "options": [
+     "keeps",
+     "holds",
+     "takes"
+    ],
+    "answer": "keeps",
+    "whyTr": "Keep your word."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He didn't hold his promise.",
+    "right": "He didn't keep his word.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-unacceptable": {
+  "sayIt": [
+   {
+    "tr": "Müdüre bu tür bir davranışın kabul edilemez olduğunu söyle.",
+    "en": "That kind of behaviour is unacceptable."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's unacceptable.",
+    "bad": "That's not accepting.",
+    "whyTr": "Kabul edilemez = unacceptable."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The service was totally ___.",
+    "options": [
+     "unacceptable",
+     "unaccepted",
+     "disaccept"
+    ],
+    "answer": "unacceptable",
+    "whyTr": "Unacceptable."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This cannot be accepted thing.",
+    "right": "This is unacceptable.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-escalate": {
+  "sayIt": [
+   {
+    "tr": "Müşteri hizmetlerine sorun çözülmezse konuyu üst mercie taşıyacağını söyle.",
+    "en": "If it isn't sorted, I'll have to escalate it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's not escalate this.",
+    "bad": "Let's not grow this.",
+    "whyTr": "Tırmandırmak = escalate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The situation ___ quickly.",
+    "options": [
+     "escalated",
+     "escaped",
+     "elevated"
+    ],
+    "answer": "escalated",
+    "whyTr": "Escalate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will carry this to upper.",
+    "right": "I'll escalate this.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-resolve": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına sorunu kendi aranızda çözmeyi öner.",
+    "en": "Let's resolve this between ourselves."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's been resolved.",
+    "bad": "It's been solved out.",
+    "whyTr": "Çözülmek = be resolved."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We need to ___ this issue.",
+    "options": [
+     "resolve",
+     "solution",
+     "dissolve"
+    ],
+    "answer": "resolve",
+    "whyTr": "Resolve."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We must find resolve.",
+    "right": "We need to resolve this.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-regret": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o fırsatı kaçırdığına pişman olduğunu söyle.",
+    "en": "I regret not taking that chance."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I regret it.",
+    "bad": "I'm regret it.",
+    "whyTr": "Regret fiil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I regret ___ that.",
+    "options": [
+     "saying",
+     "to say",
+     "say"
+    ],
+    "answer": "saying",
+    "whyTr": "Regret + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am regret.",
+    "right": "I regret it.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-grumpy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aç olunca huysuzlaştığını söyle.",
+    "en": "I get grumpy when I'm hungry."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's grumpy today.",
+    "bad": "He's grumping today.",
+    "whyTr": "Huysuz = grumpy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't be so ___!",
+    "options": [
+     "grumpy",
+     "grump",
+     "grumping"
+    ],
+    "answer": "grumpy",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He is bad mood person.",
+    "right": "He's grumpy.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-moody": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına neden bu aralar aksi olduğunu sor.",
+    "en": "Why have you been so moody lately?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's a bit moody.",
+    "bad": "She's a bit mood.",
+    "whyTr": "Moody (sıfat)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's been really ___ this week.",
+    "options": [
+     "moody",
+     "mood",
+     "moodful"
+    ],
+    "answer": "moody",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "She has bad mood always.",
+    "right": "She's moody.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-snap-at": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına onu stresli olduğun için terslediğini ve özür dilediğini söyle.",
+    "en": "Sorry I snapped at you. I'm just stressed."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't snap at me.",
+    "bad": "Don't snap to me.",
+    "whyTr": "Snap at."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She snapped ___ me for no reason.",
+    "options": [
+     "at",
+     "to",
+     "on"
+    ],
+    "answer": "at",
+    "whyTr": "Snap at."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I spoke you badly.",
+    "right": "I snapped at you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-walk-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sinirlenip partiden çekip gittiğini söyle.",
+    "en": "I got so angry I just walked out."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He walked out.",
+    "bad": "He walked outside angry.",
+    "whyTr": "Çekip gitmek = walk out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She walked ___ in the middle of the film.",
+    "options": [
+     "out",
+     "off",
+     "away out"
+    ],
+    "answer": "out",
+    "whyTr": "Walk out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He left angrily the meeting going.",
+    "right": "He walked out of the meeting.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cool-off": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ikinizin de biraz sakinleşmesi gerektiğini, sonra konuşmayı öner.",
+    "en": "We both need to cool off. Let's talk tomorrow."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need to cool off.",
+    "bad": "I need to get cold.",
+    "whyTr": "Sakinleşmek = cool off/down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Give him time to cool ___.",
+    "options": [
+     "off",
+     "up",
+     "out"
+    ],
+    "answer": "off",
+    "whyTr": "Cool off."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let me become cold first.",
+    "right": "Let me cool off first.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-water-under-the-bridge": {
+  "sayIt": [
+   {
+    "tr": "Eski iş arkadaşına geçmişteki anlaşmazlığın önemli olmadığını söyle.",
+    "en": "That's all water under the bridge now."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's water under the bridge.",
+    "bad": "It's water from the bridge.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's all water ___ the bridge.",
+    "options": [
+     "under",
+     "over",
+     "below"
+    ],
+    "answer": "under",
+    "whyTr": "Water under the bridge."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's in the past, finished water.",
+    "right": "It's water under the bridge.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {

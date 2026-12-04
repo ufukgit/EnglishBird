@@ -19058,5 +19058,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-argue",
+  "text": "argue",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "tartışmak",
+  "examples": [
+   "They argue all the time.",
+   "I don't want to argue."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onunla tartışmak istemediğini söyle.",
+    "en": "I don't want to argue with you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-argument",
+  "text": "argument",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "tartışma, kavga",
+  "examples": [
+   "We had an argument.",
+   "It turned into an argument."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dün kardeşinle tartıştığını söyle.",
+    "en": "I had an argument with my brother yesterday."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-row",
+  "text": "row",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "ağız kavgası",
+  "examples": [
+   "They had a huge row.",
+   "What was the row about?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına komşuların dün gece büyük kavga ettiğini söyle.",
+    "en": "The neighbours had a massive row last night."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fall-out",
+  "text": "fall out",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "araları bozulmak",
+  "examples": [
+   "We fell out over money.",
+   "Have you two fallen out?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eski dostunla para yüzünden aranızın bozulduğunu söyle.",
+    "en": "We fell out over money."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-make-up",
+  "text": "make up",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "barışmak",
+  "examples": [
+   "Have you made up yet?",
+   "They kissed and made up."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sevgilisiyle barışıp barışmadığını sor.",
+    "en": "Have you two made up yet?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-on-my-nerves",
+  "text": "get on my nerves",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sinirimi bozmak",
+  "examples": [
+   "He really gets on my nerves.",
+   "That noise is getting on my nerves."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o sesin sinirini bozduğunu söyle.",
+    "en": "That noise is really getting on my nerves."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fed-up",
+  "text": "fed up",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "bıkmış",
+  "examples": [
+   "I'm fed up with this.",
+   "She's fed up with her job."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli geç kalmasından bıktığını söyle.",
+    "en": "I'm fed up with you always being late."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-lose-my-temper",
+  "text": "lose my temper",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "öfkemi kaybetmek",
+  "examples": [
+   "I lost my temper.",
+   "Sorry I lost my temper."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına öfkeni kaybettiğin için özür dile.",
+    "en": "Sorry I lost my temper earlier."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-calm-down",
+  "text": "calm down",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sakinleşmek",
+  "examples": [
+   "Calm down, please.",
+   "Let's all calm down."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önce sakinleşmesini, sonra konuşmayı öner.",
+    "en": "Let's calm down first and then talk."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overreact",
+  "text": "overreact",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "aşırı tepki vermek",
+  "examples": [
+   "Maybe I overreacted.",
+   "Don't overreact."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına belki aşırı tepki verdiğini söyle.",
+    "en": "Maybe I overreacted a bit."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-it-personally",
+  "text": "take it personally",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "üstüne alınmak",
+  "examples": [
+   "Don't take it personally.",
+   "I took it personally."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eleştiriyi üstüne almamasını söyle.",
+    "en": "Don't take it personally."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hurt-my-feelings",
+  "text": "hurt my feelings",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "kalbimi kırmak",
+  "examples": [
+   "You hurt my feelings.",
+   "I didn't mean to hurt your feelings."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına söylediğinin kalbini kırdığını söyle.",
+    "en": "What you said really hurt my feelings."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-rude",
+  "text": "rude",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "kaba",
+  "examples": [
+   "That was really rude.",
+   "Don't be rude."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına garsona kaba davrandığını söyle.",
+    "en": "That was a bit rude to the waiter."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-out-of-line",
+  "text": "out of line",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "haddini aşmış",
+  "examples": [
+   "That comment was out of line.",
+   "You were out of line."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantıdaki yorumunun haddini aştığını söyle.",
+    "en": "That comment in the meeting was out of line."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-thats-not-what-i-meant",
+  "text": "that's not what I meant",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "öyle demek istemedim",
+  "examples": [
+   "That's not what I meant.",
+   "Sorry, that's not what I meant at all."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın yanlış anlayınca öyle demek istemediğini söyle.",
+    "en": "No, that's not what I meant."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-didnt-mean-to",
+  "text": "I didn't mean to",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "istemeden oldu",
+  "examples": [
+   "I didn't mean to upset you.",
+   "Sorry, I didn't mean to."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu üzmeyi istemediğini söyle.",
+    "en": "I didn't mean to upset you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-my-bad",
+  "text": "my bad",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "benim hatam (samimi)",
+  "examples": [
+   "Oops, my bad!",
+   "My bad, I forgot."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış saati verdiğin için \"benim hatam\" de.",
+    "en": "My bad, I gave you the wrong time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-take-it-back",
+  "text": "I take it back",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sözümü geri alıyorum",
+  "examples": [
+   "Okay, I take it back.",
+   "I take back what I said."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına söylediğini geri aldığını söyle.",
+    "en": "Okay, I take it back. I was wrong."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-apology-accepted",
+  "text": "apology accepted",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "özrün kabul edildi",
+  "examples": [
+   "Apology accepted.",
+   "Thanks, apology accepted."
+  ],
+  "sayIt": [
+   {
+    "tr": "Özür dileyen arkadaşına özrünü kabul ettiğini söyle.",
+    "en": "Apology accepted. Let's forget it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-forgive",
+  "text": "forgive",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "affetmek",
+  "examples": [
+   "Please forgive me.",
+   "I'll never forgive him."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu affettiğini söyle.",
+    "en": "I forgive you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hold-a-grudge",
+  "text": "hold a grudge",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "kin tutmak",
+  "examples": [
+   "I don't hold grudges.",
+   "She's still holding a grudge."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kin tutmadığını söyle.",
+    "en": "I don't hold grudges."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-clear-the-air",
+  "text": "clear the air",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "havayı temizlemek, konuşup rahatlamak",
+  "examples": [
+   "Let's clear the air.",
+   "We need to clear the air."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına konuşup havayı temizlemeyi öner.",
+    "en": "I think we need to clear the air."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-talk-it-through",
+  "text": "talk it through",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "konuşarak çözmek",
+  "examples": [
+   "Let's talk it through.",
+   "We talked it through."
+  ],
+  "sayIt": [
+   {
+    "tr": "Partnerine sorunu konuşarak çözmeyi öner.",
+    "en": "Can we sit down and talk it through?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-meet-halfway",
+  "text": "meet halfway",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "ortada buluşmak (uzlaşmak)",
+  "examples": [
+   "Can we meet halfway?",
+   "I'll meet you halfway."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya fiyatta ortada buluşmayı öner.",
+    "en": "Can we meet halfway on the price?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-give-in",
+  "text": "give in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "pes etmek, boyun eğmek",
+  "examples": [
+   "I won't give in.",
+   "She finally gave in."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sonunda pes ettiğini söyle.",
+    "en": "Fine, I give in."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stand-up-for",
+  "text": "stand up for",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "savunmak, arka çıkmak",
+  "examples": [
+   "Stand up for yourself.",
+   "Thanks for standing up for me."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sana arka çıktığı için teşekkür et.",
+    "en": "Thanks for standing up for me."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-back-down",
+  "text": "back down",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "geri adım atmak",
+  "examples": [
+   "He refused to back down.",
+   "I'm not backing down."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına geri adım atmayacağını söyle.",
+    "en": "I'm not backing down on this."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-criticize",
+  "text": "criticize",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "eleştirmek",
+  "examples": [
+   "Don't criticize her.",
+   "He criticized my work."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına herkesin önünde eleştirilmekten hoşlanmadığını söyle.",
+    "en": "I don't like being criticized in front of everyone."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-accuse",
+  "text": "accuse",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "suçlamak",
+  "examples": [
+   "Are you accusing me?",
+   "She accused him of lying."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni bir şeyle suçlayıp suçlamadığını sor.",
+    "en": "Are you accusing me of something?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-deny",
+  "text": "deny",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "inkâr etmek",
+  "examples": [
+   "He denied it.",
+   "I'm not denying it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hatayı inkâr etmediğini söyle.",
+    "en": "I'm not denying it was my mistake."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-responsibility",
+  "text": "take responsibility",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sorumluluk almak",
+  "examples": [
+   "I take full responsibility.",
+   "Take responsibility for your actions."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye hatanın sorumluluğunu aldığını söyle.",
+    "en": "I take full responsibility for the mistake."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-none-of-your-business",
+  "text": "none of your business",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "seni ilgilendirmez",
+  "examples": [
+   "It's none of your business.",
+   "That's none of their business."
+  ],
+  "sayIt": [
+   {
+    "tr": "Meraklı birine bunun onu ilgilendirmediğini kibarca söyle.",
+    "en": "Sorry, but that's really none of your business."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-keep-out-of-it",
+  "text": "keep out of it",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "karışma",
+  "examples": [
+   "Just keep out of it.",
+   "I'm keeping out of it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu tartışmaya karışmamasını söyle.",
+    "en": "Just keep out of it, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cross-the-line",
+  "text": "cross the line",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "haddi aşmak",
+  "examples": [
+   "You crossed the line.",
+   "That joke crossed the line."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına şakasının sınırı aştığını söyle.",
+    "en": "That joke crossed the line."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-with-all-due-respect",
+  "text": "with all due respect",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "saygısızlık etmek istemem ama",
+  "examples": [
+   "With all due respect, I disagree.",
+   "With all due respect, that's not true."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine saygıyla katılmadığını söyle.",
+    "en": "With all due respect, I don't agree."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-hear-you",
+  "text": "I hear you",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "seni anlıyorum",
+  "examples": [
+   "I hear you, but…",
+   "Okay, I hear you."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu anladığını ama farklı düşündüğünü söyle.",
+    "en": "I hear you, but I see it differently."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-that-came-out-wrong",
+  "text": "that came out wrong",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "yanlış çıktı ağzımdan",
+  "examples": [
+   "Sorry, that came out wrong.",
+   "That came out wrong; let me rephrase."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına söylediğinin ağzından yanlış çıktığını söyle.",
+    "en": "Sorry, that came out wrong."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hear-me-out",
+  "text": "hear me out",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sözümü bitirmeme izin ver",
+  "examples": [
+   "Just hear me out.",
+   "Hear me out before you decide."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına karar vermeden önce seni dinlemesini rica et.",
+    "en": "Just hear me out before you decide."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-let-me-finish",
+  "text": "let me finish",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "bitirmeme izin ver",
+  "examples": [
+   "Let me finish, please.",
+   "Can I just finish?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Sözünü kesen birine bitirmene izin vermesini söyle.",
+    "en": "Sorry, can I just finish?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-interrupt",
+  "text": "interrupt",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sözünü kesmek",
+  "examples": [
+   "Sorry to interrupt.",
+   "Stop interrupting me."
+  ],
+  "sayIt": [
+   {
+    "tr": "Toplantıda söz kestiğin için özür dile.",
+    "en": "Sorry to interrupt, but…"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-raise-your-voice",
+  "text": "raise your voice",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sesini yükseltmek",
+  "examples": [
+   "Don't raise your voice at me.",
+   "There's no need to raise your voice."
+  ],
+  "sayIt": [
+   {
+    "tr": "Karşındakine sesini yükseltmesine gerek olmadığını söyle.",
+    "en": "There's no need to raise your voice."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-shout",
+  "text": "shout",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "bağırmak",
+  "examples": [
+   "Please don't shout.",
+   "Why are you shouting?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına neden bağırdığını sor.",
+    "en": "Why are you shouting?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-tense",
+  "text": "tense",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "gergin",
+  "examples": [
+   "The meeting was tense.",
+   "Things are a bit tense at home."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evde ortamın biraz gergin olduğunu söyle.",
+    "en": "Things are a bit tense at home."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-heated",
+  "text": "heated",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "hararetli",
+  "examples": [
+   "It was a heated discussion.",
+   "Things got heated."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına toplantının hararetli geçtiğini söyle.",
+    "en": "The meeting got quite heated."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-behind-my-back",
+  "text": "behind my back",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "arkamdan",
+  "examples": [
+   "You talked about me behind my back.",
+   "Don't go behind my back."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arkandan konuşmasının seni üzdüğünü söyle.",
+    "en": "It hurt that you talked behind my back."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-trust",
+  "text": "trust",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "güvenmek, güven",
+  "examples": [
+   "I trust you.",
+   "You broke my trust."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ona artık güvenmenin zor olduğunu söyle.",
+    "en": "It's hard for me to trust you now."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-let-someone-down",
+  "text": "let someone down",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "hayal kırıklığına uğratmak",
+  "examples": [
+   "I won't let you down.",
+   "You really let me down."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu hayal kırıklığına uğratmayacağını söyle.",
+    "en": "I won't let you down."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-keep-your-word",
+  "text": "keep your word",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sözünü tutmak",
+  "examples": [
+   "You didn't keep your word.",
+   "I always keep my word."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sözünü tutmadığını söyle.",
+    "en": "You promised, but you didn't keep your word."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-unacceptable",
+  "text": "unacceptable",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "kabul edilemez",
+  "examples": [
+   "This is unacceptable.",
+   "That behaviour is unacceptable."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteri hizmetlerine bu gecikmenin kabul edilemez olduğunu söyle.",
+    "en": "A three-week delay is unacceptable."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-escalate",
+  "text": "escalate",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "(şikâyeti) üst mercie taşımak, tırmanmak",
+  "examples": [
+   "I'd like to escalate this.",
+   "The argument escalated."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteri hizmetlerine şikâyetini üst mercie taşımak istediğini söyle.",
+    "en": "I'd like to escalate this complaint."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-resolve",
+  "text": "resolve",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "çözmek",
+  "examples": [
+   "Let's resolve this.",
+   "The issue has been resolved."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteri hizmetlerine sorunun ne zaman çözüleceğini sor.",
+    "en": "When will this be resolved?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-regret",
+  "text": "regret",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "pişman olmak",
+  "examples": [
+   "I regret saying that.",
+   "You'll regret it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o sözleri söylediğine pişman olduğunu söyle.",
+    "en": "I regret saying that."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-grumpy",
+  "text": "grumpy",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "huysuz",
+  "examples": [
+   "Why are you so grumpy?",
+   "I'm grumpy in the mornings."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabahları huysuz olduğunu söyle.",
+    "en": "Sorry, I'm always grumpy in the morning."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-moody",
+  "text": "moody",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "dengesiz, aksi (ruh hâli)",
+  "examples": [
+   "He's been moody all week.",
+   "Teenagers can be moody."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kardeşinin bütün hafta aksi olduğunu söyle.",
+    "en": "My brother's been really moody all week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-snap-at",
+  "text": "snap at",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "tersleyerek konuşmak",
+  "examples": [
+   "Sorry I snapped at you.",
+   "Don't snap at me."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu terslediğin için özür dile.",
+    "en": "Sorry I snapped at you earlier."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-walk-out",
+  "text": "walk out",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "çekip gitmek",
+  "examples": [
+   "She walked out of the meeting.",
+   "He just walked out."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına müdürün toplantıyı terk edip gittiğini söyle.",
+    "en": "The manager just walked out of the meeting."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cool-off",
+  "text": "cool off",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "sakinleşmek, soğumak",
+  "examples": [
+   "Let's cool off and talk later.",
+   "I need to cool off."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına biraz sakinleşmek için yürüyüşe çıkacağını söyle.",
+    "en": "I need to go for a walk and cool off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-water-under-the-bridge",
+  "text": "water under the bridge",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "conflict"
+  ],
+  "tr": "geçmişte kaldı",
+  "examples": [
+   "It's water under the bridge.",
+   "Don't worry; that's water under the bridge."
+  ],
+  "sayIt": [
+   {
+    "tr": "Özür dileyen eski arkadaşına olanların geçmişte kaldığını söyle.",
+    "en": "Don't worry, it's water under the bridge."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]
