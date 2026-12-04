@@ -4,6 +4,7 @@ import AddWord from '../components/AddWord';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
+import Retell from '../components/Retell';
 import YouTube, { type YouTubeHandle } from '../components/YouTube';
 import { backupToCloud, workerConfigured } from '../lib/api';
 import {
@@ -61,6 +62,7 @@ function ClipPractice({ clip, settings, onDone }: { clip: Clip; settings: Settin
   const [unlocked, setUnlocked] = useState(true);
   const [typed, setTyped] = useState('');
   const [diff, setDiff] = useState<DictWord[] | null>(null);
+  const [retell, setRetell] = useState(false);
   const rate = slow ? 0.75 : 1;
   const item = useMemo(() => clipAsItem(clip, settings.accent), [clip, settings.accent]);
   const level = listenLevel(settings) as Cefr;
@@ -264,11 +266,34 @@ function ClipPractice({ clip, settings, onDone }: { clip: Clip; settings: Settin
 
   const missedSet = new Set(diff?.filter((w) => !w.ok).map((w) => w.word) ?? []);
   const vocab = Object.entries(clip.vocab).slice(0, 8);
+  if (retell)
+    return (
+      <Retell
+        kind="clip"
+        id={clip.id}
+        title={clip.title}
+        lines={clip.lines.map((l) => `${l.s}: ${l.text}`)}
+        cefr={clip.cefr}
+        accent={settings.accent}
+        onClose={() => setRetell(false)}
+      />
+    );
   return (
     <div className="step">
       <Coach mood="happy" say="İşte metin" />
       {player}
       {controls}
+      <div className="row center">
+        <button
+          className="chip retell-chip"
+          onClick={() => {
+            yt.current?.stop();
+            setRetell(true);
+          }}
+        >
+          🗣 Anlat bakalım
+        </button>
+      </div>
       <div className="card transcript clip-transcript">
         {clip.lines.map((l, i) => (
           <button key={i} className={`t-line${playing && activeLine === i ? ' now' : ''}`} onClick={() => playLine(i)}>

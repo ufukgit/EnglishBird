@@ -465,3 +465,10 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Kontrol cihazda: söylenen metin kartın İngilizcesinin anahtar kelimelerini sırayla içeriyor mu (`containsTarget`; kalıplarda "…" boşluğu serbest, "um" gibi dolgular sorun değil). Kart kendiliğinden döner, okunur; altında "✓/✗ senin cümlen". Yanlışsa "Bilemedim" öne çıkar; karar yine senin.
 - Söylemeden bakmak için "Göster". Seçim hatırlanır (`eb-cards-voice`).
 - Test: `tests/e2e-cards.cjs` (doğru, yanlış, göster).
+
+## 34. Anlat bakalım (dinleme ve sahne sonrası)
+- Dinleme metni ve sahne metni ekranında "🗣 Anlat bakalım": duyduğunu 30–60 sn kendi cümlelerinle anlatırsın (dokun-başlat / dokun-bitir). 8 kelimeden kısaysa "Biraz daha anlat".
+- Yapay zekâ (analiz modeli) metnin 3–5 ana noktasını çıkarır: ✓ anlattın / ✗ atladın; takıldığın yer (Whisper kelime zamanlarından 1,5 sn üstü sessizlikler `[pause Ns]` olarak işaretlenir); en fazla 3 düzeltme; aynı şeyin doğal anlatımı (dokununca okunur).
+- Düzeltmeler hata kartı olarak tekrara girer (`src/lib/errors.ts`, senaryo analiziyle ortak). Anlatım akıcılık ölçümüne de eklenir (kaynak `retell`); sonuçlar meta `retells`.
+- "Tekrar anlat" ile yeniden denenir; seviye testinde gösterilmez.
+- Test: `tests/e2e-retell.cjs`.

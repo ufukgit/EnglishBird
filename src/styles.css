@@ -788,3 +788,13 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .said-line.good { color: var(--ok); }
 .said-line.bad { color: var(--bad); }
 .said-line span { color: var(--text); font-weight: 600; }
+.retell .retell-mic { display: flex; justify-content: center; padding: 18px 0; }
+.retell-points { display: grid; gap: 6px; }
+.retell-points p { margin: 0; font-weight: 700; }
+.retell-points p.good { color: var(--ok); }
+.retell-points p.bad { color: var(--bad); }
+.retell-points p span { color: var(--text); font-weight: 600; }
+.stuck-line { margin: 0; font-size: 15px; font-weight: 600; color: var(--muted); background: var(--sun-soft, var(--surface)); border-radius: 14px; padding: 10px 12px; }
+.natural-box { display: grid; gap: 6px; text-align: left; width: 100%; color: var(--text); }
+.natural-box .natural-text { font-size: 17px; line-height: 1.45; font-weight: 500; }
+.natural-box svg { justify-self: end; color: var(--primary); }

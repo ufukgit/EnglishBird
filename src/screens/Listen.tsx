@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import translateTpl from '../../content/prompts/listen-tr.md?raw';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
+import Retell from '../components/Retell';
 import { getDrillCache, getSettings, putDrillCache, putSession, setMeta, type Settings } from '../lib/db';
 import { sessionDay, shuffle } from '../lib/day';
 import { chatJson, fill } from '../lib/llm';
@@ -84,6 +85,7 @@ export function ListenItemStep({ item, settings, onRate, onDone, test }: { item:
   const [diff, setDiff] = useState<DictWord[] | null>(null);
   const [tr, setTr] = useState<string[] | null>(null);
   const [trBusy, setTrBusy] = useState(false);
+  const [retell, setRetell] = useState(false);
   const level = listenLevel(settings) as Cefr;
   const dictLine = item.lines[item.dictation];
 
@@ -307,6 +309,18 @@ export function ListenItemStep({ item, settings, onRate, onDone, test }: { item:
     .filter(([, l]) => l === '?' || ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(l) > ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(level))
     .map(([w]) => w)
     .slice(0, 8);
+  if (retell)
+    return (
+      <Retell
+        kind="listen"
+        id={item.id}
+        title={item.title}
+        lines={item.lines.map((l) => `${l.s}: ${l.text}`)}
+        cefr={item.cefr}
+        accent={settings.accent}
+        onClose={() => setRetell(false)}
+      />
+    );
   return (
     <div className="step">
       <Coach mood="happy" say="İşte metin" />
@@ -323,6 +337,17 @@ export function ListenItemStep({ item, settings, onRate, onDone, test }: { item:
           <button className="chip" aria-pressed={!!tr} disabled={trBusy} onClick={() => void translate()}>
             🇹🇷 {trBusy ? '…' : 'Türkçesi'}
           </button>
+          {!test && (
+            <button
+              className="chip retell-chip"
+              onClick={() => {
+                stop();
+                setRetell(true);
+              }}
+            >
+              🗣 Anlat bakalım
+            </button>
+          )}
         </WorkerOnly>
       </div>
       <div className="card transcript">

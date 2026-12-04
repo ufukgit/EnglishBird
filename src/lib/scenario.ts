@@ -6,12 +6,13 @@ import analysisTpl from '../../content/prompts/analysis.md?raw';
 import levels from '../../content/prompts/levels.json';
 import twistsJson from '../../content/twists.json';
 import { getPattern, getWord, loadedScenarios, loadScenarios } from './content';
-import { allItems, getMeta, getSettings, setMeta, type ItemState, type Settings } from './db';
+import { allItems, getMeta, getSettings, setMeta, type Settings } from './db';
 import { neighbourBias } from './placement';
 import { getFocus } from './weakness';
 import { sessionDay } from './day';
 import { chatJson, fill, type ChatMessage } from './llm';
-import { ensureItem, newItemState, putItem, recordAttempt } from './srs';
+import { ensureItem, putItem, recordAttempt } from './srs';
+import { saveCorrections } from './errors';
 import type { Cefr, Domain, ScenarioSkeleton, TwistInfo, TurnNotes } from './types';
 
 const TWISTS = twistsJson as TwistInfo[];
@@ -236,14 +237,7 @@ export async function applyAnalysis(a: Analysis, patternId: string): Promise<{ s
     recordAttempt(p, { kind: 'spontaneous', correct: true, helped: false });
     await putItem(p);
   }
-  for (const c of a.corrections) {
-    if (!c.quote || !c.better) continue;
-    const id = `err-${c.better.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 40)}`;
-    const it: ItemState = (await allItems()).find((x) => x.id === id) ?? newItemState(id, 'error');
-    it.error = { quote: c.quote, better: c.better, whyTr: c.whyTr, kind: c.kind, tag: c.tag };
-    if (!it.card) it.card = null; // ilk gün sonu planlamasında oluşturulur
-    await putItem(it);
-  }
+  await saveCorrections(a.corrections);
   return { spontaneous, rungUps };
 }
 

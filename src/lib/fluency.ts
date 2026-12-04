@@ -15,7 +15,7 @@ export interface TurnFluency {
 export interface FluencyRecord {
   at: string;
   day: string;
-  source: 'scenario' | 'chat' | 'scene';
+  source: 'scenario' | 'chat' | 'scene' | 'retell' | 'diary';
   turns: number;
   words: number;
   spanMs: number; // hız için kullanılan turların toplamı
