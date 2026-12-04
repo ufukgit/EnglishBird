@@ -12,7 +12,7 @@ import type { Domain, TwistInfo, TwistType } from './types';
 export const WINDOW_DAYS = 21;
 const TARGET = 0.75; // hedef başarı
 
-export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill' | 'prosody' | 'micro';
+export type WeakKind = 'domain' | 'twist' | 'grammar' | 'pron' | 'listen-reason' | 'listen-domain' | 'skill' | 'prosody' | 'micro' | 'clip';
 export type ProsodyWeak = 'flat' | 'final-rise' | 'final-fall' | 'stress' | 'pace';
 
 export interface Weakness {
@@ -270,6 +270,7 @@ export async function weaknesses(): Promise<Weakness[]> {
   }
   const byLDomain = new Map<string, { q: number; t: number; n: number }>();
   for (const r of lh) {
+    if (r.src === 'clip') continue; // dizi/film kesitleri alan istatistiğine girmez
     const g = byLDomain.get(r.domain) ?? { q: 0, t: 0, n: 0 };
     g.q += r.qFirst;
     g.t += r.qTotal;
@@ -292,6 +293,28 @@ export async function weaknesses(): Promise<Weakness[]> {
       },
       3,
     );
+  }
+
+  // 4b) Gerçek konuşma (dizi/film kesitleri): ilk izleyişte soru doğruluğu
+  const clipsR = lh.filter((r) => r.src === 'clip');
+  if (clipsR.length >= 3) {
+    const q = clipsR.reduce((n, r) => n + r.qFirst, 0);
+    const t = clipsR.reduce((n, r) => n + r.qTotal, 0);
+    const acc = (q + TARGET * 2) / (t + 2);
+    if (t >= 4 && acc < TARGET)
+      push(
+        {
+          key: 'clip:native',
+          kind: 'clip',
+          title: 'Gerçek konuşma (dizi/film)',
+          evidence: `${clipsR.length} sahnede soruların ${q}/${t} tanesini ilk izleyişte bildin.`,
+          action: 'Sahneyi önce 0.75× izle, sonra normal hızda bir daha. Kaçırdığın satıra dokunup tek başına tekrar dinle.',
+          examples: [...new Set(clipsR.flatMap((r) => r.missed))].slice(0, 6),
+          severity: clamp01((TARGET - acc) / 0.5) * conf(clipsR.length, 5),
+          n: clipsR.length,
+        },
+        3,
+      );
   }
 
   // 5) Tonlama ve ritim (taklit kayıtlarından)

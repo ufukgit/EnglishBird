@@ -114,7 +114,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
 | **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor ✅ | Rapordaki zayıf yönler gözlemle örtüşüyor |
 | **3 · Derinleşme** | Shadowing ✅, perde eğrisi ✅, mikro beceriler ✅, katalog 1.200+ / 1.200+ ✅ (konuşma 1.209 senaryo, dinleme 1.200 metin; 04.12.2026) | — |
-| **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
+| **4 · Genişleme** | Dizi/film kesitleri ✅ (YouTube gömülü oynatıcı, sahne kataloğu + kesit kütüphanesi; §21) | Worker yeniden dağıtılınca otomatik hazırlama açılır |
 
 ### Aşama 0 durumu
 
@@ -323,3 +323,32 @@ Ana ekranda **Kulak** (Dinleme ve Taklit'in yanında, rota `#/micro`). 10 kısa 
   sayılar, bağlı ses/hız sorunun varsa kısaltma ve yutulan kelimeler, aksan sorunun varsa farklı aksanlar artar. Telaffuzda zorlandığın kelimeler
   (th, w, -ng…) ilgili ses çiftini getirir. Sorular %25 ihtimalle başka aksanla gelir.
 - Kayıt: `meta.microHistory`, oturum `kind: 'micro'`. Test: `tests/e2e-micro.cjs`.
+
+## 21. Aşama 4 — Dizi/film kesitleri (04.12.2026, kullanıcı kararı: katalog bitince doğrudan)
+
+Amaç: sentetik sesten (TTS) gerçek konuşmaya geçiş — doğal hız, üst üste konuşma, müzik/efekt altında konuşma, gerçek aksanlar.
+
+**Neden hazır video listesi yok:** Telif ve doğruluk. Bağlantısı doğrulanamayan video kimlikleri uydurmak yerine
+iki katmanlı katalog:
+1. **Sahne kataloğu** (`src/lib/clips.ts`, ~30 sahne türü, CEFR + alan etiketli): "kafede sipariş sahnesi", "iş görüşmesi sahnesi",
+   "kavga sonrası özür"… Her biri YouTube'da arama bağlantısı açar. Zayıf yön alanı öne alınır.
+2. **Kesit kütüphanem** (cihazda, `meta.clips`): YouTube'da sahneyi bul → Paylaş → Bağlantıyı kopyala → Kesitler'e yapıştır,
+   başlangıç/bitiş saniyesini seç (en çok 3 dk).
+
+**Hazırlama (tek seferlik, sonra çevrimdışı):**
+- Worker `POST /api/clip`: Gemini YouTube bağlantısını doğrudan izler (videoMetadata başlangıç/bitiş). Döner: zaman damgalı transkript,
+  konuşmacılar, CEFR, Türkçe görev, 2–3 Türkçe soru (doğru ilk), dikte satırı, B1+ kelime sözlüğü.
+- Gemini videoyu açamazsa ya da Worker yoksa: kullanıcı YouTube'daki "Transkripti göster" metnini yapıştırır. Worker varsa sorular
+  `/api/chat` ile, yoksa cihazda üretilir (boşluk doldurma: "Hangi kelimeyi duydun?").
+
+**Alıştırma akışı (Dinleme modülüyle aynı mantık):** altyazısız izle (izleme sayısı kaydedilir; 0.75× ve "son 5 sn" düğmeleri) →
+Türkçe sorular → dikte (yalnız o satırın zaman aralığı oynar) → transkript + kelimeler (satıra dokun → o andan oynat).
+
+**Kanıt ve tekrar:** sonuç `listenHistory`'ye `src: 'clip'` ile yazılır; kaçırma nedenleri (sayı, bağlı ses, hız…) dinlemeyle aynı
+zayıf yön hesabına girer, alan istatistiğine girmez. Ayrıca "Gerçek konuşma" zayıf yönü: son 21 günde ≥ 3 kesitte ilk izleyişte soru
+doğruluğu %70 altı → "Önce 0.75× izle, sonra normal hızda tekrar". Kesit tekrarları: dikte ≥ %90 → 14 gün, değilse 3 gün sonra
+"tekrar izle" listesinde öne çıkar.
+
+**Oynatıcı:** YouTube IFrame API (`youtube-nocookie.com`, `playsinline`), start/end, hız 0.75/1. Gömme kapalı videolarda
+"Bu video başka sitelerde oynatılamıyor — başka bir yükleme dene" uyarısı.
+Test: `tests/e2e-clips.cjs` (sahte YT oynatıcı + yapıştırılmış transkript, çevrimdışı yol).

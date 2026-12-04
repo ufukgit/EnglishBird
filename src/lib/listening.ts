@@ -265,6 +265,7 @@ export interface ListenRecord {
   dictMissed: number;
   reasons: Partial<Record<MissReason, number>>;
   missed: string[];
+  src?: 'clip'; // dizi/film kesiti (alan istatistiğine girmez)
 }
 
 export async function listenHistory(): Promise<ListenRecord[]> {

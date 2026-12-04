@@ -10,6 +10,7 @@ import LevelTest from './screens/LevelTest';
 import Weekly from './screens/Weekly';
 import Shadow from './screens/Shadow';
 import Micro from './screens/Micro';
+import Clips from './screens/Clips';
 import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
@@ -56,6 +57,7 @@ export default function App() {
   if (hash === '#/listen') return <Listen key={hash} onExit={() => go('#/')} />;
   if (hash === '#/shadow') return <Shadow key={hash} onExit={() => go('#/')} />;
   if (hash === '#/micro') return <Micro key={hash} onExit={() => go('#/')} />;
+  if (hash === '#/clips') return <Clips key={hash} onExit={() => go('#/')} />;
   if (hash === '#/level') return <LevelTest key={hash} onExit={() => go('#/')} />;
   const weekMatch = /^#\/week(?:\/(-?\d+))?$/.exec(hash);
   if (weekMatch) return <Weekly key={hash} offset={weekMatch[1] ? Math.min(0, +weekMatch[1]) : 0} onExit={() => go('#/report')} />;
@@ -69,7 +71,7 @@ export default function App() {
       <div className="page">
         {tab === 'home' && (
           <Home
-            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : k === 'shadow' ? '#/shadow' : k === 'micro' ? '#/micro' : `#/session/${k}`)}
+            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : k === 'shadow' ? '#/shadow' : k === 'micro' ? '#/micro' : k === 'clips' ? '#/clips' : `#/session/${k}`)}
           />
         )}
         {tab === 'report' && <Report />}

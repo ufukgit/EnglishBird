@@ -1,6 +1,7 @@
 // EnglishBird Worker — tek kullanıcılı ince ara katman.
 //  POST /api/chat          LLM zinciri (Groq → Gemini → OpenRouter → Workers AI)
 //  POST /api/transcribe    Ses → metin (Groq Whisper, iPhone B planı)
+//  POST /api/clip          YouTube kesiti → transkript + Türkçe sorular (Gemini videoyu doğrudan izler)
 //  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV)
 //  GET  /api/push/key      VAPID genel anahtarı
 //  POST /api/push/subscribe Bildirim aboneliğini kaydeder
@@ -62,6 +63,8 @@ export default {
           return withCors(await transcribe(env, request), cors);
         case 'POST /api/pronounce':
           return withCors(await pronounce(env, request), cors);
+        case 'POST /api/clip':
+          return withCors(await clip(env, request), cors);
         case 'GET /api/backup': {
           const data = await env.STORE.get('backup');
           return new Response(data ?? 'null', { headers: { ...cors, 'content-type': 'application/json' } });
@@ -306,6 +309,70 @@ async function pronounce(env: Env, request: Request): Promise<Response> {
     errors.push(`${model}: ${res.status} ${(await res.text()).slice(0, 150)}`);
   }
   return json({ error: 'pronounce failed', details: errors }, 502);
+}
+
+// ---------------------------------------------------------------------------
+// Dizi/film kesiti: Gemini YouTube bağlantısını (yalnız verilen aralığı) izleyip alıştırma üretir.
+
+const CLIP_PROMPT = (start: number, end: number) => `You are preparing a listening exercise for a Turkish learner of English from a short video clip
+(the part of the video between ${start}s and ${end}s).
+
+Return ONLY JSON:
+{"ok": true,
+ "title": "short Turkish title of the scene (max 5 words)",
+ "cefr": "A2|B1|B2|C1 (how hard the speech is to understand: speed, accents, slang, overlap)",
+ "task": "one short Turkish sentence: what to listen for",
+ "lines": [{"t": <start second of the line, absolute time in the whole video>, "s": "A", "text": "exact English words"}],
+ "questions": [{"q": "Turkish question", "options": ["correct answer in Turkish", "wrong", "wrong"]}],
+ "dictation": <index in lines of one clearly spoken line with 6-14 words>,
+ "vocab": {"english word or phrase": "Turkish meaning"}}
+
+Rules:
+- Transcribe only English speech inside the range, verbatim (keep "gonna", fillers, false starts). One speaker letter per voice (A, B, C...).
+- 2 or 3 questions: one about the gist or the speakers' attitude/intention, one about a detail (number, name, place, reason).
+  Wrong options must be plausible and ideally mentioned in the clip. The correct option is ALWAYS first.
+- vocab: up to 8 items, only B1+ words, idioms or slang that appear in the clip.
+- If you cannot watch the video, or there is almost no English speech in the range, return {"ok": false, "reason": "short Turkish explanation"}.`;
+
+async function clip(env: Env, request: Request): Promise<Response> {
+  if (!env.GEMINI_API_KEY) return json({ ok: false, reason: 'Sunucuda Gemini anahtarı yok.' }, 200);
+  const { videoId, start, end } = (await request.json()) as { videoId?: string; start?: number; end?: number };
+  if (!videoId || !/^[\w-]{11}$/.test(videoId)) return json({ ok: false, reason: 'Geçersiz video.' }, 400);
+  const s = Math.max(0, Math.floor(start ?? 0));
+  const e = Math.max(s + 5, Math.min(s + 180, Math.ceil(end ?? s + 60)));
+  const body = JSON.stringify({
+    contents: [
+      {
+        parts: [
+          { fileData: { fileUri: `https://www.youtube.com/watch?v=${videoId}` }, videoMetadata: { startOffset: `${s}s`, endOffset: `${e}s` } },
+          { text: CLIP_PROMPT(s, e) },
+        ],
+      },
+    ],
+    generationConfig: { responseMimeType: 'application/json', temperature: 0.2, mediaResolution: 'MEDIA_RESOLUTION_LOW' },
+  });
+  const errors: string[] = [];
+  // Önce Flash (transkript doğruluğu önemli), olmazsa Flash-Lite
+  for (const model of [env.GEMINI_MODEL, env.GEMINI_LITE_MODEL]) {
+    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${env.GEMINI_API_KEY}`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body,
+    });
+    if (res.ok) {
+      const j = (await res.json()) as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+      const text = j.candidates?.[0]?.content?.parts?.map((p) => p.text ?? '').join('') ?? '';
+      try {
+        const out = JSON.parse(text.slice(text.indexOf('{'), text.lastIndexOf('}') + 1));
+        return json({ ...out, provider: model });
+      } catch {
+        errors.push(`${model}: cevap okunamadı`);
+        continue;
+      }
+    }
+    errors.push(`${model}: ${res.status} ${(await res.text()).slice(0, 150)}`);
+  }
+  return json({ ok: false, reason: 'Video izlenemedi. Transkripti yapıştırarak devam edebilirsin.', details: errors }, 200);
 }
 
 async function transcribe(env: Env, request: Request): Promise<Response> {

@@ -27,7 +27,7 @@ interface HomeData {
   listen: string;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -145,6 +145,11 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
           <Icon name="tune" size={28} />
           Kulak
           <small>ses ayrımı</small>
+        </button>
+        <button className="secondary listen-btn clips-btn" onClick={() => start('clips')}>
+          <Icon name="film" size={28} />
+          Sahne
+          <small>dizi/film</small>
         </button>
       </div>
       <div className="review-row three">

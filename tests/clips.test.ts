@@ -1,0 +1,68 @@
+import { addDays, lineRange, offlineQuestions, parseTime, parseTranscript, parseYouTube, pickDictation, type Clip } from '../src/lib/clips';
+
+let fail = 0;
+const eq = (name: string, a: unknown, b: unknown) => {
+  const ok = JSON.stringify(a) === JSON.stringify(b);
+  if (!ok) {
+    fail++;
+    console.log('FAIL', name, JSON.stringify(a), '!=', JSON.stringify(b));
+  }
+};
+
+// Bağlantılar
+eq('youtu.be', parseYouTube('https://youtu.be/dQw4w9WgXcQ?si=abc&t=95'), { videoId: 'dQw4w9WgXcQ', t: 95 });
+eq('watch', parseYouTube('https://www.youtube.com/watch?v=dQw4w9WgXcQ&t=1m20s'), { videoId: 'dQw4w9WgXcQ', t: 80 });
+eq('mobile', parseYouTube('m.youtube.com/watch?v=dQw4w9WgXcQ'), { videoId: 'dQw4w9WgXcQ', t: null });
+eq('shorts', parseYouTube('https://youtube.com/shorts/dQw4w9WgXcQ'), { videoId: 'dQw4w9WgXcQ', t: null });
+eq('bare id', parseYouTube('dQw4w9WgXcQ'), { videoId: 'dQw4w9WgXcQ', t: null });
+eq('not yt', parseYouTube('https://vimeo.com/123'), null);
+
+// Zaman
+eq('sec', parseTime('83'), 83);
+eq('mm:ss', parseTime('1:23'), 83);
+eq('h:mm:ss', parseTime('1:02:03'), 3723);
+eq('1m23s', parseTime('1m23s'), 83);
+eq('empty', parseTime(''), null);
+
+// Transkript: ayrı satır zaman damgası, baştaki zaman damgası, konuşmacı etiketi, efekt notları
+const raw = `0:58
+[music]
+1:35
+Where were you last night?
+1:38 I told you, I was working late at the office.
+1:42
+JOEY: Working late? Your car was outside Monica's place.
+1:47
+Okay, fine. I was helping her move the couch.
+4:00
+This line is outside the range.`;
+const lines = parseTranscript(raw, 95, 150);
+eq('lines', lines.map((l) => [l.t, l.text]), [
+  [95, 'Where were you last night?'],
+  [98, 'I told you, I was working late at the office.'],
+  [102, "Working late? Your car was outside Monica's place."],
+  [107, 'Okay, fine. I was helping her move the couch.'],
+]);
+eq('speaker', lines[2].s, 'A');
+eq('untimed', parseTranscript('Hello there my friend.\nHow are you doing today?', 0, 60).map((l) => l.t), [null, null]);
+
+const d = pickDictation(lines);
+eq('dictation 6-14 words', lines[d].text.split(' ').length >= 6 && lines[d].text.split(' ').length <= 14, true);
+const qs = offlineQuestions(lines, d);
+eq('questions', qs.length >= 2, true);
+for (const q of qs) {
+  const gap = q.q.match(/“(.+)”/)![1];
+  eq('gap fits a line', lines.some((l) => l.text === gap.replace('___', q.options[0])), true);
+  eq('distractors differ', new Set(q.options.map((o) => o.toLowerCase())).size, 3);
+}
+
+const clip = { start: 95, end: 150, lines } as unknown as Clip;
+eq('lineRange', lineRange(clip, 1), [97.6, 102.3]);
+eq('lineRange last', lineRange(clip, 3), [106.6, 113.3]);
+eq('addDays', addDays('2026-12-30', 3), '2027-01-02');
+
+if (fail) {
+  console.log(`${fail} hata`);
+  process.exit(1);
+}
+console.log('clips: ok');

@@ -616,7 +616,6 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .ptips { margin: 8px 0 0; padding-left: 18px; font-size: 14px; display: grid; gap: 4px; }
 
 /* --- Kulak eğitimi (mikro beceriler) --- */
-.ear-row { grid-template-columns: 1fr 1fr 1fr; }
 .micro-btn { border-color: var(--coral-dark); color: var(--coral-dark); }
 .micro-card { display: flex; flex-direction: column; gap: 12px; align-items: center; }
 .micro-kind { font-size: 13px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
@@ -629,3 +628,31 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .micro-sum { display: grid; gap: 10px; }
 .micro-row { display: flex; align-items: center; gap: 10px; }
 .micro-row span:first-child { flex: 1; font-weight: 600; }
+
+/* Sahneler (dizi/film kesitleri) */
+.ear-row { grid-template-columns: 1fr 1fr; }
+.clips-btn { border-color: var(--sun-dark); color: var(--sun-dark); }
+.yt-wrap { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; }
+.yt-frame, .yt-frame iframe, .yt-frame > div { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.yt-subcover { position: absolute; left: 0; right: 0; bottom: 14%; height: 20%; background: rgba(0, 0, 0, 0.88); pointer-events: none; }
+.yt-error { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 10px; align-items: center; justify-content: center; padding: 16px; text-align: center; color: #fff; background: rgba(0, 0, 0, 0.85); }
+.yt-error p { margin: 0; }
+.yt-hint { position: absolute; left: 8px; right: 8px; top: 8px; margin: 0; padding: 6px 10px; border-radius: 12px; background: rgba(0, 0, 0, 0.75); color: #fff; font-size: 14px; text-align: center; pointer-events: none; }
+.clip-head { font-size: 20px; }
+.clip-add { width: 100%; margin-top: 12px; }
+.clip-list { display: grid; gap: 10px; margin-top: 14px; }
+.clip-item { display: flex; align-items: center; gap: 6px; padding: 8px; }
+.clip-open { flex: 1; display: flex; gap: 12px; align-items: center; border: none; background: transparent; padding: 0; text-align: left; color: inherit; min-height: 0; }
+.clip-open img { width: 112px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; background: var(--line); flex-shrink: 0; }
+.clip-meta { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.clip-meta b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.clip-del { min-height: 0; padding: 8px; }
+.clip-how { margin-top: 16px; }
+.clip-how .word-chip { text-decoration: none; color: inherit; }
+.word-chip.on { border-color: var(--primary); }
+.clip-form .row input { flex: 1; min-width: 0; }
+.clip-times { gap: 10px; }
+.clip-times .field { flex: 1; }
+.clip-transcript-box { font-size: 15px; }
+.t-time { display: block; color: var(--muted); font-size: 12px; }
+.weak-dot.k-clip { background: var(--sun); }
