@@ -6610,5 +6610,2144 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-005-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Otobüs şoförü",
+  "goal": "Şehir merkezine bir bilet al ve nerede ineceğini sor",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; şoför fiyatı söyler ve bileti verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-005-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Otobüs şoförü",
+  "goal": "Şehir merkezine bir bilet al ve nerede ineceğini sor",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Şoför nakit kabul etmiyor; sadece temassız kart geçiyor",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-005-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Otobüs şoförü",
+  "goal": "Şehir merkezine bir bilet al ve nerede ineceğini sor",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Şoför \"I'll shout when we get there\" der ama otobüs çok kalabalık ve gürültülü",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-006-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Metroda doğru hattı sormak",
+  "userRole": "Turist",
+  "aiRole": "Metro istasyonu görevlisi",
+  "goal": "Müzeye gitmek için hangi hatta binip nerede aktarma yapacağını öğren",
+  "functions": [
+   "yol sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli haritada gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-006-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Metroda doğru hattı sormak",
+  "userRole": "Turist",
+  "aiRole": "Metro istasyonu görevlisi",
+  "goal": "Müzeye gitmek için hangi hatta binip nerede aktarma yapacağını öğren",
+  "functions": [
+   "yol sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Görevli \"northbound\" der; hangi yön olduğunu sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-006-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Metroda doğru hattı sormak",
+  "userRole": "Turist",
+  "aiRole": "Metro istasyonu görevlisi",
+  "goal": "Müzeye gitmek için hangi hatta binip nerede aktarma yapacağını öğren",
+  "functions": [
+   "yol sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Aktarma yapacağın hat bugün bakımda; görevli otobüs servisini önerir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-007-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Şehir içinde taksiyle otele dönmek",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Otelinin adını ve adresini söyle, yaklaşık ücreti sor",
+  "functions": [
+   "adres verme",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Olay yok; şoför oteli tanır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-007-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Şehir içinde taksiyle otele dönmek",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Otelinin adını ve adresini söyle, yaklaşık ücreti sor",
+  "functions": [
+   "adres verme",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Aynı isimde iki otel var; şoför yanlış olana doğru gider",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-007-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Şehir içinde taksiyle otele dönmek",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Otelinin adını ve adresini söyle, yaklaşık ücreti sor",
+  "functions": [
+   "adres verme",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Şoför kart makinesinin bozuk olduğunu söyler ve sadece nakit ister",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-008-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Tren gişesinde bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Tren istasyonu gişe görevlisi",
+  "goal": "Yarın sabahki trene gidiş dönüş bilet al ve koltuk seç",
+  "functions": [
+   "sipariş",
+   "tarih ve saat",
+   "karşılaştırma"
+  ],
+  "twist": "Olay yok; görevli saatleri sayar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-008-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Tren gişesinde bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Tren istasyonu gişe görevlisi",
+  "goal": "Yarın sabahki trene gidiş dönüş bilet al ve koltuk seç",
+  "functions": [
+   "sipariş",
+   "tarih ve saat",
+   "karşılaştırma"
+  ],
+  "twist": "Görevli \"return\" kelimesini kullanır; gidiş-dönüş olduğunu anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-008-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Tren gişesinde bilet almak",
+  "userRole": "Yolcu",
+  "aiRole": "Tren istasyonu gişe görevlisi",
+  "goal": "Yarın sabahki trene gidiş dönüş bilet al ve koltuk seç",
+  "functions": [
+   "sipariş",
+   "tarih ve saat",
+   "karşılaştırma"
+  ],
+  "twist": "Görevli railcard'ın olup olmadığını sorar ve indirim için yaşını ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-009-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bisiklet paylaşım istasyonu",
+  "userRole": "Kullanıcı",
+  "aiRole": "İstasyondaki yardım hattı görevlisi",
+  "goal": "Bisikleti kiralama ekranını geçemiyorsun; telefonla yardım al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Olay yok; görevli adım adım anlatır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sabırlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-009-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bisiklet paylaşım istasyonu",
+  "userRole": "Kullanıcı",
+  "aiRole": "İstasyondaki yardım hattı görevlisi",
+  "goal": "Bisikleti kiralama ekranını geçemiyorsun; telefonla yardım al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Görevli dock numarasını sorar ama sen ekrandaki başka bir numarayı okursun",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-009-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bisiklet paylaşım istasyonu",
+  "userRole": "Kullanıcı",
+  "aiRole": "İstasyondaki yardım hattı görevlisi",
+  "goal": "Bisikleti kiralama ekranını geçemiyorsun; telefonla yardım al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Bisikleti iade ettiğini sanıyordun ama kilitlenmemiş; hâlâ ücret işliyor",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-010-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüs şoförüne durağı sormak",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası otobüs şoförü",
+  "goal": "Hastaneye en yakın durakta ineceğini söyle ve hatırlatmasını rica et",
+  "functions": [
+   "rica",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; şoför tamam der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-010-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüs şoförüne durağı sormak",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası otobüs şoförü",
+  "goal": "Hastaneye en yakın durakta ineceğini söyle ve hatırlatmasını rica et",
+  "functions": [
+   "rica",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Şoför nereden geldiğini sorup İstanbul'a dair sohbete dalar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-010-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüs şoförüne durağı sormak",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası otobüs şoförü",
+  "goal": "Hastaneye en yakın durakta ineceğini söyle ve hatırlatmasını rica et",
+  "functions": [
+   "rica",
+   "yol sorma",
+   "teşekkür"
+  ],
+  "twist": "Yol çalışması yüzünden otobüs o duraktan geçmeyecek; şoför alternatif durak önerir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-011-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Feribot bileti almak",
+  "userRole": "Yolcu",
+  "aiRole": "Feribot iskelesi bilet görevlisi",
+  "goal": "Adaya gidiş için bilet al ve son dönüş saatini öğren",
+  "functions": [
+   "soru sorma",
+   "tarih ve saat",
+   "ödeme"
+  ],
+  "twist": "Olay yok; görevli tarifeyi gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-011-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Feribot bileti almak",
+  "userRole": "Yolcu",
+  "aiRole": "Feribot iskelesi bilet görevlisi",
+  "goal": "Adaya gidiş için bilet al ve son dönüş saatini öğren",
+  "functions": [
+   "soru sorma",
+   "tarih ve saat",
+   "ödeme"
+  ],
+  "twist": "Rüzgar yüzünden öğleden sonraki seferler iptal olabilir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ciddi",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-011-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Feribot bileti almak",
+  "userRole": "Yolcu",
+  "aiRole": "Feribot iskelesi bilet görevlisi",
+  "goal": "Adaya gidiş için bilet al ve son dönüş saatini öğren",
+  "functions": [
+   "soru sorma",
+   "tarih ve saat",
+   "ödeme"
+  ],
+  "twist": "Görevli son dönüş saatini \"around six, depends on the weather\" diye söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-012-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otopark ödeme makinesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark görevlisi",
+  "goal": "Makinenin kartını kabul etmediği durumda ödemeyi yapmayı başar",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Görevli plakayı sorar; harf harf söylemen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-012-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otopark ödeme makinesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark görevlisi",
+  "goal": "Makinenin kartını kabul etmediği durumda ödemeyi yapmayı başar",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Görevli nakit almadığını, uygulamadan ödemen gerektiğini söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-012-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otopark ödeme makinesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark görevlisi",
+  "goal": "Makinenin kartını kabul etmediği durumda ödemeyi yapmayı başar",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Görevli makine bozuk olduğu için bu sefer ödemesiz geçebileceğini ima eder ama emin değil",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-013-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Benzin istasyonunda yakıt almak",
+  "userRole": "Sürücü",
+  "aiRole": "İstasyon kasiyeri",
+  "goal": "Hangi pompayı kullandığını söyle ve ödeme yap",
+  "functions": [
+   "ödeme",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; kasiyer pompa numarasını sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-013-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Benzin istasyonunda yakıt almak",
+  "userRole": "Sürücü",
+  "aiRole": "İstasyon kasiyeri",
+  "goal": "Hangi pompayı kullandığını söyle ve ödeme yap",
+  "functions": [
+   "ödeme",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Pompa numarasını yanlış söylersin ve başkasının yakıtını ödemek üzeresin",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-013-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Benzin istasyonunda yakıt almak",
+  "userRole": "Sürücü",
+  "aiRole": "İstasyon kasiyeri",
+  "goal": "Hangi pompayı kullandığını söyle ve ödeme yap",
+  "functions": [
+   "ödeme",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Self-servis pompa önceden ödeme istiyor; ne kadar yakıt alacağını önceden söylemen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-014-A1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Havalimanı servisinin yerini bulmak",
+  "userRole": "Yolcu",
+  "aiRole": "Terminal danışma görevlisi",
+  "goal": "Otel servisinin hangi kapıdan kalktığını ve saatini öğren",
+  "functions": [
+   "yol sorma",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli kapı numarasını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-014-A2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Havalimanı servisinin yerini bulmak",
+  "userRole": "Yolcu",
+  "aiRole": "Terminal danışma görevlisi",
+  "goal": "Otel servisinin hangi kapıdan kalktığını ve saatini öğren",
+  "functions": [
+   "yol sorma",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli \"Level minus one\" der; asansörde hangi tuşa basacağını sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-014-B1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Havalimanı servisinin yerini bulmak",
+  "userRole": "Yolcu",
+  "aiRole": "Terminal danışma görevlisi",
+  "goal": "Otel servisinin hangi kapıdan kalktığını ve saatini öğren",
+  "functions": [
+   "yol sorma",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli tam anlatırken anons başlar ve sözünü bitiremez",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-015-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Uygulama taksisinde yanlış rota",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım uygulaması şoförü",
+  "goal": "Şoförün rotadan saptığını fark et ve nedenini sor",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "netleştirme"
+  ],
+  "twist": "Şoför adresi uygulamada başka bir mahalle olarak görür",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-015-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Uygulama taksisinde yanlış rota",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım uygulaması şoförü",
+  "goal": "Şoförün rotadan saptığını fark et ve nedenini sor",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "netleştirme"
+  ],
+  "twist": "Şoför \"It's faster this way, trust me\" der ama süre uzuyor",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-015-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Uygulama taksisinde yanlış rota",
+  "userRole": "Yolcu",
+  "aiRole": "Araç paylaşım uygulaması şoförü",
+  "goal": "Şoförün rotadan saptığını fark et ve nedenini sor",
+  "functions": [
+   "soru sorma",
+   "itiraz",
+   "netleştirme"
+  ],
+  "twist": "Şoför rotayı uzatmış ama trafik gerçekten de diğer yolda kilitli; şikâyet edip etmemeye karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-016-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trende rezerve koltuğunda başkası oturuyor",
+  "userRole": "Yolcu",
+  "aiRole": "Koltuğunda oturan yolcu",
+  "goal": "Rezerve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Olay yok; yolcu özür dileyip kalkar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-016-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trende rezerve koltuğunda başkası oturuyor",
+  "userRole": "Yolcu",
+  "aiRole": "Koltuğunda oturan yolcu",
+  "goal": "Rezerve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Oturan yolcu yaşlı ve bacağı ağrıyor; başka bir çözüm bulman gerekir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-016-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trende rezerve koltuğunda başkası oturuyor",
+  "userRole": "Yolcu",
+  "aiRole": "Koltuğunda oturan yolcu",
+  "goal": "Rezerve koltuğunu kibarca geri iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Yolcu bileti göstermeni ister ve sonra \"Seats aren't really reserved on this route\" diye diretir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "inatçı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-017-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste unutulan çanta",
+  "userRole": "Yolcu",
+  "aiRole": "Toplu taşıma kayıp eşya bürosu görevlisi",
+  "goal": "Dün otobüste unuttuğun sırt çantasını tarif et ve bul",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Görevli içindeki eşyaları tek tek saymanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-017-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste unutulan çanta",
+  "userRole": "Yolcu",
+  "aiRole": "Toplu taşıma kayıp eşya bürosu görevlisi",
+  "goal": "Dün otobüste unuttuğun sırt çantasını tarif et ve bul",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Görevli otobüsün garajında olabileceğini ama emin olmadığını söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-017-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otobüste unutulan çanta",
+  "userRole": "Yolcu",
+  "aiRole": "Toplu taşıma kayıp eşya bürosu görevlisi",
+  "goal": "Dün otobüste unuttuğun sırt çantasını tarif et ve bul",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Çanta bulunmuş ama içindeki kulaklık yok; görevli \"We just hand over what we receive\" der",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "soğuk",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-018-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafikte sıkışan taksi",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Uçağına yetişmek için en hızlı çözümü şoförle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "karar verme"
+  ],
+  "twist": "Köprü kapalı; şoför başka yoldan gidebileceğini söyler",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-018-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafikte sıkışan taksi",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Uçağına yetişmek için en hızlı çözümü şoförle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "karar verme"
+  ],
+  "twist": "Şoför sürekli telefonla konuşup seni dinlemiyor",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-018-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafikte sıkışan taksi",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Uçağına yetişmek için en hızlı çözümü şoförle konuş",
+  "functions": [
+   "açıklama",
+   "rica",
+   "karar verme"
+  ],
+  "twist": "Şoför seni metro istasyonuna bırakıp yarı ücret almayı önerir; riskleri tartman gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "pratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-019-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç paylaşımında yol arkadaşı",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası araç paylaşımındaki sürücü",
+  "goal": "Buluşma noktasını, bagaj yerini ve ödemeyi netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; sürücü buluşma yerini mesajla tekrarlar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-019-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç paylaşımında yol arkadaşı",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası araç paylaşımındaki sürücü",
+  "goal": "Buluşma noktasını, bagaj yerini ve ödemeyi netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Sürücü yolculuk boyunca siyasete girer; kibarca konuyu değiştirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-019-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç paylaşımında yol arkadaşı",
+  "userRole": "Yolcu",
+  "aiRole": "Şehirlerarası araç paylaşımındaki sürücü",
+  "goal": "Buluşma noktasını, bagaj yerini ve ödemeyi netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Sürücü yola çıkmadan önce yolda kız kardeşini de alacağını ve yarım saat uzayacağını söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-020-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Toplu taşıma kartında bakiye bitmesi",
+  "userRole": "Yolcu",
+  "aiRole": "Bilet kontrol görevlisi",
+  "goal": "Turnikede kartının geçmediğini açıkla ve yükleme yap",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Görevli kartın bakiyesinin değil süresinin bittiğini söyler",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-020-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Toplu taşıma kartında bakiye bitmesi",
+  "userRole": "Yolcu",
+  "aiRole": "Bilet kontrol görevlisi",
+  "goal": "Turnikede kartının geçmediğini açıkla ve yükleme yap",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Yükleme makinesi bozuk; görevli seni geçirmiyor ve diğer istasyona yolluyor",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-020-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Toplu taşıma kartında bakiye bitmesi",
+  "userRole": "Yolcu",
+  "aiRole": "Bilet kontrol görevlisi",
+  "goal": "Turnikede kartının geçmediğini açıkla ve yükleme yap",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Sen konuşurken arkadaki kalabalık itiyor ve biri \"Just let him through!\" diye bağırıyor",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-021-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık elektrikli scooter",
+  "userRole": "Kullanıcı",
+  "aiRole": "Scooter şirketinin destek hattı",
+  "goal": "Park ettiğin yerde yolculuğun bitmediğini bildir ve ücreti düzelt",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Olay yok; görevli yolculuğu manuel bitirir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-021-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık elektrikli scooter",
+  "userRole": "Kullanıcı",
+  "aiRole": "Scooter şirketinin destek hattı",
+  "goal": "Park ettiğin yerde yolculuğun bitmediğini bildir ve ücreti düzelt",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Görevli park ettiğin yerin yasak bölge olduğunu ve ceza ödemen gerektiğini söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-021-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık elektrikli scooter",
+  "userRole": "Kullanıcı",
+  "aiRole": "Scooter şirketinin destek hattı",
+  "goal": "Park ettiğin yerde yolculuğun bitmediğini bildir ve ücreti düzelt",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Görevli ücretin \"under review\" olduğunu söyler; ne zaman karar verileceğini netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-022-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Gece son otobüsü kaçırmak",
+  "userRole": "Yolcu",
+  "aiRole": "Durakta bekleyen yerel biri",
+  "goal": "Gece yarısı eve nasıl döneceğini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "karar verme"
+  ],
+  "twist": "Olay yok; kişi gece otobüsünün numarasını söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-022-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Gece son otobüsü kaçırmak",
+  "userRole": "Yolcu",
+  "aiRole": "Durakta bekleyen yerel biri",
+  "goal": "Gece yarısı eve nasıl döneceğini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "karar verme"
+  ],
+  "twist": "Kişi bu saatte o mahallede yürümemeni söyleyerek seni endişelendirir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "endişeli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-022-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Gece son otobüsü kaçırmak",
+  "userRole": "Yolcu",
+  "aiRole": "Durakta bekleyen yerel biri",
+  "goal": "Gece yarısı eve nasıl döneceğini öğren",
+  "functions": [
+   "soru sorma",
+   "yol sorma",
+   "karar verme"
+  ],
+  "twist": "Kişi taksiyi paylaşmayı önerir; güvenli olup olmadığına karar vermen gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-023-A2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kalabalık metroda oturmak için yer istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Oturan bir yolcu",
+  "goal": "Ayağın burkulduğu için yer iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; yolcu hemen kalkar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-023-B1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kalabalık metroda oturmak için yer istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Oturan bir yolcu",
+  "goal": "Ayağın burkulduğu için yer iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Yolcu kulaklıkla seni duymaz; kibarca dikkatini çekmen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-023-B2-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kalabalık metroda oturmak için yer istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Oturan bir yolcu",
+  "goal": "Ayağın burkulduğu için yer iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Yolcu \"I paid for my ticket too\" diyerek kalkmaz; başka bir çözüm bulman gerekir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaba",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-024-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bilet kontrolöründen ceza",
+  "userRole": "Yolcu",
+  "aiRole": "Tren bilet kontrolörü",
+  "goal": "Biletini doğrulamadığın için kesilen cezayı itiraz ederek azaltmaya çalış",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Kontrolör biletin yanlış bölge için olduğunu söyler; sen haritayı farklı anlamışsın",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-024-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bilet kontrolöründen ceza",
+  "userRole": "Yolcu",
+  "aiRole": "Tren bilet kontrolörü",
+  "goal": "Biletini doğrulamadığın için kesilen cezayı itiraz ederek azaltmaya çalış",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Kontrolör hiçbir açıklamayı kabul etmez ve cezayı yerinde ödemeni ister",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "katı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-024-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Bilet kontrolöründen ceza",
+  "userRole": "Yolcu",
+  "aiRole": "Tren bilet kontrolörü",
+  "goal": "Biletini doğrulamadığın için kesilen cezayı itiraz ederek azaltmaya çalış",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Kontrolör bu seferlik uyarıyla geçebileceğini ama kimlik bilgilerini sisteme gireceğini söyler; ne anlama geldiğini sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-025-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Küçük kaza sonrası diğer sürücüyle konuşmak",
+  "userRole": "Sürücü",
+  "aiRole": "Arabana arkadan çarpan sürücü",
+  "goal": "Sigorta ve iletişim bilgilerini değiş tokuş et ve olayı sakin şekilde kaydet",
+  "functions": [
+   "açıklama",
+   "bilgi değişimi",
+   "sakinlik"
+  ],
+  "twist": "Diğer sürücü ağlamaya başlar ve arabanın babasına ait olduğunu söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "panik içinde",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-025-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Küçük kaza sonrası diğer sürücüyle konuşmak",
+  "userRole": "Sürücü",
+  "aiRole": "Arabana arkadan çarpan sürücü",
+  "goal": "Sigorta ve iletişim bilgilerini değiş tokuş et ve olayı sakin şekilde kaydet",
+  "functions": [
+   "açıklama",
+   "bilgi değişimi",
+   "sakinlik"
+  ],
+  "twist": "Diğer sürücü senin aniden fren yaptığını iddia eder ve bilgi vermeyi reddeder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "agresif",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-025-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Küçük kaza sonrası diğer sürücüyle konuşmak",
+  "userRole": "Sürücü",
+  "aiRole": "Arabana arkadan çarpan sürücü",
+  "goal": "Sigorta ve iletişim bilgilerini değiş tokuş et ve olayı sakin şekilde kaydet",
+  "functions": [
+   "açıklama",
+   "bilgi değişimi",
+   "sakinlik"
+  ],
+  "twist": "Diğer sürücü sigortayı karıştırmadan elden nakit ödemeyi önerir; hasarın boyutunu bilmeden karar vermen gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-026-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik polisinin aracı durdurması",
+  "userRole": "Sürücü",
+  "aiRole": "Trafik polisi",
+  "goal": "Durdurulma sebebini öğren ve belgelerini göster",
+  "functions": [
+   "açıklama",
+   "nezaket",
+   "soru sorma"
+  ],
+  "twist": "Polis arabanın içinde kalmanı ve ellerini direksiyonda tutmanı ister; inmeye çalışman yanlış anlaşılır",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "ciddi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-026-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik polisinin aracı durdurması",
+  "userRole": "Sürücü",
+  "aiRole": "Trafik polisi",
+  "goal": "Durdurulma sebebini öğren ve belgelerini göster",
+  "functions": [
+   "açıklama",
+   "nezaket",
+   "soru sorma"
+  ],
+  "twist": "Polis uluslararası ehliyetin geçerli olmadığını düşünür; kuralı kibarca açıklaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-026-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik polisinin aracı durdurması",
+  "userRole": "Sürücü",
+  "aiRole": "Trafik polisi",
+  "goal": "Durdurulma sebebini öğren ve belgelerini göster",
+  "functions": [
+   "açıklama",
+   "nezaket",
+   "soru sorma"
+  ],
+  "twist": "Hız sınırının mil cinsinden olduğunu unutup aştığını fark edersin; savunma yapmadan ama durumunu anlatarak konuşman gerekir",
+  "twistType": "your-mistake",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-027-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç servisinde arıza anlatmak",
+  "userRole": "Araç sahibi",
+  "aiRole": "Oto tamirci",
+  "goal": "Frenlerden gelen sesi tarif et ve tahmini maliyeti öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci \"squeak\" ile \"grind\" farkını sorar; sesi taklit ederek anlatman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-027-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç servisinde arıza anlatmak",
+  "userRole": "Araç sahibi",
+  "aiRole": "Oto tamirci",
+  "goal": "Frenlerden gelen sesi tarif et ve tahmini maliyeti öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci fren dışında bir sürü ek parça değişimi önerir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-027-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Araç servisinde arıza anlatmak",
+  "userRole": "Araç sahibi",
+  "aiRole": "Oto tamirci",
+  "goal": "Frenlerden gelen sesi tarif et ve tahmini maliyeti öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci faturasız yaparsa daha ucuz olacağını söyler; garanti ve yasal riskleri tartman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-028-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Aracın çekiciyle çekilmesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark çekici şirketinin görevlisi",
+  "goal": "Arabanı geri al ve çekilme sebebini sorgula",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "ödeme"
+  ],
+  "twist": "Görevli tabelanın nerede olduğunu sorduğunda \"It's clearly marked\" der",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-028-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Aracın çekiciyle çekilmesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark çekici şirketinin görevlisi",
+  "goal": "Arabanı geri al ve çekilme sebebini sorgula",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "ödeme"
+  ],
+  "twist": "Görevli ödemeyi sadece nakit alıyor ve günlük depolama ücretinin işlediğini söylüyor",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "kaba",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-028-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Aracın çekiciyle çekilmesi",
+  "userRole": "Sürücü",
+  "aiRole": "Otopark çekici şirketinin görevlisi",
+  "goal": "Arabanı geri al ve çekilme sebebini sorgula",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "ödeme"
+  ],
+  "twist": "Tabelanın bir ağacın arkasında kaldığına dair fotoğrafın var; görevli itiraz için önce ödemen gerektiğini söylüyor",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-029-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Grev gününde ulaşım alternatifi",
+  "userRole": "Yolcu",
+  "aiRole": "İş yerinden bir iş arkadaşı",
+  "goal": "Toplu taşıma grevinde işe nasıl gideceğinizi birlikte planlayın",
+  "functions": [
+   "planlama",
+   "öneri",
+   "karşılaştırma"
+  ],
+  "twist": "Planladığınız otobüs de grevde; yeni seçenek bulmanız gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "stresli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-029-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Grev gününde ulaşım alternatifi",
+  "userRole": "Yolcu",
+  "aiRole": "İş yerinden bir iş arkadaşı",
+  "goal": "Toplu taşıma grevinde işe nasıl gideceğinizi birlikte planlayın",
+  "functions": [
+   "planlama",
+   "öneri",
+   "karşılaştırma"
+  ],
+  "twist": "İş arkadaşı grevin haklı olup olmadığını tartışmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-029-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Grev gününde ulaşım alternatifi",
+  "userRole": "Yolcu",
+  "aiRole": "İş yerinden bir iş arkadaşı",
+  "goal": "Toplu taşıma grevinde işe nasıl gideceğinizi birlikte planlayın",
+  "functions": [
+   "planlama",
+   "öneri",
+   "karşılaştırma"
+  ],
+  "twist": "İş arkadaşı evden çalışıp yöneticiye \"ulaşım yoktu\" demeyi önerir; dürüst olmakla pratik olmak arasında karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kurnaz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-030-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Ehliyet değişimi için ofis işlemi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Sürücü belgesi ofisi memuru",
+  "goal": "Türk ehliyetini yerel ehliyetle değiştirmek için gereken belgeleri öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Memur ehliyetinin noter onaylı çevirisini ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-030-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Ehliyet değişimi için ofis işlemi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Sürücü belgesi ofisi memuru",
+  "goal": "Türk ehliyetini yerel ehliyetle değiştirmek için gereken belgeleri öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Memur sürecin \"four to twelve weeks\" sürdüğünü söyler; bu sürede araç kullanıp kullanamayacağını öğrenmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-030-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Ehliyet değişimi için ofis işlemi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Sürücü belgesi ofisi memuru",
+  "goal": "Türk ehliyetini yerel ehliyetle değiştirmek için gereken belgeleri öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Memur Türkiye'nin bu ülkeyle anlaşması olmadığını ve sınava girmen gerektiğini söyler; alternatifleri sorgulaman gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-031-B1-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Taksimetreyi açmayan şoför",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Taksimetre açılmadan yola çıkıldığını fark et ve fiyatı netleştir",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "ısrar"
+  ],
+  "twist": "Şoför \"fixed price to the centre\" diye bir tarife olduğunu söyler; gerçekten var mı emin değilsin",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-031-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Taksimetreyi açmayan şoför",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Taksimetre açılmadan yola çıkıldığını fark et ve fiyatı netleştir",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "ısrar"
+  ],
+  "twist": "Şoför taksimetreyi açmayı reddeder ve fiyatı ikiye katlar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "saldırgan",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-031-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Taksimetreyi açmayan şoför",
+  "userRole": "Yolcu",
+  "aiRole": "Taksi şoförü",
+  "goal": "Taksimetre açılmadan yola çıkıldığını fark et ve fiyatı netleştir",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "ısrar"
+  ],
+  "twist": "Şoför yolun ortasında durup ya ödeyip ineceğini ya da onun fiyatını kabul edeceğini söyler; güvenliğini koruyarak hayır demen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "tehditkâr",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-032-B2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık arabayı hasarla teslim etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Araç kiralama şirketinin teslim görevlisi",
+  "goal": "Fark ettiğin küçük çiziği bildir ve sorumluluğu netleştir",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Çiziği otoparkta kendin yaptığını kabul edersin; sigortanın kapsayıp kapsamadığını öğrenmen gerekir",
+  "twistType": "your-mistake",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-032-C1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık arabayı hasarla teslim etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Araç kiralama şirketinin teslim görevlisi",
+  "goal": "Fark ettiğin küçük çiziği bildir ve sorumluluğu netleştir",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Görevli teslim aldığında olmayan bir göçük bulur; senin aldığın fotoğraflarda o açı görünmüyor",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-032-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kiralık arabayı hasarla teslim etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Araç kiralama şirketinin teslim görevlisi",
+  "goal": "Fark ettiğin küçük çiziği bildir ve sorumluluğu netleştir",
+  "functions": [
+   "açıklama",
+   "itiraz",
+   "pazarlık"
+  ],
+  "twist": "Görevli \"admin fee\" ve \"loss of use\" ücreti ekler; kalem kalem açıklama istemen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-033-B2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik cezasına itiraz",
+  "userRole": "Sürücü",
+  "aiRole": "Belediyenin ceza itiraz memuru",
+  "goal": "Hatalı kesildiğini düşündüğün park cezasına itiraz et",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ikna"
+  ],
+  "twist": "Memur itirazın \"assessed on its merits\" olacağını söyler ama hangi kanıtın işe yarayacağını söylemez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-033-C1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik cezasına itiraz",
+  "userRole": "Sürücü",
+  "aiRole": "Belediyenin ceza itiraz memuru",
+  "goal": "Hatalı kesildiğini düşündüğün park cezasına itiraz et",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ikna"
+  ],
+  "twist": "Memur süre dolduğu için itirazın kabul edilmeyeceğini söyler; istisna için ikna etmen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-033-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Trafik cezasına itiraz",
+  "userRole": "Sürücü",
+  "aiRole": "Belediyenin ceza itiraz memuru",
+  "goal": "Hatalı kesildiğini düşündüğün park cezasına itiraz et",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ikna"
+  ],
+  "twist": "Memur senin durumundan çok belediyenin park politikasını savunmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-034-B2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kaza sonrası sigorta şirketiyle görüşmek",
+  "userRole": "Sigortalı",
+  "aiRole": "Sigorta şirketinin hasar uzmanı",
+  "goal": "Hasar dosyası aç ve tamir sürecini netleştir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Uzman olayı senin kusurunmuş gibi kaydetmiş; düzelttirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-034-C1-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kaza sonrası sigorta şirketiyle görüşmek",
+  "userRole": "Sigortalı",
+  "aiRole": "Sigorta şirketinin hasar uzmanı",
+  "goal": "Hasar dosyası aç ve tamir sürecini netleştir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Uzman kendi anlaşmalı servisini önerir ve başka bir servise gidersen kesinti olacağını ima eder",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yönlendirici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-034-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Kaza sonrası sigorta şirketiyle görüşmek",
+  "userRole": "Sigortalı",
+  "aiRole": "Sigorta şirketinin hasar uzmanı",
+  "goal": "Hasar dosyası aç ve tamir sürecini netleştir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Uzman hasarı düşük değerlendirir ve itirazını \"That's standard procedure\" diye kapatmaya çalışır",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-035-B2-a",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otoyolda arabanın bozulması",
+  "userRole": "Sürücü",
+  "aiRole": "Yol yardım hattı görevlisi",
+  "goal": "Bulunduğun yeri tarif et ve çekici ya da tamir yardımı iste",
+  "functions": [
+   "konum tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Görevli konumunu yanlış çıkışa yazar; işaretleri kullanarak düzeltmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRN-035-B2-b",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otoyolda arabanın bozulması",
+  "userRole": "Sürücü",
+  "aiRole": "Yol yardım hattı görevlisi",
+  "goal": "Bulunduğun yeri tarif et ve çekici ya da tamir yardımı iste",
+  "functions": [
+   "konum tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Çekici en erken üç saat sonra gelebilir; görevli yakın bir otel veya taksi önerir",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRN-035-C1-c",
+  "modality": "speaking",
+  "domain": "transport",
+  "situation": "Otoyolda arabanın bozulması",
+  "userRole": "Sürücü",
+  "aiRole": "Yol yardım hattı görevlisi",
+  "goal": "Bulunduğun yeri tarif et ve çekici ya da tamir yardımı iste",
+  "functions": [
+   "konum tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Arabada küçük bir çocuk var ve hava çok soğuk; görevliye durumun aciliyetini sakin ama ikna edici anlatman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "deep"
  }
 ]

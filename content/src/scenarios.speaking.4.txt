@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 4: transport
+# Biçim için content/EXPANSION.md
+
+## transport
+= Otobüste bilet almak | Yolcu | Otobüs şoförü | Şehir merkezine bir bilet al ve nerede ineceğini sor | soru sorma, ödeme, netleştirme
+- none | A1 | quick | Olay yok; şoför fiyatı söyler ve bileti verir | slow | sakin | en-GB
+- saying-no | A2 | quick | Şoför nakit kabul etmiyor; sadece temassız kart geçiyor | normal | kurallara bağlı | en-GB
+- vague-answer | B1 | quick | Şoför "I'll shout when we get there" der ama otobüs çok kalabalık ve gürültülü | normal | dalgın | en-AU
+= Metroda doğru hattı sormak | Turist | Metro istasyonu görevlisi | Müzeye gitmek için hangi hatta binip nerede aktarma yapacağını öğren | yol sorma, netleştirme, teşekkür
+- none | A1 | quick | Olay yok; görevli haritada gösterir | slow | yardımsever | en-US
+- misunderstanding | A2 | quick | Görevli "northbound" der; hangi yön olduğunu sorman gerekir | normal | aceleci | en-US
+- plan-breaks | B1 | quick | Aktarma yapacağın hat bugün bakımda; görevli otobüs servisini önerir | normal | özür dileyen | en-GB
+= Şehir içinde taksiyle otele dönmek | Yolcu | Taksi şoförü | Otelinin adını ve adresini söyle, yaklaşık ücreti sor | adres verme, soru sorma, ödeme
+- none | A1 | quick | Olay yok; şoför oteli tanır | slow | neşeli | en-AU
+- misunderstanding | A2 | quick | Aynı isimde iki otel var; şoför yanlış olana doğru gider | normal | kendinden emin | en-IN
+- cultural-trap | B1 | quick | Şoför kart makinesinin bozuk olduğunu söyler ve sadece nakit ister | normal | kurnaz | en-IN
+= Tren gişesinde bilet almak | Yolcu | Tren istasyonu gişe görevlisi | Yarın sabahki trene gidiş dönüş bilet al ve koltuk seç | sipariş, tarih ve saat, karşılaştırma
+- none | A1 | quick | Olay yok; görevli saatleri sayar | slow | profesyonel | en-GB
+- misunderstanding | A2 | quick | Görevli "return" kelimesini kullanır; gidiş-dönüş olduğunu anlaman gerekir | normal | sabırlı | en-GB
+- unexpected-request | B1 | quick | Görevli railcard'ın olup olmadığını sorar ve indirim için yaşını ister | normal | sıkılmış | en-GB
+= Bisiklet paylaşım istasyonu | Kullanıcı | İstasyondaki yardım hattı görevlisi | Bisikleti kiralama ekranını geçemiyorsun; telefonla yardım al | sorun bildirme, açıklama, rica
+- none | A1 | quick | Olay yok; görevli adım adım anlatır | slow | sabırlı | en-US
+- misunderstanding | A2 | quick | Görevli dock numarasını sorar ama sen ekrandaki başka bir numarayı okursun | normal | yorgun | en-US
+- your-mistake | B1 | quick | Bisikleti iade ettiğini sanıyordun ama kilitlenmemiş; hâlâ ücret işliyor | normal | dikkatli | en-AU
+= Otobüs şoförüne durağı sormak | Yolcu | Şehirlerarası otobüs şoförü | Hastaneye en yakın durakta ineceğini söyle ve hatırlatmasını rica et | rica, yol sorma, teşekkür
+- none | A1 | quick | Olay yok; şoför tamam der | slow | güler yüzlü | en-IN
+- topic-drift | A2 | quick | Şoför nereden geldiğini sorup İstanbul'a dair sohbete dalar | normal | geveze | en-IN
+- plan-breaks | B1 | quick | Yol çalışması yüzünden otobüs o duraktan geçmeyecek; şoför alternatif durak önerir | normal | yardımsever | en-GB
+= Feribot bileti almak | Yolcu | Feribot iskelesi bilet görevlisi | Adaya gidiş için bilet al ve son dönüş saatini öğren | soru sorma, tarih ve saat, ödeme
+- none | A1 | quick | Olay yok; görevli tarifeyi gösterir | slow | rahat | en-AU
+- plan-breaks | A2 | quick | Rüzgar yüzünden öğleden sonraki seferler iptal olabilir | normal | ciddi | en-AU
+- vague-answer | B1 | quick | Görevli son dönüş saatini "around six, depends on the weather" diye söyler | normal | umursamaz | en-GB
+= Otopark ödeme makinesi | Sürücü | Otopark görevlisi | Makinenin kartını kabul etmediği durumda ödemeyi yapmayı başar | sorun bildirme, rica, ödeme
+- misunderstanding | A1 | quick | Görevli plakayı sorar; harf harf söylemen gerekir | slow | sakin | en-GB
+- saying-no | A2 | quick | Görevli nakit almadığını, uygulamadan ödemen gerektiğini söyler | normal | kurallara bağlı | en-GB
+- grey-area | B1 | quick | Görevli makine bozuk olduğu için bu sefer ödemesiz geçebileceğini ima eder ama emin değil | normal | rahat | en-US
+= Benzin istasyonunda yakıt almak | Sürücü | İstasyon kasiyeri | Hangi pompayı kullandığını söyle ve ödeme yap | ödeme, sayı, netleştirme
+- none | A1 | quick | Olay yok; kasiyer pompa numarasını sorar | slow | rutin | en-US
+- your-mistake | A2 | quick | Pompa numarasını yanlış söylersin ve başkasının yakıtını ödemek üzeresin | normal | dikkatli | en-US
+- cultural-trap | B1 | quick | Self-servis pompa önceden ödeme istiyor; ne kadar yakıt alacağını önceden söylemen gerekir | normal | rutin | en-US
+= Havalimanı servisinin yerini bulmak | Yolcu | Terminal danışma görevlisi | Otel servisinin hangi kapıdan kalktığını ve saatini öğren | yol sorma, soru sorma, netleştirme
+- none | A1 | quick | Olay yok; görevli kapı numarasını söyler | slow | yardımsever | en-GB
+- misunderstanding | A2 | quick | Görevli "Level minus one" der; asansörde hangi tuşa basacağını sorman gerekir | normal | aceleci | en-AU
+- interruption | B1 | quick | Görevli tam anlatırken anons başlar ve sözünü bitiremez | fast | koşuşturan | en-GB
+= Uygulama taksisinde yanlış rota | Yolcu | Araç paylaşım uygulaması şoförü | Şoförün rotadan saptığını fark et ve nedenini sor | soru sorma, itiraz, netleştirme
+- misunderstanding | A2 | quick | Şoför adresi uygulamada başka bir mahalle olarak görür | normal | şaşkın | en-US
+- vague-answer | B1 | quick | Şoför "It's faster this way, trust me" der ama süre uzuyor | normal | kendinden emin | en-US
+- grey-area | B2 | deep | Şoför rotayı uzatmış ama trafik gerçekten de diğer yolda kilitli; şikâyet edip etmemeye karar vermen gerekir | normal | savunmacı | en-AU
+= Trende rezerve koltuğunda başkası oturuyor | Yolcu | Koltuğunda oturan yolcu | Rezerve koltuğunu kibarca geri iste | rica, açıklama, ısrar
+- none | A2 | quick | Olay yok; yolcu özür dileyip kalkar | normal | mahcup | en-GB
+- emotion | B1 | quick | Oturan yolcu yaşlı ve bacağı ağrıyor; başka bir çözüm bulman gerekir | slow | yorgun | en-GB
+- difficult-person | B2 | quick | Yolcu bileti göstermeni ister ve sonra "Seats aren't really reserved on this route" diye diretir | fast | inatçı | en-GB
+= Otobüste unutulan çanta | Yolcu | Toplu taşıma kayıp eşya bürosu görevlisi | Dün otobüste unuttuğun sırt çantasını tarif et ve bul | tarif etme, açıklama, netleştirme
+- unexpected-request | A2 | quick | Görevli içindeki eşyaları tek tek saymanı ister | normal | titiz | en-US
+- vague-answer | B1 | deep | Görevli otobüsün garajında olabileceğini ama emin olmadığını söyler | normal | ilgisiz | en-GB
+- grey-area | B2 | deep | Çanta bulunmuş ama içindeki kulaklık yok; görevli "We just hand over what we receive" der | normal | soğuk | en-AU
+= Trafikte sıkışan taksi | Yolcu | Taksi şoförü | Uçağına yetişmek için en hızlı çözümü şoförle konuş | açıklama, rica, karar verme
+- plan-breaks | A2 | quick | Köprü kapalı; şoför başka yoldan gidebileceğini söyler | normal | sakin | en-IN
+- interruption | B1 | quick | Şoför sürekli telefonla konuşup seni dinlemiyor | fast | dağınık | en-IN
+- unexpected-request | B2 | deep | Şoför seni metro istasyonuna bırakıp yarı ücret almayı önerir; riskleri tartman gerekir | fast | pratik | en-US
+= Araç paylaşımında yol arkadaşı | Yolcu | Şehirlerarası araç paylaşımındaki sürücü | Buluşma noktasını, bagaj yerini ve ödemeyi netleştir | planlama, soru sorma, netleştirme
+- none | A2 | quick | Olay yok; sürücü buluşma yerini mesajla tekrarlar | normal | neşeli | en-AU
+- topic-drift | B1 | deep | Sürücü yolculuk boyunca siyasete girer; kibarca konuyu değiştirmen gerekir | normal | fikirli | en-GB
+- unexpected-request | B2 | deep | Sürücü yola çıkmadan önce yolda kız kardeşini de alacağını ve yarım saat uzayacağını söyler | normal | rahat | en-AU
+= Toplu taşıma kartında bakiye bitmesi | Yolcu | Bilet kontrol görevlisi | Turnikede kartının geçmediğini açıkla ve yükleme yap | açıklama, rica, ödeme
+- misunderstanding | A2 | quick | Görevli kartın bakiyesinin değil süresinin bittiğini söyler | normal | yorgun | en-GB
+- saying-no | B1 | quick | Yükleme makinesi bozuk; görevli seni geçirmiyor ve diğer istasyona yolluyor | normal | kurallara bağlı | en-GB
+- interruption | B2 | quick | Sen konuşurken arkadaki kalabalık itiyor ve biri "Just let him through!" diye bağırıyor | fast | gergin | en-US
+= Kiralık elektrikli scooter | Kullanıcı | Scooter şirketinin destek hattı | Park ettiğin yerde yolculuğun bitmediğini bildir ve ücreti düzelt | sorun bildirme, açıklama, ısrar
+- none | A2 | quick | Olay yok; görevli yolculuğu manuel bitirir | normal | kibar | en-US
+- saying-no | B1 | deep | Görevli park ettiğin yerin yasak bölge olduğunu ve ceza ödemen gerektiğini söyler | normal | kurallara bağlı | en-GB
+- vague-answer | B2 | deep | Görevli ücretin "under review" olduğunu söyler; ne zaman karar verileceğini netleştirmen gerekir | normal | ezberden konuşan | en-IN
+= Gece son otobüsü kaçırmak | Yolcu | Durakta bekleyen yerel biri | Gece yarısı eve nasıl döneceğini öğren | soru sorma, yol sorma, karar verme
+- none | A2 | quick | Olay yok; kişi gece otobüsünün numarasını söyler | normal | yardımsever | en-GB
+- emotion | B1 | deep | Kişi bu saatte o mahallede yürümemeni söyleyerek seni endişelendirir | slow | endişeli | en-GB
+- unexpected-request | B2 | deep | Kişi taksiyi paylaşmayı önerir; güvenli olup olmadığına karar vermen gerekir | normal | samimi | en-AU
+= Kalabalık metroda oturmak için yer istemek | Yolcu | Oturan bir yolcu | Ayağın burkulduğu için yer iste | rica, açıklama, teşekkür
+- none | A2 | quick | Olay yok; yolcu hemen kalkar | normal | nazik | en-GB
+- cultural-trap | B1 | quick | Yolcu kulaklıkla seni duymaz; kibarca dikkatini çekmen gerekir | normal | dalgın | en-GB
+- difficult-person | B2 | quick | Yolcu "I paid for my ticket too" diyerek kalkmaz; başka bir çözüm bulman gerekir | normal | kaba | en-US
+= Bilet kontrolöründen ceza | Yolcu | Tren bilet kontrolörü | Biletini doğrulamadığın için kesilen cezayı itiraz ederek azaltmaya çalış | açıklama, itiraz, pazarlık
+- misunderstanding | B1 | quick | Kontrolör biletin yanlış bölge için olduğunu söyler; sen haritayı farklı anlamışsın | normal | sabırlı | en-GB
+- saying-no | B2 | deep | Kontrolör hiçbir açıklamayı kabul etmez ve cezayı yerinde ödemeni ister | fast | katı | en-GB
+- grey-area | C1 | deep | Kontrolör bu seferlik uyarıyla geçebileceğini ama kimlik bilgilerini sisteme gireceğini söyler; ne anlama geldiğini sorgulaman gerekir | normal | bürokratik | en-AU
+= Küçük kaza sonrası diğer sürücüyle konuşmak | Sürücü | Arabana arkadan çarpan sürücü | Sigorta ve iletişim bilgilerini değiş tokuş et ve olayı sakin şekilde kaydet | açıklama, bilgi değişimi, sakinlik
+- emotion | B1 | deep | Diğer sürücü ağlamaya başlar ve arabanın babasına ait olduğunu söyler | slow | panik içinde | en-US
+- difficult-person | B2 | deep | Diğer sürücü senin aniden fren yaptığını iddia eder ve bilgi vermeyi reddeder | fast | agresif | en-US
+- unexpected-request | C1 | deep | Diğer sürücü sigortayı karıştırmadan elden nakit ödemeyi önerir; hasarın boyutunu bilmeden karar vermen gerekir | normal | ikna edici | en-GB
+= Trafik polisinin aracı durdurması | Sürücü | Trafik polisi | Durdurulma sebebini öğren ve belgelerini göster | açıklama, nezaket, soru sorma
+- cultural-trap | B1 | quick | Polis arabanın içinde kalmanı ve ellerini direksiyonda tutmanı ister; inmeye çalışman yanlış anlaşılır | slow | ciddi | en-US
+- misunderstanding | B2 | deep | Polis uluslararası ehliyetin geçerli olmadığını düşünür; kuralı kibarca açıklaman gerekir | normal | şüpheci | en-US
+- your-mistake | C1 | deep | Hız sınırının mil cinsinden olduğunu unutup aştığını fark edersin; savunma yapmadan ama durumunu anlatarak konuşman gerekir | normal | resmi | en-GB
+= Araç servisinde arıza anlatmak | Araç sahibi | Oto tamirci | Frenlerden gelen sesi tarif et ve tahmini maliyeti öğren | tarif etme, soru sorma, pazarlık
+- misunderstanding | B1 | deep | Tamirci "squeak" ile "grind" farkını sorar; sesi taklit ederek anlatman gerekir | normal | sabırlı | en-AU
+- difficult-person | B2 | deep | Tamirci fren dışında bir sürü ek parça değişimi önerir | fast | satıcı ağızlı | en-US
+- grey-area | C1 | deep | Tamirci faturasız yaparsa daha ucuz olacağını söyler; garanti ve yasal riskleri tartman gerekir | normal | samimi | en-GB
+= Aracın çekiciyle çekilmesi | Sürücü | Otopark çekici şirketinin görevlisi | Arabanı geri al ve çekilme sebebini sorgula | açıklama, itiraz, ödeme
+- vague-answer | B1 | quick | Görevli tabelanın nerede olduğunu sorduğunda "It's clearly marked" der | normal | sıkılmış | en-US
+- difficult-person | B2 | deep | Görevli ödemeyi sadece nakit alıyor ve günlük depolama ücretinin işlediğini söylüyor | fast | kaba | en-US
+- grey-area | C1 | deep | Tabelanın bir ağacın arkasında kaldığına dair fotoğrafın var; görevli itiraz için önce ödemen gerektiğini söylüyor | normal | bürokratik | en-GB
+= Grev gününde ulaşım alternatifi | Yolcu | İş yerinden bir iş arkadaşı | Toplu taşıma grevinde işe nasıl gideceğinizi birlikte planlayın | planlama, öneri, karşılaştırma
+- plan-breaks | B1 | deep | Planladığınız otobüs de grevde; yeni seçenek bulmanız gerekir | normal | stresli | en-GB
+- topic-drift | B2 | deep | İş arkadaşı grevin haklı olup olmadığını tartışmaya başlar | normal | fikirli | en-GB
+- grey-area | C1 | deep | İş arkadaşı evden çalışıp yöneticiye "ulaşım yoktu" demeyi önerir; dürüst olmakla pratik olmak arasında karar vermen gerekir | fast | kurnaz | en-AU
+= Ehliyet değişimi için ofis işlemi | Başvuru sahibi | Sürücü belgesi ofisi memuru | Türk ehliyetini yerel ehliyetle değiştirmek için gereken belgeleri öğren | soru sorma, belge, netleştirme
+- unexpected-request | B1 | quick | Memur ehliyetinin noter onaylı çevirisini ister | normal | bürokratik | en-US
+- vague-answer | B2 | deep | Memur sürecin "four to twelve weeks" sürdüğünü söyler; bu sürede araç kullanıp kullanamayacağını öğrenmen gerekir | normal | ilgisiz | en-US
+- saying-no | C1 | deep | Memur Türkiye'nin bu ülkeyle anlaşması olmadığını ve sınava girmen gerektiğini söyler; alternatifleri sorgulaman gerekir | normal | katı | en-GB
+= Taksimetreyi açmayan şoför | Yolcu | Taksi şoförü | Taksimetre açılmadan yola çıkıldığını fark et ve fiyatı netleştir | itiraz, pazarlık, ısrar
+- cultural-trap | B1 | quick | Şoför "fixed price to the centre" diye bir tarife olduğunu söyler; gerçekten var mı emin değilsin | normal | kendinden emin | en-IN
+- difficult-person | B2 | quick | Şoför taksimetreyi açmayı reddeder ve fiyatı ikiye katlar | fast | saldırgan | en-IN
+- saying-no | C1 | deep | Şoför yolun ortasında durup ya ödeyip ineceğini ya da onun fiyatını kabul edeceğini söyler; güvenliğini koruyarak hayır demen gerekir | fast | tehditkâr | en-US
+= Kiralık arabayı hasarla teslim etmek | Müşteri | Araç kiralama şirketinin teslim görevlisi | Fark ettiğin küçük çiziği bildir ve sorumluluğu netleştir | açıklama, itiraz, pazarlık
+- your-mistake | B2 | deep | Çiziği otoparkta kendin yaptığını kabul edersin; sigortanın kapsayıp kapsamadığını öğrenmen gerekir | normal | resmi | en-GB
+- grey-area | C1 | deep | Görevli teslim aldığında olmayan bir göçük bulur; senin aldığın fotoğraflarda o açı görünmüyor | fast | şüpheci | en-US
+- difficult-person | C1 | deep | Görevli "admin fee" ve "loss of use" ücreti ekler; kalem kalem açıklama istemen gerekir | normal | kurumsal | en-AU
+= Trafik cezasına itiraz | Sürücü | Belediyenin ceza itiraz memuru | Hatalı kesildiğini düşündüğün park cezasına itiraz et | açıklama, kanıt sunma, ikna
+- vague-answer | B2 | deep | Memur itirazın "assessed on its merits" olacağını söyler ama hangi kanıtın işe yarayacağını söylemez | normal | bürokratik | en-GB
+- saying-no | C1 | deep | Memur süre dolduğu için itirazın kabul edilmeyeceğini söyler; istisna için ikna etmen gerekir | normal | katı | en-GB
+- topic-drift | C1 | deep | Memur senin durumundan çok belediyenin park politikasını savunmaya başlar | fast | savunmacı | en-US
+= Kaza sonrası sigorta şirketiyle görüşmek | Sigortalı | Sigorta şirketinin hasar uzmanı | Hasar dosyası aç ve tamir sürecini netleştir | açıklama, soru sorma, ısrar
+- misunderstanding | B2 | deep | Uzman olayı senin kusurunmuş gibi kaydetmiş; düzelttirmen gerekir | normal | rutin | en-US
+- grey-area | C1 | deep | Uzman kendi anlaşmalı servisini önerir ve başka bir servise gidersen kesinti olacağını ima eder | normal | yönlendirici | en-GB
+- difficult-person | C1 | deep | Uzman hasarı düşük değerlendirir ve itirazını "That's standard procedure" diye kapatmaya çalışır | fast | soğuk | en-AU
+= Otoyolda arabanın bozulması | Sürücü | Yol yardım hattı görevlisi | Bulunduğun yeri tarif et ve çekici ya da tamir yardımı iste | konum tarif etme, açıklama, rica
+- misunderstanding | B2 | quick | Görevli konumunu yanlış çıkışa yazar; işaretleri kullanarak düzeltmen gerekir | normal | sakin | en-GB
+- plan-breaks | B2 | deep | Çekici en erken üç saat sonra gelebilir; görevli yakın bir otel veya taksi önerir | normal | özür dileyen | en-AU
+- emotion | C1 | deep | Arabada küçük bir çocuk var ve hava çok soğuk; görevliye durumun aciliyetini sakin ama ikna edici anlatman gerekir | fast | rutin | en-US
