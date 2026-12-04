@@ -294,6 +294,116 @@ const patternDrillsOut = buildPatternDrills();
 write('drills.patterns.json', patternDrillsOut);
 console.log(`kalıp alıştırması: ${Object.keys(patternDrillsOut).length}/${patterns.length} kalıp`);
 
+// ---------- Dinleme metinleri ----------
+// ## alan
+// @ CEFR | biçim | başlık (Türkçe) | ne yakalanacak (Türkçe) | aksan | hız | ortam
+// A: replik            (konuşmacı harfi; farklı aksan için  B(en-IN): replik)
+// ? soru (Türkçe) | doğru | yanlış | yanlış
+// ! 3                  (dikte satırı, 1'den; yoksa uygun bir satır seçilir)
+const LIS_FORMATS = ['dialogue', 'announcement', 'voicemail', 'instructions', 'phone-menu', 'story', 'discussion', 'overheard', 'meeting'];
+const LIS_NOISE = ['none', 'cafe', 'street', 'station', 'office'];
+const ACCENTS = ['en-US', 'en-GB', 'en-AU', 'en-IN'];
+
+const IRREG = Object.fromEntries(
+  'got:get went:go gone:go bought:buy brought:bring thought:think told:tell said:say made:make took:take taken:take came:come gave:give given:give left:leave felt:feel kept:keep met:meet paid:pay sent:send spent:spend sold:sell found:find lost:lose ran:run sat:sit stood:stand wrote:write written:write ate:eat eaten:eat drank:drink began:begin broke:break broken:break chose:choose fell:fall forgot:forget heard:hear knew:know known:know meant:mean saw:see seen:see done:do did:do been:be was:be were:be had:have spoke:speak spoken:speak woke:wake wore:wear worn:wear held:hold built:build caught:catch taught:teach fought:fight hung:hang led:lead lent:lend slept:sleep understood:understand children:child people:person women:woman men:man feet:foot teeth:tooth'
+    .split(' ')
+    .map((p) => p.split(':')),
+);
+function listeningVocab(lines) {
+  const out = {};
+  for (const l of lines)
+    l.text.split(/\s+/).forEach((raw, i) => {
+      const w = raw.replace(/[^A-Za-z'-]/g, '');
+      if (w.length < 3 || /\d/.test(raw)) return;
+      if (i > 0 && /^[A-Z]/.test(w)) return; // özel isim
+      const k = w.toLowerCase().replace(/'s$/, '');
+      if (k.includes("'")) return;
+      const parts = (k.includes('-') ? k.split('-') : [k]).map((x) => IRREG[x] ?? x);
+      const one = (x) => lookupCefr(x) ?? lookupCefr(x.replace(/ing$/, '')) ?? lookupCefr(x.replace(/ing$/, 'e')) ?? lookupCefr(x.replace(/ly$/, '')) ?? lookupCefr(x.replace(/r$/, '')) ?? lookupCefr(x.replace(/st$/, '')) ?? lookupCefr(x.replace(/est$/, '')) ?? lookupCefr(x.replace(/ies$/, 'y')) ?? lookupCefr(x.replace(/ves$/, 'f')) ?? lookupCefr(x.replace(/n't$/, ''));
+      const lv = parts.map((x) => one(x) ?? one(x.replace(/([bdgklmnprt])\1(ed|ing)$/, '$1')) ?? one(x.replace(/ied$/, 'y')));
+      const lvl = lv.includes(undefined) ? undefined : lv.sort((a, b) => CEFR_ORDER.indexOf(b) - CEFR_ORDER.indexOf(a))[0];
+      if (!lvl) out[k] = '?';
+      else if (CEFR_ORDER.indexOf(lvl) >= 2) out[k] = lvl;
+    });
+  return out;
+}
+
+function buildListening(files) {
+  const out = [];
+  const count = {};
+  for (const file of files) {
+    let domain = null;
+    let cur = null;
+    const finish = () => {
+      if (!cur) return;
+      const where = `${file} ${cur.id}`;
+      if (cur.lines.length < 2) errors.push(`${where}: en az 2 satır`);
+      if (cur.questions.length < 1) errors.push(`${where}: soru yok`);
+      if (cur.dictation === -1) {
+        // 6–14 kelimelik en uzun satır
+        let best = 0, bestLen = 0;
+        cur.lines.forEach((l, i) => {
+          const n = l.text.split(/\s+/).length;
+          if (n >= 6 && n <= 14 && n > bestLen) (best = i), (bestLen = n);
+        });
+        cur.dictation = best;
+      }
+      if (!cur.lines[cur.dictation]) errors.push(`${where}: dikte satırı yok`);
+      cur.vocab = listeningVocab(cur.lines);
+      out.push(cur);
+      cur = null;
+    };
+    read(file)
+      .split('\n')
+      .forEach((raw, i) => {
+        const line = raw.trim();
+        const at = `${file}:${i + 1}`;
+        if (!line || line.startsWith('# ')) return;
+        if (line.startsWith('## ')) {
+          finish();
+          domain = line.slice(3).trim();
+          if (!DOMAINS.includes(domain)) errors.push(`${at} bilinmeyen alan ${domain}`);
+          return;
+        }
+        if (line.startsWith('@ ')) {
+          finish();
+          const [cefrL, format, title, task, accent, speed, noise] = line.slice(2).split(' | ').map((s) => s.trim());
+          if (!CEFR_ORDER.includes(cefrL)) errors.push(`${at} CEFR: ${cefrL}`);
+          if (!LIS_FORMATS.includes(format)) errors.push(`${at} biçim: ${format}`);
+          if (!ACCENTS.includes(accent)) errors.push(`${at} aksan: ${accent}`);
+          if (!['slow', 'normal', 'fast'].includes(speed)) errors.push(`${at} hız: ${speed}`);
+          if (!LIS_NOISE.includes(noise ?? 'none')) errors.push(`${at} ortam: ${noise}`);
+          count[domain] = (count[domain] ?? 0) + 1;
+          const id = `LIS-${DOMAIN_CODE[domain]}-${String(count[domain]).padStart(3, '0')}`;
+          cur = { id, domain, cefr: cefrL, format, title, task, accent, speed, noise: noise ?? 'none', lines: [], questions: [], dictation: -1 };
+          return;
+        }
+        if (!cur) return errors.push(`${at} başlıksız satır: ${line}`);
+        if (line.startsWith('? ')) {
+          const [q, ...opts] = line.slice(2).split(' | ').map((s) => s.trim());
+          if (opts.length < 2) errors.push(`${at} en az 2 seçenek`);
+          cur.questions.push({ q, options: opts });
+          return;
+        }
+        if (line.startsWith('! ')) {
+          cur.dictation = parseInt(line.slice(2), 10) - 1;
+          return;
+        }
+        const m = line.match(/^([A-Z])(?:\((en-[A-Z]{2})\))?:\s*(.+)$/);
+        if (!m) return errors.push(`${at} anlaşılmayan satır: ${line}`);
+        if (m[2] && !ACCENTS.includes(m[2])) errors.push(`${at} aksan: ${m[2]}`);
+        cur.lines.push({ s: m[1], accent: m[2] ?? cur.accent, text: m[3] });
+      });
+    finish();
+  }
+  return out;
+}
+const listeningFiles = readdirSync(join(here, 'src')).filter((f) => /^listening\.\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.split('.')[1]) - parseInt(b.split('.')[1])).map((f) => 'src/' + f);
+const listening = buildListening(listeningFiles);
+write('listening.json', listening);
+console.log(`dinleme metni: ${listening.length}`, Object.fromEntries(CEFR_ORDER.map((l) => [l, listening.filter((s) => s.cefr === l).length])));
+console.log('  dinleme alan:', Object.fromEntries(DOMAINS.map((d) => [d, listening.filter((s) => s.domain === d).length])));
+
 // ---------- Rapor ----------
 const byDomain = Object.fromEntries(DOMAINS.map((d) => [d, words.filter((w) => w.domains[0] === d).length]));
 const byLevel = Object.fromEntries(CEFR_ORDER.map((l) => [l, words.filter((w) => w.cefr === l).length]));

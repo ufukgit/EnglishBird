@@ -1,0 +1,267 @@
+# Dinleme metinleri — 1: food, shopping, transport
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+# A: replik  /  B(en-IN): farklı aksanlı replik
+# ? soru | doğru | yanlış | yanlış
+# ! dikte satırı (1'den)
+
+## food
+@ A1 | dialogue | Kafede kahve | Kaç kahve ve hangi boy? | en-US | slow | cafe
+A: Hi! What can I get you?
+B: Two coffees, please.
+A: Small or large?
+B: Large, please. And one with milk.
+A: Sure. That's eight dollars.
+? Kaç kahve istedi? | İki | Bir | Üç
+? Hangi boy? | Büyük | Küçük | Orta
+! 5
+
+@ A1 | dialogue | Fırında | Ne aldı, kaç tane? | en-GB | slow | none
+A: Good morning. Can I help you?
+B: Yes, I'd like a loaf of bread and four croissants.
+A: Anything else?
+B: No, that's all, thanks.
+A: That's five pounds twenty, please.
+? Kaç kruvasan aldı? | Dört | İki | Beş
+? Ne kadar ödedi? | 5 sterlin 20 | 4 sterlin 20 | 5 sterlin 12
+! 2
+
+@ A2 | dialogue | Masa rezervasyonu | Gün, saat ve kişi sayısı | en-GB | normal | none
+A: Hello, Rosa's Kitchen. How can I help?
+B: Hi, I'd like to book a table for Saturday evening.
+A: Of course. How many people?
+B: Four of us. Around half past seven, if possible.
+A: Let me check. I can do seven forty-five. Is that okay?
+B: Yes, that's fine. The name is Demir.
+? Kaç kişilik masa? | Dört | Beş | İki
+? Masa saat kaçta? | 19:45 | 19:30 | 17:45
+! 4
+
+@ A2 | announcement | Süpermarket anonsu | Hangi ürün indirimde ve ne zamana kadar? | en-AU | normal | street
+A: Attention, shoppers. Today only, all fresh fruit is twenty percent off.
+A: That includes apples, bananas and strawberries.
+A: The offer ends at six o'clock this evening.
+A: You'll also find free coffee samples near the bakery section.
+? Ne indirimde? | Taze meyveler | Ekmekler | Kahve
+? İndirim saat kaça kadar? | 18:00 | 16:00 | 20:00
+! 1
+
+@ B1 | dialogue | Alerji sorusu | Yemekte fıstık var mı? | en-US | normal | cafe
+A: Are you ready to order?
+B: Almost. Quick question, does the Thai salad have peanuts in it?
+A: It does, yeah. It comes with a peanut dressing.
+B: Ah, I'm allergic. Could you make it without?
+A: I can ask the kitchen, but honestly the noodle bowl might be safer. It's totally nut-free.
+B: Okay, let's go with the noodle bowl then.
+? Salatada ne var? | Fıstık sosu | Susam | Ceviz
+? Sonunda ne sipariş etti? | Erişte kâsesi | Salatayı fıstıksız | Çorba
+! 5
+
+@ B1 | voicemail | Arkadaştan sesli mesaj | Akşam yemeği planı nasıl değişti? | en-AU | normal | none
+A: Hey, it's Mia. Just a quick one about dinner tonight.
+A: The Italian place is fully booked, so I've booked the Greek restaurant on King Street instead.
+A: Same time, eight o'clock, but could you bring some cash? Their card machine is often down.
+A: Text me if that doesn't work. See ya!
+? Hangi restorana gidiyorlar? | Yunan restoranı | İtalyan restoranı | Türk restoranı
+? Ne getirmesini istiyor? | Nakit para | Şarap | Kimlik
+! 3
+
+@ B2 | overheard | Yandaki masada şikâyet | Müşteri neden mutsuz ve ne teklif ediliyor? | en-GB | fast | cafe
+A: Excuse me, sorry, I hate to make a fuss, but this steak's practically raw.
+B: Oh, I'm so sorry about that. You asked for medium, didn't you?
+A: Medium, yes. This is, well, it's barely been introduced to the grill.
+B: I'll take it straight back. And let me knock the drinks off your bill for the trouble.
+A: That's very kind. I'm not in a rush, honestly.
+? Müşteri neden şikâyet ediyor? | Biftek çiğ | Yemek soğuk | Yanlış yemek geldi
+? Garson ne teklif ediyor? | İçecekleri hesaptan düşmek | Bedava tatlı | Yüzde on indirim
+! 4
+
+@ B2 | instructions | Yemek kursu | Hamur için önemli iki uyarı | en-US | normal | none
+A: Okay everyone, before you start kneading, a couple of things.
+A: Don't add all the flour at once. Hold back about a quarter and add it gradually, otherwise the dough gets stiff.
+A: And once it's smooth, leave it somewhere warm, covered, for at least an hour. If you rush this bit, it won't rise properly.
+A: Any questions? No? Great, off you go.
+? Unun ne kadarını sonraya bırakmalı? | Dörtte birini | Yarısını | Hiçbirini
+? Hamur en az ne kadar dinlenmeli? | Bir saat | Yarım saat | İki saat
+! 3
+
+@ C1 | discussion | Yemek israfı | Konuşanlar hangi konuda anlaşamıyor? | en-GB | fast | none
+A: The thing is, supermarkets throw away tonnes of perfectly edible food every day, and frankly it's a scandal.
+B: Sure, but you can't pin it all on them. Households waste far more, if you look at the figures.
+A: Partly because supermarkets push those buy-one-get-one-free deals, though. People end up buying stuff they'll never eat.
+B: That's a fair point, but nobody's forcing anyone to take the second packet.
+A: Not forcing, no. Nudging, though, and they're very good at it.
+? A kimi suçluyor? | Süpermarketleri | Çiftçileri | Hükümeti
+? B'ye göre en çok israfı kim yapıyor? | Evler | Restoranlar | Süpermarketler
+! 3
+
+## shopping
+@ A1 | dialogue | Beden sormak | Hangi beden ve renk? | en-US | slow | none
+A: Hi, do you have this T-shirt in medium?
+B: Yes, we do. What color?
+A: Blue, please.
+B: Here you are. The fitting room is over there.
+? Hangi bedeni istedi? | Orta | Küçük | Büyük
+? Hangi renk? | Mavi | Siyah | Beyaz
+! 1
+
+@ A1 | dialogue | Kasada ödeme | Nasıl ödüyor, poşet istiyor mu? | en-GB | slow | none
+A: Hello. Do you need a bag?
+B: Yes, one bag, please.
+A: That's ten pounds fifty.
+B: Can I pay by card?
+A: Of course. Just tap here.
+? Kaç poşet istedi? | Bir | İki | Hiç
+? Nasıl ödüyor? | Kartla | Nakit | Telefonla
+! 3
+
+@ A2 | announcement | Mağaza kapanış anonsu | Mağaza ne zaman kapanıyor, kasalar nerede? | en-US | normal | none
+A: Good evening, shoppers. The store will be closing in fifteen minutes.
+A: Please bring your final purchases to the checkouts on the ground floor.
+A: The fitting rooms are now closed. Thank you for shopping with us.
+? Mağaza kaç dakika sonra kapanıyor? | 15 | 50 | 5
+? Kasalar hangi katta? | Zemin kat | Birinci kat | Bodrum
+! 2
+
+@ A2 | dialogue | İade | Neden iade ediyor ve ne alıyor? | en-AU | normal | none
+A: Hi, I'd like to return these shoes. They're too small.
+B: No problem. Have you got the receipt?
+A: Yes, here it is.
+B: Would you like a refund or a different size?
+A: A different size, please. A forty-two.
+B: Let me see if we've got them in the back.
+? Ayakkabıların sorunu ne? | Küçük | Büyük | Yırtık
+? Ne istiyor? | Başka beden | Para iadesi | Başka renk
+! 5
+
+@ B1 | dialogue | Telefon satıcısı | Hangi modeli öneriyor, neden? | en-US | normal | none
+A: So, what are you mainly using your phone for?
+B: Photos, mostly. And I don't want to spend more than five hundred.
+A: Got it. Then I'd go for this one. The camera's basically the same as the top model, but it's two hundred cheaper.
+B: What about the battery?
+A: It'll easily last a full day, even with heavy use.
+? Bütçesi en fazla ne kadar? | 500 | 200 | 700
+? Satıcıya göre bu modelin avantajı ne? | Kamera aynı, fiyat düşük | Ekranı büyük | Hafızası fazla
+! 3
+
+@ B1 | phone-menu | Mağaza müşteri hattı | İade için hangi tuşa basmalı? | en-IN | normal | none
+A: Thank you for calling Brightway Stores.
+A: For order tracking, press one.
+A: For returns and refunds, press two.
+A: For store opening hours, press three.
+A: To speak to an advisor, please stay on the line. Calls may be recorded for training purposes.
+? İade için hangi tuş? | 2 | 1 | 3
+? Temsilciyle konuşmak için ne yapmalı? | Hatta beklemek | 0'a basmak | 4'e basmak
+! 3
+
+@ B2 | dialogue | Garanti tartışması | Mağaza neden tamir etmek istemiyor? | en-GB | fast | none
+A: The screen just went black after three weeks. I haven't dropped it or anything.
+B: I see. Unfortunately there's a small crack on the corner here, which suggests impact damage.
+A: That crack wasn't there when I bought it, but it's tiny. It can't have caused the whole screen to fail.
+B: I understand, but the warranty doesn't cover physical damage, I'm afraid. We'd have to send it off for a paid repair.
+A: Then I'd like to speak to the manager, please.
+? Mağaza neyi gerekçe gösteriyor? | Küçük bir çatlak | Faturanın olmaması | Sürenin dolması
+? Müşteri sonunda ne istiyor? | Müdürle görüşmek | Parasını | Yeni telefon
+! 4
+
+@ B2 | voicemail | Kargo sesli mesajı | Paket nerede ve ne zamana kadar alınmalı? | en-GB | fast | none
+A: Hi, this is a message for Mr Kaya from QuickParcel.
+A: We tried to deliver your package today, but there was no answer.
+A: It's now at your local collection point, the newsagent on Bridge Road.
+A: You'll need photo ID, and please collect it within five working days, or it'll be returned to the sender.
+? Paket şimdi nerede? | Bridge Road'daki gazete bayisinde | Postanede | Komşuda
+? Kaç iş günü içinde alınmalı? | 5 | 3 | 7
+! 3
+
+@ C1 | discussion | Hızlı moda | İki kişi neyi tartışıyor? | en-US | fast | cafe
+A: I get that fast fashion's bad for the planet, but not everyone can afford a two-hundred-dollar sweater.
+B: Sure, but the argument isn't buy expensive. It's buy less. One decent coat beats five cheap ones that fall apart.
+A: In theory. In practice, if you're on minimum wage, you're buying whatever's in your budget this week.
+B: Which is exactly why second-hand shops are booming. It's cheaper and it's sustainable.
+A: Okay, I'll give you that one.
+? B'nin asıl önerisi ne? | Daha az almak | Pahalı almak | Hiç almamak
+? A sonunda neye katılıyor? | İkinci el mağazalar fikrine | Pahalı kazağa | Asgari ücrete
+! 2
+
+## transport
+@ A1 | announcement | Otobüs anonsu | Sonraki durak neresi? | en-GB | slow | street
+A: The next stop is Central Station.
+A: Please hold on while the bus is moving.
+A: Central Station is the last stop. All change, please.
+? Sonraki durak neresi? | Merkez İstasyon | Havalimanı | Hastane
+? Bu durak için ne söyleniyor? | Son durak | İlk durak | Aktarma yok
+! 1
+
+@ A1 | dialogue | Taksi | Nereye gidiyor, ne kadar sürüyor? | en-US | slow | street
+A: Hi, where to?
+B: The airport, please.
+A: Sure. Which terminal?
+B: Terminal two.
+A: Okay. It's about thirty minutes.
+? Hangi terminal? | 2 | 1 | 3
+? Yolculuk ne kadar sürüyor? | 30 dakika | 13 dakika | 1 saat
+! 5
+
+@ A2 | announcement | Tren gecikmesi | Tren kaç dakika gecikiyor, hangi peron? | en-GB | normal | station
+A: We are sorry to announce that the ten fifteen service to Manchester is delayed by approximately twenty minutes.
+A: This train will now depart from platform six.
+A: We apologise for any inconvenience this may cause.
+? Tren yaklaşık kaç dakika gecikmeli? | 20 | 15 | 10
+? Tren hangi perondan kalkacak? | 6 | 10 | 2
+! 2
+
+@ A2 | dialogue | Yol tarifi | Müzeye nasıl gidilir? | en-AU | normal | street
+A: Excuse me, how do I get to the museum?
+B: Go straight down this road and take the second left.
+A: The second left?
+B: Yeah. Then it's on your right, next to the park. About ten minutes' walk.
+? Kaçıncı sokaktan sola dönmeli? | İkinci | Birinci | Üçüncü
+? Müze neyin yanında? | Park | Banka | Kilise
+! 2
+
+@ B1 | dialogue | Bilet makinesi | Hangi bilet daha ucuz? | en-US | normal | station
+A: Sorry, do you know how this machine works? I just need to get downtown.
+B: Sure. Are you coming back today?
+A: Yeah, this evening.
+B: Then get a day pass. A single's three fifty, but the day pass is only six, so it's cheaper than two singles.
+A: Oh, nice. Thanks a lot.
+? Tek yön bilet kaç dolar? | 3,50 | 6 | 2,50
+? Neden günlük bilet alması öneriliyor? | İki tek yönden ucuz | Daha hızlı | Tek seçenek o
+! 4
+
+@ B1 | voicemail | Araç kiralama | Arabayı nereden ve ne zaman almalı? | en-IN | normal | none
+A: Hello, this is Priya from CityDrive car rental, calling about your booking for tomorrow.
+A: Unfortunately our airport office will be closed for maintenance.
+A: You can pick up the car from our downtown branch instead, any time after nine a.m.
+A: We'll include a free taxi from the airport. Please call us back to confirm.
+? Arabayı nereden alacak? | Şehir merkezi şubesi | Havalimanı ofisi | Otel
+? Telafi olarak ne veriliyor? | Ücretsiz taksi | İndirim | Ücretsiz depo
+! 3
+
+@ B2 | dialogue | Kontrolör | Yolcunun sorunu ne, nasıl çözülüyor? | en-GB | fast | station
+A: Tickets, please. Ah, this is an off-peak ticket, I'm afraid. You can't use it on this train before half nine.
+B: Oh no, I had no idea. The machine didn't say anything about times.
+A: It's in the small print, unfortunately. Normally it's a penalty fare.
+B: Is there really nothing you can do? It's an honest mistake.
+A: Tell you what, I'll just charge you the difference this time. Twelve pounds forty.
+? Biletin sorunu ne? | Saat kısıtlı bilet | Tarihi geçmiş | Yanlış şehir
+? Kontrolör sonunda ne yapıyor? | Sadece farkı alıyor | Ceza kesiyor | Trenden indiriyor
+! 1
+
+@ B2 | announcement | Uçuş kapısı değişikliği | Yeni kapı ve biniş saati | en-US | fast | station
+A: Attention passengers on flight UA eight-oh-four to Chicago.
+A: Your departure gate has been changed from B twelve to C thirty.
+A: Boarding will now begin at four twenty-five, and the gate will close fifteen minutes before departure.
+A: Please make your way to gate C thirty immediately. Thank you.
+? Yeni kapı hangisi? | C30 | B12 | C13
+? Biniş saat kaçta başlıyor? | 16:25 | 16:15 | 14:25
+! 2
+
+@ C1 | discussion | Şehirde araba | Konuşmacılar neyi tartışıyor? | en-AU | fast | none
+A: Honestly, the congestion charge has been the best thing to happen to this city in years. The air's noticeably cleaner.
+B: For people who live in the centre, sure. But if you're a tradesman coming in from the suburbs with a van full of tools, it's just another tax.
+A: There are exemptions for some businesses, though.
+B: Some, and the paperwork's a nightmare. Meanwhile public transport out where I live is basically one bus an hour.
+A: Which is the real problem, isn't it? Fix the buses and the argument kind of disappears.
+? B'ye göre kim zarar görüyor? | Banliyöden gelen esnaf | Turistler | Öğrenciler
+? Sonunda A asıl sorunun ne olduğunu söylüyor? | Toplu taşıma | Vergiler | Hava kirliliği
+! 2

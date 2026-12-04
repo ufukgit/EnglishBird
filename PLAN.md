@@ -241,3 +241,14 @@ Sorun: Whisper yanlış telaffuzu doğru kelimeye çeviriyordu ("deliışıs" �
 - **Eksik/fazla kelimeler:** cevap örnek cümleyle kelime kelime karşılaştırılır (Eksik / Fazla-farklı). Hedef kelime doğru ama eksik varsa "Neredeyse! Eksik var" ve "Doğrusunu tekrar et".
 - **Telaffuz:** kayıt telefonda 16 kHz WAV'a çevrilir, Worker `/api/pronounce` → Gemini (Flash-Lite, olmazsa Flash) sesi dinler; hatalı kelimeler "sen: … → doğrusu: … /IPA/ + Türkçe ipucu" ve yavaş dinleme ile gösterilir. Kelime tanıtımı, Türkçeden söyle, boşluk, hata avı, düzelt, dinle-tekrar et, kalıpla kur ve kendi cümlende çalışır (senaryoda değil).
 - Rapor: "Telaffuz: en çok zorlandıkların". Ayarlar'dan kapatılabilir.
+
+## 15. Aşama 2 açıldı — Dinleme modülü (04.12.2026, kullanıcı kararı: kapı beklenmeden)
+
+Ana ekranda **Dinleme** (2 kısa metin, sonunda "Bir tane daha"). Pratiktir, günü bitirmez.
+- **İçerik:** `content/src/listening.N.txt` → `content/listening.json`; 108 metin (12 alan × 9; A1–B2 24'er, C1 12).
+  Biçimler: konuşma, anons, sesli mesaj, talimat, telefon menüsü, hikâye, tartışma, kulak misafiri, toplantı. Her satırın konuşmacısı ve aksanı ayrı.
+  Derleyici her metin için B1 üstü / sözlükte olmayan kelimeleri işaretler (CEFR-J).
+- **Akış:** yazısız dinle (0.75× / 1× / 1.25×, ortam gürültüsü: kafe, sokak, istasyon, ofis) → Türkçe sorular; yanlışta seçenekler kilitlenir, "Bir daha dinle" ile ikinci şans
+  → dikte (bir satır; küçük yazım hataları sayılmaz) → metin: kaçırılanlar işaretli, satıra dokununca o satır çalar, 🇹🇷 Türkçesi (yapay zekâ, önbellekli), zor kelimeler
+  → **Neden kaçırdın?** sayı/isim, bilmediğin kelime (seviyenin üstü), bağlı/zayıf okunan sesler, aksan farkı, hız.
+- Kayıt: `meta.listenHistory` (ilk dinleyişte doğru, dikte, nedenler); oturum kaydı `kind: 'listening'`. Seçim: dinleme seviyesine göre, son 14 günde dinlenmemiş, alanlar karışık.

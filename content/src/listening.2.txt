@@ -1,0 +1,250 @@
+# Dinleme metinleri — 2: travel, health, home
+
+## travel
+@ A1 | dialogue | Otel girişi | Oda numarası ve kahvaltı saati | en-US | slow | none
+A: Hello, I have a reservation. My name is Ali Yılmaz.
+B: Welcome! Yes, two nights. Your room is three oh five.
+A: Thank you. What time is breakfast?
+B: From seven to ten, on the first floor.
+? Oda numarası kaç? | 305 | 350 | 503
+? Kahvaltı saat kaçta başlıyor? | 07:00 | 10:00 | 08:00
+! 2
+
+@ A1 | announcement | Uçakta anons | Uçuş ne kadar sürüyor, hava nasıl? | en-GB | slow | none
+A: Good afternoon, ladies and gentlemen. Welcome on board.
+A: Our flight time to London is three hours and forty minutes.
+A: The weather in London is cloudy, and it's fourteen degrees.
+? Uçuş ne kadar sürüyor? | 3 saat 40 dakika | 4 saat 30 dakika | 3 saat 14 dakika
+? Londra'da hava nasıl? | Bulutlu, 14 derece | Güneşli, 40 derece | Yağmurlu, 4 derece
+! 2
+
+@ A2 | dialogue | Turist bilgi ofisi | Müze hangi gün kapalı, ücretsiz gün hangisi? | en-AU | normal | none
+A: Hi, is the city museum open today?
+B: Today, yes. It's only closed on Mondays.
+A: Great. How much is a ticket?
+B: Twelve dollars, but it's free on Wednesday afternoons.
+A: Oh, nice. Thanks for your help.
+? Müze hangi gün kapalı? | Pazartesi | Çarşamba | Pazar
+? Ne zaman ücretsiz? | Çarşamba öğleden sonra | Pazartesi sabahı | Hiçbir zaman
+! 4
+
+@ A2 | announcement | Havalimanı güvenlik | Hangi eşyalar çantadan çıkarılmalı? | en-US | normal | station
+A: Good morning. Before you reach the security check, please remove all liquids from your bags.
+A: Laptops and tablets must also go in a separate tray.
+A: You do not need to remove your shoes today.
+A: Thank you, and have a pleasant flight.
+? Ne ayrı tepsiye konmalı? | Dizüstü bilgisayar ve tablet | Ayakkabılar | Pasaport
+? Ayakkabılar için ne söyleniyor? | Çıkarmaya gerek yok | Çıkarılmalı | Çantaya konmalı
+! 2
+
+@ B1 | dialogue | Kayıp bagaj | Bavul ne zaman ve nereye gelecek? | en-GB | normal | station
+A: I'm afraid your suitcase is still in Frankfurt. It missed the connection.
+B: Oh no. When will it get here?
+A: It should be on the next flight, landing at six tonight. We can deliver it to your hotel by about ten.
+B: Okay. And if I need to buy some things before then?
+A: Keep the receipts. You can claim up to fifty euros for essentials.
+? Bavul nerede kalmış? | Frankfurt'ta | Londra'da | Otelde
+? Zorunlu ihtiyaçlar için en fazla ne kadar talep edebilir? | 50 euro | 15 euro | 100 euro
+! 3
+
+@ B1 | voicemail | Ev sahibinden mesaj | Anahtar nerede, Wi-Fi şifresi ne? | en-AU | normal | none
+A: Hi, it's Jack, your host for this weekend. I'm stuck at work, so I won't be there to meet you.
+A: The key's in a little box next to the front door. The code is four, seven, one, nine.
+A: The Wi-Fi password is on the fridge. Make yourselves at home, and call me if anything comes up.
+? Kutunun şifresi ne? | 4719 | 4791 | 1947
+? Wi-Fi şifresi nerede? | Buzdolabının üstünde | Kapıda | Mesajda
+! 2
+
+@ B2 | dialogue | Uçuş iptali | Yolcuya ne teklif ediliyor? | en-US | fast | station
+A: I'm really sorry, but the flight's been cancelled due to a technical issue with the aircraft.
+B: You're kidding. I've got a meeting in Boston at nine tomorrow morning.
+A: I completely understand. The earliest I can rebook you on is the six a.m. flight. I'll also give you a hotel voucher and a meal voucher for tonight.
+B: Six a.m.? That's going to be tight, but fine. Is there any chance of an aisle seat?
+A: Let me see what I can do.
+? Uçuş neden iptal edildi? | Teknik sorun | Hava durumu | Grev
+? Yolcuya ne veriliyor? | Otel ve yemek kuponu | Para iadesi | Business koltuk
+! 3
+
+@ B2 | instructions | Tur rehberi | Buluşma yeri ve saat; neye dikkat etmeli? | en-GB | normal | street
+A: Right, everyone, you've got an hour and a half of free time now.
+A: We'll meet back here, by the fountain, at quarter to four. Not four, quarter to, because the coach can't wait.
+A: The market's lovely, but keep an eye on your bags. Pickpockets love a crowd.
+A: And if you get lost, my number's on the back of your ticket.
+? Buluşma saati kaç? | 15:45 | 16:00 | 16:15
+? Rehber neye dikkat edin diyor? | Çantalarınıza | Saatinize | Biletinize
+! 2
+
+@ C1 | story | Kötü bir tatil | Anlatıcı sonunda tatili nasıl değerlendiriyor? | en-GB | fast | none
+A: So the hotel looked stunning online, right? Infinity pool, sea views, the lot.
+A: We get there and the pool's been drained for repairs, and our sea view is technically a view of the sea if you lean out the bathroom window.
+A: I was fuming for about a day. But then we found this tiny family-run taverna down the road, and honestly, we ended up eating there every single night.
+A: The owner's grandmother taught us to make dolmades. So, worst hotel ever, best holiday in years. Go figure.
+? Otelin havuzunun sorunu neydi? | Tamir için boşaltılmıştı | Çok küçüktü | Kalabalıktı
+? Anlatıcı tatili nasıl özetliyor? | Otel kötü, tatil harika | Her şey kötüydü | Otel harika, yemek kötü
+! 3
+
+## health
+@ A1 | dialogue | Eczane | Ne için ilaç, günde kaç kez? | en-US | slow | none
+A: Hello. I have a headache.
+B: Okay. Take these tablets.
+A: How many?
+B: Two tablets, three times a day, with water.
+? Neyi var? | Baş ağrısı | Mide ağrısı | Ateş
+? Günde kaç kez almalı? | Üç | İki | Bir
+! 4
+
+@ A1 | dialogue | Randevu | Randevu hangi gün ve saatte? | en-GB | slow | none
+A: Hello, I'd like to see a doctor, please.
+B: Can you come on Tuesday?
+A: Yes, Tuesday is fine.
+B: Okay, Tuesday at eleven o'clock.
+? Randevu hangi gün? | Salı | Perşembe | Pazartesi
+? Saat kaçta? | 11:00 | 07:00 | 12:00
+! 4
+
+@ A2 | dialogue | Doktora belirtiler | Belirtiler ne zamandır var, doktor ne öneriyor? | en-AU | normal | none
+A: So, what seems to be the problem?
+B: I've had a sore throat and a cough for about four days.
+A: Any fever?
+B: A little, at night.
+A: It sounds like a virus. Drink lots of water, get some rest, and come back if it's not better in a week.
+? Belirtiler kaç gündür var? | Dört | İki | Yedi
+? Doktor ne öneriyor? | Su ve dinlenme | Antibiyotik | Ameliyat
+! 2
+
+@ A2 | announcement | Spor salonu | Hangi ders iptal, hangisi yeni? | en-US | normal | office
+A: Hi everyone. Just a quick announcement.
+A: Tonight's yoga class at seven is cancelled because the teacher is sick.
+A: But we have a new spinning class on Saturday mornings at nine. You can book at the front desk.
+? Hangi ders iptal? | Yoga | Pilates | Spinning
+? Yeni ders ne zaman? | Cumartesi 09:00 | Cuma 19:00 | Pazar 09:00
+! 2
+
+@ B1 | voicemail | Klinikten mesaj | Tahlil sonuçları ve sonraki adım | en-GB | normal | none
+A: Hello, this is a message for Ms Arslan from Riverside Medical Centre.
+A: Your blood test results are back, and there's nothing to worry about.
+A: However, the doctor would like to check your iron levels again in three months, so please book a follow-up appointment.
+A: You can do that online or by calling reception. Thank you.
+? Sonuçlar nasıl? | Endişe edecek bir şey yok | Kötü | Henüz çıkmadı
+? Ne zaman tekrar kontrol? | Üç ay sonra | Üç hafta sonra | Bir yıl sonra
+! 3
+
+@ B1 | instructions | Fizyoterapist | Egzersizi nasıl ve kaç kez yapmalı? | en-AU | normal | none
+A: Okay, so for your knee, here's what I want you to do every morning.
+A: Lie on your back, keep one leg straight, and slowly lift it about thirty centimetres. Hold it for five seconds, then lower it.
+A: Do ten of those on each side. If it hurts more than a little, stop and give me a call.
+? Bacağı kaç saniye tutmalı? | 5 | 10 | 30
+? Ağrırsa ne yapmalı? | Durup aramalı | Devam etmeli | İlaç almalı
+! 2
+
+@ B2 | dialogue | Acil serviste bekleme | Neden bekliyorlar, ne kadar sürecek? | en-US | fast | station
+A: Excuse me, we've been waiting for nearly three hours. My friend's in a lot of pain.
+B: I understand, and I'm sorry. We've had two serious car accidents come in, so they've taken priority.
+A: Is there any idea how much longer?
+B: Honestly, could be another hour. If her pain gets worse or she feels dizzy, come straight back to the desk and we'll reassess her.
+A: Okay. Can she at least have some painkillers while she waits?
+B: I'll ask the nurse.
+? Neden bekliyorlar? | Ciddi kazalar öncelikli | Doktor yok | Kayıt yapılmadı
+? Ne olursa hemen masaya gelmeliler? | Ağrı artarsa ya da başı dönerse | Bir saat geçerse | Acıkırsa
+! 4
+
+@ B2 | discussion | Uyku sorunu | Arkadaşın tavsiyeleri ne? | en-GB | fast | cafe
+A: I'm just shattered all the time. I'm in bed by eleven, but I'm lying there wide awake till two.
+B: Are you on your phone in bed?
+A: Well, yeah, a bit. Just scrolling.
+B: That's half your problem, I reckon. Leave it in another room. And cut the coffee after lunch, you're on what, five a day?
+A: Four. Okay, fine, five.
+? A'nın sorunu ne? | Uyuyamıyor | Çok uyuyor | Erken uyanıyor
+? Günde kaç kahve içiyor? | Beş | Dört | İki
+! 1
+
+@ C1 | meeting | Sağlık politikası | Konuşmacıların görüş ayrılığı ne? | en-US | fast | office
+A: Look, I'm all for offering the wellness program, but if participation's at eight percent, we have to ask whether it's worth the budget.
+B: Eight percent in year one, sure. But the people who did sign up took noticeably fewer sick days. That's money saved.
+A: Correlation, not causation. The people who join wellness programs are probably the healthiest employees to begin with.
+B: Fair, but then the answer's to make it more accessible, not to scrap it.
+? A neden programı sorguluyor? | Katılım çok düşük | Çok pahalı | Kimse istemiyor
+? B ne öneriyor? | Programı daha erişilebilir yapmak | Programı kaldırmak | Zorunlu yapmak
+! 2
+
+## home
+@ A1 | dialogue | Yeni komşu | Komşunun adı ve dairesi | en-GB | slow | none
+A: Hi, I'm Emma. I live next door.
+B: Hello, nice to meet you. I'm Can.
+A: Welcome! I'm in flat number eight.
+B: Thank you. I'm in flat nine.
+? Komşunun adı ne? | Emma | Anna | Jenny
+? Komşu hangi dairede? | 8 | 9 | 18
+! 3
+
+@ A1 | dialogue | Çöp günü | Çöpler hangi gün alınıyor? | en-US | slow | none
+A: Excuse me, when do they collect the trash?
+B: On Thursday morning.
+A: And the recycling?
+B: Every two weeks, on Monday.
+? Çöp hangi gün? | Perşembe | Pazartesi | Salı
+? Geri dönüşüm ne sıklıkla? | İki haftada bir | Her hafta | Ayda bir
+! 2
+
+@ A2 | voicemail | Tesisatçı | Ne zaman geliyor, ne kadar? | en-GB | normal | none
+A: Hi, it's Dave the plumber, returning your call about the leaking tap.
+A: I can come round tomorrow between two and four.
+A: It should be a quick job, probably about forty pounds. Ring me back if that time doesn't suit you.
+? Tesisatçı ne zaman gelebilir? | Yarın 14:00–16:00 | Bugün 14:00 | Yarın sabah
+? Yaklaşık ne kadar tutacak? | 40 sterlin | 14 sterlin | 400 sterlin
+! 2
+
+@ A2 | dialogue | Ev arkadaşıyla iş bölümü | Kim neyi yapacak? | en-AU | normal | none
+A: So, shall we split the jobs for this week?
+B: Sure. I'll do the bathroom and take out the bins.
+A: Okay, then I'll do the kitchen and the vacuuming.
+B: And shopping? We need milk and eggs.
+A: I'll get them on my way home tomorrow.
+? B ne yapacak? | Banyo ve çöpler | Mutfak | Alışveriş
+? Alışverişi kim, ne zaman yapacak? | A, yarın eve dönerken | B, bugün | İkisi birlikte
+! 3
+
+@ B1 | dialogue | Ev bakmak | Kira neleri kapsıyor, ne zaman boşalıyor? | en-GB | normal | none
+A: So this is the living room. Lots of natural light, as you can see.
+B: It's lovely. Is the rent including bills?
+A: Water and internet are included, but you'd pay electricity and gas separately.
+B: Okay. And when is it available from?
+A: The current tenant moves out at the end of the month, so from the first.
+? Kiraya ne dahil? | Su ve internet | Elektrik ve gaz | Hepsi
+? Ev ne zaman boşalıyor? | Ay sonunda | Hemen | İki ay sonra
+! 3
+
+@ B1 | announcement | Bina yönetimi | Su ne zaman kesilecek, ne yapmalı? | en-US | normal | none
+A: Attention all residents. Due to essential repairs, the water supply will be switched off this Friday from nine a.m. until around three p.m.
+A: Please store some water in advance for cooking and drinking.
+A: We also ask residents not to use the elevator during this time, as engineers will need access to the basement. We apologize for any inconvenience.
+? Su ne zaman kesilecek? | Cuma 09:00–15:00 | Perşembe bütün gün | Cuma akşamı
+? Bu sırada ne kullanılmamalı? | Asansör | Elektrik | Otopark
+! 1
+
+@ B2 | dialogue | Gürültülü komşu | Komşu ne söz veriyor? | en-US | fast | none
+A: Hey, sorry to bother you, but the music was really loud again last night, like, until two.
+B: Oh, man, was it? We had a few people over for my birthday. I didn't realize it carried that much.
+A: Yeah, the walls are pretty thin. I've got work at seven, so...
+B: Totally get it. Look, I'll keep it down after ten from now on. And if it's ever too loud, just text me, okay?
+? Gürültünün sebebi neydi? | Doğum günü partisi | Tadilat | Köpek
+? Komşu ne söz veriyor? | Saat 10'dan sonra sessiz olmak | Taşınmak | Ses yalıtımı yaptırmak
+! 4
+
+@ B2 | voicemail | Emlakçıdan mesaj | Kira ne kadar artıyor, ne zaman karar verilmeli? | en-GB | fast | none
+A: Hi, it's Sophie from Hartley Lettings, calling about your tenancy renewal.
+A: The landlord's happy to renew for another year, but the rent will be going up by seventy-five pounds a month, in line with the local market.
+A: If you'd like to discuss it, give me a ring. Otherwise, we'll need your decision by the fifteenth, as we'd have to start advertising the flat.
+? Kira ne kadar artıyor? | Aylık 75 sterlin | Aylık 57 sterlin | Yıllık 75 sterlin
+? Karar ne zamana kadar? | Ayın 15'ine | Ay sonuna | Yarına
+! 2
+
+@ C1 | discussion | Ev almak mı kiralamak mı | İki kişinin farklı görüşleri | en-AU | fast | none
+A: Everyone keeps telling me renting's dead money, but by the time I've saved a deposit, I'll be forty.
+B: Sure, but the alternative is paying off someone else's mortgage for the rest of your life.
+A: Or having flexibility. If I get a job offer in another city, I just give notice and go. You'd be stuck selling a house in a falling market.
+B: That's assuming the market falls. Historically, it hasn't, not long term anyway.
+A: Historically. Past performance, future results, you know the line.
+? A kiralamanın neyini savunuyor? | Esnekliği | Ucuzluğunu | Güvenliğini
+? B'nin argümanı neye dayanıyor? | Geçmişte fiyatların düşmemesi | Faiz oranları | Vergi avantajı
+! 3

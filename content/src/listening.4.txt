@@ -1,0 +1,254 @@
+# Dinleme metinleri — 4: phone, conflict, opinion
+
+## phone
+@ A1 | voicemail | Annemden mesaj | Ne zaman gelecek? | en-GB | slow | none
+A: Hello, it's Mum. I'm coming to visit on Friday.
+A: My train arrives at four o'clock.
+A: Can you meet me at the station? Call me back. Bye!
+? Annesi ne zaman geliyor? | Cuma | Pazar | Salı
+? Tren saat kaçta varıyor? | 16:00 | 14:00 | 04:00
+! 2
+
+@ A1 | dialogue | Yanlış numara | Arayan kimi arıyor? | en-US | slow | none
+A: Hello?
+B: Hi, is this Pizza Express?
+A: No, sorry. Wrong number.
+B: Oh, I'm sorry. Bye.
+? Arayan neresi sandı? | Pizzacı | Hastane | Taksi
+? Sorun ne? | Yanlış numara | Ses gelmiyor | Kapalı
+! 2
+
+@ A2 | dialogue | Kötü bağlantı | Ne zaman buluşacaklar? | en-AU | normal | street
+A: Hi, can you hear me? You're breaking up.
+B: Sorry, I'm on the train. Is this better?
+A: A bit. So, are we still meeting tomorrow?
+B: Yes, but can we make it five, not four?
+A: Five? Sure. See you at the café.
+? Neden ses kesiliyor? | Trende | Rüzgârda | Telefonun şarjı az
+? Yeni buluşma saati kaç? | 17:00 | 16:00 | 15:00
+! 4
+
+@ A2 | phone-menu | Doktor muayenehanesi | Randevu için ne yapmalı? | en-GB | normal | none
+A: You've called Park Lane Surgery. If this is a medical emergency, hang up and dial nine nine nine.
+A: To book or cancel an appointment, press one.
+A: For test results, please call after two p.m. and press two.
+A: For all other enquiries, press three.
+? Randevu için hangi tuş? | 1 | 2 | 3
+? Tahlil sonuçları için ne zaman aramalı? | 14:00'ten sonra | Sabah 9'da | Her zaman
+! 2
+
+@ B1 | voicemail | İş görüşmesi daveti | Görüşme ne zaman, ne getirmeli? | en-US | normal | none
+A: Hi, this is Rachel from Greenfield Marketing, calling about your application for the assistant position.
+A: We'd love to invite you for an interview next Tuesday at two p.m. at our office on Fifth Avenue.
+A: Please bring a copy of your CV and some examples of your work. Give me a call back to confirm. Thanks!
+? Görüşme ne zaman? | Gelecek salı 14:00 | Bu salı 12:00 | Gelecek perşembe 14:00
+? Ne getirmeli? | CV ve iş örnekleri | Diploma | Referans mektubu
+! 2
+
+@ B1 | dialogue | Otel rezervasyonu değişikliği | Ne değişti, ek ücret var mı? | en-IN | normal | none
+A: Good morning, Lotus Hotel. How may I help you?
+B: Hi, I have a booking for three nights from the tenth. Could I change it to start on the eleventh instead?
+A: Let me check. Yes, that's possible. The room is the same, but the rate for the twelfth is slightly higher, so there's an extra fifteen dollars.
+B: That's fine. Thank you.
+? Rezervasyon hangi güne kaydırıldı? | 11'ine | 10'una | 12'sine
+? Ek ücret ne kadar? | 15 dolar | 50 dolar | Ücret yok
+! 3
+
+@ B2 | dialogue | Dolandırıcı araması | Arayan ne istiyor, nasıl anlaşılıyor? | en-GB | fast | none
+A: Hello, this is Daniel from your bank's fraud department. We've noticed some unusual activity on your account.
+B: Oh, okay. What kind of activity?
+A: A payment of nine hundred pounds to an online retailer. To block it, I just need you to confirm your full card number and the security code.
+B: Hang on. My bank told me they'd never ask for that over the phone. I'll call them myself on the number on my card.
+A: Madam, if you hang up, the payment will go through.
+B: Then I'll take that risk. Goodbye.
+? Arayan ne istiyor? | Kart numarası ve güvenlik kodu | Adres | Doğum tarihi
+? Kadın ne yapıyor? | Kapatıp bankayı kendisi arıyor | Bilgileri veriyor | Polisi arıyor
+! 4
+
+@ B2 | meeting | Telefon konferansı | Kim neyi üstleniyor? | en-US | fast | office
+A: Okay, before we lose anyone, let's recap the action points.
+A: Priya, you're sending the revised budget to finance by Thursday.
+B(en-IN): Yes, Thursday end of day.
+A: Great. Marco, you're chasing the supplier about the delay, and I'll update the client on Friday morning once I've heard from you both.
+C(en-GB): Sounds good. I'll call them this afternoon.
+? Priya ne yapacak? | Bütçeyi finansa gönderecek | Tedarikçiyi arayacak | Müşteriyi arayacak
+? Müşteri ne zaman bilgilendirilecek? | Cuma sabahı | Perşembe akşamı | Bu öğleden sonra
+! 4
+
+@ C1 | dialogue | Müşteri hizmetlerinde eskalasyon | Yönetici ne taahhüt ediyor? | en-US | fast | none
+A: I've called four times about this and every time I'm told it's been escalated, and then nothing happens.
+B: I can hear how frustrating that's been, and I'm sorry. I've got your case history in front of me, and frankly it should've been resolved weeks ago.
+A: So what's going to be different this time?
+B: I'm taking ownership of it personally. You'll have the refund within five working days, and I'll call you myself on Monday to confirm it's gone through.
+A: Okay. I'll hold you to that.
+? Müşteri kaç kez aramış? | Dört | İki | Beş
+? Yönetici ne söz veriyor? | 5 iş gününde iade ve pazartesi araması | Hediye çeki | Yeni ürün
+! 4
+
+## conflict
+@ A1 | dialogue | Yanlış koltuk | Sorun ne? | en-US | slow | none
+A: Excuse me, I think this is my seat.
+B: Oh, really? What number is it?
+A: Twelve B.
+B: Oh, sorry! I'm twelve C.
+? Kadının koltuk numarası? | 12B | 12C | 20B
+? Sorun neydi? | Yanlış koltuğa oturmuş | Bilet yok | Koltuk kırık
+! 3
+
+@ A1 | dialogue | Sıra | Kim sıraya kaynak yaptı? | en-GB | slow | station
+A: Excuse me, there's a queue.
+B: Oh, I'm sorry. I didn't see it.
+A: That's okay. The end is over there.
+B: Thanks.
+? Sorun neydi? | Sıraya kaynak | Gürültü | Fiyat
+? Adam ne diyor? | Görmediğini | Acelesi olduğunu | Bilet aldığını
+! 2
+
+@ A2 | dialogue | Fazla ücret | Kaç para fazla alınmış? | en-AU | normal | cafe
+A: Excuse me, I think there's a mistake on the bill.
+B: Oh? Let me see.
+A: We had two coffees, but you charged us for three.
+B: You're right, sorry about that. I'll fix it now. That's four dollars less.
+? Kaç kahve içtiler? | İki | Üç | Dört
+? Kaç dolar düşülecek? | 4 | 3 | 2
+! 3
+
+@ A2 | dialogue | Gürültü | Komşudan ne rica ediyor? | en-US | normal | none
+A: Hi, sorry to bother you. Your music is a bit loud.
+B: Oh, sorry! Is it too late?
+A: It's eleven o'clock, and I have work early tomorrow.
+B: No problem, I'll turn it down.
+? Saat kaç? | 23:00 | 22:00 | 01:00
+? Komşu ne yapacak? | Sesi kısacak | Partiyi bitirecek | Kapıyı kapatacak
+! 3
+
+@ B1 | dialogue | Geç kalma özrü | Neden geç kaldı, nasıl telafi ediyor? | en-GB | normal | cafe
+A: I'm so sorry I'm late. I got stuck on the Underground for twenty minutes, and there was no signal to text you.
+B: It's fine, honestly. I was starting to worry, though.
+A: I know, I'm really sorry. Let me get the coffees, at least. What are you having?
+B: Go on then, a cappuccino. Thanks.
+? Neden geç kaldı? | Metroda mahsur kaldı | Uyuyakaldı | Yolu kaybetti
+? Nasıl telafi ediyor? | Kahveleri ısmarlayarak | Hediye vererek | Erken gelerek
+! 1
+
+@ B1 | overheard | Mağazada tartışma | Müşteri ne istiyor, mağaza ne diyor? | en-US | normal | street
+A: I bought this jacket two weeks ago and the zipper's already broken.
+B: I'm sorry about that, ma'am. We can repair it for free, but it'll take about ten days.
+A: Ten days? I need it for a trip on Saturday. Can't I just swap it for a new one?
+B: Let me check if we have your size in stock. If we do, I can do an exchange today.
+? Ceketin sorunu ne? | Fermuar bozuk | Yırtık | Renk soldu
+? Satıcı sonunda neyi kontrol ediyor? | Beden stokta var mı | Fişi | Garantiyi
+! 3
+
+@ B2 | dialogue | Ev arkadaşı tartışması | Gerçek sorun ne ortaya çıkıyor? | en-AU | fast | none
+A: Can we talk about the dishes? It's the third time this week I've come home to a full sink.
+B: I know, I know. I've just been working double shifts, I barely have time to sleep.
+A: I get that, but I've been working too, and it's not fair if I'm always the one doing it.
+B: You're right. Honestly, it's not about the dishes. I've been really stressed about money. Could we maybe get a dishwasher and split it?
+? B neden bulaşık yıkamamış? | Çift vardiya çalışıyor | Hasta | Tatildeydi
+? B ne öneriyor? | Bulaşık makinesi alıp masrafı bölmek | Temizlikçi tutmak | Taşınmak
+! 4
+
+@ B2 | dialogue | İş arkadaşı fikri sahipleniyor | Konuşma nasıl sonuçlanıyor? | en-GB | fast | office
+A: Can I have a quick word? In the meeting, the idea about the customer survey, that was mine. I sent it to you on Tuesday.
+B: Oh. Right. I suppose I'd sort of merged it with my own notes and lost track of where it came from.
+A: I'm not trying to make a big deal of it, but the director thinks it was your idea.
+B: No, you're right. I'll email her this afternoon and make it clear it came from you.
+? Fikir neydi? | Müşteri anketi | Yeni ürün | İndirim kampanyası
+? B ne yapacak? | Direktöre e-posta atıp düzeltecek | Özür dileyip unutacak | Hiçbir şey
+! 4
+
+@ C1 | dialogue | Ev sahibiyle depozito | Taraflar neyi tartışıyor, nasıl uzlaşıyorlar? | en-GB | fast | none
+A: You're deducting three hundred pounds for the carpet, but it was already worn when I moved in. It's in the inventory.
+B: The inventory says "light wear". This is a stain, and quite a large one.
+A: There was a stain, though, near the window. Look, I've got the photos from move-in day.
+B: Hmm. That's the same spot, I'll grant you, but it's bigger now.
+A: Then I'd suggest we split the difference. A hundred and fifty, and we both move on.
+B: Fine. I'd rather not go through the deposit scheme over this.
+? Ev sahibi neden kesinti yapıyor? | Halıdaki leke | Kırık cam | Boya
+? Nasıl uzlaşıyorlar? | Yarı yarıya, 150 sterlin | Hiç kesinti yok | 300 sterlin
+! 5
+
+## opinion
+@ A1 | dialogue | Kedi mi köpek mi | Kim hangisini seviyor? | en-US | slow | none
+A: Do you like cats or dogs?
+B: I like dogs. They're fun.
+A: Really? I like cats. They're quiet.
+B: Cats are cute too!
+? B hangisini seviyor? | Köpek | Kedi | İkisini de sevmiyor
+? A kedileri neden seviyor? | Sessizler | Eğlenceliler | Küçükler
+! 3
+
+@ A1 | dialogue | Yaz mı kış mı | Hangi mevsim, neden? | en-AU | slow | none
+A: What's your favourite season?
+B: Summer. I love the beach.
+A: Not me. I like winter. I love snow.
+B: Snow is beautiful, but it's cold!
+? B'nin en sevdiği mevsim? | Yaz | Kış | Bahar
+? A kışı neden seviyor? | Karı seviyor | Soğuğu seviyor | Tatil var
+! 3
+
+@ A2 | dialogue | Şehir mi köy mü | Kim nerede yaşamak istiyor? | en-GB | normal | none
+A: Would you prefer to live in the city or the countryside?
+B: The countryside, definitely. It's quiet and the air is clean.
+A: I'd get bored. In the city there's always something to do.
+B: True, but it's so expensive.
+? B nerede yaşamak istiyor? | Kırsalda | Şehirde | Sahilde
+? B şehrin neyinden şikâyet ediyor? | Pahalı olmasından | Gürültüden | Trafikten
+! 2
+
+@ A2 | dialogue | Kitap mı film mi | Hangisini beğendiler? | en-US | normal | cafe
+A: Did you see the movie of that book we read?
+B: Yeah, last week. I liked the book more.
+A: Me too. The movie changed the ending.
+B: Exactly! And it was too long. Almost three hours.
+? Film neyi değiştirmiş? | Sonu | Başlangıcı | Karakterleri
+? Film ne kadar sürüyor? | Yaklaşık 3 saat | 2 saat | 90 dakika
+! 3
+
+@ B1 | discussion | Online alışveriş | İki kişinin tercihi ve nedeni | en-GB | normal | none
+A: I do almost all my shopping online now. It's quicker, and you can compare prices easily.
+B: I still prefer going to shops, especially for clothes. I need to try things on.
+A: But you can just send things back if they don't fit.
+B: Sure, but that's such a hassle. And I like supporting the small shops in my area.
+? B kıyafeti neden mağazadan alıyor? | Denemek istiyor | Daha ucuz | Hızlı
+? B'nin başka nedeni ne? | Mahalledeki küçük dükkânları desteklemek | Kargoyu sevmemesi | İnterneti yok
+! 2
+
+@ B1 | discussion | Çocuklara harçlık | İki ebeveynin görüşü | en-US | normal | none
+A: We give our kids five dollars a week, but they have to do some chores for it.
+B: Interesting. We don't pay for chores. I think helping at home is just part of being in a family.
+A: I get that. I just want them to learn that money comes from work.
+B: That's fair. Maybe there's a middle ground, like extra money for extra jobs.
+? A çocuklarına haftada ne kadar veriyor? | 5 dolar | 15 dolar | 10 dolar
+? B ne öneriyor? | Ek işler için ek para | Hiç para vermemek | Daha fazla para
+! 1
+
+@ B2 | discussion | Dört günlük çalışma haftası | Konuşmacıların farklı görüşleri | en-AU | fast | office
+A: I reckon a four-day week would be brilliant for productivity. People would be less burnt out.
+B: Maybe in an office, but think about hospitals or schools. You can't just shut them on Fridays.
+A: Nobody's saying shut them. You'd stagger the days so there's always cover.
+B: Which means hiring more people, and someone's got to pay for that.
+? B'nin itirazı ne? | Hastane ve okullar kapanamaz | Maaşlar düşer | İnsanlar tembelleşir
+? A'nın çözümü ne? | Günleri dönüşümlü yapmak | Cumaları kapatmak | Mesaiyi uzatmak
+! 3
+
+@ B2 | discussion | Turizm ve şehir | Yerel halkın şikâyeti ne? | en-GB | fast | street
+A: Don't get me wrong, tourism brings in money. But round here, half the flats are holiday lets now.
+B: So locals can't find anywhere to live.
+A: Exactly. My daughter's a nurse, and she can't afford to rent in the town she grew up in.
+B: Some cities have started limiting holiday rentals. Maybe that's the answer.
+A: Maybe, as long as the money from tourism actually goes back into the community.
+? A'nın asıl şikâyeti ne? | Evlerin tatil kiralığına dönmesi | Gürültü | Çöp
+? B ne öneriyor? | Tatil kiralıklarını sınırlamak | Turist vergisi | Yeni oteller
+! 1
+
+@ C1 | discussion | Yapay zekâ ve işler | Konuşmacılar neyi tartışıyor? | en-US | fast | none
+A: Every time there's a new technology, people panic about jobs, and every time, new jobs appear that nobody predicted.
+B: Historically, yes. But the pace is different now. The industrial revolution played out over generations. This is happening in a few years.
+A: That's a fair point about speed. But it still doesn't mean mass unemployment, it means a messy transition.
+B: Messy for whom, though? A fifty-year-old accountant isn't going to retrain as a prompt engineer overnight.
+A: No, which is why the policy response matters more than the technology itself.
+? B'ye göre bu sefer fark ne? | Değişimin hızı | Teknolojinin pahalılığı | İnsanların ilgisizliği
+? A'ya göre en önemli şey ne? | Politikaların nasıl olacağı | Teknolojinin kendisi | Eğitim süresi
+! 2

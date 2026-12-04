@@ -1,0 +1,252 @@
+# Dinleme metinleri — 3: services, work, social
+
+## services
+@ A1 | dialogue | Postane | Nereye, ne kadar? | en-GB | slow | none
+A: Hello. I want to send this letter to Turkey.
+B: Okay. First class?
+A: Yes, please.
+B: That's two pounds eighty.
+? Mektup nereye gidiyor? | Türkiye | Almanya | İngiltere
+? Ne kadar ödüyor? | 2 sterlin 80 | 8 sterlin 20 | 2 sterlin 18
+! 1
+
+@ A1 | dialogue | Kuaför | Ne istiyor, ne zaman? | en-US | slow | none
+A: Hi, can I get a haircut today?
+B: Sure. Is three o'clock okay?
+A: Yes. Just a little shorter, please.
+B: No problem. See you at three.
+? Saat kaçta? | 15:00 | 13:00 | 10:00
+? Saçını nasıl istiyor? | Biraz kısa | Çok kısa | Boyalı
+! 1
+
+@ A2 | dialogue | Banka hesabı | Hangi belgeler gerekiyor? | en-GB | normal | office
+A: Hi, I'd like to open a bank account.
+B: Of course. Do you have your passport with you?
+A: Yes, I do.
+B: Great. We also need proof of address, like a utility bill or a rental contract.
+A: I've got my rental contract here.
+? Hangi belgeler gerekiyor? | Pasaport ve adres belgesi | Sadece pasaport | Maaş bordrosu
+? Adres belgesi olarak ne getirmiş? | Kira sözleşmesi | Elektrik faturası | Banka dökümü
+! 4
+
+@ A2 | phone-menu | İnternet şirketi | Arıza için hangi tuş? | en-US | normal | none
+A: Welcome to FastNet. Please listen carefully, as our options have changed.
+A: To pay your bill, press one.
+A: To report a fault or slow connection, press two.
+A: For new deals and upgrades, press three.
+A: For anything else, press four.
+? İnternet yavaşsa hangi tuşa basmalı? | 2 | 1 | 4
+? Fatura ödemek için hangi tuş? | 1 | 3 | 2
+! 3
+
+@ B1 | dialogue | Telefon tamiri | Ne zaman hazır, ne kadar? | en-IN | normal | street
+A: So it's just the screen? The phone still works otherwise?
+B: Yes, it turns on, I just can't see anything.
+A: Okay, a new screen for this model is eighty-five. I can have it done by tomorrow afternoon.
+B: Is there any chance of today?
+A: If you leave it now, maybe by six this evening, but I can't promise.
+? Ekran kaç para? | 85 | 58 | 18
+? Bugün ne zamana kadar olabilir? | Akşam 6 | Öğlen | Hiç olmaz
+! 3
+
+@ B1 | voicemail | Kargo teslimatı | Teslimat ne zaman, nasıl değiştirilir? | en-GB | normal | none
+A: Hello, this is Express Parcels. Your delivery is scheduled for tomorrow between eight a.m. and one p.m.
+A: Someone will need to sign for the parcel.
+A: If you won't be at home, you can choose a new day or a safe place on our website using your tracking number. Thank you.
+? Teslimat ne zaman? | Yarın 08:00–13:00 | Bugün öğleden sonra | Yarın akşam
+? Evde olmayacaksa ne yapmalı? | İnternetten yeni gün seçmeli | Postaneyi aramalı | Komşuya söylemeli
+! 3
+
+@ B2 | dialogue | Abonelik iptali | Temsilci ne teklif ediyor, müşteri ne yapıyor? | en-US | fast | none
+A: I'd like to cancel my gym membership, please.
+B: I'm sorry to hear that. Can I ask why you're leaving?
+A: I'm moving to another city next month.
+B: Ah, okay. Well, actually, we have branches in most cities. And I could give you three months at half price if you transfer instead.
+A: That's tempting, but there isn't one near where I'm moving. So I'd still like to cancel.
+B: Understood. You'll need to give thirty days' notice, so your last payment will be on the fifth.
+? Temsilci ne teklif ediyor? | 3 ay yarı fiyat | 1 ay bedava | Ücretsiz eğitmen
+? Müşteri neden yine de iptal ediyor? | Yeni şehirde şube yok | Çok pahalı | Memnun değil
+! 4
+
+@ B2 | dialogue | Fatura itirazı | Neden fazla ödeme var, nasıl çözülüyor? | en-GB | fast | none
+A: My bill this month is almost double what I normally pay, and nothing's changed.
+B: Let me have a look. Ah, I can see why. Your meter reading wasn't submitted, so this is an estimated bill based on last winter.
+A: Right, but it's summer. I'm hardly using any heating.
+B: Of course. If you can send me a photo of your meter today, I'll recalculate it and the difference will go back on your account.
+? Faturanın neden yüksek? | Tahmini okuma yapılmış | Fiyatlar artmış | Hata yok
+? Müşteri ne göndermeli? | Sayacın fotoğrafını | Banka dökümünü | Kimliğini
+! 4
+
+@ C1 | meeting | Müşteri hizmetleri stratejisi | Hangi değişiklik öneriliyor, endişe ne? | en-GB | fast | office
+A: The data's pretty clear. Seventy percent of calls are about the same five issues. If we put those into the chatbot, we free up the team for complex cases.
+B: I don't disagree with the logic, but our older customers are the ones calling, and they're the least likely to use a chatbot.
+A: Which is why I'm not suggesting we remove the phone line. Just that the bot handles the first step.
+B: As long as there's an obvious way to reach a human. Otherwise we're going to see complaints go through the roof.
+? A ne öneriyor? | Sık sorunları sohbet botuna vermek | Telefon hattını kapatmak | Daha çok personel almak
+? B'nin endişesi ne? | Yaşlı müşteriler botu kullanmaz | Bot pahalı | Veriler yanlış
+! 3
+
+## work
+@ A1 | dialogue | İşte ilk gün | Masa nerede, toplantı ne zaman? | en-US | slow | office
+A: Welcome to the team! This is your desk.
+B: Thank you. It's very nice.
+A: The kitchen is over there. We have a team meeting at ten.
+B: Okay, see you at ten.
+? Toplantı saat kaçta? | 10:00 | 02:00 | 12:00
+? Mutfak nerede? | Orada | Yukarıda | Yok
+! 3
+
+@ A1 | voicemail | Hasta iş arkadaşı | Neden gelmiyor? | en-GB | slow | none
+A: Hi Tom, it's Sarah. I'm sorry, I can't come to work today.
+A: I have a fever and a bad cough.
+A: I will check my email this afternoon. Thanks.
+? Neden işe gelmiyor? | Ateşi var | Tatilde | Çocuğu hasta
+? Ne zaman e-postalarına bakacak? | Öğleden sonra | Akşam | Yarın
+! 2
+
+@ A2 | dialogue | Toplantı odası | Hangi oda, kaç kişi? | en-AU | normal | office
+A: Hi, is meeting room two free on Thursday afternoon?
+B: Let me check. Sorry, it's booked. But room four is free.
+A: How many people does it hold?
+B: Up to eight.
+A: Perfect, we're six. Can I book it from two to three?
+? Hangi oda boş? | 4 | 2 | 8
+? Kaç kişiler? | Altı | Sekiz | Dört
+! 5
+
+@ A2 | instructions | Yazıcı | Belgeyi nasıl basacak? | en-US | normal | office
+A: Okay, so to print, first choose "Office Printer" from the list.
+A: Then go to the printer and tap your ID card on the screen.
+A: Your document will print. If it doesn't, call IT on extension two two five.
+? Yazıcıda ne yapmalı? | Kartını ekrana okutmak | Şifre girmek | Düğmeye basmak
+? IT'nin dahili numarası? | 225 | 252 | 522
+! 2
+
+@ B1 | meeting | Haftalık toplantı | Proje neden gecikti, yeni tarih ne? | en-GB | normal | office
+A: Quick update on the website project. We're running about a week behind.
+A: The designer was off sick for a few days, and the client changed the homepage twice.
+A: So the new launch date is the twenty-third, not the sixteenth.
+A: I'll send everyone the updated timeline after this meeting.
+? Gecikmenin bir nedeni ne? | Müşteri ana sayfayı değiştirdi | Bütçe bitti | Sunucu çöktü
+? Yeni tarih ne? | 23'ü | 16'sı | 30'u
+! 3
+
+@ B1 | voicemail | Müşteriden mesaj | Toplantı ne zamana alınıyor? | en-US | normal | none
+A: Hi, this is Mark Peterson from Delta Supplies.
+A: I'm afraid I need to move our meeting on Wednesday. Something urgent came up.
+A: Would Friday morning work instead, say ten thirty? I can also do a video call if that's easier for you.
+A: Let me know. Thanks, and sorry for the short notice.
+? Toplantı neden değişiyor? | Acil bir iş çıktı | Hastalandı | Tatile gidiyor
+? Yeni öneri ne? | Cuma 10:30 | Çarşamba 10:30 | Cuma 13:00
+! 3
+
+@ B2 | dialogue | Zam isteği | Yönetici ne diyor? | en-GB | fast | office
+A: I wanted to talk about my salary. I've taken on the two new clients this year, and I think my pay should reflect that.
+B: I agree you've done brilliant work. The problem is the budget's already been set until April.
+A: I understand. But can we at least agree on something now, so it's not just pushed back again?
+B: That's fair. I'll put it in writing that we'll review it in April, and I'll push for a proper increase.
+? Yönetici neden şimdi zam yapamıyor? | Bütçe Nisan'a kadar belli | Performans düşük | Şirket zarar ediyor
+? Çalışan ne istiyor? | Şimdiden yazılı bir taahhüt | Hemen zam | Yeni unvan
+! 3
+
+@ B2 | meeting | Sunum geri bildirimi | Yöneticinin iki önerisi | en-US | fast | office
+A: Overall, really solid presentation. The data was clear, and you handled the questions well.
+A: Two things for next time, though. First, you spent almost ten minutes on background. The client already knows their market, so cut that to two.
+A: Second, lead with the recommendation. Don't make them wait till slide twenty to hear what you actually think.
+? Arka plan kısmı kaç dakikaya inmeli? | 2 | 10 | 20
+? İkinci öneri ne? | Öneriyle başlamak | Daha çok veri | Daha yavaş konuşmak
+! 3
+
+@ C1 | discussion | Uzaktan çalışma | Görüşler nasıl ayrışıyor? | en-US | fast | office
+A: I just don't buy that people are less productive at home. Our output's actually gone up since we went hybrid.
+B: Output, sure. But I'm worried about the junior staff. They're not picking things up by osmosis anymore, overhearing how senior people handle a tricky call.
+A: That's a mentoring problem, though, not a location problem. You can mentor over video.
+B: You can, but nobody does it as naturally. It becomes another scheduled meeting.
+? B'nin endişesi kim için? | Yeni başlayan çalışanlar | Yöneticiler | Müşteriler
+? A'ya göre asıl sorun ne? | Mentorluk | Ofis kirası | İnternet
+! 2
+
+## social
+@ A1 | dialogue | Tanışma | Nereli, ne iş yapıyor? | en-AU | slow | cafe
+A: Hi, I'm Josh. Where are you from?
+B: I'm from Turkey, from Izmir.
+A: Cool! What do you do?
+B: I'm a teacher. And you?
+A: I'm a nurse.
+? Josh ne iş yapıyor? | Hemşire | Öğretmen | Doktor
+? Konuşan kişi Türkiye'nin neresinden? | İzmir | İstanbul | Ankara
+! 4
+
+@ A1 | voicemail | Doğum günü daveti | Parti ne zaman ve nerede? | en-US | slow | none
+A: Hi, it's Lisa! It's my birthday on Saturday.
+A: I'm having a party at my house at seven.
+A: Please come! Bring a friend if you want.
+? Parti hangi gün? | Cumartesi | Cuma | Pazar
+? Parti saat kaçta? | 19:00 | 17:00 | 21:00
+! 2
+
+@ A2 | dialogue | Sinema planı | Hangi film, saat kaç? | en-GB | normal | none
+A: Do you want to see a film this weekend?
+B: Sure! What's on?
+A: There's a new comedy. It's on Sunday at six or at half eight.
+B: Half eight is better for me. I'm at my parents' till seven.
+A: Great, I'll book the tickets.
+? Ne tür film? | Komedi | Korku | Aksiyon
+? Hangi seansa gidiyorlar? | 20:30 | 18:00 | 19:00
+! 3
+
+@ A2 | voicemail | Gecikme mesajı | Arkadaş neden geç kalıyor? | en-AU | normal | street
+A: Hey, it's Ben. Sorry, I'm going to be late.
+A: My bus broke down and we're waiting for another one.
+A: I'll be there in about twenty minutes. Order me a coffee, okay?
+? Neden geç kalıyor? | Otobüs bozuldu | Uyuyakaldı | İşi uzadı
+? Ne sipariş etmesini istiyor? | Kahve | Çay | Sandviç
+! 2
+
+@ B1 | dialogue | Daveti reddetmek | Neden gelemiyor, ne öneriyor? | en-US | normal | none
+A: So, are you coming to the barbecue on Sunday? Everyone's going to be there.
+B: I'd love to, but I've promised to help my sister move house that day.
+A: Oh no! All day?
+B: Probably, yeah. She's got a lot of stuff. But let's get lunch next week instead, just the two of us?
+A: Deal. I'll text you.
+? Neden gelemiyor? | Kız kardeşinin taşınmasına yardım | Çalışıyor | Hasta
+? Ne öneriyor? | Haftaya öğle yemeği | Akşam yemeği | Pazar kahvesi
+! 2
+
+@ B1 | story | Komik bir hikâye | Anlatıcının başına ne geldi? | en-GB | normal | cafe
+A: So last week I'm on the train, and I start chatting to this lovely older woman about gardening.
+A: We talk for about half an hour, and when I get off she says, see you on Monday, then.
+A: I had no idea what she meant. Turns out, she's my new manager's mum, and she was coming to the office party.
+A: Very awkward when I walked in and she waved at me across the room.
+? Kadınla ne hakkında konuştu? | Bahçecilik | İş | Tren
+? Kadın kim çıktı? | Yeni müdürünün annesi | Komşusu | Eski öğretmeni
+! 3
+
+@ B2 | overheard | Partide dedikodu | İki kişi ne konuşuyor? | en-US | fast | cafe
+A: Did you hear Jess and Tom split up?
+B: No way! They've been together, what, six years?
+A: Seven. Apparently she got offered a job in Singapore, and he didn't want to move.
+B: Wow. Honestly, I kind of saw it coming. He never wanted to leave this town.
+A: Yeah, well, she's leaving next month. I'm gonna miss her.
+? Neden ayrıldılar? | Kadına Singapur'da iş teklifi geldi | Kavga ettiler | Tom aldattı
+? Kaç yıldır birlikteydiler? | Yedi | Altı | On
+! 3
+
+@ B2 | dialogue | Kötü haber vermek | Arkadaş neyi açıklıyor, diğeri nasıl tepki veriyor? | en-GB | normal | none
+A: Listen, there's something I need to tell you, and I feel awful about it.
+B: Okay, now I'm worried. What's up?
+A: I can't be your bridesmaid. The wedding's the same weekend as my brother's graduation abroad, and I've only just found out.
+B: Oh. Oh, that's, wow. I mean, I understand, it's your brother. I'm just gutted.
+A: Me too. Can I at least help with the planning, the hen do, anything?
+? Neden nedime olamıyor? | Kardeşinin mezuniyeti aynı hafta sonu | Hastalandı | Parası yok
+? Ne teklif ediyor? | Hazırlıklarda yardım | Hediye almak | Düğünü ertelemek
+! 3
+
+@ C1 | discussion | Arkadaşlık ve sosyal medya | Konuşmacıların görüşü ne? | en-GB | fast | cafe
+A: I've basically stopped posting anything. It felt like I was performing my life rather than living it.
+B: I get that, but for me it's the only way I keep up with friends abroad. Without it, I'd lose touch with half of them.
+A: Do you actually keep up, though? Or do you just watch their highlights and assume you know what's going on?
+B: Ouch. Okay, fair. But it's a starting point. I message people because I see their posts.
+? A neden paylaşmayı bıraktı? | Hayatını sergiliyor gibi hissetti | Vakti yok | Telefonu bozuk
+? B sosyal medyayı neden kullanıyor? | Yurt dışındaki arkadaşlarla bağ | İş için | Haber okumak için
+! 1

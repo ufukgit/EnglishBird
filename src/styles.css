@@ -494,3 +494,39 @@ button.chip.tiny { min-height: 30px; padding: 2px 10px; font-size: 13px; border-
 .feedback.warn { background: #fff4d6; color: #8a6200; }
 @media (prefers-color-scheme: dark) { .feedback.warn { background: #3a2f12; color: #ffe39a; } }
 .tr-line { display: block; font-size: 15px; font-weight: 600; color: var(--muted); grid-column: 1 / -1; }
+
+/* ---------- Dinleme ---------- */
+.listen-btn { width: 100%; margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 60px; font-size: 18px; border-color: var(--purple); color: var(--purple); }
+.listen-btn small { color: var(--muted); font-weight: 600; font-size: 13px; }
+.listen-head { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.pill.small { font-size: 13px; padding: 3px 10px; }
+.pill.blue { color: var(--primary); }
+.listen-card { text-align: center; }
+.listen-title { font-size: 22px; font-weight: 800; margin: 0 0 6px; }
+.listen-card .muted { margin: 0; display: inline-flex; gap: 6px; align-items: center; }
+button.round.big-play { width: 112px; height: 112px; }
+button.round.big-play.pulse { animation: lpulse 1.2s ease-in-out infinite; }
+@keyframes lpulse { 50% { transform: scale(1.06); } }
+.rate-row { gap: 8px; flex-wrap: wrap; }
+.speakers { display: flex; gap: 10px; justify-content: center; }
+.spk { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; font-weight: 800; font-size: 15px; color: #fff; background: var(--primary); flex: none; transition: transform 0.15s; }
+.spk-B { background: var(--coral); }
+.spk-C { background: var(--mint-dark); }
+.spk-D { background: var(--purple); }
+.speakers .spk { width: 46px; height: 46px; opacity: 0.45; }
+.speakers .spk.talking { opacity: 1; transform: scale(1.15); }
+.q-card .q-text { font-weight: 800; font-size: 18px; margin: 0 0 10px; }
+.q-card .options { margin: 0; }
+.transcript { display: flex; flex-direction: column; gap: 6px; padding: 10px; }
+button.t-line { display: flex; gap: 10px; align-items: flex-start; text-align: left; border: none; border-radius: 14px; background: transparent; padding: 8px; min-height: 0; font-size: 17px; font-weight: 600; line-height: 1.4; color: var(--text); box-shadow: none; }
+button.t-line.now { background: var(--primary-soft); }
+.t-text .miss { color: var(--coral-dark); text-decoration: underline wavy; text-underline-offset: 3px; }
+.t-text .tr-line { margin-top: 4px; font-size: 14px; }
+.diff .hit.typo { text-decoration: underline dotted; text-underline-offset: 4px; }
+.reasons .label { font-weight: 800; margin: 0 0 6px; }
+.reason { padding: 6px 0; border-top: 2px solid var(--line); }
+.reason:first-of-type { border-top: none; }
+.reason .bad { color: var(--coral-dark); font-weight: 700; }
+.reason p { margin: 2px 0 0; }
+.word-chip.small { padding: 4px 10px; }
+button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-chip.small b { font-size: 18px; }

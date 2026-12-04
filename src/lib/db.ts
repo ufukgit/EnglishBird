@@ -52,7 +52,7 @@ export interface ItemState {
 export interface SessionRecord {
   id: string;
   day: string;
-  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing';
+  kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listening';
   startedAt: string;
   endedAt?: string;
   speakingMs: number;
@@ -70,7 +70,9 @@ export interface SessionRecord {
 }
 
 export interface Settings {
-  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1';
+  level: 'A1' | 'A2' | 'B1' | 'B2' | 'C1'; // konuşma seviyesi
+  listenLevel?: 'A1' | 'A2' | 'B1' | 'B2' | 'C1'; // dinleme seviyesi (yoksa konuşmayla aynı)
+  listenRate?: number; // dinleme hızı tercihi (0.75 / 1 / 1.25)
   sfx: boolean;
   asr: 'whisper' | 'safari';
   live: boolean; // konuşurken canlı yazı (Whisper'a ara istekler)
@@ -103,6 +105,7 @@ interface MetaMap {
   blindTests: { day: string; total: number; correct: number }[];
   customReview: { type: 'word' | 'pattern'; ids: string[] };
   pronIssues: Record<string, { count: number; heard: string; correct: string; ipa: string; at: string }>;
+  listenHistory: import('./listening').ListenRecord[];
 }
 
 export interface DrillCache {
