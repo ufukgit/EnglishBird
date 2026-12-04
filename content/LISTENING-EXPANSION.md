@@ -70,3 +70,4 @@ B(en-IN): farklı aksanlı replik
 
 - Toplam ≥ 1.200 ise: `PLAN.md` Aşama 3 satırında "katalog 1.200+" için dinleme kataloğunu ✅ yap, aşağıya "Sonuç" bölümü ekle (toplam, CEFR,
   biçim, aksan dağılımı), zamanlanmış görevi ("EnglishBird dinleme genişletme") kapat, sohbete kısa bir Türkçe özet yaz.
+- Kullanıcı kararı (04.12.2026): katalog bitince doğrudan **Aşama 4**'e (dizi/film kesitleri, YouTube gömülü oynatıcı) geçilir.
