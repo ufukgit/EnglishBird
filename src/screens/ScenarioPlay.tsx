@@ -247,7 +247,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
         setApplied(r);
         if (a.goalAchieved) sfx.correct();
       }
-      await rememberScenario(scenario, !!a?.goalAchieved);
+      await rememberScenario(scenario, !!a?.goalAchieved, a?.twistHandled, ls.filter((t) => t.help > 0).length);
       if (a) await trackPractice('speak', a.goalAchieved ? 1 : 0);
       setAnalysis(a);
       setPhase('result');

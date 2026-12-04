@@ -223,6 +223,7 @@ export interface WriteJudgement extends Judgement {
   spelling: string[];
   mineTr: string; // yazdığının Türkçesi
   betterTr: string; // önerinin Türkçesi
+  tag?: string; // hata türü (zayıf yön motoru için)
 }
 
 export async function judgeWriting(task: string, targets: string[], sentence: string): Promise<WriteJudgement | null> {

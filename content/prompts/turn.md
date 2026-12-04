@@ -25,7 +25,7 @@ Return ONLY one JSON object. "reply" must be the FIRST key.
 {
  "reply": "<what you say>",
  "notes": {
-  "errors": [{"quote": "<learner's exact words>", "fix": "<natural version>", "kind": "meaning|naturalness|grammar|sound", "tag": "<short label, e.g. article, present-perfect, word-order, literal-translation>"}],
+  "errors": [{"quote": "<learner's exact words>", "fix": "<natural version>", "kind": "meaning|naturalness|grammar|sound", "tag": "<one of: articles | tense | prepositions | word-order | questions | agreement | missing-word | word-choice | collocation | directness | register | pronunciation>"}],
   "targetWordsUsed": [{"id": "<item id>", "prompted": <true if you set it up directly, false if spontaneous>}],
   "patternUsed": <true|false>,
   "goalProgress": <0..1>,

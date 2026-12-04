@@ -8,6 +8,7 @@ import twistsJson from '../../content/twists.json';
 import { getPattern, getWord, SPEAKING_SCENARIOS } from './content';
 import { allItems, getMeta, getSettings, setMeta, type ItemState, type Settings } from './db';
 import { neighbourBias } from './placement';
+import { getFocus } from './weakness';
 import { sessionDay } from './day';
 import { chatJson, fill, type ChatMessage } from './llm';
 import { ensureItem, newItemState, putItem, recordAttempt } from './srs';
@@ -30,6 +31,8 @@ export async function pickScenario(domains: string[], level: Cefr, length: 'quic
   // Basamak 3: üst seviyeden senaryo sık; basamak 1: alt seviyeden sık (hedef: %70–80 başarı)
   const bias = neighbourBias((await getSettings()).speakStep);
   const near = (x: number) => 30 - x * 6; // bias 0.5 → 27, 2 → 18, 3.5 → 9, 5 → 0
+  // Zayıf yön: zayıf alan ve zayıf olay türü öne çıkar
+  const focus = await getFocus();
 
   const score = (s: ScenarioSkeleton) => {
     let sc = 0;
@@ -37,6 +40,8 @@ export async function pickScenario(domains: string[], level: Cefr, length: 'quic
     const d = CEFR.indexOf(s.cefr) - li;
     sc += d === 0 ? 30 : d === 1 ? near(bias.up) : d === -1 ? near(bias.down) : -30;
     if (s.length === length) sc += 10;
+    if (focus.domain && s.domain === focus.domain) sc += 25;
+    if (focus.twist && s.twistType === focus.twist) sc += 25;
     if (playedRecently.has(s.id)) sc -= 100;
     if (baseRecently.has(baseOf(s.id))) sc -= 50;
     if (exclude.includes(s.id)) sc -= 1000;
@@ -51,9 +56,9 @@ export function secondRound(s: ScenarioSkeleton): ScenarioSkeleton | null {
   return same.sort((a, b) => Math.abs(CEFR.indexOf(a.cefr) - CEFR.indexOf(s.cefr)) - Math.abs(CEFR.indexOf(b.cefr) - CEFR.indexOf(s.cefr)))[0] ?? null;
 }
 
-export async function rememberScenario(s: ScenarioSkeleton, success: boolean) {
+export async function rememberScenario(s: ScenarioSkeleton, success: boolean, twistOk?: boolean, help = 0) {
   const hist = (await getMeta('scenarioHistory')) ?? [];
-  await setMeta('scenarioHistory', [...hist, { id: s.id, base: baseOf(s.id), day: sessionDay(), success }].slice(-300));
+  await setMeta('scenarioHistory', [...hist, { id: s.id, base: baseOf(s.id), day: sessionDay(), success, twistOk, help }].slice(-300));
 }
 
 // ---------------------------------------------------------------------------
@@ -133,6 +138,7 @@ export interface Correction {
 
 export interface Analysis {
   goalAchieved: boolean;
+  twistHandled?: boolean;
   corrections: Correction[];
   goodUse?: { quote: string; whyTr: string };
   itemEvidence: { id: string; rung: number }[];
@@ -165,6 +171,7 @@ export async function analyse(s: ScenarioSkeleton, level: Cefr, targets: string[
   const a = await chatJson<Analysis>([{ role: 'user', content: prompt }], 'analysis', 900);
   return {
     goalAchieved: !!a.goalAchieved,
+    twistHandled: typeof a.twistHandled === 'boolean' ? a.twistHandled : undefined,
     corrections: (a.corrections ?? []).slice(0, 3),
     goodUse: a.goodUse?.quote ? a.goodUse : undefined,
     itemEvidence: a.itemEvidence ?? [],

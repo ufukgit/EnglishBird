@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { getPattern } from '../lib/content';
 import { allItems, allSessions, getMeta, getSettings } from '../lib/db';
 import { currentStep, stepLabel, testDue } from '../lib/placement';
+import { getFocus } from '../lib/weakness';
 import { sessionDay } from '../lib/day';
 import { dueItems, getTodayPlan } from '../lib/srs';
 import { ensureDailyDrills } from '../lib/drills';
@@ -17,6 +18,7 @@ interface HomeData {
   remainingNew: number;
   due: number;
   focus: string | null;
+  weak: string | null;
   reducedLoad: boolean;
   testDue: boolean;
   speak: string;
@@ -45,6 +47,7 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
         remainingNew: plan.newIds.filter((id) => !plan.introduced.includes(id)).length,
         due: (await dueItems()).length,
         focus: last?.reportLines.find((l) => l.startsWith('Yarın')) ?? null,
+        weak: (await getFocus()).top?.title ?? null,
         reducedLoad: plan.reducedLoad,
         testDue: await testDue(),
         speak: stepLabel(currentStep(st, 'speak')),
@@ -138,6 +141,11 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
           <span>Cümle kur</span>
         </button>
       </div>
+      {d.weak && (
+        <button className="focus-line" onClick={() => (location.hash = '#/report')}>
+          🎯 Odak: <b>{d.weak}</b>
+        </button>
+      )}
       {d.focus && !d.doneToday && <p className="muted small center">{d.focus}</p>}
     </main>
   );

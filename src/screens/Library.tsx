@@ -1,6 +1,6 @@
 import { currentStep, stepLabel } from '../lib/placement';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
+import { DOMAIN_TR, getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
 import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWorker } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
@@ -39,10 +39,6 @@ export default function Library() {
   );
 }
 
-const DOMAIN_TR: Record<string, string> = {
-  food: 'Yeme-içme', shopping: 'Alışveriş', transport: 'Ulaşım', travel: 'Seyahat', health: 'Sağlık', home: 'Ev',
-  services: 'Hizmetler', work: 'İş', social: 'Sosyal', phone: 'Telefon', conflict: 'Anlaşmazlık', opinion: 'Fikir',
-};
 
 type Filter = 'all' | 'learned' | 'new';
 

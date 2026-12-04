@@ -549,3 +549,20 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .level-pills { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 .level-pill { font-size: 14px; gap: 4px; padding: 4px 12px; min-height: 0; margin-top: -6px; }
 .level-pill svg:nth-of-type(2) { margin-left: 6px; }
+
+/* ---------- Zayıf yönler ---------- */
+.weak-card { display: grid; gap: 6px; margin-bottom: 10px; }
+.weak-card.top { border-color: var(--coral); }
+.weak-head { display: flex; align-items: center; gap: 8px; }
+.weak-head b { flex: 1; }
+.weak-dot { width: 12px; height: 12px; border-radius: 50%; background: var(--purple); flex: none; }
+.weak-dot.k-domain, .weak-dot.k-twist, .weak-dot.k-skill { background: var(--mint); }
+.weak-dot.k-grammar { background: var(--coral); }
+.weak-dot.k-pron { background: var(--sun); }
+.weak-dot.k-listen-reason, .weak-dot.k-listen-domain { background: var(--primary); }
+.weak-meter { width: 56px; height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; flex: none; }
+.weak-meter span { display: block; height: 100%; background: var(--coral); border-radius: 4px; }
+.weak-action { font-weight: 600; font-size: 15px; line-height: 1.4; margin: 0; }
+.weak-ex { margin: 0; padding-left: 18px; color: var(--muted); font-size: 14px; }
+.focus-line { display: block; margin: 12px auto 0; background: none; border: none; color: var(--text); font-size: 15px; min-height: 0; padding: 6px; }
+.focus-line:active { transform: none; margin-top: 12px; }

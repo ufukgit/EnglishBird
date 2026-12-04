@@ -80,7 +80,7 @@ export default function WriteStep({ id, id2, mode, variant = 0, accent, onDone }
     const ok = !!result?.ok;
     // İlk denemede yanlış yazıldıysa düzeltme tekrar kuyruğuna girsin
     const err = firstFail?.j && firstFail.j.better && firstFail.j.better.trim().toLowerCase() !== firstFail.text.trim().toLowerCase()
-      ? { quote: firstFail.text, better: firstFail.j.better, whyTr: firstFail.j.whyTr }
+      ? { quote: firstFail.text, better: firstFail.j.better, whyTr: firstFail.j.whyTr, tag: firstFail.j.tag }
       : undefined;
     onDone({ correct: ok && tries === 1, helped: ok && tries > 1, writeError: err });
   };

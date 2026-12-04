@@ -11,5 +11,6 @@ Judge it like a teacher reading a short written sentence:
 - spelling: list of misspelled words as "wrong→right" (empty if none).
 - mineTr: a natural Turkish translation of what the learner ACTUALLY wrote, keeping its mistakes in meaning (so they see what they really said).
 - betterTr: a natural Turkish translation of "better".
+- tag: if not ok, the main error type, one of: articles | tense | prepositions | word-order | questions | agreement | missing-word | word-choice | collocation | directness | register | pronunciation. Empty if ok.
 
-Return ONLY JSON: {"ok": true|false, "usedTarget": true|false, "better": "...", "whyTr": "...", "spelling": ["..."], "mineTr": "...", "betterTr": "..."}
+Return ONLY JSON: {"ok": true|false, "usedTarget": true|false, "better": "...", "whyTr": "...", "spelling": ["..."], "mineTr": "...", "betterTr": "...", "tag": "..."}

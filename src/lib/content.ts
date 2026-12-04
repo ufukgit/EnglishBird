@@ -15,3 +15,8 @@ const patternById = new Map(PATTERNS.map((p) => [p.id, p]));
 
 export const getWord = (id: string) => wordById.get(id);
 export const getPattern = (id: string) => patternById.get(id);
+
+export const DOMAIN_TR: Record<string, string> = {
+  food: 'Yeme-içme', shopping: 'Alışveriş', transport: 'Ulaşım', travel: 'Seyahat', health: 'Sağlık', home: 'Ev',
+  services: 'Hizmetler', work: 'İş', social: 'Sosyal', phone: 'Telefon', conflict: 'Anlaşmazlık', opinion: 'Fikir',
+};

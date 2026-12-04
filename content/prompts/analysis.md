@@ -15,11 +15,13 @@ Rules
 - For each target item, decide the evidence level reached in THIS session:
   4 = used correctly after being prompted, 5 = used correctly and spontaneously, 0 = not used or wrong.
 - Judge goal success strictly.
+- twistHandled: did the learner notice and deal with the hidden complication (true), or did it derail them / get ignored (false)?
 
 Return ONLY JSON:
 {
  "goalAchieved": true|false,
- "corrections": [{"quote": "...", "better": "...", "whyTr": "...", "kind": "meaning|naturalness|grammar|sound", "tag": "..."}],
+ "twistHandled": true|false,
+ "corrections": [{"quote": "...", "better": "...", "whyTr": "...", "kind": "meaning|naturalness|grammar|sound", "tag": "<one of: articles | tense | prepositions | word-order | questions | agreement | missing-word | word-choice | collocation | directness | register | pronunciation>"}],
  "goodUse": {"quote": "...", "whyTr": "..."},
  "itemEvidence": [{"id": "...", "rung": 0|4|5}],
  "patternSpontaneous": true|false,

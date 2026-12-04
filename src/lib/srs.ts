@@ -1,4 +1,5 @@
 // Ustalaşma merdiveni + FSRS + günlük plan.
+import { getFocus, orderByDomain } from './weakness';
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Grade } from 'ts-fsrs';
 import { CURRICULUM, getWord } from './content';
 import { allItems, getItem, getMeta, putItem, setMeta, type Attempt, type DayPlan, type ExerciseKind, type ItemState } from './db';
@@ -99,8 +100,18 @@ export async function getTodayPlan(): Promise<DayPlan> {
   const quota = reducedLoad ? REDUCED_NEW_PER_DAY : NEW_PER_DAY;
   let next = (await getMeta('curriculumNext')) ?? 0;
   while (queue.length < quota && next < CURRICULUM.length) {
-    queue.push(...CURRICULUM[next].items.filter((id) => !known.has(id)));
+    queue.push(...CURRICULUM[next].items.filter((id) => !known.has(id) && !queue.includes(id)));
     next++;
+  }
+  // Zayıf yön motoru: konuşmada zayıf alan varsa o alanın kelimeleri öne alınır — kuyruktakiler ve
+  // müfredatın sonraki 7 gününden en fazla kotanın yarısı kadar. Öne çekilenler o günler gelince atlanır.
+  const focus = await getFocus(true);
+  if (focus.domain) {
+    const ahead = CURRICULUM.slice(next, next + 7)
+      .flatMap((d) => d.items)
+      .filter((id) => !known.has(id) && !queue.includes(id) && getWord(id)?.domains.includes(focus.domain!));
+    const have = queue.filter((id) => getWord(id)?.domains.includes(focus.domain!)).length;
+    queue = orderByDomain([...queue, ...ahead.slice(0, Math.max(0, Math.ceil(quota / 2) - have))], focus.domain);
   }
   const dayCount = ((await getMeta('dayCount')) ?? 0) + 1;
   const plan: DayPlan = {

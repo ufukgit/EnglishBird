@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
-import { allItems, allSessions, getSettings, putSession, type ExerciseKind, type ItemState, type SessionRecord, type Settings } from '../lib/db';
+import { allItems, allSessions, getMeta, getSettings, putSession, type ExerciseKind, type ItemState, type SessionRecord, type Settings } from '../lib/db';
 import { formatDuration, sessionDay, shuffle } from '../lib/day';
 import { applyReview, CUSTOM_MAX, reviewPools, type ReviewSource, blindTestItems, dueItems, dueTomorrowCount, ensureItem, isDurableEvidence, nextDueDate, saveBlindTest, getTodayPlan, markDayDone, markIntroduced, putItem, recordAttempt, scheduleFirstDay } from '../lib/srs';
 import { backupToCloud, notifySessionDone, workerConfigured } from '../lib/api';
 import { ensureDailyDrills, withTimeout } from '../lib/drills';
 import { sfx } from '../lib/sfx';
+import { getFocus, normalizeTag } from '../lib/weakness';
 import { releaseMic } from '../lib/recorder';
 import { stopSpeaking } from '../lib/voice';
 import Bird from '../components/Bird';
@@ -200,9 +201,27 @@ async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<B
   const remaining = plan.newIds.filter((id) => !plan.introduced.includes(id));
   const newIds = remaining.slice(0, deep ? 10 : 4);
   const due = await dueItems();
-  const reviews = due.filter((i) => i.type === 'word').slice(0, deep ? 6 : 3);
+  // Zayıf yön: zayıf alanın kelimeleri, telaffuzda zorlandığın kelimeler ve zayıf türdeki düzeltme kartları önce
+  const focus = await getFocus();
+  const pronWords = new Set(Object.keys((await getMeta('pronIssues')) ?? {}).map((w) => w.toLowerCase()));
+  const wordPrio = (i: ItemState) => {
+    const w = getWord(i.id);
+    return (focus.domain && w?.domains.includes(focus.domain) ? 1 : 0) + (w && pronWords.has(w.text.toLowerCase()) ? 1 : 0);
+  };
+  const reviews = due
+    .filter((i) => i.type === 'word')
+    .map((i, k) => ({ i, k }))
+    .sort((a, b) => wordPrio(b.i) - wordPrio(a.i) || a.k - b.k)
+    .map((x) => x.i)
+    .slice(0, deep ? 6 : 3);
   const patternReviews = due.filter((i) => i.type === 'pattern').slice(0, deep ? 2 : 1);
-  const fixes = due.filter((i) => i.type === 'error' && i.error).slice(0, deep ? 3 : 2);
+  const weakTag = (i: ItemState) => (focus.tags.includes(normalizeTag(i.error?.tag, i.error?.kind ?? '', i.error?.whyTr)) ? 1 : 0);
+  const fixes = due
+    .filter((i) => i.type === 'error' && i.error)
+    .map((i, k) => ({ i, k }))
+    .sort((a, b) => weakTag(b.i) - weakTag(a.i) || a.k - b.k)
+    .map((x) => x.i)
+    .slice(0, deep ? 3 : 2);
 
   // Günün taze alıştırmaları (yapay zekâ); en fazla 6 sn bekle, gerisi temel setten
   await withTimeout(ensureDailyDrills([...newIds, ...reviews.map((r) => r.id)], plan.patternId), 6000);
@@ -448,7 +467,7 @@ export default function Session({ kind, source, onExit }: { kind: Kind; source?:
             const e = r.writeError;
             const eid = `err-${e.better.toLowerCase().replace(/[^a-z]+/g, '-').slice(0, 40)}`;
             const it = await item(eid, 'error');
-            it.error = { quote: e.quote, better: e.better, whyTr: e.whyTr, kind: 'writing' };
+            it.error = { quote: e.quote, better: e.better, whyTr: e.whyTr, kind: 'writing', tag: e.tag };
             s.writeErrors++;
           }
         }

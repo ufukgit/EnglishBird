@@ -15,7 +15,7 @@ import type { HeardResult } from '../lib/voice';
 
 export interface StepResult {
   skipped?: boolean; // kullanıcı adımı geçti: ne doğru ne yanlış sayılır
-  writeError?: { quote: string; better: string; whyTr: string }; // yazılı cümlede düzeltme → hata kartı
+  writeError?: { quote: string; better: string; whyTr: string; tag?: string }; // yazılı cümlede düzeltme → hata kartı
   correct?: boolean;
   helped?: boolean;
   speakingMs?: number;

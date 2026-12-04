@@ -3,6 +3,7 @@ import { allItems, allSessions, getMeta, getSettings, type SessionRecord } from 
 import { currentStep, stepLabel, type LevelTest } from '../lib/placement';
 import Icon from '../components/Icon';
 import { StepBar } from './LevelTest';
+import { weaknesses, type Weakness } from '../lib/weakness';
 import { formatDuration } from '../lib/day';
 import { RUNG_NAMES, type Rung } from '../lib/types';
 
@@ -11,6 +12,7 @@ export default function Report() {
   const [rungs, setRungs] = useState<number[]>([]);
   const [pron, setPron] = useState<{ word: string; count: number; heard: string; correct: string; ipa: string }[]>([]);
   const [lvl, setLvl] = useState<{ speak: number; listen: number; tests: LevelTest[] } | null>(null);
+  const [weak, setWeak] = useState<Weakness[] | null>(null);
   const [gate, setGate] = useState<{ days: number; blind: { day: string; total: number; correct: number }[] }>({ days: 0, blind: [] });
 
   useEffect(() => {
@@ -20,6 +22,7 @@ export default function Report() {
       const pi = (await getMeta('pronIssues')) ?? {};
       setPron(Object.entries(pi).map(([word, v]) => ({ word, ...v })).sort((a, b) => b.count - a.count).slice(0, 6));
       const st = await getSettings();
+      setWeak(await weaknesses());
       setLvl({ speak: currentStep(st, 'speak'), listen: currentStep(st, 'listen'), tests: (await getMeta('levelTests')) ?? [] });
       const items = await allItems();
       setRungs([0, 1, 2, 3, 4, 5, 6].map((r) => items.filter((i) => i.type === 'word' && i.rung === r).length));
@@ -44,6 +47,36 @@ export default function Report() {
             <p key={l}>{l}</p>
           ))}
         </div>
+      )}
+
+      {weak && (
+        <>
+          <h2>Zayıf yönler</h2>
+          {weak.length === 0 ? (
+            <p className="muted small">Henüz yeterli kanıt yok. Birkaç senaryo ve dinlemeden sonra burada görünür.</p>
+          ) : (
+            weak.slice(0, 5).map((w, i) => (
+              <div key={w.key} className={`card weak-card${i === 0 ? ' top' : ''}`}>
+                <div className="weak-head">
+                  <span className={`weak-dot k-${w.kind}`} />
+                  <b>{w.title}</b>
+                  <span className="weak-meter" aria-label={`şiddet ${Math.round(w.severity * 100)}`}>
+                    <span style={{ width: `${Math.round(w.severity * 100)}%` }} />
+                  </span>
+                </div>
+                <p className="muted small">{w.evidence}</p>
+                <p className="weak-action">👉 {w.action}</p>
+                {w.examples.length > 0 && (
+                  <ul className="weak-ex">
+                    {w.examples.slice(0, 3).map((e) => (
+                      <li key={e}>{e}</li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            ))
+          )}
+        </>
       )}
 
       {lvl && (

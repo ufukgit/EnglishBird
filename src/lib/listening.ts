@@ -4,6 +4,7 @@ import { getMeta, getSettings, setMeta, type Settings } from './db';
 import { sessionDay } from './day';
 import { normalize } from './match';
 import { neighbourBias } from './placement';
+import { getFocus, trainsReason } from './weakness';
 import { pickVoice, stopSpeaking, speak, type Accent } from './voice';
 import type { Cefr, Domain } from './types';
 
@@ -286,6 +287,7 @@ export async function pickListening(n: number, level?: Cefr, exclude: string[] =
   const li = LEVELS.indexOf(lvl);
   const bias = neighbourBias(level ? 2 : (st.listenStep ?? st.speakStep));
   const h = await listenHistory();
+  const focus = await getFocus();
   const today = sessionDay();
   const recent = new Set(h.filter((r) => daysBetween(r.day, today) < 14).map((r) => r.id));
   const seen = new Set(h.map((r) => r.id));
@@ -294,7 +296,8 @@ export async function pickListening(n: number, level?: Cefr, exclude: string[] =
     // Aynı seviye en iyi; bir üstü ara sıra (zorlama), bir altı ısınma
     // Basamak 3'te üst seviye daha sık, basamak 1'de alt seviye daha sık
     const lvlScore = d === 0 ? 0 : d === 1 ? bias.up : d === -1 ? bias.down : 10 + Math.abs(d) * 5;
-    return lvlScore + (recent.has(x.id) ? 20 : 0) + (seen.has(x.id) ? 4 : 0) + Math.random() * 2.5;
+    const weak = (focus.listenDomain === x.domain ? -2.5 : 0) + (focus.listenReason && trainsReason(x, focus.listenReason, st.accent) ? -2 : 0);
+    return lvlScore + weak + (recent.has(x.id) ? 20 : 0) + (seen.has(x.id) ? 4 : 0) + Math.random() * 2.5;
   };
   const pool = LISTENING.filter((x) => !exclude.includes(x.id)).sort((a, b) => score(a) - score(b));
   const out: ListeningItem[] = [];

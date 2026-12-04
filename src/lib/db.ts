@@ -103,12 +103,13 @@ interface MetaMap {
   curriculumNext: number; // sıradaki müfredat günü (0'dan)
   dayCount: number;
   doneDays: string[];
-  scenarioHistory: { id: string; base: string; day: string; success: boolean }[];
+  scenarioHistory: { id: string; base: string; day: string; success: boolean; twistOk?: boolean; help?: number }[];
   blindTests: { day: string; total: number; correct: number }[];
   customReview: { type: 'word' | 'pattern'; ids: string[] };
   pronIssues: Record<string, { count: number; heard: string; correct: string; ipa: string; at: string }>;
   listenHistory: import('./listening').ListenRecord[];
   levelTests: import('./placement').LevelTest[];
+  focus: import('./weakness').Focus; // günün zayıf yön odağı
   levelTrack: { speak: number[]; listen: number[] }; // test sonrası günlük sonuçlar (ince ayar)
 }
 
