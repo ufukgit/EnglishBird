@@ -18086,5 +18086,1977 @@
     "whyTr": "Kalıp."
    }
   ]
+ },
+ "w-gp": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aile hekiminden randevu alamadığını söyle.",
+    "en": "I can't get an appointment with my GP."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll see my GP.",
+    "bad": "I'll see my family doctor man.",
+    "whyTr": "Aile hekimi = GP."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Book an appointment with your ___.",
+    "options": [
+     "GP",
+     "PG",
+     "doc"
+    ],
+    "answer": "GP",
+    "whyTr": "GP."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I go to the family doctor tomorrow.",
+    "right": "I'm seeing my GP tomorrow.",
+    "whyTr": "Planlanmış: present continuous."
+   }
+  ]
+ },
+ "w-register-with-a-doctor": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına buraya taşınınca doktora kaydolmasını hatırlat.",
+    "en": "Don't forget to register with a doctor when you move."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm registered with a GP.",
+    "bad": "I'm recorded to a GP.",
+    "whyTr": "Kayıtlı = registered with."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You need to register ___ a doctor.",
+    "options": [
+     "with",
+     "to",
+     "at"
+    ],
+    "answer": "with",
+    "whyTr": "Register with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to record to a doctor.",
+    "right": "I'd like to register with a doctor.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-waiting-room": {
+  "sayIt": [
+   {
+    "tr": "Sekretere bekleme salonunda beklemen gerekip gerekmediğini sor.",
+    "en": "Should I wait in the waiting room?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take a seat in the waiting room.",
+    "bad": "Take a seat in the waiting saloon.",
+    "whyTr": "Bekleme salonu = waiting room."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The waiting ___ was full.",
+    "options": [
+     "room",
+     "hall saloon",
+     "place"
+    ],
+    "answer": "room",
+    "whyTr": "Waiting room."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I waited in the waiting salon.",
+    "right": "I waited in the waiting room.",
+    "whyTr": "Room."
+   }
+  ]
+ },
+ "w-walk-in-clinic": {
+  "sayIt": [
+   {
+    "tr": "Klinik görevlisine randevusuz gelip gelemeyeceğini sor.",
+    "en": "Can I just walk in, or do I need an appointment?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a walk-in clinic.",
+    "bad": "It's a no-appointment clinic.",
+    "whyTr": "Randevusuz = walk-in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ clinic doesn't need appointments.",
+    "options": [
+     "walk-in",
+     "go-in",
+     "come-in"
+    ],
+    "answer": "walk-in",
+    "whyTr": "Walk-in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is there clinic without appointment?",
+    "right": "Is there a walk-in clinic?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-a-e": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına acilde saatlerce beklediğinizi söyle.",
+    "en": "We waited for hours in A&E."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's in A&E.",
+    "bad": "He's in the emergency room service.",
+    "whyTr": "Acil = A&E (AmE ER)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She was taken to ___.",
+    "options": [
+     "A&E",
+     "E&A",
+     "ER room"
+    ],
+    "answer": "A&E",
+    "whyTr": "A&E."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We went to the emergency.",
+    "right": "We went to A&E.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-ambulance": {
+  "sayIt": [
+   {
+    "tr": "Görevliye ambulansın ne kadar sürede geleceğini sor.",
+    "en": "How long will the ambulance be?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Call an ambulance.",
+    "bad": "Call an ambulans.",
+    "whyTr": "Yazım: ambulance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ is on its way.",
+    "options": [
+     "ambulance",
+     "ambulans",
+     "emergency"
+    ],
+    "answer": "ambulance",
+    "whyTr": "Ambulance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Call the ambulance car!",
+    "right": "Call an ambulance!",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-blood-test": {
+  "sayIt": [
+   {
+    "tr": "Hemşireye kan tahlilinden önce aç olman gerekip gerekmediğini sor.",
+    "en": "Do I need to fast before the blood test?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I had a blood test.",
+    "bad": "I gave a blood analysis.",
+    "whyTr": "Kan tahlili = blood test."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I need to have a blood ___.",
+    "options": [
+     "test",
+     "analysis check",
+     "look"
+    ],
+    "answer": "test",
+    "whyTr": "Blood test."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I gave blood for analysis.",
+    "right": "I had a blood test.",
+    "whyTr": "Have a test."
+   }
+  ]
+ },
+ "w-blood-pressure": {
+  "sayIt": [
+   {
+    "tr": "Doktora tansiyonunun düşük olduğunu söyle.",
+    "en": "I have low blood pressure."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My blood pressure is high.",
+    "bad": "My tension is high.",
+    "whyTr": "Tansiyon = blood pressure."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let me take your blood ___.",
+    "options": [
+     "pressure",
+     "tension",
+     "press"
+    ],
+    "answer": "pressure",
+    "whyTr": "Blood pressure."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My tension is low.",
+    "right": "My blood pressure is low.",
+    "whyTr": "\"Tension\" gerginlik."
+   }
+  ]
+ },
+ "w-x-ray": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına röntgende kırık çıkmadığını söyle.",
+    "en": "The X-ray showed nothing broken."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need an X-ray.",
+    "bad": "I need a röntgen.",
+    "whyTr": "Röntgen = X-ray."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ showed a fracture.",
+    "options": [
+     "X-ray",
+     "ray",
+     "scan-ray"
+    ],
+    "answer": "X-ray",
+    "whyTr": "X-ray."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "They took my röntgen.",
+    "right": "They X-rayed my arm. / They took an X-ray.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-test-results": {
+  "sayIt": [
+   {
+    "tr": "Doktora tahlil sonuçlarını telefonla alıp alamayacağını sor.",
+    "en": "Can I get my test results over the phone?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The results came back normal.",
+    "bad": "The results came out normal.",
+    "whyTr": "Come back normal."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My test results came ___ fine.",
+    "options": [
+     "back",
+     "out to",
+     "in"
+    ],
+    "answer": "back",
+    "whyTr": "Come back."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My analysis results are good.",
+    "right": "My test results are fine.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-diagnosis": {
+  "sayIt": [
+   {
+    "tr": "Doktora teşhisi yazılı olarak isteyip isteyemeyeceğini sor.",
+    "en": "Could I have the diagnosis in writing?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's the diagnosis?",
+    "bad": "What's the diagnose?",
+    "whyTr": "İsim: diagnosis; fiil: diagnose."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The doctor made a ___.",
+    "options": [
+     "diagnosis",
+     "diagnose",
+     "diagnostic"
+    ],
+    "answer": "diagnosis",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The doctor diagnosed me with flu disease.",
+    "right": "The doctor diagnosed flu.",
+    "whyTr": "Sade ifade."
+   }
+  ]
+ },
+ "w-treatment": {
+  "sayIt": [
+   {
+    "tr": "Doktora başka tedavi seçenekleri olup olmadığını sor.",
+    "en": "Are there any other treatment options?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The treatment worked.",
+    "bad": "The cure process worked.",
+    "whyTr": "Tedavi = treatment."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's having ___ for her back.",
+    "options": [
+     "treatment",
+     "treat",
+     "cure"
+    ],
+    "answer": "treatment",
+    "whyTr": "Treatment."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I take treatment for my back.",
+    "right": "I'm having treatment for my back.",
+    "whyTr": "Have treatment."
+   }
+  ]
+ },
+ "w-antibiotics": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iyi hissetse bile antibiyotiği bitirmesini söyle.",
+    "en": "Finish the antibiotics, even if you feel better."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on antibiotics.",
+    "bad": "I'm using antibiotic.",
+    "whyTr": "Antibiyotik kullanmak = be on antibiotics."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's ___ antibiotics.",
+    "options": [
+     "on",
+     "in",
+     "with"
+    ],
+    "answer": "on",
+    "whyTr": "Be on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I use antibiotic.",
+    "right": "I'm on antibiotics.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dose": {
+  "sayIt": [
+   {
+    "tr": "Eczacıya bir dozu atlarsan ne yapman gerektiğini sor.",
+    "en": "What should I do if I miss a dose?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't exceed the dose.",
+    "bad": "Don't pass the dose.",
+    "whyTr": "Aşmak = exceed."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take one ___ every eight hours.",
+    "options": [
+     "dose",
+     "doze",
+     "dozen"
+    ],
+    "answer": "dose",
+    "whyTr": "Dose."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much doze should I take?",
+    "right": "What dose should I take?",
+    "whyTr": "Yazım."
+   }
+  ]
+ },
+ "w-tablet": {
+  "sayIt": [
+   {
+    "tr": "Eczacıya tabletleri ezip ezemeyeceğini sor.",
+    "en": "Can I crush the tablets?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take one tablet a day.",
+    "bad": "Drink one tablet a day.",
+    "whyTr": "İlaç almak = take (drink değil)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ two tablets with water.",
+    "options": [
+     "Take",
+     "Drink",
+     "Eat"
+    ],
+    "answer": "Take",
+    "whyTr": "Take."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Drink this pill twice.",
+    "right": "Take this pill twice a day.",
+    "whyTr": "Take."
+   }
+  ]
+ },
+ "w-twice-a-day": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına damlayı günde üç kez kullanman gerektiğini söyle.",
+    "en": "I need to use the drops three times a day."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Twice a day after meals.",
+    "bad": "Two times in a day after meals.",
+    "whyTr": "Günde iki kez = twice a day."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take it twice ___ day.",
+    "options": [
+     "a",
+     "in",
+     "per the"
+    ],
+    "answer": "a",
+    "whyTr": "Twice a day."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Two times in one day.",
+    "right": "Twice a day.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-on-an-empty-stomach": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu ilacı aç karnına içmemesini söyle.",
+    "en": "Don't take that on an empty stomach."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take it on an empty stomach.",
+    "bad": "Take it with empty stomach.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't drink coffee on an empty ___.",
+    "options": [
+     "stomach",
+     "belly hungry",
+     "tummy hungry"
+    ],
+    "answer": "stomach",
+    "whyTr": "On an empty stomach."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Take it when your stomach is hungry.",
+    "right": "Take it on an empty stomach.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-over-the-counter": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu kremi reçetesiz alabileceğini söyle.",
+    "en": "You can get that cream over the counter."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's available over the counter.",
+    "bad": "It's available without prescription paper.",
+    "whyTr": "Reçetesiz = over the counter."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can buy it over the ___.",
+    "options": [
+     "counter",
+     "desk",
+     "table"
+    ],
+    "answer": "counter",
+    "whyTr": "Over the counter."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I buy it without recipe?",
+    "right": "Can I buy it over the counter?",
+    "whyTr": "Recipe = yemek tarifi."
+   }
+  ]
+ },
+ "w-stomach-ache": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dünkü yemekten sonra karnının ağrıdığını söyle.",
+    "en": "I've had a stomach ache since dinner last night."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got a stomach ache.",
+    "bad": "I've got a stomach pain ache.",
+    "whyTr": "Mide ağrısı = stomach ache."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've got a ___ ache.",
+    "options": [
+     "stomach",
+     "belly",
+     "tummy pain"
+    ],
+    "answer": "stomach",
+    "whyTr": "Stomach ache."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My stomach is aching me.",
+    "right": "I've got a stomach ache.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-toothache": {
+  "sayIt": [
+   {
+    "tr": "Dişçiye dün geceden beri dişinin ağrıdığını söyle.",
+    "en": "I've had toothache since last night."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got toothache.",
+    "bad": "My tooth is aching me.",
+    "whyTr": "Diş ağrısı = toothache."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I couldn't sleep because of ___.",
+    "options": [
+     "toothache",
+     "tooth pain",
+     "teeth ache"
+    ],
+    "answer": "toothache",
+    "whyTr": "Toothache."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My teeth hurts.",
+    "right": "My tooth hurts. / I've got toothache.",
+    "whyTr": "Tekil."
+   }
+  ]
+ },
+ "w-earache": {
+  "sayIt": [
+   {
+    "tr": "Doktora uçaktan sonra kulağının ağrıdığını söyle.",
+    "en": "I've had earache since the flight."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got earache.",
+    "bad": "I've got ear pain ache.",
+    "whyTr": "Kulak ağrısı = earache."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Swimming gave me ___.",
+    "options": [
+     "earache",
+     "ear-pain",
+     "ears"
+    ],
+    "answer": "earache",
+    "whyTr": "Earache."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My ear is aching me.",
+    "right": "I've got earache.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-back-pain": {
+  "sayIt": [
+   {
+    "tr": "Fizyoterapiste sırt ağrısının otururken arttığını söyle.",
+    "en": "My back pain gets worse when I sit."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got back pain.",
+    "bad": "I've got back ache pain.",
+    "whyTr": "Sırt ağrısı = back pain / backache."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Lifting boxes gave me ___ pain.",
+    "options": [
+     "back",
+     "backside",
+     "rear"
+    ],
+    "answer": "back",
+    "whyTr": "Back pain."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My back is paining.",
+    "right": "My back hurts.",
+    "whyTr": "Hurt."
+   }
+  ]
+ },
+ "w-blocked-nose": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına burnun tıkalı olduğu için tat alamadığını söyle.",
+    "en": "I can't taste anything. My nose is blocked."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My nose is blocked.",
+    "bad": "My nose is closed.",
+    "whyTr": "Tıkalı = blocked."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've got a ___ nose.",
+    "options": [
+     "blocked",
+     "closed",
+     "full"
+    ],
+    "answer": "blocked",
+    "whyTr": "Blocked nose."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My nose is closed.",
+    "right": "My nose is blocked.",
+    "whyTr": "Blocked."
+   }
+  ]
+ },
+ "w-sneeze": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu çiçeklerin seni hapşırttığını söyle.",
+    "en": "These flowers make me sneeze."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Bless you!",
+    "bad": "Health to you!",
+    "whyTr": "Hapşırınca \"Bless you\"."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Cover your mouth when you ___.",
+    "options": [
+     "sneeze",
+     "sniff",
+     "cough out"
+    ],
+    "answer": "sneeze",
+    "whyTr": "Sneeze."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Çok yaşa!",
+    "right": "Bless you!",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-itchy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sivrisinek ısırığının çok kaşındığını söyle.",
+    "en": "This mosquito bite is so itchy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My eyes are itchy.",
+    "bad": "My eyes are scratching.",
+    "whyTr": "Kaşıntılı = itchy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The wool makes my skin ___.",
+    "options": [
+     "itchy",
+     "itch",
+     "scratch"
+    ],
+    "answer": "itchy",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My arm is itching me very much.",
+    "right": "My arm's really itchy.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-bruise": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına morluğun nereden geldiğini hatırlamadığını söyle.",
+    "en": "I don't know where this bruise came from."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's just a bruise.",
+    "bad": "It's just a blue mark.",
+    "whyTr": "Morluk = bruise."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's covered in ___.",
+    "options": [
+     "bruises",
+     "blues",
+     "bruising up"
+    ],
+    "answer": "bruises",
+    "whyTr": "Bruises."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My leg became purple.",
+    "right": "I've got a bruise on my leg.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-bleed": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına burnunun kanadığını söyle.",
+    "en": "My nose is bleeding."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's bleeding.",
+    "bad": "It's blooding.",
+    "whyTr": "Kanamak = bleed."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My knee is ___.",
+    "options": [
+     "bleeding",
+     "blooding",
+     "bled"
+    ],
+    "answer": "bleeding",
+    "whyTr": "Bleed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My finger is giving blood.",
+    "right": "My finger's bleeding.",
+    "whyTr": "Bleed."
+   }
+  ]
+ },
+ "w-plaster": {
+  "sayIt": [
+   {
+    "tr": "Eczacıya su geçirmeyen yara bandı iste.",
+    "en": "Have you got any waterproof plasters?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Put a plaster on it.",
+    "bad": "Stick a band on it.",
+    "whyTr": "Yara bandı = plaster (AmE Band-Aid)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you got a ___? I cut myself.",
+    "options": [
+     "plaster",
+     "band",
+     "tape"
+    ],
+    "answer": "plaster",
+    "whyTr": "Plaster."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I need a wound band.",
+    "right": "I need a plaster.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-stitches": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dikişlerin bir hafta sonra alınacağını söyle.",
+    "en": "The stitches come out next week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I needed stitches.",
+    "bad": "I needed sewing.",
+    "whyTr": "Dikiş (tıbbi) = stitches."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He had six ___ in his head.",
+    "options": [
+     "stitches",
+     "sews",
+     "seams"
+    ],
+    "answer": "stitches",
+    "whyTr": "Stitches."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "They sewed my hand.",
+    "right": "I had stitches in my hand.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-broken-arm": {
+  "sayIt": [
+   {
+    "tr": "Patronuna kolunu kırdığın için bir süre yazamayacağını söyle.",
+    "en": "I've broken my arm, so I can't type for a while."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She broke her arm.",
+    "bad": "Her arm broke herself.",
+    "whyTr": "Kırmak = break (one's arm)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He ___ his leg skiing.",
+    "options": [
+     "broke",
+     "broken",
+     "breaked"
+    ],
+    "answer": "broke",
+    "whyTr": "Geçmiş: broke."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My arm was broken by me.",
+    "right": "I broke my arm.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-temperature": {
+  "sayIt": [
+   {
+    "tr": "Okula çocuğunun ateşi olduğu için gelemeyeceğini söyle.",
+    "en": "He's got a temperature, so he won't be in today."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got a temperature.",
+    "bad": "I've got fire.",
+    "whyTr": "Ateş = a temperature / a fever."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's got a high ___.",
+    "options": [
+     "temperature",
+     "heat",
+     "fire"
+    ],
+    "answer": "temperature",
+    "whyTr": "Have a temperature."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have fire.",
+    "right": "I've got a temperature.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-shiver": {
+  "sayIt": [
+   {
+    "tr": "Doktora ateşin olduğunu ve titrediğini söyle.",
+    "en": "I've got a fever and I keep shivering."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She was shivering with cold.",
+    "bad": "She was shaking from cold weather.",
+    "whyTr": "Titremek = shiver."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm ___. Can you close the window?",
+    "options": [
+     "shivering",
+     "shaking up",
+     "trembling cold"
+    ],
+    "answer": "shivering",
+    "whyTr": "Shiver."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am trembling of cold.",
+    "right": "I'm shivering.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-sweat": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına spor salonunda çok terlediğini söyle.",
+    "en": "I sweat so much at the gym."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm sweating.",
+    "bad": "I'm watering.",
+    "whyTr": "Terlemek = sweat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I woke up covered in ___.",
+    "options": [
+     "sweat",
+     "sweet",
+     "water"
+    ],
+    "answer": "sweat",
+    "whyTr": "Sweat ≠ sweet."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I sweeted a lot.",
+    "right": "I sweated a lot.",
+    "whyTr": "Yazım."
+   }
+  ]
+ },
+ "w-exhausted": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına uzun vardiyadan sonra bitkin olduğunu söyle.",
+    "en": "I'm exhausted after that long shift."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm exhausted.",
+    "bad": "I'm very exhausted.",
+    "whyTr": "Exhausted zaten çok yorgun; \"very\" yerine absolutely."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You look absolutely ___.",
+    "options": [
+     "exhausted",
+     "tired",
+     "tiring"
+    ],
+    "answer": "exhausted",
+    "whyTr": "Absolutely + güçlü sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm very exhausted.",
+    "right": "I'm absolutely exhausted.",
+    "whyTr": "Güçlü sıfat + absolutely."
+   }
+  ]
+ },
+ "w-out-of-breath": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına koşudan sonra nefes nefese kaldığını söyle.",
+    "en": "I'm totally out of breath."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm out of breath.",
+    "bad": "I'm out of air.",
+    "whyTr": "Nefes nefese = out of breath."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I was out ___ breath after the stairs.",
+    "options": [
+     "of",
+     "from",
+     "off"
+    ],
+    "answer": "of",
+    "whyTr": "Out of breath."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My breath finished.",
+    "right": "I'm out of breath.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-trouble-sleeping": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iş stresinden uyuyamadığını söyle.",
+    "en": "I've had trouble sleeping because of work stress."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I have trouble sleeping.",
+    "bad": "I have trouble to sleep.",
+    "whyTr": "Trouble + -ing."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've had trouble ___ lately.",
+    "options": [
+     "sleeping",
+     "to sleep",
+     "sleep"
+    ],
+    "answer": "sleeping",
+    "whyTr": "-ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I can't sleep problem.",
+    "right": "I've been having trouble sleeping.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-stressed": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sınavlar yüzünden stresli olduğunu söyle.",
+    "en": "I'm so stressed about my exams."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm stressed out.",
+    "bad": "I'm stressful.",
+    "whyTr": "Kişi: stressed; durum: stressful."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't get ___ about it.",
+    "options": [
+     "stressed",
+     "stressful",
+     "stress"
+    ],
+    "answer": "stressed",
+    "whyTr": "Stressed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am very stressful.",
+    "right": "I'm really stressed.",
+    "whyTr": "-ed/-ful."
+   }
+  ]
+ },
+ "w-anxious": {
+  "sayIt": [
+   {
+    "tr": "Doktora kalabalıkta kaygılandığını söyle.",
+    "en": "I get anxious in crowds."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I feel anxious.",
+    "bad": "I feel anxiety-ful.",
+    "whyTr": "Kaygılı = anxious."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's ___ about the interview.",
+    "options": [
+     "anxious",
+     "anxiety",
+     "anxiously"
+    ],
+    "answer": "anxious",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have anxious.",
+    "right": "I feel anxious.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-burnt-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tükenmiş hissettiğini ve izin alacağını söyle.",
+    "en": "I feel burnt out, so I'm taking some time off."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm burnt out.",
+    "bad": "I'm burned finished.",
+    "whyTr": "Tükenmiş = burnt out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Too much overtime left him burnt ___.",
+    "options": [
+     "out",
+     "off",
+     "up"
+    ],
+    "answer": "out",
+    "whyTr": "Burnt out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm finished from work.",
+    "right": "I'm burnt out.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-mental-health": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ruh sağlığı için terapiye gittiğini söyle.",
+    "en": "I see a therapist for my mental health."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's good for your mental health.",
+    "bad": "It's good for your soul health.",
+    "whyTr": "Ruh sağlığı = mental health."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Exercise helps your ___ health.",
+    "options": [
+     "mental",
+     "mind",
+     "soul"
+    ],
+    "answer": "mental",
+    "whyTr": "Mental health."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Psychological health is important.",
+    "right": "Mental health is important.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dentist": {
+  "sayIt": [
+   {
+    "tr": "Dişçiye dişlerinin soğuğa hassas olduğunu söyle.",
+    "en": "My teeth are sensitive to cold."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got the dentist at three.",
+    "bad": "I've got dentist at three.",
+    "whyTr": "The dentist."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm going to the ___.",
+    "options": [
+     "dentist",
+     "dentist's office",
+     "teeth doctor"
+    ],
+    "answer": "dentist",
+    "whyTr": "Go to the dentist."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I go to dentist.",
+    "right": "I'm going to the dentist.",
+    "whyTr": "The."
+   }
+  ]
+ },
+ "w-wisdom-tooth": {
+  "sayIt": [
+   {
+    "tr": "Dişçiye yirmilik dişin çekilmesi gerekip gerekmediğini sor.",
+    "en": "Does my wisdom tooth need to come out?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I had a wisdom tooth out.",
+    "bad": "I had a wisdom tooth pulled away out.",
+    "whyTr": "Çektirmek = have out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My wisdom ___ is coming through.",
+    "options": [
+     "tooth",
+     "teeth",
+     "tooths"
+    ],
+    "answer": "tooth",
+    "whyTr": "Tekil."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My twenty tooth hurts.",
+    "right": "My wisdom tooth hurts.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-contact-lenses": {
+  "sayIt": [
+   {
+    "tr": "Gözlükçüye günlük lens isteğini söyle.",
+    "en": "I'd like daily contact lenses."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I wear contacts.",
+    "bad": "I wear lens.",
+    "whyTr": "Lens = contact lenses / contacts."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I put my contact ___ in.",
+    "options": [
+     "lenses",
+     "lens",
+     "glasses"
+    ],
+    "answer": "lenses",
+    "whyTr": "Çoğul."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I use lens.",
+    "right": "I wear contact lenses.",
+    "whyTr": "Wear."
+   }
+  ]
+ },
+ "w-eye-test": {
+  "sayIt": [
+   {
+    "tr": "Gözlükçüye göz muayenesinin ne kadar sürdüğünü sor.",
+    "en": "How long does an eye test take?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Get your eyes tested.",
+    "bad": "Get your eyes controlled.",
+    "whyTr": "Göz muayenesi = eye test."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You should have an eye ___.",
+    "options": [
+     "test",
+     "control",
+     "look"
+    ],
+    "answer": "test",
+    "whyTr": "Eye test."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made eye control.",
+    "right": "I had an eye test.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-pregnant": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kız kardeşinin hamile olduğunu söyle.",
+    "en": "My sister's pregnant!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's six months pregnant.",
+    "bad": "She's pregnant of six months.",
+    "whyTr": "Kalıp: X months pregnant."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's ___ with twins.",
+    "options": [
+     "pregnant",
+     "pregnancy",
+     "pregnated"
+    ],
+    "answer": "pregnant",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "She is pregnancy.",
+    "right": "She's pregnant.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-sick-note": {
+  "sayIt": [
+   {
+    "tr": "İK'ya doktor raporunu e-postayla göndereceğini söyle.",
+    "en": "I'll email you my sick note."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll need a sick note.",
+    "bad": "I'll need an illness report.",
+    "whyTr": "Doktor raporu = sick note (doctor's note)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Bring a sick ___ from your doctor.",
+    "options": [
+     "note",
+     "paper",
+     "report"
+    ],
+    "answer": "note",
+    "whyTr": "Sick note."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took a report from the doctor.",
+    "right": "I got a sick note from the doctor.",
+    "whyTr": "\"Rapor\" = sick note."
+   }
+  ]
+ },
+ "w-off-sick": {
+  "sayIt": [
+   {
+    "tr": "Müdüre bugün hasta olduğun için gelmeyeceğini söyle.",
+    "en": "I'm going to be off sick today."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's off sick.",
+    "bad": "He's sick off.",
+    "whyTr": "Hastalık izninde = off sick."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's been ___ sick all week.",
+    "options": [
+     "off",
+     "out",
+     "away"
+    ],
+    "answer": "off",
+    "whyTr": "Off sick."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am in sick leave today.",
+    "right": "I'm off sick today.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-recover": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına grip sonrası hâlâ tam iyileşmediğini söyle.",
+    "en": "I still haven't fully recovered from the flu."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's recovering well.",
+    "bad": "She's getting recovered good.",
+    "whyTr": "Recover."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's still recovering ___ the operation.",
+    "options": [
+     "from",
+     "of",
+     "after"
+    ],
+    "answer": "from",
+    "whyTr": "Recover from."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I recovered of flu.",
+    "right": "I've recovered from the flu.",
+    "whyTr": "From."
+   }
+  ]
+ },
+ "w-operation": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ameliyatın iyi geçtiğini söyle.",
+    "en": "The operation went well."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She had an operation.",
+    "bad": "She made an operation.",
+    "whyTr": "Ameliyat olmak = have an operation."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's ___ an operation tomorrow.",
+    "options": [
+     "having",
+     "making",
+     "doing"
+    ],
+    "answer": "having",
+    "whyTr": "Have an operation."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My father made operation.",
+    "right": "My dad had an operation.",
+    "whyTr": "Have."
+   }
+  ]
+ },
+ "w-heal": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kırığın iyileşmesinin altı hafta süreceğini söyle.",
+    "en": "It'll take six weeks for the break to heal."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's healing well.",
+    "bad": "It's getting heal.",
+    "whyTr": "İyileşmek (yara) = heal."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The wound will ___ quickly.",
+    "options": [
+     "heal",
+     "health",
+     "hill"
+    ],
+    "answer": "heal",
+    "whyTr": "Heal."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My cut became good.",
+    "right": "My cut's healed.",
+    "whyTr": "Heal."
+   }
+  ]
+ },
+ "w-painful": {
+  "sayIt": [
+   {
+    "tr": "Doktora yutkunurken acıdığını söyle.",
+    "en": "It's painful when I swallow."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's quite painful.",
+    "bad": "It's quite paining.",
+    "whyTr": "Ağrılı = painful."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is it ___ when I press here?",
+    "options": [
+     "painful",
+     "pain",
+     "painless"
+    ],
+    "answer": "painful",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It is pain.",
+    "right": "It's painful. / It hurts.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-mild": {
+  "sayIt": [
+   {
+    "tr": "Doktora belirtilerin hafif olduğunu söyle.",
+    "en": "My symptoms are quite mild."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's only mild.",
+    "bad": "It's only light.",
+    "whyTr": "Hafif (hastalık) = mild."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She had a ___ reaction.",
+    "options": [
+     "mild",
+     "soft",
+     "light"
+    ],
+    "answer": "mild",
+    "whyTr": "Mild."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's a light illness.",
+    "right": "It's a mild illness.",
+    "whyTr": "Mild."
+   }
+  ]
+ },
+ "w-serious": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına endişelenmemesini, ciddi bir şey olmadığını söyle.",
+    "en": "Don't worry. It's nothing serious."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's nothing serious.",
+    "bad": "It's not something serious.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is the injury ___?",
+    "options": [
+     "serious",
+     "seriously",
+     "series"
+    ],
+    "answer": "serious",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It is not a serious thing.",
+    "right": "It's nothing serious.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-contagious": {
+  "sayIt": [
+   {
+    "tr": "Doktora çocuğun okula gidip gidemeyeceğini, bulaşıcı olup olmadığını sor.",
+    "en": "Is he still contagious, or can he go to school?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's very contagious.",
+    "bad": "It's very transmitting.",
+    "whyTr": "Bulaşıcı = contagious."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Stay home while you're ___.",
+    "options": [
+     "contagious",
+     "contact",
+     "continuous"
+    ],
+    "answer": "contagious",
+    "whyTr": "Contagious."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Does it pass to other people?",
+    "right": "Is it contagious?",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-vaccine": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına grip aşısı olduğunu söyle.",
+    "en": "I've had my flu jab."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Have you had the vaccine?",
+    "bad": "Have you made the vaccine?",
+    "whyTr": "Aşı olmak = have the vaccine/jab."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've ___ the flu vaccine.",
+    "options": [
+     "had",
+     "made",
+     "done"
+    ],
+    "answer": "had",
+    "whyTr": "Have a vaccine."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made vaccine.",
+    "right": "I've had the vaccine.",
+    "whyTr": "Have."
+   }
+  ]
+ },
+ "w-hay-fever": {
+  "sayIt": [
+   {
+    "tr": "Eczacıya bahar gelince saman nezlesinin başladığını söyle.",
+    "en": "My hay fever starts every spring."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I suffer from hay fever.",
+    "bad": "I suffer from grass allergy fever.",
+    "whyTr": "Saman nezlesi = hay fever."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My ___ fever is terrible this year.",
+    "options": [
+     "hay",
+     "grass",
+     "flower"
+    ],
+    "answer": "hay",
+    "whyTr": "Hay fever."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have pollen allergy fever.",
+    "right": "I've got hay fever.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-lactose-intolerant": {
+  "sayIt": [
+   {
+    "tr": "Barista'ya laktoz intoleransın olduğunu ve bitki sütü istediğini söyle.",
+    "en": "I'm lactose intolerant. Have you got oat milk?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm lactose intolerant.",
+    "bad": "I'm lactose allergy.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's lactose ___.",
+    "options": [
+     "intolerant",
+     "intolerance",
+     "tolerant"
+    ],
+    "answer": "intolerant",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have lactose intolerant.",
+    "right": "I'm lactose intolerant.",
+    "whyTr": "Be + sıfat."
+   }
+  ]
+ },
+ "w-feel-faint": {
+  "sayIt": [
+   {
+    "tr": "Hemşireye kan alınırken bayılacak gibi olduğunu söyle.",
+    "en": "I feel a bit faint when they take blood."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I feel faint.",
+    "bad": "I feel fainting.",
+    "whyTr": "Bayılacak gibi = feel faint."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The heat made her feel ___.",
+    "options": [
+     "faint",
+     "fainted",
+     "faints"
+    ],
+    "answer": "faint",
+    "whyTr": "Feel faint."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am going to faint maybe feeling.",
+    "right": "I feel faint.",
+    "whyTr": "Kalıp."
+   }
+  ]
  }
 }

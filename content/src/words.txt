@@ -136,7 +136,7 @@ throw up | kusmak | I threw up last night. / I feel like I'm going to throw up. 
 headache | baş ağrısı | I have a terrible headache. / Do you get headaches often? | Başının çok ağrıdığını söyle. => I've got a terrible headache.
 pharmacy | eczane | Is there a pharmacy nearby? / The pharmacy closes at nine. | Yakında eczane olup olmadığını sor. => Is there a pharmacy near here?
 injury | yaralanma | Was it a serious injury? / He's recovering from an injury. | Ciddi bir yaralanma olmadığını söyle. => It's not a serious injury.
-allergy | alerji | Do you have any allergies? / I have a pollen allergy. | Polen alerjin olduğunu söyle. => I have a pollen allergy.
+allergy | alerji | Do you have any allergies? / I have a pollen allergy. | Polen alerjin olduğunu söyle. => I have a pollen allergy. | @B1
 
 ## home
 landlord | ev sahibi | I need to call my landlord. / Our landlord is really nice. | Ev sahibini araman gerektiğini söyle. => I need to call my landlord.

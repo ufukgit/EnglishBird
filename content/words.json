@@ -2622,7 +2622,7 @@
     "en": "I have a pollen allergy."
    }
   ],
-  "source": "cefr-j"
+  "source": "project"
  },
  {
   "id": "w-landlord",
@@ -11398,6 +11398,1282 @@
    {
     "tr": "Arkadaşına hafta sonu deniz kenarına gitmeyi öner.",
     "en": "Let's go to the seaside this weekend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-gp",
+  "text": "GP",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "aile hekimi",
+  "examples": [
+   "I need to see my GP.",
+   "Ask your GP for a referral."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aile hekimine gitmesini söyle.",
+    "en": "You should see your GP about that."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-register-with-a-doctor",
+  "text": "register with a doctor",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "doktora kaydolmak",
+  "examples": [
+   "I need to register with a doctor.",
+   "Are you registered with a doctor here?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kliniğe yeni taşındığını ve kayıt olmak istediğini söyle.",
+    "en": "I've just moved here and I'd like to register with a doctor."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-waiting-room",
+  "text": "waiting room",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "bekleme salonu",
+  "examples": [
+   "Please take a seat in the waiting room.",
+   "The waiting room was packed."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bekleme salonunun çok kalabalık olduğunu söyle.",
+    "en": "The waiting room is packed."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-walk-in-clinic",
+  "text": "walk-in clinic",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "randevusuz klinik",
+  "examples": [
+   "Go to a walk-in clinic.",
+   "The walk-in clinic opens at eight."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına randevusuz kliniğe gitmesini öner.",
+    "en": "Why don't you go to the walk-in clinic?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-a-e",
+  "text": "A&E",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "acil servis",
+  "examples": [
+   "We spent four hours in A&E.",
+   "Take him to A&E."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu acile götürmeleri gerektiğini söyle.",
+    "en": "We need to take him to A&E."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ambulance",
+  "text": "ambulance",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "ambulans",
+  "examples": [
+   "Call an ambulance!",
+   "The ambulance arrived quickly."
+  ],
+  "sayIt": [
+   {
+    "tr": "Birine hemen ambulans çağırmasını söyle.",
+    "en": "Call an ambulance, quick!"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-blood-test",
+  "text": "blood test",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "kan tahlili",
+  "examples": [
+   "I need a blood test.",
+   "The blood test results are normal."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora kan tahlili gerekip gerekmediğini sor.",
+    "en": "Do I need a blood test?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-blood-pressure",
+  "text": "blood pressure",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tansiyon",
+  "examples": [
+   "Let me check your blood pressure.",
+   "My blood pressure is a bit high."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tansiyonunun biraz yüksek olduğunu söyle.",
+    "en": "My blood pressure's a bit high."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-x-ray",
+  "text": "X-ray",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "röntgen",
+  "examples": [
+   "You'll need an X-ray.",
+   "The X-ray showed a small crack."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora röntgen gerekip gerekmediğini sor.",
+    "en": "Do I need an X-ray?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-test-results",
+  "text": "test results",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tahlil sonuçları",
+  "examples": [
+   "When will I get my test results?",
+   "The test results came back fine."
+  ],
+  "sayIt": [
+   {
+    "tr": "Sekretere tahlil sonuçlarının ne zaman çıkacağını sor.",
+    "en": "When will my test results be ready?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-diagnosis",
+  "text": "diagnosis",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "teşhis",
+  "examples": [
+   "The diagnosis was a viral infection.",
+   "I'd like a second opinion on the diagnosis."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora teşhisin kesin olup olmadığını sor.",
+    "en": "How sure are you about the diagnosis?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-treatment",
+  "text": "treatment",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tedavi",
+  "examples": [
+   "The treatment takes two weeks.",
+   "Is there any treatment for it?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora tedavinin ne kadar süreceğini sor.",
+    "en": "How long will the treatment take?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-antibiotics",
+  "text": "antibiotics",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "antibiyotik",
+  "examples": [
+   "You need antibiotics.",
+   "Finish the antibiotics."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora antibiyotiğe ihtiyacın olup olmadığını sor.",
+    "en": "Do I need antibiotics?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dose",
+  "text": "dose",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "doz",
+  "examples": [
+   "Don't take more than the recommended dose.",
+   "What's the dose for children?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya çocuk dozunu sor.",
+    "en": "What's the dose for a child?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-tablet",
+  "text": "tablet",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tablet, hap",
+  "examples": [
+   "Take two tablets with water.",
+   "These tablets make me sleepy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya hapları yemekle mi alman gerektiğini sor.",
+    "en": "Should I take these tablets with food?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-twice-a-day",
+  "text": "twice a day",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "günde iki kez",
+  "examples": [
+   "Take it twice a day.",
+   "I have to use the cream twice a day."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ilacı günde iki kez alman gerektiğini söyle.",
+    "en": "I have to take it twice a day."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-an-empty-stomach",
+  "text": "on an empty stomach",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "aç karnına",
+  "examples": [
+   "Don't take it on an empty stomach.",
+   "Take it on an empty stomach."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya ilacı aç karnına alıp alamayacağını sor.",
+    "en": "Can I take this on an empty stomach?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-over-the-counter",
+  "text": "over the counter",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "reçetesiz",
+  "examples": [
+   "You can buy it over the counter.",
+   "Is this sold over the counter?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya bu ilacın reçetesiz satılıp satılmadığını sor.",
+    "en": "Can I get this over the counter?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stomach-ache",
+  "text": "stomach ache",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "mide ağrısı",
+  "examples": [
+   "I've got a stomach ache.",
+   "Something gave me a stomach ache."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına midenin ağrıdığını söyle.",
+    "en": "I've got a terrible stomach ache."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-toothache",
+  "text": "toothache",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "diş ağrısı",
+  "examples": [
+   "I've had toothache all night.",
+   "Do you have anything for toothache?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya diş ağrısı için bir şey isteğini söyle.",
+    "en": "Have you got anything for toothache?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-earache",
+  "text": "earache",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "kulak ağrısı",
+  "examples": [
+   "My son has earache.",
+   "Earache is common after swimming."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora oğlunun kulağının ağrıdığını söyle.",
+    "en": "My son's got earache."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-back-pain",
+  "text": "back pain",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "sırt ağrısı",
+  "examples": [
+   "I suffer from back pain.",
+   "Sitting all day gives me back pain."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora sürekli sırt ağrın olduğunu söyle.",
+    "en": "I've had back pain for weeks."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-blocked-nose",
+  "text": "blocked nose",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tıkalı burun",
+  "examples": [
+   "I've got a blocked nose.",
+   "I can't sleep with a blocked nose."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya burnunun tıkalı olduğunu söyle.",
+    "en": "I've got a really blocked nose."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sneeze",
+  "text": "sneeze",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "hapşırmak",
+  "examples": [
+   "I keep sneezing.",
+   "Bless you! Did you sneeze?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli hapşırdığını söyle.",
+    "en": "I can't stop sneezing."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-itchy",
+  "text": "itchy",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "kaşıntılı",
+  "examples": [
+   "My eyes are itchy.",
+   "This jumper is itchy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya derinin kaşındığını söyle.",
+    "en": "My skin is really itchy."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bruise",
+  "text": "bruise",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "morluk",
+  "examples": [
+   "I've got a big bruise on my leg.",
+   "It's just a bruise."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bacağında büyük bir morluk olduğunu söyle.",
+    "en": "I've got a huge bruise on my leg."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bleed",
+  "text": "bleed",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "kanamak",
+  "examples": [
+   "Your finger's bleeding.",
+   "It won't stop bleeding."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına parmağının kanadığını söyle.",
+    "en": "My finger's bleeding."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-plaster",
+  "text": "plaster",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "yara bandı",
+  "examples": [
+   "Have you got a plaster?",
+   "Put a plaster on it."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına yara bandı olup olmadığını sor.",
+    "en": "Have you got a plaster? I've cut my finger."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stitches",
+  "text": "stitches",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "dikiş",
+  "examples": [
+   "I needed five stitches.",
+   "When do the stitches come out?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına elinde beş dikiş olduğunu söyle.",
+    "en": "I had to have five stitches."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-broken-arm",
+  "text": "broken arm",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "kırık kol",
+  "examples": [
+   "He's got a broken arm.",
+   "She came back from skiing with a broken arm."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kardeşinin kolunun kırıldığını söyle.",
+    "en": "My brother broke his arm."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-temperature",
+  "text": "temperature",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "ateş, sıcaklık",
+  "examples": [
+   "I've got a temperature.",
+   "Let me take your temperature."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora ateşinin olduğunu söyle.",
+    "en": "I've had a temperature since yesterday."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-shiver",
+  "text": "shiver",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "titremek",
+  "examples": [
+   "I'm shivering.",
+   "She was shivering with cold."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına üşüdüğünü ve titrediğini söyle.",
+    "en": "I can't stop shivering."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sweat",
+  "text": "sweat",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "terlemek",
+  "examples": [
+   "I woke up sweating.",
+   "I sweat a lot at night."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora gece terleyerek uyandığını söyle.",
+    "en": "I keep waking up sweating."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-exhausted",
+  "text": "exhausted",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "bitkin",
+  "examples": [
+   "I'm absolutely exhausted.",
+   "You look exhausted."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çok yorgun olduğunu söyle.",
+    "en": "I'm absolutely exhausted."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-out-of-breath",
+  "text": "out of breath",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "nefes nefese",
+  "examples": [
+   "I get out of breath on the stairs.",
+   "Why are you out of breath?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora merdivenlerde nefesinin kesildiğini söyle.",
+    "en": "I get out of breath on the stairs."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-trouble-sleeping",
+  "text": "trouble sleeping",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "uyku sorunu",
+  "examples": [
+   "I've been having trouble sleeping.",
+   "Stress causes trouble sleeping."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora uyumakta zorlandığını söyle.",
+    "en": "I've been having trouble sleeping."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stressed",
+  "text": "stressed",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "stresli",
+  "examples": [
+   "I'm really stressed at the moment.",
+   "Don't get stressed about it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu aralar çok stresli olduğunu söyle.",
+    "en": "I'm really stressed at the moment."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-anxious",
+  "text": "anxious",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "endişeli, kaygılı",
+  "examples": [
+   "I feel anxious before exams.",
+   "Don't be anxious."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora kendini sürekli kaygılı hissettiğini söyle.",
+    "en": "I feel anxious all the time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-burnt-out",
+  "text": "burnt out",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "health"
+  ],
+  "tr": "tükenmiş",
+  "examples": [
+   "I'm completely burnt out.",
+   "She burnt out after a year."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işten tükendiğini söyle.",
+    "en": "I'm completely burnt out at work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-mental-health",
+  "text": "mental health",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "ruh sağlığı",
+  "examples": [
+   "Look after your mental health.",
+   "Mental health matters."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ruh sağlığına dikkat etmesini söyle.",
+    "en": "Look after your mental health."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dentist",
+  "text": "dentist",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "health"
+  ],
+  "tr": "dişçi",
+  "examples": [
+   "I'm going to the dentist tomorrow.",
+   "I hate the dentist."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yarın dişçiye gideceğini söyle.",
+    "en": "I've got the dentist tomorrow."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-wisdom-tooth",
+  "text": "wisdom tooth",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "yirmilik diş",
+  "examples": [
+   "My wisdom tooth hurts.",
+   "I had my wisdom teeth out."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yirmilik dişinin çekildiğini söyle.",
+    "en": "I had my wisdom tooth out."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-contact-lenses",
+  "text": "contact lenses",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "lens",
+  "examples": [
+   "I wear contact lenses.",
+   "I lost a contact lens."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına lens taktığını söyle.",
+    "en": "I wear contact lenses."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-eye-test",
+  "text": "eye test",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "göz muayenesi",
+  "examples": [
+   "I need an eye test.",
+   "You should get your eyes tested."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına göz muayenesi olması gerektiğini söyle.",
+    "en": "You should get an eye test."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pregnant",
+  "text": "pregnant",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "hamile",
+  "examples": [
+   "She's pregnant.",
+   "Is it safe if you're pregnant?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya bu ilacın hamilelikte güvenli olup olmadığını sor.",
+    "en": "Is this safe if you're pregnant?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sick-note",
+  "text": "sick note",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "rapor (doktor)",
+  "examples": [
+   "I need a sick note for work.",
+   "Can I get a sick note?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktordan iş yeri için rapor iste.",
+    "en": "Could I get a sick note for work?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-off-sick",
+  "text": "off sick",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "hastalık izninde",
+  "examples": [
+   "She's off sick today.",
+   "I was off sick for a week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye iş arkadaşının bugün hasta olduğunu söyle.",
+    "en": "I'm afraid she's off sick today."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-recover",
+  "text": "recover",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "iyileşmek",
+  "examples": [
+   "He's recovering well.",
+   "It takes weeks to recover."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ameliyattan sonra iyileşmenin zaman aldığını söyle.",
+    "en": "It takes a while to recover from the operation."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-operation",
+  "text": "operation",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "ameliyat",
+  "examples": [
+   "She had an operation on her knee.",
+   "Is the operation serious?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına babanın dizinden ameliyat olacağını söyle.",
+    "en": "My dad's having an operation on his knee."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-heal",
+  "text": "heal",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "iyileşmek (yara)",
+  "examples": [
+   "The cut is healing.",
+   "It'll heal in a week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yaranın iyileştiğini söyle.",
+    "en": "The cut's healing nicely."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-painful",
+  "text": "painful",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "ağrılı",
+  "examples": [
+   "It's very painful.",
+   "Is it painful?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora dokununca çok acıdığını söyle.",
+    "en": "It's really painful when I touch it."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-mild",
+  "text": "mild",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "hafif",
+  "examples": [
+   "It's just a mild cold.",
+   "I've got a mild headache."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hafif bir soğuk algınlığı olduğunu söyle.",
+    "en": "It's just a mild cold."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-serious",
+  "text": "serious",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "health"
+  ],
+  "tr": "ciddi",
+  "examples": [
+   "Is it serious?",
+   "It's nothing serious."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora durumun ciddi olup olmadığını sor.",
+    "en": "Is it anything serious?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-contagious",
+  "text": "contagious",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "bulaşıcı",
+  "examples": [
+   "Is it contagious?",
+   "Stay home; you're contagious."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora bunun bulaşıcı olup olmadığını sor.",
+    "en": "Is it contagious?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-vaccine",
+  "text": "vaccine",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "aşı",
+  "examples": [
+   "Have you had the flu vaccine?",
+   "Do I need any vaccines for the trip?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Doktora seyahat için aşı gerekip gerekmediğini sor.",
+    "en": "Do I need any vaccines for the trip?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hay-fever",
+  "text": "hay fever",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "saman nezlesi",
+  "examples": [
+   "I get hay fever in spring.",
+   "Hay fever makes my eyes water."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eczacıya saman nezlesi için ilaç iste.",
+    "en": "Have you got anything for hay fever?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-lactose-intolerant",
+  "text": "lactose intolerant",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "laktoz intoleransı olan",
+  "examples": [
+   "I'm lactose intolerant.",
+   "Is this OK if you're lactose intolerant?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona laktoz intoleransın olduğunu söyle.",
+    "en": "I'm lactose intolerant. Is there milk in this?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-feel-faint",
+  "text": "feel faint",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "health"
+  ],
+  "tr": "bayılacak gibi olmak",
+  "examples": [
+   "I feel faint.",
+   "She felt faint in the heat."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yanındakine bayılacak gibi olduğunu söyle.",
+    "en": "I feel a bit faint. Can I sit down?"
    }
   ],
   "source": "project",
