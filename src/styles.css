@@ -688,3 +688,7 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .add-word { flex: none; font-size: 13px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); white-space: nowrap; }
 .add-word.done { color: var(--ok); border-color: transparent; background: transparent; }
 .vocab-card .tr-big { font-size: 22px; font-weight: 700; margin: 4px 0; }
+/* Sohbet arkadaşı hafızası */
+.buddy-memory, .remembered { display: grid; gap: 6px; }
+.buddy-memory .vocab-row { border-top: 1px solid var(--line); padding-top: 6px; }
+.remembered p { margin: 0; }

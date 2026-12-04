@@ -10,6 +10,7 @@ function sse(obj) {
   return [s.slice(0, 30), s.slice(30)].map((p) => `data: ${JSON.stringify({ choices: [{ delta: { content: p } }] })}\n\n`).join('') + 'data: [DONE]\n\n';
 }
 
+const memoryPrompts = [];
 (async () => {
   const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', '--autoplay-policy=no-user-gesture-required'] });
   const ctx = await b.newContext({ ...devices['iPhone 13'], permissions: ['microphone'] });
@@ -33,7 +34,8 @@ function sse(obj) {
         return route.fulfill({ status: 200, headers: { ...h, 'content-type': 'text/event-stream' }, body: sse({ reply: `Oh nice! Tell me more, turn ${turn}?`, notes: { errors: [], targetWordsUsed: [], patternUsed: false, goalProgress: 0.3 }, done: false }) });
       }
       let content;
-      if (body.purpose === 'analysis') content = JSON.stringify({ goalAchieved: true, corrections: [{ quote: 'I want try Japanese food', better: 'I want to try Japanese food.', whyTr: '"want" fiilinden sonra "to" gelir.', kind: 'grammar', tag: 'missing-word' }], goodUse: { quote: 'My mother makes the best soup', whyTr: 'Doğal.' }, itemEvidence: [], patternSpontaneous: false, weakSpotsTr: [], phrases: [{ en: 'hit the spot', tr: 'tam ilaç gibi gelmek', line: 'A bowl of soup really hits the spot.' }, { en: 'figure out', tr: 'çözmek, anlamak', line: 'Let me figure out the recipe.' }] });
+      if (body.messages[0].content.includes('memory notes')) { memoryPrompts.push(body.messages[0].content); content = JSON.stringify({ facts: ['Loves cooking pasta at home.', "Thinks their mother makes the best soup."], summary: 'Talked about home cooking; they want to try Japanese food.' }); }
+      else if (body.purpose === 'analysis') content = JSON.stringify({ goalAchieved: true, corrections: [{ quote: 'I want try Japanese food', better: 'I want to try Japanese food.', whyTr: '"want" fiilinden sonra "to" gelir.', kind: 'grammar', tag: 'missing-word' }], goodUse: { quote: 'My mother makes the best soup', whyTr: 'Doğal.' }, itemEvidence: [], patternSpontaneous: false, weakSpotsTr: [], phrases: [{ en: 'hit the spot', tr: 'tam ilaç gibi gelmek', line: 'A bowl of soup really hits the spot.' }, { en: 'figure out', tr: 'çözmek, anlamak', line: 'Let me figure out the recipe.' }] });
       else content = JSON.stringify({ help: 'cook, recipe' });
       return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ choices: [{ message: { content } }] }) });
     }
@@ -119,8 +121,25 @@ function sse(obj) {
   const queue = await idb('meta', 'queue');
   console.log('added:', added.join(' / '), '| card:', JSON.stringify(card?.error), '| due set:', !!card?.card, '| queue head:', queue?.[0]);
   if (phr.length !== 2 || card?.error?.kind !== 'vocab' || card.error.quote !== 'tam ilaç gibi gelmek' || !card.card || queue?.[0] !== 'w-figure-out' || !/Tekrarda/.test(added[0]) || !/Yeni kelimelere/.test(added[1])) fail('add to review');
+  // Sohbet arkadaşı hafızası: sonuçta yeni notlar, seçim ekranında liste, sonraki sohbetin isteminde
+  const rem = await p.locator('.remembered').textContent().catch(() => '');
+  console.log('remembered:', rem, '| memory prompt has transcript:', memoryPrompts[0]?.includes('Learner: I love cooking pasta'));
+  if (!/Loves cooking pasta/.test(rem) || !memoryPrompts[0]?.includes('Learner: I love cooking pasta')) fail('buddy memory update');
   await p.getByRole('button', { name: 'Devam' }).click(); await p.waitForTimeout(400);
   if (!(await p.getByRole('button', { name: 'Başla' }).count())) fail('back to picker');
+  await p.getByRole('button', { name: /Seni hatırlıyorum: 2 not/ }).click();
+  await p.locator('.buddy-memory [aria-label="Unut"]').nth(1).click(); await p.waitForTimeout(200);
+  const memTxt = await p.locator('.buddy-memory').textContent();
+  console.log('memory card:', memTxt.slice(0, 80));
+  if (!/1 not/.test(memTxt)) fail('forget fact');
+  await p.getByRole('button', { name: 'Başla' }).click(); await p.waitForTimeout(600);
+  await p.getByRole('button', { name: 'Başla' }).click();
+  await p.waitForSelector('.msg.ai', { timeout: 10000 });
+  const sys2 = systems.at(-1);
+  console.log('2nd chat memory section:', /WHAT YOU REMEMBER[\s\S]*Loves cooking pasta[\s\S]*earlier today \(food, cooking/.test(sys2), '| forgotten fact absent:', !sys2.includes('best soup'));
+  if (!/WHAT YOU REMEMBER[\s\S]*Loves cooking pasta[\s\S]*earlier today \(food, cooking/.test(sys2) || sys2.includes('best soup')) fail('memory in prompt');
+  await p.locator('.topbar .ghost').first().click(); await p.waitForTimeout(300);
+  await p.goto('http://localhost:4173/#/talk'); await p.waitForTimeout(600);
   const s = await p.evaluate(() => new Promise((r) => { const q = indexedDB.open('englishbird'); q.onsuccess = () => { const t = q.result.transaction('meta').objectStore('meta').get('settings'); t.onsuccess = () => r(t.result); }; }));
   const hist = await p.evaluate(() => new Promise((r) => { const q = indexedDB.open('englishbird'); q.onsuccess = () => { const t = q.result.transaction('meta').objectStore('meta').get('scenarioHistory'); t.onsuccess = () => r(t.result); }; }));
   console.log('handsFree saved:', s.handsFree, '| scenario history (chat not saved):', JSON.stringify(hist ?? null));

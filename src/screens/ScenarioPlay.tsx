@@ -1,4 +1,6 @@
 // Sesli senaryo: kart → karakterle sohbet → analiz ve düzeltme kartları → (isteğe bağlı) ikinci tur.
+import { buddyPrompt, getBuddy, updateBuddy } from '../lib/buddy';
+import { logDiag } from '../lib/diag';
 import AddWord from '../components/AddWord';
 import { useEffect, useRef, useState } from 'react';
 import Bird from '../components/Bird';
@@ -92,6 +94,7 @@ function useSpeechQueue(accent: Accent, setTalking: (b: boolean) => void) {
 
 export default function ScenarioPlay({ level, micMode, domains, todayIds, patternId, length, onDone, preset, free }: Props) {
   const [phase, setPhase] = useState<Phase>('loading');
+  const [remembered, setRemembered] = useState<string[]>([]);
   const [scenario, setScenario] = useState<ScenarioSkeleton | null>(null);
   const [targets, setTargets] = useState<string[]>([]);
   const [turns, setTurns] = useState<TurnRecord[]>([]);
@@ -183,7 +186,8 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   async function start() {
     if (!scenario) return;
     played.current.push(scenario.id);
-    messages.current = [{ role: 'system', content: systemPrompt(scenario, level, targets, patternId) + (free ? FREE_RULES : '') }, OPENING];
+    const memory = free === 'chat' ? buddyPrompt(await getBuddy()) : '';
+    messages.current = [{ role: 'system', content: systemPrompt(scenario, level, targets, patternId) + (free ? FREE_RULES : '') + memory }, OPENING];
     setTurns([]);
     setDone(false);
     setPhase('chat');
@@ -253,7 +257,16 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
       userTurns: ls.length,
     });
     try {
+      // Serbest sohbette arkadaşın hafızası analizle aynı anda güncellenir (hata olursa eski hafıza kalır)
+      const before = free === 'chat' && ls.length ? (await getBuddy()).facts : [];
+      const memo =
+        free === 'chat' && ls.length
+          ? updateBuddy(/topic: (.+)\)$/.exec(scenario.situation)?.[1] ?? scenario.domain, turns)
+              .then((b) => setRemembered(b.facts.filter((f) => !before.includes(f))))
+              .catch((e) => logDiag('yapay-zeka', 'Sohbet hafızası güncellenemedi', (e as Error).message))
+          : null;
       const a = ls.length ? await analyse(scenario, level, targets, patternId, turns) : null;
+      await memo;
       if (a) {
         const r = await applyAnalysis(a, patternId);
         totals.current.spontaneous.push(...r.spontaneous);
@@ -511,6 +524,16 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
           <p className="muted small">{c.whyTr}</p>
         </div>
       ))}
+      {remembered.length > 0 && (
+        <div className="card remembered">
+          <p className="label">🧠 Bir dahaki sohbette hatırlayacağım</p>
+          {remembered.map((f) => (
+            <p key={f} className="small">
+              {f}
+            </p>
+          ))}
+        </div>
+      )}
       {a && a.phrases.length > 0 && (
         <div className="card phrases">
           <p className="label">Karşındakinin kullandığı işe yarar ifadeler</p>

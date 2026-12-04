@@ -3,6 +3,7 @@ import { useEffect, useState } from 'react';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 import { backupToCloud } from '../lib/api';
+import { getBuddy, saveBuddy, type BuddyMemory } from '../lib/buddy';
 import { getMeta, getSettings, type Settings } from '../lib/db';
 import { freeChat } from '../lib/scenario';
 import type { Cefr, Domain, ScenarioSkeleton } from '../lib/types';
@@ -37,6 +38,16 @@ export default function FreeTalk({ onExit }: { onExit: () => void }) {
   const [patternId, setPatternId] = useState('');
   const [c, setC] = useState<Choice>({ level: 'A2', kind: 'chat', topic: 0, own: '' });
   const [playing, setPlaying] = useState<{ preset?: ScenarioSkeleton; domain: Domain; key: number } | null>(null);
+  const [memory, setMemory] = useState<BuddyMemory | null>(null);
+  const [memOpen, setMemOpen] = useState(false);
+
+  useEffect(() => {
+    if (!playing) void getBuddy().then(setMemory);
+  }, [playing]);
+  const forget = async (next: BuddyMemory) => {
+    await saveBuddy(next);
+    setMemory(next);
+  };
 
   useEffect(() => {
     void (async () => {
@@ -130,6 +141,30 @@ export default function FreeTalk({ onExit }: { onExit: () => void }) {
             <span>Konu (İngilizce ya da Türkçe)</span>
             <input value={c.own} placeholder="ör. my favourite TV series" onChange={(e) => setC({ ...c, own: e.target.value })} />
           </label>
+        )}
+
+        {c.kind === 'chat' && memory && memory.facts.length > 0 && (
+          <div className="card buddy-memory">
+            <button className="link" onClick={() => setMemOpen(!memOpen)}>
+              🧠 Seni hatırlıyorum: {memory.facts.length} not {memOpen ? '▲' : '▼'}
+            </button>
+            {memOpen && (
+              <>
+                {memory.facts.map((f) => (
+                  <div key={f} className="vocab-row">
+                    <span className="small">{f}</span>
+                    <button className="link" aria-label="Unut" onClick={() => void forget({ ...memory, facts: memory.facts.filter((x) => x !== f) })}>
+                      ✕
+                    </button>
+                  </div>
+                ))}
+                <p className="muted small">Sohbette anlattıklarından kısa notlar; sadece bu cihazda ve kendi yedeğinde durur. Yanlış olanı ✕ ile sil.</p>
+                <button className="chip" onClick={() => confirm('Bütün notlar silinsin mi?') && void forget({ facts: [], chats: [] })}>
+                  Hepsini unut
+                </button>
+              </>
+            )}
+          </div>
         )}
 
         <h2>Seviye</h2>

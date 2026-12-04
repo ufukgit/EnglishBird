@@ -425,3 +425,10 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - **Tekrarda:** Türkçesi görünür, İngilizcesi söylenir; "Hatırlamıyorum, göster" yardım sayılır (FSRS Hard/Again). Günlük oturumda hata kartlarından ayrı sırada (hızlı 2 / derin 4), "Tekrar → Vadesi gelenler" turunun sonunda en fazla 8.
 - Zayıf yön motoru kelime kartlarını dilbilgisi hatası saymaz. Kütüphane → Kelimeler → "Kendi kelimelerim": liste ve silme.
 - Test: `tests/e2e-free.cjs` (ifadeleri ekleme), `tests/e2e-mywords.cjs` (kart tekrarı, listeleme, silme).
+
+## 28. Sohbet arkadaşı hafızası (`src/lib/buddy.ts`, meta `buddy`)
+- Serbest **sohbet** bitince, analizle aynı anda kısa bir istek: kullanıcının kendisi hakkında anlattıkları en fazla 14 kısa İngilizce not olarak güncellenir (eskiyen not düzeltilir/silinir) + o sohbetin bir cümlelik özeti (son 5 sohbet).
+- Sonraki sohbetin sistem istemine "WHAT YOU REMEMBER ABOUT THE LEARNER" bölümü eklenir: arkadaş bir iki kez doğal biçimde önceki konuşmalara döner; listede olmayan anı uydurmaz, not tuttuğunu söylemez.
+- Sonuç ekranında "🧠 Bir dahaki sohbette hatırlayacağım" (yeni notlar). Seçim ekranında "Seni hatırlıyorum: N not": tek tek silme ve "Hepsini unut".
+- Notlar cihazda kalır, bulut yedeğine girer. Senaryo türünde hafıza kullanılmaz. Güncelleme başarısız olursa eski hafıza kalır, Teşhis kaydına düşer.
+- Test: `tests/e2e-free.cjs`.
