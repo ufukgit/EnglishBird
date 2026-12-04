@@ -1,5 +1,6 @@
 // Ustalaşma merdiveni + FSRS + günlük plan.
 import { getFocus, orderByDomain } from './weakness';
+import { logLevels } from './placement';
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Grade } from 'ts-fsrs';
 import { CURRICULUM, getWord } from './content';
 import { allItems, getItem, getMeta, putItem, setMeta, type Attempt, type DayPlan, type ExerciseKind, type ItemState } from './db';
@@ -106,6 +107,7 @@ export async function getTodayPlan(): Promise<DayPlan> {
   // Zayıf yön motoru: konuşmada zayıf alan varsa o alanın kelimeleri öne alınır — kuyruktakiler ve
   // müfredatın sonraki 7 gününden en fazla kotanın yarısı kadar. Öne çekilenler o günler gelince atlanır.
   const focus = await getFocus(true);
+  await logLevels();
   if (focus.domain) {
     const ahead = CURRICULUM.slice(next, next + 7)
       .flatMap((d) => d.items)

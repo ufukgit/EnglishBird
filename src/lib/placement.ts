@@ -255,6 +255,7 @@ export async function saveLevelTest(t: LevelTest) {
   if (t.listen != null) st = withStep(st, 'listen', t.listen);
   await setMeta('settings', st);
   await setMeta('levelTrack', { speak: [], listen: [] });
+  await logLevels();
 }
 
 /** Son test 28 günden eskiyse (ya da hiç yoksa) yeniden test öner. */
@@ -280,6 +281,7 @@ export async function trackPractice(skill: Skill, score: number): Promise<{ move
     if (moved) {
       st = withStep(st, skill, cur + moved);
       await setMeta('settings', st);
+      await logLevels();
     }
   }
   await setMeta('levelTrack', { ...tr, [skill]: moved ? [] : list });
@@ -292,3 +294,14 @@ export async function seenListening(): Promise<Set<string>> {
 }
 
 export const cefrOf = (i: number) => BANDS[Math.floor(clampStep(Math.round(i)) / 3)] as Cefr;
+
+// ---------------------------------------------------------------------------
+// Seviye günlüğü: her gün ve her değişimde bir kayıt (haftalık raporda değişim için)
+
+export async function logLevels() {
+  const st = await getSettings();
+  const day = sessionDay();
+  const log = (await getMeta('levelLog')) ?? [];
+  const entry = { day, speak: currentStep(st, 'speak'), listen: currentStep(st, 'listen') };
+  await setMeta('levelLog', [...log.filter((e) => e.day !== day), entry].slice(-400));
+}

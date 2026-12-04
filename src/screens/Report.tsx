@@ -38,6 +38,10 @@ export default function Report() {
   return (
     <main>
       <h1>Rapor</h1>
+      <button className="secondary week-btn" onClick={() => (location.hash = '#/week')}>
+        <Icon name="flag" size={24} />
+        Haftalık rapor
+      </button>
       {!last ? (
         <p className="muted">Henüz oturum yok.</p>
       ) : (

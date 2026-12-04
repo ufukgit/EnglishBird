@@ -110,6 +110,9 @@ interface MetaMap {
   listenHistory: import('./listening').ListenRecord[];
   levelTests: import('./placement').LevelTest[];
   focus: import('./weakness').Focus; // günün zayıf yön odağı
+  levelLog: { day: string; speak: number; listen: number }[]; // günlük seviye kaydı
+  weekSnapshots: import('./weekly').WeekSnapshot[];
+  weekSeen: string; // açılan son haftalık raporun pazartesisi
   levelTrack: { speak: number[]; listen: number[] }; // test sonrası günlük sonuçlar (ince ayar)
 }
 

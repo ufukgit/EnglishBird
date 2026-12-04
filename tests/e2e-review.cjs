@@ -23,6 +23,9 @@ const SHOT = require('os').tmpdir() + '/rv-';
       if (await p.locator('.stats').count()) break;
       const bub = (await p.locator('.step .bubble').count()) ? await p.locator('.step .bubble').first().textContent() : 'x';
       if (seen[seen.length - 1] !== bub) seen.push(bub);
+      // Önce Devam: "neredeyse" durumunda konuşma düğmesi de görünür, ama adım Devam ile ilerler
+      const next = p.getByRole('button', { name: 'Devam' });
+      if (await next.count()) { await next.click(); continue; }
       const talk = p.locator('.talk-btn:not([disabled])').first();
       if (await talk.count()) { const box = await talk.boundingBox(); await p.mouse.move(box.x + 20, box.y + 20); await p.mouse.down(); await p.waitForTimeout(120); await p.mouse.up(); await p.waitForTimeout(300); continue; }
       const opts = p.locator('.opt:not([disabled])');

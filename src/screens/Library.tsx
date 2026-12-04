@@ -1,4 +1,4 @@
-import { currentStep, stepLabel } from '../lib/placement';
+import { currentStep, logLevels, stepLabel } from '../lib/placement';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DOMAIN_TR, getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
@@ -227,6 +227,7 @@ function SettingsPanel({ initial }: { initial: Settings }) {
   const save = async (next: Settings) => {
     setS(next);
     await setMeta('settings', next);
+    void logLevels();
     setAsrEngine(next.asr === 'whisper' && next.workerUrl && next.secret ? 'whisper' : 'safari');
   };
 

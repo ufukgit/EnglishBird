@@ -3,6 +3,7 @@ import { getPattern } from '../lib/content';
 import { allItems, allSessions, getMeta, getSettings } from '../lib/db';
 import { currentStep, stepLabel, testDue } from '../lib/placement';
 import { getFocus } from '../lib/weakness';
+import { weeklyUnseen } from '../lib/weekly';
 import { sessionDay } from '../lib/day';
 import { dueItems, getTodayPlan } from '../lib/srs';
 import { ensureDailyDrills } from '../lib/drills';
@@ -19,6 +20,7 @@ interface HomeData {
   due: number;
   focus: string | null;
   weak: string | null;
+  weekReady: boolean;
   reducedLoad: boolean;
   testDue: boolean;
   speak: string;
@@ -48,6 +50,7 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
         due: (await dueItems()).length,
         focus: last?.reportLines.find((l) => l.startsWith('Yarın')) ?? null,
         weak: (await getFocus()).top?.title ?? null,
+        weekReady: await weeklyUnseen(),
         reducedLoad: plan.reducedLoad,
         testDue: await testDue(),
         speak: stepLabel(currentStep(st, 'speak')),
@@ -114,6 +117,11 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
             <small>5 dk</small>
           </button>
         </div>
+      )}
+      {d.weekReady && (
+        <button className="secondary test-btn week-ready" onClick={() => (location.hash = '#/week/-1')}>
+          📊 Geçen haftanın raporu hazır
+        </button>
       )}
       {d.testDue && (
         <button className="secondary test-btn" onClick={() => start('test')}>

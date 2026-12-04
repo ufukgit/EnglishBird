@@ -112,7 +112,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 |---|---|---|
 | **0 · Temel ve içerik iskeleti** | Proje iskeleti, **iPhone ses testi sayfası**, Worker iskeleti; 300 kelime + 60 kalıp (CEFR etiketli), 100 senaryo iskeleti, beklenmedik olay listesi, sistem talimatları | iPhone ses testi sonucu → ses tanıma kararı |
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
-| **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor | Rapordaki zayıf yönler gözlemle örtüşüyor |
+| **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru ✅, haftalık rapor ✅ | Rapordaki zayıf yönler gözlemle örtüşüyor |
 | **3 · Derinleşme** | Shadowing, perde eğrisi, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
 | **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
 
@@ -284,3 +284,14 @@ Ana ekranda **Seviye testi** (hiç test yoksa ya da son test 28 günden eskiyse 
   tekrar — zayıf alan ve telaffuzda zorlanılan kelimeler, zayıf türdeki düzeltme kartları önce;
   senaryo — zayıf alan +25, zayıf olay türü +25; dinleme — zayıf alan ve zayıf nedeni çalıştıran metinler (sayı, aksan, hız, bağlı sesler, kelime) önce.
 - **Görünüm:** Rapor → Zayıf yönler (ilk 5, kanıt + eylem + örnekler); ana ekranda "🎯 Odak". Test: `tests/e2e-weak.cjs`.
+
+## 18. Haftalık rapor (04.12.2026)
+
+Rapor → **Haftalık rapor** (rota `#/week`, geçmiş haftalar `#/week/-1` …; ‹ › ile gezilir). Hafta pazartesi–pazar.
+Pazartesiden itibaren geçen haftanın raporu açılmadıysa ana ekranda "📊 Geçen haftanın raporu hazır".
+- **Süreler:** konuşma (oturumlardaki konuşma süresi) ve dinleme süresi, pratik günü — her biri geçen haftayla karşılaştırmalı.
+- **Kanıt:** senaryoda hedefe ulaşma, dinlemede ilk seferde doğru, dikte yüzdesi (geçen haftayla), yeni kelime, cümlede kullanılan kelime.
+- **Seviye:** konuşma ve dinleme basamağı, hafta içindeki değişim (`meta.levelLog`: her gün ve her değişimde kayıt).
+- **En büyük 3 zayıf yön** ve somut eylem (zayıf yön motorundan). Her haftanın özeti `meta.weekSnapshots`'ta saklanır;
+  **geçen haftanın odağı** bu hafta ne durumda: düzeliyor / aynı / kötüleşti / artık zayıf yön değil.
+- Rozet, seri, puan yok. Test: `tests/e2e-weekly.cjs`.
