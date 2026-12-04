@@ -1,0 +1,124 @@
+# Konuşma senaryoları — genişletme 7: home
+# Biçim için content/EXPANSION.md
+
+## home
+= Yeni komşuyla tanışmak | Yeni taşınan kiracı | Yan daire komşusu | Kendini tanıt ve binayla ilgili bir iki şey öğren | tanışma, küçük sohbet, soru sorma
+- none | A1 | quick | Olay yok; komşu adını söyler ve hoş geldin der | slow | sıcak | en-GB
+- topic-drift | A2 | quick | Komşu binadaki diğer herkes hakkında dedikodu yapmaya başlar | normal | geveze | en-GB
+- unexpected-request | B1 | quick | Komşu tatile gideceği için çiçeklerini sulamanı rica eder | normal | samimi | en-AU
+= Komşudan bir şey ödünç istemek | Komşu | Alt kattaki komşu | Bir saatliğine merdiven ödünç iste | rica, açıklama, teşekkür
+- none | A1 | quick | Olay yok; komşu merdiveni verir | slow | yardımsever | en-US
+- plan-breaks | A2 | quick | Komşunun merdiveni kısa; başka bir çözüm önerir | normal | düşünceli | en-US
+- grey-area | B1 | quick | Komşu geçen sefer ödünç verdiği matkabın hâlâ sende olduğunu hatırlatır | normal | iğneleyici | en-AU
+= Kapıda paket teslim almak | Ev sahibi | Kargo görevlisi | Paketi teslim al ve imza at | kimlik, netleştirme, teşekkür
+- none | A1 | quick | Olay yok; görevli adını sorar | slow | rutin | en-GB
+- misunderstanding | A2 | quick | Paket aynı binadaki başka bir daireye ait; görevli senin almanı ister | normal | aceleci | en-GB
+- unexpected-request | B1 | quick | Görevli kapıda gümrük vergisi ödemen gerektiğini söyler | normal | ilgisiz | en-IN
+= Emlakçıya ev ilanını sormak | Ev arayan kiracı | Emlak ofisi çalışanı | İlandaki dairenin hâlâ boş olup olmadığını ve kirasını öğren | soru sorma, netleştirme, randevu
+- none | A1 | quick | Olay yok; çalışan evin boş olduğunu söyler | slow | profesyonel | en-GB
+- plan-breaks | A2 | quick | Daire kiralanmış; çalışan başka bir daire önerir | normal | satıcı ağızlı | en-GB
+- vague-answer | B1 | quick | Faturaların dahil olup olmadığını sorduğunda "Some of them" der | normal | kaçamak | en-US
+= Çöp toplama günlerini öğrenmek | Yeni kiracı | Bina sakini | Çöplerin ve geri dönüşümün hangi gün alındığını öğren | soru sorma, netleştirme, teşekkür
+- none | A1 | quick | Olay yok; sakin günleri söyler | slow | yardımsever | en-AU
+- misunderstanding | A2 | quick | Sakin "bins go out Tuesday night" der; salı mı çarşamba mı olduğunu netleştirmen gerekir | normal | rahat | en-GB
+- cultural-trap | B1 | quick | Sakin cam şişeleri yanlış kutuya attığın için seni uyarır; belediye cezası olabilirmiş | normal | titiz | en-GB
+= Temizlikçiyle anlaşmak | Ev sahibi | Ev temizlikçisi | Haftada bir temizlik için gün, saat ve ücreti kararlaştır | pazarlık, planlama, netleştirme
+- none | A1 | quick | Olay yok; temizlikçi saatlik ücretini söyler | slow | güler yüzlü | en-US
+- unexpected-request | A2 | quick | Temizlikçi kendi malzemelerini değil seninkileri kullanacağını söyler | normal | pratik | en-US
+- grey-area | B1 | deep | Temizlikçi faturasız nakit çalışmayı tercih ettiğini söyler | normal | samimi | en-AU
+= Tesisatçıya sorunu göstermek | Ev sahibi | Tesisatçı | Akan musluğu göster ve ne kadar süreceğini öğren | tarif etme, soru sorma, fiyat sorma
+- none | A1 | quick | Olay yok; tesisatçı bakıp söyler | slow | sakin | en-GB
+- misunderstanding | A2 | quick | Tesisatçı "washer" der; çamaşır makinesi sanıp yanlış odaya götürürsün | normal | şakacı | en-GB
+- plan-breaks | B1 | quick | Gereken parça yanında yok; yarın tekrar gelmesi ve ek çağrı ücreti gerekiyor | normal | özür dileyen | en-AU
+= Ev arkadaşına misafir geleceğini söylemek | Ev arkadaşı | Diğer ev arkadaşı | Hafta sonu bir arkadaşının iki gece kalacağını söyle ve izin iste | bilgi verme, rica, uzlaşma
+- none | A1 | quick | Olay yok; ev arkadaşı sorun olmadığını söyler | slow | rahat | en-US
+- emotion | A2 | quick | Ev arkadaşı o hafta sonu sınavı olduğu için gerildiğini söyler | normal | stresli | en-US
+- saying-no | B1 | quick | Ev arkadaşı salonun misafire yatak olmasına karşı çıkar | normal | kararlı | en-GB
+= Bina görevlisine paket bırakmak | Kiracı | Apartman görevlisi | Komşun için bıraktığın paketin teslim edilmesini rica et | rica, açıklama, teşekkür
+- none | A1 | quick | Olay yok; görevli paketi alır | slow | nazik | en-US
+- saying-no | A2 | quick | Görevli başkalarının paketlerini kabul etmenin kurallara aykırı olduğunu söyler | normal | kurallara bağlı | en-US
+- interruption | B1 | quick | Görevli seninle konuşurken telefonla asansör arızasıyla ilgilenmek zorunda kalır | fast | koşuşturan | en-IN
+= Taşınma gününde nakliyecilere talimat vermek | Taşınan kişi | Nakliye ekibinin şefi | Hangi kutunun hangi odaya gideceğini ve dikkat edilecekleri anlat | talimat verme, netleştirme, rica
+- none | A1 | quick | Olay yok; şef talimatları tekrar eder | slow | işini bilen | en-AU
+- your-mistake | A2 | quick | Kutuların üstüne yanlış oda yazdığını fark edersin | normal | sabırlı | en-AU
+- unexpected-request | B1 | quick | Şef kanepenin kapıdan geçmediğini ve pencereden indirmek için ek ücret gerektiğini söyler | normal | pratik | en-GB
+= Ev arkadaşı adayıyla görüşmek | Odasını kiraya veren ev arkadaşı | Odaya talip olan kişi | Adayı tanı, ev kurallarını anlat ve uyumlu olup olmadığınızı anla | soru sorma, açıklama, değerlendirme
+- none | A2 | quick | Olay yok; aday işini ve hobilerini anlatır | normal | neşeli | en-GB
+- vague-answer | B1 | deep | Aday kirayı düzenli ödeyip ödemeyeceği sorulunca konuyu geçiştirir | normal | kaçamak | en-US
+- unexpected-request | B2 | deep | Aday kedisini ve haftada üç gün gelen sevgilisini de getirmek istediğini söyler | normal | rahat | en-AU
+= Ortak çamaşırhanede sıra | Bina sakini | Çamaşırhanedeki başka bir sakin | Makineyi kimin kullanacağı konusunda anlaş | rica, açıklama, uzlaşma
+- none | A2 | quick | Olay yok; sakin yarım saate biteceğini söyler | normal | rahat | en-US
+- misunderstanding | B1 | quick | Sakin senin çamaşırlarını makineden çıkarıp masaya koymuş, ıslak bırakmış | normal | savunmacı | en-US
+- difficult-person | B2 | quick | Sakin üç makineyi birden kullanıyor ve "First come, first served" diyor | fast | bencil | en-GB
+= Bina yöneticisine ortak alan şikâyeti | Kiracı | Bina yöneticisi | Koridora bırakılan bisikletlerin yangın çıkışını kapattığını bildir | şikâyet, açıklama, öneri
+- none | A2 | quick | Olay yok; yönetici bir uyarı notu asacağını söyler | normal | yardımsever | en-GB
+- vague-answer | B1 | deep | Yönetici "I'll mention it at the next meeting" der ama toplantı iki ay sonra | normal | ilgisiz | en-GB
+- grey-area | B2 | deep | Bisikletlerden biri yöneticinin oğluna ait | normal | savunmacı | en-AU
+= Ev sahibinin habersiz eve girmesi | Kiracı | Ev sahibi | Ev sahibinin haber vermeden eve girmesinden rahatsız olduğunu söyle | şikâyet, sınır koyma, haklarını savunma
+- misunderstanding | A2 | quick | Ev sahibi tesisatçının gelişini mesajla haber verdiğini sanıyor ama mesaj sana ulaşmamış | normal | şaşkın | en-GB
+- cultural-trap | B1 | deep | Ev sahibi "It's still my house" der; yasal olarak 24 saat önceden haber vermesi gerektiğini anlatman gerekir | normal | sahiplenici | en-GB
+- difficult-person | B2 | deep | Ev sahibi şikâyetine kira artışıyla karşılık vermeyi ima eder | normal | tehditkâr | en-US
+= Ev arkadaşının sevgilisini sürekli getirmesi | Ev arkadaşı | Diğer ev arkadaşı | Sevgilinin neredeyse evde yaşadığını ve faturaların değiştiğini kibarca konuş | şikâyet, açıklama, uzlaşma
+- emotion | A2 | quick | Ev arkadaşı bunu kişisel algılar ve üzülür | normal | kırılgan | en-US
+- grey-area | B1 | deep | Sevgili de konuşmaya katılır ve market alışverişine katkı yaptığını söyler | normal | savunmacı | en-AU
+- topic-drift | B2 | deep | Ev arkadaşı konuyu senin gece geç saatlerde yaptığın telefon görüşmelerine çeker | normal | karşı saldırıda | en-US
+= İnternet kurulumu teknisyeni | Ev sahibi | İnternet şirketinin teknisyeni | Modemin nereye kurulacağını ve hızın neden düşük olduğunu öğren | soru sorma, açıklama, netleştirme
+- misunderstanding | A2 | quick | Teknisyen "router" kelimesini farklı telaffuz eder; ne dediğini sorman gerekir | normal | aceleci | en-US
+- plan-breaks | B1 | quick | Binadaki kablolama eski; tam hız için ayrı bir randevu gerekiyor | normal | profesyonel | en-GB
+- grey-area | B2 | deep | Teknisyen ek ücretli "premium installation" yapılmazsa sinyal zayıf olacağını söyler | normal | satıcı ağızlı | en-US
+= Alt kata su sızdırmak | Kiracı | Alt kattaki komşu | Banyodan sızan suyun komşunun tavanına zarar verdiğini öğren ve çözüm konuş | özür, açıklama, çözüm önerme
+- none | A2 | quick | Olay yok; komşu sakin ve anlayışlı | normal | anlayışlı | en-GB
+- your-mistake | B1 | deep | Küveti açık bırakıp telefonla dalıp gittiğini itiraf etmen gerekir | normal | sinirli | en-GB
+- emotion | B2 | deep | Komşunun yeni boyattığı tavan ve antika halısı zarar görmüş; çok üzgün | normal | ağlamaklı | en-AU
+= Evcil hayvan bakımını rica etmek | Kedi sahibi | Arkadaş | Tatildeyken kedine bakmasını rica et ve talimat ver | rica, talimat verme, teşekkür
+- none | A2 | quick | Olay yok; arkadaş kabul eder | normal | neşeli | en-US
+- plan-breaks | B1 | quick | Arkadaş sadece ilk üç gün bakabilir; geri kalanı için çözüm bulman gerekir | normal | yardımsever | en-US
+- unexpected-request | B2 | deep | Arkadaş karşılığında senin evinde kalıp arkadaşlarını da çağırmak istediğini söyler | normal | rahat | en-AU
+= Komşunun paketini yanlışlıkla açmak | Komşu | Karşı daire komşusu | Paketini yanlışlıkla açtığını söyle ve özür dile | özür, açıklama, uzlaşma
+- none | A2 | quick | Olay yok; komşu gülüp geçer | normal | rahat | en-GB
+- misunderstanding | B1 | quick | Komşu paketin içinden bir şeyin eksik olduğunu düşünür | normal | şüpheci | en-GB
+- emotion | B2 | deep | Paketin içinde hassas bir sağlık ürünü var ve komşu çok utanır | slow | mahcup | en-US
+= Kira artışı görüşmesi | Kiracı | Ev sahibi | %20'lik kira artışını pazarlık ederek düşür | pazarlık, gerekçe sunma, uzlaşma
+- grey-area | B1 | deep | Ev sahibi artışı bölgedeki fiyatlara bağlar; senin bulduğun ilanlar daha ucuz | normal | kararlı | en-GB
+- difficult-person | B2 | deep | Ev sahibi "There are ten people who'd take it tomorrow" diyerek baskı yapar | fast | baskıcı | en-US
+- unexpected-request | C1 | deep | Ev sahibi artış yerine bazı bakım işlerini senin yapmanı önerir; anlaşmanın şartlarını netleştirmen gerekir | normal | pazarlıkçı | en-AU
+= Kira sözleşmesini sorgulamak | Kiracı | Emlak ofisi danışmanı | Sözleşmedeki belirsiz maddeleri sor ve değişiklik iste | soru sorma, netleştirme, itiraz
+- misunderstanding | B1 | deep | Danışman "break clause" maddesini anlatır ama sen başka bir şey anlarsın | normal | sabırlı | en-GB
+- vague-answer | B2 | deep | Danışman "That's just standard wording" der; maddenin gerçekten ne demek olduğunu öğrenmen gerekir | normal | kaçamak | en-GB
+- saying-no | C1 | deep | Danışman hiçbir maddenin değişmeyeceğini söyler; ya imzala ya bırak tavrına karşı alternatif önermen gerekir | fast | katı | en-US
+= Taşınırken depozito iadesi | Çıkan kiracı | Ev sahibi | Evden çıkış kontrolünde depozitonun tamamını geri al | açıklama, kanıt sunma, pazarlık
+- your-mistake | B1 | deep | Duvardaki çivi deliklerini kapatmayı unutmuşsun; ev sahibi kesinti yapmak ister | normal | titiz | en-GB
+- grey-area | B2 | deep | Halıdaki eskime normal kullanım mı hasar mı; ev sahibi hasar diyor | normal | şüpheci | en-AU
+- difficult-person | C1 | deep | Ev sahibi giriş envanterini kaybettiğini ama her şeyin yeni olduğunu iddia eder | fast | kaygan | en-US
+= Ev arkadaşlarıyla faturaları bölüşmek | Ev arkadaşı | Diğer ev arkadaşı | Elektrik faturasının adil bölünmesini konuş | öneri, pazarlık, uzlaşma
+- none | B1 | quick | Olay yok; ev arkadaşı eşit bölmeyi önerir | normal | rahat | en-GB
+- grey-area | B2 | deep | Bir ev arkadaşı bütün gün evden çalışıp ısıtıcıyı açık tutuyor ama eşit bölmek istiyor | normal | savunmacı | en-GB
+- difficult-person | C1 | deep | Ev arkadaşı her kalemi tartışıyor ve senin uzun duşlarını kanıt olarak öne sürüyor | fast | hesapçı | en-AU
+= Site yönetim toplantısında söz almak | Kat maliki | Yönetim kurulu başkanı | Aidat artışına karşı görüşünü dile getir ve alternatif öner | fikir bildirme, itiraz, öneri
+- interruption | B1 | deep | Başkan sen konuşurken sürekli sözünü keser | normal | sabırsız | en-GB
+- topic-drift | B2 | deep | Toplantı otopark kavgasına dönüşür; kendi konuna geri getirmen gerekir | fast | dağınık | en-US
+- difficult-person | C1 | deep | Başkan senin kiracı değil malik olduğunu sorgular ve oy hakkını tartışmaya açar | normal | küçümseyen | en-GB
+= Satılık evi göstermek zorunda kalmak | Kiracı | Ev sahibinin emlakçısı | Evin gösterim saatlerini kendi düzenine göre sınırla | sınır koyma, pazarlık, planlama
+- plan-breaks | B1 | quick | Emlakçı yarım saat sonra alıcılarla geleceğini söyler | fast | aceleci | en-GB
+- grey-area | B2 | deep | Emlakçı alıcılara evin "low maintenance" olduğunu söylemeni ister; oysa küf sorunu var | normal | kurnaz | en-US
+- saying-no | C1 | deep | Emlakçı hafta sonları da gösterim yapmak ister; yasal haklarını bilerek kibarca ama net reddetmen gerekir | normal | ısrarcı | en-AU
+= Ev arkadaşından evden çıkmasını istemek | Ana kiracı | Ev arkadaşı | Aylardır kirayı geç ödeyen ev arkadaşına çıkmasını söyle | zor haber verme, açıklama, sınır koyma
+- emotion | B1 | deep | Ev arkadaşı işini kaybettiğini ve gidecek yeri olmadığını söyler | slow | çaresiz | en-US
+- difficult-person | B2 | deep | Ev arkadaşı sözleşmede adı olduğu için çıkmayacağını söyler | normal | inatçı | en-GB
+- grey-area | C1 | deep | Ev arkadaşı borcunu taksitle ödemeyi ve iki ay daha kalmayı teklif eder; hem empati hem kararlılık göstermen gerekir | normal | pazarlıkçı | en-AU
+= Evdeki küf sorunu | Kiracı | Emlak yönetim şirketi temsilcisi | Küfün sağlığını etkilediğini anlat ve kalıcı çözüm iste | şikâyet, kanıt sunma, ısrar
+- vague-answer | B1 | deep | Temsilci "Have you tried opening the windows?" diyerek sorunu sana yükler | normal | ilgisiz | en-GB
+- misunderstanding | B2 | deep | Temsilci küfün yoğuşmadan kaynaklandığını düşünür; sen çatıdan su sızdığını göstermen gerekir | normal | şüpheci | en-GB
+- difficult-person | C1 | deep | Temsilci tamir için evden geçici olarak çıkmanı ama kiradan indirim olmayacağını söyler | fast | bürokratik | en-US
+= Tahliye bildirimi almak | Kiracı | Ev sahibinin avukatı | Aldığın tahliye bildiriminin gerekçesini ve süresini sorgula | soru sorma, haklarını savunma, pazarlık
+- misunderstanding | B2 | deep | Avukat bildirimdeki tarihi düzeltir; sana göre süre daha kısa görünüyordu | normal | resmi | en-GB
+- grey-area | C1 | deep | Avukat erken çıkarsan iki aylık kira iadesi teklif eder; kabul etmek mi haklarını korumak mı daha iyi karar vermen gerekir | normal | hesapçı | en-US
+- difficult-person | C1 | deep | Avukat hukuki terimlerle seni bunaltmaya çalışır; her terimi açıklatıp kendi pozisyonunu korumalısın | fast | soğuk | en-US
+= Ev alırken emlakçıyla pazarlık | Alıcı | Satıcının emlakçısı | Ekspertiz raporundaki sorunlara dayanarak fiyatı düşür | pazarlık, kanıt sunma, karşı teklif
+- difficult-person | B2 | deep | Emlakçı "We have another offer on the table" diyerek seni acele ettirir | fast | baskıcı | en-GB
+- grey-area | C1 | deep | Emlakçı fiyatı düşürmek yerine bazı mobilyaları bırakmayı teklif eder | normal | pazarlıkçı | en-AU
+- vague-answer | C1 | deep | Emlakçı çatı sorununun ne zamandan beri olduğunu sorulunca "The vendor wasn't aware" der | normal | kaçamak | en-GB
+= Komşuyla ortak duvar tadilatı | Ev sahibi | Bitişik evin sahibi | Çöken bahçe duvarının tamir maliyetini paylaşmak için anlaş | pazarlık, öneri, uzlaşma
+- grey-area | B2 | deep | Komşu duvarın senin ağacının kökleri yüzünden çöktüğünü öne sürer | normal | şüpheci | en-GB
+- topic-drift | C1 | deep | Komşu konuyu yıllardır süren otopark anlaşmazlığına getirir | fast | kinci | en-GB
+- emotion | C1 | deep | Komşu yaşlı ve maddi durumunun kötü olduğunu söyler; adil ama vicdanlı bir çözüm önermen gerekir | slow | utangaç | en-AU

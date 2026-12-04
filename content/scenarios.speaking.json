@@ -13027,5 +13027,2075 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-005-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Yeni komşuyla tanışmak",
+  "userRole": "Yeni taşınan kiracı",
+  "aiRole": "Yan daire komşusu",
+  "goal": "Kendini tanıt ve binayla ilgili bir iki şey öğren",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; komşu adını söyler ve hoş geldin der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-005-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Yeni komşuyla tanışmak",
+  "userRole": "Yeni taşınan kiracı",
+  "aiRole": "Yan daire komşusu",
+  "goal": "Kendini tanıt ve binayla ilgili bir iki şey öğren",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "Komşu binadaki diğer herkes hakkında dedikodu yapmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-005-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Yeni komşuyla tanışmak",
+  "userRole": "Yeni taşınan kiracı",
+  "aiRole": "Yan daire komşusu",
+  "goal": "Kendini tanıt ve binayla ilgili bir iki şey öğren",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "Komşu tatile gideceği için çiçeklerini sulamanı rica eder",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-006-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşudan bir şey ödünç istemek",
+  "userRole": "Komşu",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Bir saatliğine merdiven ödünç iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; komşu merdiveni verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-006-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşudan bir şey ödünç istemek",
+  "userRole": "Komşu",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Bir saatliğine merdiven ödünç iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Komşunun merdiveni kısa; başka bir çözüm önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "düşünceli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-006-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşudan bir şey ödünç istemek",
+  "userRole": "Komşu",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Bir saatliğine merdiven ödünç iste",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Komşu geçen sefer ödünç verdiği matkabın hâlâ sende olduğunu hatırlatır",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "iğneleyici",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-007-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kapıda paket teslim almak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Kargo görevlisi",
+  "goal": "Paketi teslim al ve imza at",
+  "functions": [
+   "kimlik",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli adını sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-007-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kapıda paket teslim almak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Kargo görevlisi",
+  "goal": "Paketi teslim al ve imza at",
+  "functions": [
+   "kimlik",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Paket aynı binadaki başka bir daireye ait; görevli senin almanı ister",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-007-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kapıda paket teslim almak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Kargo görevlisi",
+  "goal": "Paketi teslim al ve imza at",
+  "functions": [
+   "kimlik",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Görevli kapıda gümrük vergisi ödemen gerektiğini söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-008-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Emlakçıya ev ilanını sormak",
+  "userRole": "Ev arayan kiracı",
+  "aiRole": "Emlak ofisi çalışanı",
+  "goal": "İlandaki dairenin hâlâ boş olup olmadığını ve kirasını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "randevu"
+  ],
+  "twist": "Olay yok; çalışan evin boş olduğunu söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-008-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Emlakçıya ev ilanını sormak",
+  "userRole": "Ev arayan kiracı",
+  "aiRole": "Emlak ofisi çalışanı",
+  "goal": "İlandaki dairenin hâlâ boş olup olmadığını ve kirasını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "randevu"
+  ],
+  "twist": "Daire kiralanmış; çalışan başka bir daire önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-008-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Emlakçıya ev ilanını sormak",
+  "userRole": "Ev arayan kiracı",
+  "aiRole": "Emlak ofisi çalışanı",
+  "goal": "İlandaki dairenin hâlâ boş olup olmadığını ve kirasını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "randevu"
+  ],
+  "twist": "Faturaların dahil olup olmadığını sorduğunda \"Some of them\" der",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-009-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Çöp toplama günlerini öğrenmek",
+  "userRole": "Yeni kiracı",
+  "aiRole": "Bina sakini",
+  "goal": "Çöplerin ve geri dönüşümün hangi gün alındığını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; sakin günleri söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-009-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Çöp toplama günlerini öğrenmek",
+  "userRole": "Yeni kiracı",
+  "aiRole": "Bina sakini",
+  "goal": "Çöplerin ve geri dönüşümün hangi gün alındığını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Sakin \"bins go out Tuesday night\" der; salı mı çarşamba mı olduğunu netleştirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-009-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Çöp toplama günlerini öğrenmek",
+  "userRole": "Yeni kiracı",
+  "aiRole": "Bina sakini",
+  "goal": "Çöplerin ve geri dönüşümün hangi gün alındığını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Sakin cam şişeleri yanlış kutuya attığın için seni uyarır; belediye cezası olabilirmiş",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-010-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Temizlikçiyle anlaşmak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Ev temizlikçisi",
+  "goal": "Haftada bir temizlik için gün, saat ve ücreti kararlaştır",
+  "functions": [
+   "pazarlık",
+   "planlama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; temizlikçi saatlik ücretini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-010-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Temizlikçiyle anlaşmak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Ev temizlikçisi",
+  "goal": "Haftada bir temizlik için gün, saat ve ücreti kararlaştır",
+  "functions": [
+   "pazarlık",
+   "planlama",
+   "netleştirme"
+  ],
+  "twist": "Temizlikçi kendi malzemelerini değil seninkileri kullanacağını söyler",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pratik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-010-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Temizlikçiyle anlaşmak",
+  "userRole": "Ev sahibi",
+  "aiRole": "Ev temizlikçisi",
+  "goal": "Haftada bir temizlik için gün, saat ve ücreti kararlaştır",
+  "functions": [
+   "pazarlık",
+   "planlama",
+   "netleştirme"
+  ],
+  "twist": "Temizlikçi faturasız nakit çalışmayı tercih ettiğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-011-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tesisatçıya sorunu göstermek",
+  "userRole": "Ev sahibi",
+  "aiRole": "Tesisatçı",
+  "goal": "Akan musluğu göster ve ne kadar süreceğini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "fiyat sorma"
+  ],
+  "twist": "Olay yok; tesisatçı bakıp söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-011-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tesisatçıya sorunu göstermek",
+  "userRole": "Ev sahibi",
+  "aiRole": "Tesisatçı",
+  "goal": "Akan musluğu göster ve ne kadar süreceğini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "fiyat sorma"
+  ],
+  "twist": "Tesisatçı \"washer\" der; çamaşır makinesi sanıp yanlış odaya götürürsün",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-011-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tesisatçıya sorunu göstermek",
+  "userRole": "Ev sahibi",
+  "aiRole": "Tesisatçı",
+  "goal": "Akan musluğu göster ve ne kadar süreceğini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "fiyat sorma"
+  ],
+  "twist": "Gereken parça yanında yok; yarın tekrar gelmesi ve ek çağrı ücreti gerekiyor",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-012-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşına misafir geleceğini söylemek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Hafta sonu bir arkadaşının iki gece kalacağını söyle ve izin iste",
+  "functions": [
+   "bilgi verme",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; ev arkadaşı sorun olmadığını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-012-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşına misafir geleceğini söylemek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Hafta sonu bir arkadaşının iki gece kalacağını söyle ve izin iste",
+  "functions": [
+   "bilgi verme",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı o hafta sonu sınavı olduğu için gerildiğini söyler",
+  "twistType": "emotion",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "stresli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-012-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşına misafir geleceğini söylemek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Hafta sonu bir arkadaşının iki gece kalacağını söyle ve izin iste",
+  "functions": [
+   "bilgi verme",
+   "rica",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı salonun misafire yatak olmasına karşı çıkar",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-013-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina görevlisine paket bırakmak",
+  "userRole": "Kiracı",
+  "aiRole": "Apartman görevlisi",
+  "goal": "Komşun için bıraktığın paketin teslim edilmesini rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli paketi alır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-013-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina görevlisine paket bırakmak",
+  "userRole": "Kiracı",
+  "aiRole": "Apartman görevlisi",
+  "goal": "Komşun için bıraktığın paketin teslim edilmesini rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Görevli başkalarının paketlerini kabul etmenin kurallara aykırı olduğunu söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-013-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina görevlisine paket bırakmak",
+  "userRole": "Kiracı",
+  "aiRole": "Apartman görevlisi",
+  "goal": "Komşun için bıraktığın paketin teslim edilmesini rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Görevli seninle konuşurken telefonla asansör arızasıyla ilgilenmek zorunda kalır",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-014-A1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınma gününde nakliyecilere talimat vermek",
+  "userRole": "Taşınan kişi",
+  "aiRole": "Nakliye ekibinin şefi",
+  "goal": "Hangi kutunun hangi odaya gideceğini ve dikkat edilecekleri anlat",
+  "functions": [
+   "talimat verme",
+   "netleştirme",
+   "rica"
+  ],
+  "twist": "Olay yok; şef talimatları tekrar eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "işini bilen",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-014-A2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınma gününde nakliyecilere talimat vermek",
+  "userRole": "Taşınan kişi",
+  "aiRole": "Nakliye ekibinin şefi",
+  "goal": "Hangi kutunun hangi odaya gideceğini ve dikkat edilecekleri anlat",
+  "functions": [
+   "talimat verme",
+   "netleştirme",
+   "rica"
+  ],
+  "twist": "Kutuların üstüne yanlış oda yazdığını fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-014-B1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınma gününde nakliyecilere talimat vermek",
+  "userRole": "Taşınan kişi",
+  "aiRole": "Nakliye ekibinin şefi",
+  "goal": "Hangi kutunun hangi odaya gideceğini ve dikkat edilecekleri anlat",
+  "functions": [
+   "talimat verme",
+   "netleştirme",
+   "rica"
+  ],
+  "twist": "Şef kanepenin kapıdan geçmediğini ve pencereden indirmek için ek ücret gerektiğini söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-015-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşı adayıyla görüşmek",
+  "userRole": "Odasını kiraya veren ev arkadaşı",
+  "aiRole": "Odaya talip olan kişi",
+  "goal": "Adayı tanı, ev kurallarını anlat ve uyumlu olup olmadığınızı anla",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "değerlendirme"
+  ],
+  "twist": "Olay yok; aday işini ve hobilerini anlatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-015-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşı adayıyla görüşmek",
+  "userRole": "Odasını kiraya veren ev arkadaşı",
+  "aiRole": "Odaya talip olan kişi",
+  "goal": "Adayı tanı, ev kurallarını anlat ve uyumlu olup olmadığınızı anla",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "değerlendirme"
+  ],
+  "twist": "Aday kirayı düzenli ödeyip ödemeyeceği sorulunca konuyu geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-015-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşı adayıyla görüşmek",
+  "userRole": "Odasını kiraya veren ev arkadaşı",
+  "aiRole": "Odaya talip olan kişi",
+  "goal": "Adayı tanı, ev kurallarını anlat ve uyumlu olup olmadığınızı anla",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "değerlendirme"
+  ],
+  "twist": "Aday kedisini ve haftada üç gün gelen sevgilisini de getirmek istediğini söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-016-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ortak çamaşırhanede sıra",
+  "userRole": "Bina sakini",
+  "aiRole": "Çamaşırhanedeki başka bir sakin",
+  "goal": "Makineyi kimin kullanacağı konusunda anlaş",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; sakin yarım saate biteceğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-016-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ortak çamaşırhanede sıra",
+  "userRole": "Bina sakini",
+  "aiRole": "Çamaşırhanedeki başka bir sakin",
+  "goal": "Makineyi kimin kullanacağı konusunda anlaş",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Sakin senin çamaşırlarını makineden çıkarıp masaya koymuş, ıslak bırakmış",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-016-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ortak çamaşırhanede sıra",
+  "userRole": "Bina sakini",
+  "aiRole": "Çamaşırhanedeki başka bir sakin",
+  "goal": "Makineyi kimin kullanacağı konusunda anlaş",
+  "functions": [
+   "rica",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Sakin üç makineyi birden kullanıyor ve \"First come, first served\" diyor",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "bencil",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-017-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina yöneticisine ortak alan şikâyeti",
+  "userRole": "Kiracı",
+  "aiRole": "Bina yöneticisi",
+  "goal": "Koridora bırakılan bisikletlerin yangın çıkışını kapattığını bildir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "öneri"
+  ],
+  "twist": "Olay yok; yönetici bir uyarı notu asacağını söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-017-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina yöneticisine ortak alan şikâyeti",
+  "userRole": "Kiracı",
+  "aiRole": "Bina yöneticisi",
+  "goal": "Koridora bırakılan bisikletlerin yangın çıkışını kapattığını bildir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "öneri"
+  ],
+  "twist": "Yönetici \"I'll mention it at the next meeting\" der ama toplantı iki ay sonra",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-017-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Bina yöneticisine ortak alan şikâyeti",
+  "userRole": "Kiracı",
+  "aiRole": "Bina yöneticisi",
+  "goal": "Koridora bırakılan bisikletlerin yangın çıkışını kapattığını bildir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "öneri"
+  ],
+  "twist": "Bisikletlerden biri yöneticinin oğluna ait",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-018-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev sahibinin habersiz eve girmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Ev sahibinin haber vermeden eve girmesinden rahatsız olduğunu söyle",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "haklarını savunma"
+  ],
+  "twist": "Ev sahibi tesisatçının gelişini mesajla haber verdiğini sanıyor ama mesaj sana ulaşmamış",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-018-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev sahibinin habersiz eve girmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Ev sahibinin haber vermeden eve girmesinden rahatsız olduğunu söyle",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "haklarını savunma"
+  ],
+  "twist": "Ev sahibi \"It's still my house\" der; yasal olarak 24 saat önceden haber vermesi gerektiğini anlatman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sahiplenici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-018-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev sahibinin habersiz eve girmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Ev sahibinin haber vermeden eve girmesinden rahatsız olduğunu söyle",
+  "functions": [
+   "şikâyet",
+   "sınır koyma",
+   "haklarını savunma"
+  ],
+  "twist": "Ev sahibi şikâyetine kira artışıyla karşılık vermeyi ima eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tehditkâr",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-019-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşının sevgilisini sürekli getirmesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Sevgilinin neredeyse evde yaşadığını ve faturaların değiştiğini kibarca konuş",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı bunu kişisel algılar ve üzülür",
+  "twistType": "emotion",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırılgan",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-019-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşının sevgilisini sürekli getirmesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Sevgilinin neredeyse evde yaşadığını ve faturaların değiştiğini kibarca konuş",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Sevgili de konuşmaya katılır ve market alışverişine katkı yaptığını söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-019-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşının sevgilisini sürekli getirmesi",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Sevgilinin neredeyse evde yaşadığını ve faturaların değiştiğini kibarca konuş",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı konuyu senin gece geç saatlerde yaptığın telefon görüşmelerine çeker",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "karşı saldırıda",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-020-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "İnternet kurulumu teknisyeni",
+  "userRole": "Ev sahibi",
+  "aiRole": "İnternet şirketinin teknisyeni",
+  "goal": "Modemin nereye kurulacağını ve hızın neden düşük olduğunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Teknisyen \"router\" kelimesini farklı telaffuz eder; ne dediğini sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-020-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "İnternet kurulumu teknisyeni",
+  "userRole": "Ev sahibi",
+  "aiRole": "İnternet şirketinin teknisyeni",
+  "goal": "Modemin nereye kurulacağını ve hızın neden düşük olduğunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Binadaki kablolama eski; tam hız için ayrı bir randevu gerekiyor",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-020-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "İnternet kurulumu teknisyeni",
+  "userRole": "Ev sahibi",
+  "aiRole": "İnternet şirketinin teknisyeni",
+  "goal": "Modemin nereye kurulacağını ve hızın neden düşük olduğunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Teknisyen ek ücretli \"premium installation\" yapılmazsa sinyal zayıf olacağını söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-021-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Alt kata su sızdırmak",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Banyodan sızan suyun komşunun tavanına zarar verdiğini öğren ve çözüm konuş",
+  "functions": [
+   "özür",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Olay yok; komşu sakin ve anlayışlı",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-021-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Alt kata su sızdırmak",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Banyodan sızan suyun komşunun tavanına zarar verdiğini öğren ve çözüm konuş",
+  "functions": [
+   "özür",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Küveti açık bırakıp telefonla dalıp gittiğini itiraf etmen gerekir",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sinirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-021-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Alt kata su sızdırmak",
+  "userRole": "Kiracı",
+  "aiRole": "Alt kattaki komşu",
+  "goal": "Banyodan sızan suyun komşunun tavanına zarar verdiğini öğren ve çözüm konuş",
+  "functions": [
+   "özür",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Komşunun yeni boyattığı tavan ve antika halısı zarar görmüş; çok üzgün",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ağlamaklı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-022-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evcil hayvan bakımını rica etmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Arkadaş",
+  "goal": "Tatildeyken kedine bakmasını rica et ve talimat ver",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; arkadaş kabul eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-022-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evcil hayvan bakımını rica etmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Arkadaş",
+  "goal": "Tatildeyken kedine bakmasını rica et ve talimat ver",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "teşekkür"
+  ],
+  "twist": "Arkadaş sadece ilk üç gün bakabilir; geri kalanı için çözüm bulman gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-022-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evcil hayvan bakımını rica etmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Arkadaş",
+  "goal": "Tatildeyken kedine bakmasını rica et ve talimat ver",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "teşekkür"
+  ],
+  "twist": "Arkadaş karşılığında senin evinde kalıp arkadaşlarını da çağırmak istediğini söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-023-A2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşunun paketini yanlışlıkla açmak",
+  "userRole": "Komşu",
+  "aiRole": "Karşı daire komşusu",
+  "goal": "Paketini yanlışlıkla açtığını söyle ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; komşu gülüp geçer",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-023-B1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşunun paketini yanlışlıkla açmak",
+  "userRole": "Komşu",
+  "aiRole": "Karşı daire komşusu",
+  "goal": "Paketini yanlışlıkla açtığını söyle ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Komşu paketin içinden bir şeyin eksik olduğunu düşünür",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-023-B2-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşunun paketini yanlışlıkla açmak",
+  "userRole": "Komşu",
+  "aiRole": "Karşı daire komşusu",
+  "goal": "Paketini yanlışlıkla açtığını söyle ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Paketin içinde hassas bir sağlık ürünü var ve komşu çok utanır",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-024-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira artışı görüşmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "%20'lik kira artışını pazarlık ederek düşür",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "uzlaşma"
+  ],
+  "twist": "Ev sahibi artışı bölgedeki fiyatlara bağlar; senin bulduğun ilanlar daha ucuz",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-024-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira artışı görüşmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "%20'lik kira artışını pazarlık ederek düşür",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "uzlaşma"
+  ],
+  "twist": "Ev sahibi \"There are ten people who'd take it tomorrow\" diyerek baskı yapar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-024-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira artışı görüşmesi",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "%20'lik kira artışını pazarlık ederek düşür",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "uzlaşma"
+  ],
+  "twist": "Ev sahibi artış yerine bazı bakım işlerini senin yapmanı önerir; anlaşmanın şartlarını netleştirmen gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-025-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira sözleşmesini sorgulamak",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak ofisi danışmanı",
+  "goal": "Sözleşmedeki belirsiz maddeleri sor ve değişiklik iste",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "itiraz"
+  ],
+  "twist": "Danışman \"break clause\" maddesini anlatır ama sen başka bir şey anlarsın",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-025-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira sözleşmesini sorgulamak",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak ofisi danışmanı",
+  "goal": "Sözleşmedeki belirsiz maddeleri sor ve değişiklik iste",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "itiraz"
+  ],
+  "twist": "Danışman \"That's just standard wording\" der; maddenin gerçekten ne demek olduğunu öğrenmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-025-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Kira sözleşmesini sorgulamak",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak ofisi danışmanı",
+  "goal": "Sözleşmedeki belirsiz maddeleri sor ve değişiklik iste",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "itiraz"
+  ],
+  "twist": "Danışman hiçbir maddenin değişmeyeceğini söyler; ya imzala ya bırak tavrına karşı alternatif önermen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "katı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-026-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınırken depozito iadesi",
+  "userRole": "Çıkan kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Evden çıkış kontrolünde depozitonun tamamını geri al",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Duvardaki çivi deliklerini kapatmayı unutmuşsun; ev sahibi kesinti yapmak ister",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-026-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınırken depozito iadesi",
+  "userRole": "Çıkan kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Evden çıkış kontrolünde depozitonun tamamını geri al",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Halıdaki eskime normal kullanım mı hasar mı; ev sahibi hasar diyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-026-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Taşınırken depozito iadesi",
+  "userRole": "Çıkan kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Evden çıkış kontrolünde depozitonun tamamını geri al",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Ev sahibi giriş envanterini kaybettiğini ama her şeyin yeni olduğunu iddia eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kaygan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-027-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşlarıyla faturaları bölüşmek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Elektrik faturasının adil bölünmesini konuş",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; ev arkadaşı eşit bölmeyi önerir",
+  "twistType": "none",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-027-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşlarıyla faturaları bölüşmek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Elektrik faturasının adil bölünmesini konuş",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Bir ev arkadaşı bütün gün evden çalışıp ısıtıcıyı açık tutuyor ama eşit bölmek istiyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-027-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşlarıyla faturaları bölüşmek",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Diğer ev arkadaşı",
+  "goal": "Elektrik faturasının adil bölünmesini konuş",
+  "functions": [
+   "öneri",
+   "pazarlık",
+   "uzlaşma"
+  ],
+  "twist": "Ev arkadaşı her kalemi tartışıyor ve senin uzun duşlarını kanıt olarak öne sürüyor",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "hesapçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-028-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Site yönetim toplantısında söz almak",
+  "userRole": "Kat maliki",
+  "aiRole": "Yönetim kurulu başkanı",
+  "goal": "Aidat artışına karşı görüşünü dile getir ve alternatif öner",
+  "functions": [
+   "fikir bildirme",
+   "itiraz",
+   "öneri"
+  ],
+  "twist": "Başkan sen konuşurken sürekli sözünü keser",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırsız",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-028-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Site yönetim toplantısında söz almak",
+  "userRole": "Kat maliki",
+  "aiRole": "Yönetim kurulu başkanı",
+  "goal": "Aidat artışına karşı görüşünü dile getir ve alternatif öner",
+  "functions": [
+   "fikir bildirme",
+   "itiraz",
+   "öneri"
+  ],
+  "twist": "Toplantı otopark kavgasına dönüşür; kendi konuna geri getirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-028-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Site yönetim toplantısında söz almak",
+  "userRole": "Kat maliki",
+  "aiRole": "Yönetim kurulu başkanı",
+  "goal": "Aidat artışına karşı görüşünü dile getir ve alternatif öner",
+  "functions": [
+   "fikir bildirme",
+   "itiraz",
+   "öneri"
+  ],
+  "twist": "Başkan senin kiracı değil malik olduğunu sorgular ve oy hakkını tartışmaya açar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "küçümseyen",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-029-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Satılık evi göstermek zorunda kalmak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin emlakçısı",
+  "goal": "Evin gösterim saatlerini kendi düzenine göre sınırla",
+  "functions": [
+   "sınır koyma",
+   "pazarlık",
+   "planlama"
+  ],
+  "twist": "Emlakçı yarım saat sonra alıcılarla geleceğini söyler",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HOM-029-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Satılık evi göstermek zorunda kalmak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin emlakçısı",
+  "goal": "Evin gösterim saatlerini kendi düzenine göre sınırla",
+  "functions": [
+   "sınır koyma",
+   "pazarlık",
+   "planlama"
+  ],
+  "twist": "Emlakçı alıcılara evin \"low maintenance\" olduğunu söylemeni ister; oysa küf sorunu var",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-029-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Satılık evi göstermek zorunda kalmak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin emlakçısı",
+  "goal": "Evin gösterim saatlerini kendi düzenine göre sınırla",
+  "functions": [
+   "sınır koyma",
+   "pazarlık",
+   "planlama"
+  ],
+  "twist": "Emlakçı hafta sonları da gösterim yapmak ister; yasal haklarını bilerek kibarca ama net reddetmen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ısrarcı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-030-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşından evden çıkmasını istemek",
+  "userRole": "Ana kiracı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Aylardır kirayı geç ödeyen ev arkadaşına çıkmasını söyle",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Ev arkadaşı işini kaybettiğini ve gidecek yeri olmadığını söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "çaresiz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-030-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşından evden çıkmasını istemek",
+  "userRole": "Ana kiracı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Aylardır kirayı geç ödeyen ev arkadaşına çıkmasını söyle",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Ev arkadaşı sözleşmede adı olduğu için çıkmayacağını söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "inatçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-030-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev arkadaşından evden çıkmasını istemek",
+  "userRole": "Ana kiracı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Aylardır kirayı geç ödeyen ev arkadaşına çıkmasını söyle",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Ev arkadaşı borcunu taksitle ödemeyi ve iki ay daha kalmayı teklif eder; hem empati hem kararlılık göstermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-031-B1-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evdeki küf sorunu",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak yönetim şirketi temsilcisi",
+  "goal": "Küfün sağlığını etkilediğini anlat ve kalıcı çözüm iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci \"Have you tried opening the windows?\" diyerek sorunu sana yükler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-031-B2-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evdeki küf sorunu",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak yönetim şirketi temsilcisi",
+  "goal": "Küfün sağlığını etkilediğini anlat ve kalıcı çözüm iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci küfün yoğuşmadan kaynaklandığını düşünür; sen çatıdan su sızdığını göstermen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-031-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Evdeki küf sorunu",
+  "userRole": "Kiracı",
+  "aiRole": "Emlak yönetim şirketi temsilcisi",
+  "goal": "Küfün sağlığını etkilediğini anlat ve kalıcı çözüm iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci tamir için evden geçici olarak çıkmanı ama kiradan indirim olmayacağını söyler",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-032-B2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tahliye bildirimi almak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin avukatı",
+  "goal": "Aldığın tahliye bildiriminin gerekçesini ve süresini sorgula",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "pazarlık"
+  ],
+  "twist": "Avukat bildirimdeki tarihi düzeltir; sana göre süre daha kısa görünüyordu",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-032-C1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tahliye bildirimi almak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin avukatı",
+  "goal": "Aldığın tahliye bildiriminin gerekçesini ve süresini sorgula",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "pazarlık"
+  ],
+  "twist": "Avukat erken çıkarsan iki aylık kira iadesi teklif eder; kabul etmek mi haklarını korumak mı daha iyi karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hesapçı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-032-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Tahliye bildirimi almak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibinin avukatı",
+  "goal": "Aldığın tahliye bildiriminin gerekçesini ve süresini sorgula",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "pazarlık"
+  ],
+  "twist": "Avukat hukuki terimlerle seni bunaltmaya çalışır; her terimi açıklatıp kendi pozisyonunu korumalısın",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-033-B2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev alırken emlakçıyla pazarlık",
+  "userRole": "Alıcı",
+  "aiRole": "Satıcının emlakçısı",
+  "goal": "Ekspertiz raporundaki sorunlara dayanarak fiyatı düşür",
+  "functions": [
+   "pazarlık",
+   "kanıt sunma",
+   "karşı teklif"
+  ],
+  "twist": "Emlakçı \"We have another offer on the table\" diyerek seni acele ettirir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-033-C1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev alırken emlakçıyla pazarlık",
+  "userRole": "Alıcı",
+  "aiRole": "Satıcının emlakçısı",
+  "goal": "Ekspertiz raporundaki sorunlara dayanarak fiyatı düşür",
+  "functions": [
+   "pazarlık",
+   "kanıt sunma",
+   "karşı teklif"
+  ],
+  "twist": "Emlakçı fiyatı düşürmek yerine bazı mobilyaları bırakmayı teklif eder",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-033-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Ev alırken emlakçıyla pazarlık",
+  "userRole": "Alıcı",
+  "aiRole": "Satıcının emlakçısı",
+  "goal": "Ekspertiz raporundaki sorunlara dayanarak fiyatı düşür",
+  "functions": [
+   "pazarlık",
+   "kanıt sunma",
+   "karşı teklif"
+  ],
+  "twist": "Emlakçı çatı sorununun ne zamandan beri olduğunu sorulunca \"The vendor wasn't aware\" der",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-034-B2-a",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşuyla ortak duvar tadilatı",
+  "userRole": "Ev sahibi",
+  "aiRole": "Bitişik evin sahibi",
+  "goal": "Çöken bahçe duvarının tamir maliyetini paylaşmak için anlaş",
+  "functions": [
+   "pazarlık",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Komşu duvarın senin ağacının kökleri yüzünden çöktüğünü öne sürer",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-034-C1-b",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşuyla ortak duvar tadilatı",
+  "userRole": "Ev sahibi",
+  "aiRole": "Bitişik evin sahibi",
+  "goal": "Çöken bahçe duvarının tamir maliyetini paylaşmak için anlaş",
+  "functions": [
+   "pazarlık",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Komşu konuyu yıllardır süren otopark anlaşmazlığına getirir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kinci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HOM-034-C1-c",
+  "modality": "speaking",
+  "domain": "home",
+  "situation": "Komşuyla ortak duvar tadilatı",
+  "userRole": "Ev sahibi",
+  "aiRole": "Bitişik evin sahibi",
+  "goal": "Çöken bahçe duvarının tamir maliyetini paylaşmak için anlaş",
+  "functions": [
+   "pazarlık",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Komşu yaşlı ve maddi durumunun kötü olduğunu söyler; adil ama vicdanlı bir çözüm önermen gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "utangaç",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]
