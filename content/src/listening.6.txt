@@ -1,0 +1,862 @@
+# Dinleme metinleri — 6: shopping (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## shopping
+@ A1 | dialogue | Ayakkabı numarası | Hangi numara, hangi renk? | en-US | slow | none
+A: Can I try these shoes, please?
+B: Sure. What size?
+A: Size nine.
+B: Here you go. Black or brown?
+A: Brown, please.
+? Kaç numara? | 9 | 5 | 10
+? Hangi renk? | Kahverengi | Siyah | Beyaz
+! 1
+
+@ A1 | dialogue | Tişört fiyatı | Tişört ne kadar? | en-AU | slow | none
+A: Excuse me, how much is this T-shirt?
+B: It's fifteen dollars.
+A: And the blue one?
+B: The blue one is twelve.
+A: Okay, I'll take the blue one.
+? Mavi tişört ne kadar? | 12 dolar | 15 dolar | 20 dolar
+? Hangisini aldı? | Mavi olanı | Beyaz olanı | İkisini de
+! 1
+
+@ A1 | dialogue | Çiçekçi | Kaç çiçek, ne renk? | en-GB | slow | street
+A: Hello. I'd like some flowers, please.
+B(en-IN): Roses or tulips?
+A: Red roses. Six, please.
+B(en-IN): Six red roses. That's nine pounds.
+? Ne aldı? | Kırmızı gül | Lale | Beyaz gül
+? Kaç tane? | Altı | Dokuz | On
+! 3
+
+@ A1 | dialogue | Kasada poşet | Kart mı nakit mi? | en-IN | slow | none
+A: That's seven dollars, please.
+B: Can I pay by card?
+A: Yes, of course.
+B: And can I have a bag?
+A: Sure. Here you are.
+? Nasıl ödedi? | Kartla | Nakit | Telefonla
+? Ne istedi? | Poşet | Fiş | İndirim
+! 2
+
+@ A1 | dialogue | Kitapçıda | Ne arıyor? | en-US | slow | none
+A: Do you have English books for children?
+B: Yes, they're over there, next to the window.
+A: Thank you. Are they expensive?
+B: No, they're five dollars each.
+? Ne arıyor? | Çocuk kitapları | Sözlük | Dergi
+? Kitaplar nerede? | Pencerenin yanında | Kasanın arkasında | Üst katta
+! 1
+
+@ A1 | dialogue | Şemsiye | Neden şemsiye alıyor? | en-GB | slow | street
+A: It's raining! Do you sell umbrellas?
+B: Yes. This one is eight pounds.
+A: Do you have a small one?
+B: Yes, this one. Five pounds.
+A: Great, thanks.
+? Küçük şemsiye ne kadar? | 5 sterlin | 8 sterlin | 3 sterlin
+! 3
+
+@ A1 | dialogue | Hediye | Kime hediye, ne alıyor? | en-AU | slow | none
+A: I need a present for my mum.
+B: How about this scarf? It's very soft.
+A: Oh, it's nice. Do you have it in green?
+B: Yes, here it is.
+? Hediye kime? | Annesine | Babasına | Kız kardeşine
+? Hangi renk istiyor? | Yeşil | Mavi | Kırmızı
+! 1
+
+@ A1 | announcement | Mağazada kayıp çocuk | Çocuk nerede bekliyor? | en-US | slow | none
+A: Attention, please. We have a little boy called Sam at the information desk.
+A: He's five years old and he has a red jacket.
+A: Sam's parents, please come to the information desk on the ground floor.
+? Çocuğun adı? | Sam | Sami | Tom
+? Çocuk nerede? | Zemin kattaki danışmada | Kasada | Oyuncak reyonunda
+! 2
+
+@ A1 | dialogue | Telefon kılıfı | Hangi telefon için? | en-IN | slow | none
+A: Hi. Do you have a case for this phone?
+B: Let me see. Yes, we have black and pink.
+A: Black, please. How much?
+B: Ten dollars.
+? Hangi renk? | Siyah | Pembe | Mavi
+? Ne kadar? | 10 dolar | 20 dolar | 12 dolar
+! 2
+
+@ A1 | dialogue | Kasada sıra | Hangi kasa açık? | en-GB | slow | none
+A: Excuse me, is this till open?
+B: Sorry, no. Please go to till number four.
+A: Number four? Thank you.
+? Hangi kasaya gitmeli? | 4 | 14 | 2
+! 2
+
+@ A1 | dialogue | Gözlükçü | Ne alıyor? | en-AU | slow | street
+A: Do you sell sunglasses?
+B: Yes, they're on this side.
+A: I like these. Can I try them?
+B: Of course. There's a mirror here.
+? Ne alıyor? | Güneş gözlüğü | Numaralı gözlük | Şapka
+! 2
+
+@ A1 | dialogue | Market açık mı | Market saat kaçta kapanıyor? | en-US | slow | none
+A: What time do you close today?
+B: We close at nine.
+A: And tomorrow? It's Sunday.
+B: Tomorrow we open at ten and close at six.
+? Bugün saat kaçta kapanıyor? | 9 | 6 | 10
+? Pazar günü saat kaçta açılıyor? | 10 | 9 | 8
+! 4
+
+@ A2 | dialogue | Kıyafet değiştirme | Neden değiştiriyor? | en-GB | normal | none
+A: Hi, I bought this jumper yesterday, but it's too small.
+B: Have you got the receipt?
+A: Yes, here it is.
+B: Would you like a bigger size or your money back?
+A: A bigger size, please. A large.
+? Sorun ne? | Kazak küçük | Kazak yırtık | Rengi kötü
+? Ne istiyor? | Daha büyük beden | Para iadesi | Başka renk
+! 1
+
+@ A2 | dialogue | Elektronik mağazası | Hangi kulaklık, neden? | en-US | normal | none
+A: I'm looking for some headphones for running.
+B: These wireless ones are popular. They don't fall out.
+A: How long does the battery last?
+B: About eight hours. And they're waterproof.
+A: Sounds good. How much are they?
+B: Fifty-nine ninety-nine.
+? Ne için kulaklık? | Koşu için | Uçak için | Oyun için
+? Pil ne kadar dayanıyor? | 8 saat | 18 saat | 5 saat
+! 3
+
+@ A2 | dialogue | İndirimli ceket | Ne kadar indirim? | en-AU | normal | none
+A: Is this jacket in the sale?
+B: Yes, everything on this rail is thirty percent off.
+A: So how much is it now?
+B: It was a hundred, so now it's seventy dollars.
+A: Great. Do you have it in medium?
+? İndirim ne kadar? | Yüzde 30 | Yüzde 13 | Yüzde 50
+? Ceketin yeni fiyatı? | 70 dolar | 100 dolar | 30 dolar
+! 2
+
+@ A2 | voicemail | Siparişin hazır | Sipariş nereden, ne zamana kadar alınmalı? | en-GB | normal | none
+A: Hello, this is Garden World. Your order for the two plant pots is ready to collect.
+A: You can pick it up from the customer service desk any day this week.
+A: We're open until six, Monday to Saturday.
+A: Please bring your order number. Thank you.
+? Ne sipariş edilmiş? | İki saksı | İki bitki | Bahçe masası
+? Ne getirmeli? | Sipariş numarası | Kimlik | Fatura
+! 2
+
+@ A2 | dialogue | Oyuncakçı | Kaç yaş için oyuncak? | en-IN | normal | none
+A: I'm looking for a present for my nephew. He's six.
+B: What does he like?
+A: Dinosaurs, cars, anything noisy.
+B: Then how about this dinosaur? It walks and it roars.
+A: Perfect. Does it need batteries?
+B: Yes, three AA batteries. They're not included.
+? Yeğeni kaç yaşında? | 6 | 3 | 8
+? Pil dahil mi? | Hayır | Evet | Sadece biri
+! 3
+
+@ A2 | dialogue | Markette tartı | Sebze nasıl tartılıyor? | en-US | normal | none
+A: Excuse me, how do I weigh these tomatoes?
+B: Put them on the scale and press the picture of the tomato.
+A: Oh, and then?
+B: It prints a sticker. Put it on the bag.
+? Nasıl tartılıyor? | Teraziye koyup domates resmine basarak | Kasada | Görevliye vererek
+? Etiket nereye yapıştırılıyor? | Poşete | Kasaya | Fişe
+! 2
+
+@ A2 | announcement | Süpermarket kampanyası | Hangi gün, ne indirimli? | en-AU | normal | none
+A: Good morning, shoppers. Don't forget, every Tuesday is family day.
+A: Get two pizzas for the price of one, and kids' snacks are half price.
+A: You'll find all the offers at the front of the store.
+? Kampanya hangi gün? | Salı | Pazartesi | Cumartesi
+? Çocuk atıştırmalıkları? | Yarı fiyat | Bedava | Yüzde 20 indirimli
+! 2
+
+@ A2 | dialogue | Bisiklet dükkânı | Bisiklete ne olmuş? | en-GB | normal | street
+A: Hi, my tyre's flat. Can you fix it?
+B: Sure. Leave it with me. It'll be ready in about an hour.
+A: How much will it cost?
+B: Twelve pounds, including the new inner tube.
+? Sorun ne? | Lastik inik | Fren bozuk | Zincir koptu
+? Ne zaman hazır? | Yaklaşık bir saatte | Yarın | Hemen
+! 2
+
+@ A2 | dialogue | Online sipariş takibi | Paket nerede? | en-IN | normal | none
+A: Hi, I'm calling about my order. It was supposed to arrive yesterday.
+B: Can I have the order number, please?
+A: It's B-four-seven-two-nine.
+B: Thank you. It's at the local depot. It'll arrive tomorrow before one.
+? Paket şimdi nerede? | Yerel depoda | Yolda | Gümrükte
+? Ne zaman gelecek? | Yarın saat 1'den önce | Bugün | Gelecek hafta
+! 4
+
+@ A2 | dialogue | Kuru temizleme | Ne zaman hazır olacak? | en-US | normal | none
+A: I'd like to get this suit cleaned, please.
+B: No problem. Do you need it quickly?
+A: I need it for a wedding on Saturday.
+B: It'll be ready on Thursday afternoon. That's eighteen dollars.
+? Neden lazım? | Düğün için | İş görüşmesi için | Tiyatro için
+? Ne zaman hazır? | Perşembe öğleden sonra | Cumartesi | Cuma sabahı
+! 3
+
+@ A2 | dialogue | Beden kabini | Kaç parça alabilir? | en-AU | normal | none
+A: Can I try these on?
+B: How many items have you got?
+A: Five.
+B: Sorry, you can only take four in at a time. I'll keep this one for you here.
+A: Okay, thanks.
+? En fazla kaç parça? | Dört | Beş | Üç
+! 4
+
+@ A2 | dialogue | Kırtasiye | Ne lazım? | en-GB | normal | none
+A: I need some things for school. Two notebooks and a pack of pens.
+B: Blue or black pens?
+A: Blue. And do you have a calculator?
+B: Yes, this one is eight ninety-nine.
+? Kaç defter? | İki | Bir | Dört
+? Hesap makinesi ne kadar? | 8,99 sterlin | 9,80 sterlin | 18,99 sterlin
+! 1
+
+@ A2 | dialogue | Pazar yerinde pazarlık | Son fiyat ne? | en-IN | normal | street
+A: How much is this bag?
+B(en-US): Forty dollars.
+A: That's a bit expensive. Thirty?
+B(en-US): Thirty-five, and that's my best price.
+A: Okay, thirty-five.
+? İlk fiyat neydi? | 40 dolar | 35 dolar | 30 dolar
+? Kaça anlaştılar? | 35 dolar | 30 dolar | 40 dolar
+! 4
+
+@ A2 | dialogue | Mobilya teslimatı | Ne zaman teslim? | en-US | normal | none
+A: When can you deliver the sofa?
+B: We deliver on Tuesdays and Fridays.
+A: Friday is better. Morning or afternoon?
+B: We can't choose the time, sorry. But we'll text you an hour before.
+? Hangi gün teslim? | Cuma | Salı | Çarşamba
+? Saat nasıl öğrenilecek? | Bir saat önce mesaj gelecek | Saat seçilir | Sabah aranır
+! 4
+
+@ A2 | voicemail | Kütüphane kitabı | Ne yapmalı? | en-GB | normal | none
+A: Hello, this is Westfield Library. The book you reserved is now available.
+A: We'll keep it for you for seven days.
+A: You can collect it from the front desk with your library card.
+? Kitap kaç gün bekletilecek? | Yedi | On dört | Üç
+? Ne gerekli? | Kütüphane kartı | Kimlik | Para
+! 2
+
+@ A2 | dialogue | Hediye paketi | Paket yapılıyor mu? | en-AU | normal | none
+A: Could you gift-wrap this for me?
+B: Sure. It's two dollars for the wrapping.
+A: That's fine. Can you take the price off too?
+B: Of course. Would you like a card with it?
+A: No, thanks.
+? Paketleme ücreti? | 2 dolar | Ücretsiz | 5 dolar
+? Neyi çıkarmasını istedi? | Fiyat etiketini | Kutuyu | Kartı
+! 1
+
+@ A2 | dialogue | Market reyonunda yardım | Ürün bitmiş mi? | en-IN | normal | none
+A: Excuse me, are there any more of these yogurts?
+B: Sorry, we're out of stock. The next delivery is tomorrow morning.
+A: Oh no. Is there something similar?
+B: These ones are nearly the same, and they're on offer.
+? Yoğurt ne zaman gelecek? | Yarın sabah | Bu akşam | Haftaya
+? Görevli ne öneriyor? | İndirimdeki benzer yoğurdu | Başka marketi | Beklemeyi
+! 2
+
+@ A2 | dialogue | Kasada fazla para | Ne hata oldu? | en-US | normal | none
+A: Here's your change. Seven dollars.
+B: Sorry, I gave you a fifty, not a twenty.
+A: Oh, let me check. You're right. I'm so sorry. Here's another thirty.
+B: No problem. Thanks.
+? Müşteri ne vermişti? | 50 dolar | 20 dolar | 30 dolar
+? Kasiyer kaç dolar daha verdi? | 30 | 20 | 7
+! 2
+
+@ A2 | dialogue | Parfüm | Kime, nasıl bir koku? | en-GB | normal | none
+A: I'm looking for a perfume for my wife. Something fresh, not too sweet.
+B: Try this one. It's lemon and green tea.
+A: Mm, that's nice. How much is the small bottle?
+B: Forty-five pounds for fifty millilitres.
+? Nasıl bir koku istiyor? | Ferah, çok tatlı olmayan | Ağır | Çiçeksi
+? Küçük şişe kaç mililitre? | 50 | 15 | 45
+! 1
+
+@ A2 | dialogue | Sadakat puanı | Puanla ne yapılabilir? | en-AU | normal | none
+A: You've got enough points for a five-dollar voucher. Would you like to use it today?
+B: Yes, please!
+A: Okay, so your total is now twenty-three fifty.
+B: Great. Can I still collect points on this shop?
+A: Yes, you'll get points on the full amount.
+? Kupon ne kadar? | 5 dolar | 23,50 dolar | 10 dolar
+? Kalan tutar? | 23,50 dolar | 28,50 dolar | 18,50 dolar
+! 3
+
+@ B1 | dialogue | Bozuk ürün iadesi | Ne bozuk, ne oluyor? | en-GB | normal | none
+A: I bought this kettle three weeks ago and it's stopped working.
+B: I'm sorry to hear that. Does it turn on at all?
+A: The light comes on, but it doesn't heat the water.
+B: It's still under guarantee, so we can replace it or give you a refund. Which would you prefer?
+A: A replacement, please. But a different model, if that's okay.
+? Sorun ne? | Su ısıtıcı suyu ısıtmıyor | Işığı yanmıyor | Su sızdırıyor
+? Ne istiyor? | Farklı model ile değişim | Para iadesi | Tamir
+! 3
+
+@ B1 | dialogue | Telefon tarifesi | Hangi paketi seçiyor? | en-US | normal | none
+A: I'm looking for a new phone plan. I use a lot of data, but I hardly ever call.
+B: Then the unlimited data plan is probably best. It's forty dollars a month.
+A: Is there a contract?
+B: Twelve months, or you can go month-to-month for five dollars more.
+A: I'll go month-to-month. I might move abroad next year.
+? Nasıl bir paket istiyor? | Çok internet, az arama | Çok arama | Yurt dışı paketi
+? Neden sözleşmesiz seçiyor? | Gelecek yıl yurt dışına taşınabilir | Ucuz | Telefonu değiştirecek
+! 1
+
+@ B1 | voicemail | Mağazadan randevu | Ne için randevu, neler getirmeli? | en-IN | normal | office
+A: Hi, this is Neha from Bright Kitchens. I'm calling to confirm your design appointment on Saturday at eleven.
+A: It'll take about an hour and a half.
+A: If you can, please bring measurements of your kitchen and a few photos.
+A: If you need to change the time, just reply to the text we sent you.
+? Randevu ne için? | Mutfak tasarımı | Mobilya teslimatı | Tamir
+? Ne kadar sürecek? | Bir buçuk saat | Bir saat | İki saat
+! 3
+
+@ B1 | dialogue | Boş raflar | Market neden boş? | en-AU | normal | none
+A: Why is the shop so empty? There's no bread, no milk, nothing.
+B: The storm closed the main road. The trucks couldn't get through yesterday.
+A: When's the next delivery?
+B: They're saying tomorrow, if the road's open. People panic-bought everything.
+? Market neden boş? | Fırtına yolu kapattı | Grev var | Market kapanıyor
+? Sonraki teslimat? | Yol açılırsa yarın | Bugün akşam | Gelecek hafta
+! 2
+
+@ B1 | dialogue | Fotoğraf makinesi seçimi | Satıcı neyi öneriyor, neden? | en-GB | normal | none
+A: I want a camera for travelling, but I don't want anything heavy.
+B: Have you thought about just using your phone? The new ones are excellent.
+A: I've tried, but the zoom isn't good enough. I like photographing birds.
+B: Then I'd go for this compact one. It's got a thirty-times zoom and it fits in your pocket.
+? Neden telefon yetmiyor? | Yakınlaştırma yetersiz | Pil az | Ekran küçük
+? Ne fotoğraflamayı seviyor? | Kuşları | Binaları | İnsanları
+! 3
+
+@ B1 | dialogue | Fiyat garantisi | Ne istiyor? | en-US | normal | none
+A: I bought this TV here last week for six hundred, and now I see it online for five hundred and fifty.
+B: We do have a price match policy. Is it on our website or another store?
+A: Your own website.
+B: Then we'll refund the difference. I just need your receipt and the card you paid with.
+? Fiyat farkı ne kadar? | 50 dolar | 100 dolar | 150 dolar
+? Ne gerekiyor? | Fiş ve ödeme yapılan kart | Kimlik | Kutu
+! 4
+
+@ B1 | announcement | Alışveriş merkezi | Ne değişiyor? | en-AU | normal | none
+A: Welcome to Harbour Shopping Centre.
+A: Please note that the car park on level two is closed for repairs until Friday.
+A: Extra parking is available on level four, and the first three hours are free.
+A: Late-night shopping is on Thursday, with most stores open until nine.
+? Hangi otopark kapalı? | 2. kat | 4. kat | 3. kat
+? Kaç saat ücretsiz? | İlk 3 saat | İlk 2 saat | Tüm gün
+! 3
+
+@ B1 | dialogue | İkinci el satış | Fiyatta anlaşıyorlar mı? | en-IN | normal | none
+A: Hi, I'm calling about the bike you're selling online. Is it still available?
+B(en-GB): Yes, it is. It's only a year old.
+A: Has it got any problems?
+B(en-GB): The back light doesn't work, but that's all. Everything else is fine.
+A: Would you take a hundred and twenty?
+B(en-GB): I said one fifty in the ad. Let's say one thirty-five and it's yours.
+? Bisikletin sorunu? | Arka lambası çalışmıyor | Freni bozuk | Lastiği eski
+? Satıcının son teklifi? | 135 | 120 | 150
+! 6
+
+@ B1 | dialogue | Kitap önerisi | Satıcı ne öneriyor? | en-GB | normal | none
+A: I've just finished a really good crime novel and I want something similar.
+B: Which one did you read?
+A: It was set in a small Scottish town, with a detective who's always in trouble.
+B: Then you'll love this series. It's got the same kind of atmosphere, and there are six books.
+? Ne tür kitap okumuş? | Polisiye roman | Tarih kitabı | Bilim kurgu
+? Önerilen seride kaç kitap var? | Altı | Üç | On
+! 4
+
+@ B1 | overheard | Kıyafet mağazasında arkadaşlar | Ne düşünüyorlar? | en-US | normal | none
+A: What do you think? Honestly.
+B: Honestly? The color's great on you, but it's a bit tight around the shoulders.
+A: I know. They don't have the next size up.
+B: Maybe check online? Sometimes they have more sizes there.
+? Sorun ne? | Omuzlardan dar | Renk kötü | Çok uzun
+? B ne öneriyor? | Internetten bakmayı | Başka renk | Başka mağaza
+! 2
+
+@ B1 | dialogue | Mağaza kartı başvurusu | Kasiyer ne öneriyor? | en-AU | normal | none
+A: Would you like to open a store card today? You'd get fifteen percent off this purchase.
+B: What's the catch?
+A: There's no annual fee, but the interest rate is quite high if you don't pay it off each month.
+B: Thanks, but I think I'll pass.
+? Kart açarsa ne kadar indirim? | Yüzde 15 | Yüzde 5 | Yüzde 50
+? Dezavantaj ne? | Faizi yüksek | Yıllık ücret var | Sadece burada geçerli
+! 3
+
+@ B1 | dialogue | Ofis malzemesi siparişi | Ne sipariş ediliyor? | en-GB | normal | office
+A: I'm putting in the stationery order. Do we need anything apart from paper?
+B: We're nearly out of printer ink. The black one.
+A: Okay. Anything else?
+B: Sticky notes, and maybe a new stapler. Ours keeps jamming.
+? Neyi bitmek üzere? | Siyah yazıcı mürekkebi | Kâğıt | Kalem
+? Zımbanın sorunu? | Sürekli sıkışıyor | Kayıp | Kırık
+! 4
+
+@ B1 | dialogue | İnternetten aldığı elbise | Neden iade ediyor? | en-US | normal | none
+A: I'd like to return this dress I ordered online.
+B: Sure. What's the reason for the return?
+A: The color looked completely different on the website. It's much darker in real life.
+B: That happens sometimes. You can return it here, or send it back for free by mail.
+A: Here's easier.
+? Neden iade ediyor? | Renk sitedekinden farklı | Beden küçük | Yırtık
+? Nasıl iade ediyor? | Mağazada | Posta ile | İade etmiyor
+! 3
+
+@ B1 | voicemail | Tamir edilen saat | Ne bulundu, maliyet ne? | en-IN | normal | none
+A: Good afternoon, this is Ravi from Time & Co. about the watch you left with us.
+A: It's not just the battery, I'm afraid. One of the small parts inside is broken.
+A: We can order a new one, which would cost about sixty dollars and take two weeks.
+A: Please let us know if you'd like us to go ahead.
+? Sorun ne? | İçteki küçük bir parça kırık | Sadece pil | Kayış kopmuş
+? Ne kadar sürecek? | İki hafta | İki gün | Bir hafta
+! 2
+
+@ B1 | phone-menu | Kargo şirketi | Teslimatı değiştirmek için ne yapılmalı? | en-GB | normal | none
+A: Thank you for calling Swift Parcels.
+A: If you've missed a delivery and want to arrange a new date, press one.
+A: To have your parcel left with a neighbour or in a safe place, please use our website or app.
+A: To report a damaged parcel, press three. For anything else, press zero to speak to an adviser.
+? Yeni teslim tarihi için? | 1'e basmak | 3'e basmak | 0'a basmak
+? Komşuya bırakmak için? | Web sitesi veya uygulama | 1'e basmak | Danışman
+! 3
+
+@ B1 | instructions | Self servis kasa | Sorun olursa ne yapılmalı? | en-US | normal | none
+A: Scan each item and place it in the bagging area.
+A: If you're using your own bags, press "I have my own bag" before you start.
+A: If the machine says "unexpected item", don't move anything. A member of staff will come and help.
+A: When you've finished, press "Pay" and choose card or cash.
+? Kendi poşetini kullanıyorsan? | Başlamadan önce tuşa bas | Kasiyere söyle | Poşeti tart
+? "Beklenmeyen ürün" uyarısında? | Hiçbir şeyi oynatma, görevliyi bekle | Ürünü tekrar okut | Poşeti boşalt
+! 3
+
+@ B1 | dialogue | Mobilyada hasar | Ne yapılacak? | en-AU | normal | none
+A: Hi, the table you delivered this morning has a big scratch on top.
+B: Oh, I'm sorry. Did you sign for it as damaged?
+A: No, it was wrapped up. I only saw it when I opened it.
+B: That's okay. Could you send us a photo? We'll either send a new table or give you twenty percent off if you keep it.
+? Sorun ne? | Masanın üstünde büyük çizik | Ayağı kırık | Yanlış renk
+? Seçenekler neler? | Yeni masa veya yüzde 20 indirim | Para iadesi | Tamir
+! 4
+
+@ B1 | dialogue | Gözlük reçetesi | Ne kadar sürecek? | en-IN | normal | none
+A: These are the frames I'd like, with my new prescription.
+B: Great choice. Would you like the anti-glare coating? It's helpful if you work on a computer.
+A: How much extra is that?
+B: Twenty-five dollars. And they'll be ready in about ten days.
+A: Okay, yes, add it.
+? Kaplama ne için faydalı? | Bilgisayarda çalışmak | Güneş | Spor
+? Ne zaman hazır olacak? | Yaklaşık 10 gün | 2 gün | 1 ay
+! 2
+
+@ B1 | discussion | Online mı mağaza mı | Kim hangisini tercih ediyor? | en-US | normal | none
+A: I buy almost everything online now. It's cheaper and I don't have to leave the house.
+B: Not me. I like to touch things before I buy them, especially clothes.
+A: But you can just return them.
+B: Sure, but that's so much hassle. And I like supporting the shops on my street.
+? B neden mağazayı seviyor? | Ürünlere dokunmak ve yerel dükkânları desteklemek | Ucuz | Hızlı
+? A'nın argümanı? | Ucuz ve evden çıkmaya gerek yok | Kalite iyi | İade kolay değil
+! 2
+
+@ B1 | dialogue | Market kartındaki hata | Ne olmuş? | en-GB | normal | none
+A: I've just checked my receipt, and you've charged me for two packs of chicken, but I only bought one.
+B: Let me have a look. Oh yes, it's been scanned twice.
+A: Can you refund it?
+B: Of course. I'll put it back on your card. It might take three to five days to appear.
+? Hata ne? | Tavuk iki kez okutulmuş | Fiyat yanlış | İndirim yapılmamış
+? İade ne zaman görünür? | 3–5 gün içinde | Hemen | Bir ay sonra
+! 4
+
+@ B1 | dialogue | Bahçe merkezi | Ne tavsiye ediliyor? | en-AU | normal | none
+A: I want some plants for my balcony, but it doesn't get much sun.
+B: Then I'd avoid anything flowering. Ferns would be happy there, and these ivies.
+A: Do they need much water?
+B: Not much. Once a week is fine, a bit more in summer.
+? Balkonun özelliği? | Fazla güneş almıyor | Çok rüzgârlı | Çok büyük
+? Ne sıklıkla sulanmalı? | Haftada bir | Her gün | Ayda bir
+! 2
+
+@ B1 | voicemail | Kuaför iptali | Ne istiyor? | en-GB | normal | none
+A: Hi, this is Jess from Studio Nine. I'm really sorry, but your stylist is off sick tomorrow.
+A: We can either move you to Mia at the same time, or book you in with Tom on Saturday morning.
+A: Just give us a call back or reply to the text, whichever is easier.
+? Neden aradılar? | Kuaför yarın hasta | Fiyat değişti | Salon kapalı
+? Seçeneklerden biri? | Aynı saatte Mia | Pazartesi Tom | Para iadesi
+! 2
+
+@ B1 | dialogue | Mağazada çocukla | Ne pazarlığı yapılıyor? | en-US | normal | none
+A: Mom, can I get this?
+B(en-IN): We came here for school shoes, not toys.
+A: But I've been really good all week.
+B(en-IN): Okay, here's the deal. If you try on the shoes without complaining, you can choose one thing under five dollars.
+A: Deal!
+? Neden mağazadalar? | Okul ayakkabısı almak için | Oyuncak almak için | Hediye için
+? Anlaşma ne? | Ayakkabıları sızlanmadan denerse 5 dolar altı bir şey | Oyuncak alınmayacak | Ayakkabı almayacak
+! 4
+
+@ B1 | story | Hatalı sipariş | Ne oldu? | en-IN | normal | none
+A: Last month I ordered a small rug for my bedroom online. It was a really good price.
+A: When the box arrived, it was tiny. I mean, really tiny. It was a rug for a doll's house.
+A: I'd read "ten by fifteen" and assumed it meant feet, but it was centimetres.
+A: I kept it, though. My niece loves it.
+? Ne sipariş etmişti? | Küçük bir halı | Yatak | Oyuncak ev
+? Hata neydi? | Ölçünün santimetre olduğunu fark etmemişti | Yanlış renk geldi | Paket kayboldu
+! 3
+
+@ B1 | dialogue | Pil ve şarj aleti | Ne alıyor, neden? | en-GB | normal | none
+A: My laptop charger has stopped working. Do you sell them?
+B: We do. Which model is your laptop?
+A: I'm not sure. I've got a photo of the label, though.
+B: Perfect. Ah, this one fits. The original is sixty pounds, or there's a cheaper one for thirty-five that works just as well.
+A: The cheaper one, please.
+? Ne bozulmuş? | Laptop şarj aleti | Telefon | Pil
+? Hangisini aldı? | 35 sterlinlik ucuz olanı | 60 sterlinlik orijinal | Hiçbirini
+! 4
+
+@ B2 | dialogue | İade süresi geçmiş | Mağaza ne teklif ediyor? | en-GB | normal | none
+A: I'd like to return these boots. They're unworn, still in the box.
+B: I'm afraid the receipt shows you bought them forty days ago. Our returns policy is thirty days.
+A: I know, I've been abroad for work. I really haven't worn them once.
+B: I can't refund them, but since they're in perfect condition, I can offer you an exchange or store credit.
+A: Store credit's fine. Thanks for being flexible.
+? Botlar ne zaman alınmış? | 40 gün önce | 30 gün önce | 14 gün önce
+? Ne teklif ediliyor? | Değişim veya mağaza kredisi | Para iadesi | Hiçbir şey
+! 2
+
+@ B2 | dialogue | Araba satıcısı | Müşteri neden temkinli? | en-US | fast | office
+A: This one's a great deal. Low mileage, one previous owner, and I can knock a thousand off today only.
+B: Today only? That always makes me nervous.
+A: Well, the manager's offer ends at close of business.
+B: I'd still want my own mechanic to look at it before I sign anything.
+A: Of course. But I can't promise it'll still be here tomorrow.
+B: Then that's a risk I'll take.
+? Satıcı nasıl baskı yapıyor? | İndirim sadece bugün geçerli diyerek | Fiyatı artırarak | Başka alıcı var diyerek
+? Müşteri ne istiyor? | Kendi tamircisine kontrol ettirmek | Daha fazla indirim | Başka model
+! 5
+
+@ B2 | voicemail | Kredi kartı uyarısı | Banka ne soruyor? | en-AU | normal | none
+A: Hello, this is an automated message from Coastal Bank's fraud team.
+A: We've noticed an unusual purchase on your card ending in four-seven-one-two: eight hundred and ninety dollars at an electronics store overseas.
+A: If you made this purchase, you don't need to do anything. If you don't recognise it, please call the number on the back of your card.
+A: Please note, we will never ask for your PIN over the phone.
+? Şüpheli harcama ne kadar? | 890 dolar | 4712 dolar | 89 dolar
+? Harcamayı tanımıyorsan? | Kartın arkasındaki numarayı ara | Bu mesaja cevap ver | Hiçbir şey yapma
+? Banka asla ne istemez? | Telefonda PIN | Kart numarası | Adres
+! 2
+
+@ B2 | discussion | Kara cuma | Konuşmacılar neyi eleştiriyor? | en-GB | normal | none
+A: I refuse to buy anything on Black Friday now. Half those discounts aren't real.
+B: What do you mean, not real?
+A: Shops put the price up in October so the "fifty percent off" in November is just the normal price.
+B: Some do, sure. But I got a genuine deal on a washing machine last year. You just have to check the price history.
+A: Which most people don't do. That's what they're counting on.
+? A'nın iddiası? | İndirimlerin yarısı sahte | Ürünler kalitesiz | Mağazalar kalabalık
+? B'nin tavsiyesi? | Fiyat geçmişine bakmak | Hiç alışveriş yapmamak | Erken gitmek
+! 3
+
+@ B2 | dialogue | Mutfak tadilatı teklifi | Müşteri neden memnun değil? | en-IN | normal | none
+A: The quote you sent is about two thousand more than we discussed.
+B(en-GB): That's because you chose the stone worktop rather than the laminate.
+A: I asked about it, but I didn't actually choose it. I wanted to see both prices first.
+B(en-GB): Ah, I see. My mistake. I'll send you two versions, one with each worktop, so you can compare.
+? Fark neden oldu? | Taş tezgâh eklenmiş | İşçilik pahalanmış | Yanlış ölçü
+? Çözüm? | İki ayrı teklif gönderecek | İndirim yapacak | Laminat kullanacak
+! 3
+
+@ B2 | meeting | Mağaza düzeni | Hangi değişiklik planlanıyor? | en-US | normal | office
+A: Sales data shows most customers never reach the back of the store. Our best margins are on the home section, and it's right at the back.
+B: So we move home to the front?
+A: Partly. I'd put a small home display near the entrance, with the full range still at the back. It draws people in.
+B: What happens to the seasonal stuff that's there now?
+A: It moves to the middle aisle, next to checkout. Impulse buys work best there anyway.
+? Sorun ne? | Müşteriler mağazanın arkasına gitmiyor | Satışlar düşük | Personel az
+? Öneri ne? | Girişe küçük ev ürünleri vitrini | Ev reyonunu kaldırmak | Mağazayı büyütmek
+? Mevsimlik ürünler nereye? | Kasaların yanındaki orta koridora | Arkaya | Depoya
+! 3
+
+@ B2 | dialogue | Telefon şirketiyle | Müşteri ne elde ediyor? | en-AU | fast | none
+A: My contract ends this month, and I've seen a much cheaper deal with another network.
+B: I'm sorry to hear you're thinking of leaving. What's the offer you've seen?
+A: Unlimited everything for thirty-five a month. I'm paying fifty-five with you.
+B: Let me see what I can do. I can match the thirty-five and add a free upgrade on your handset after twelve months.
+A: Okay. Put that in an email and you've got a deal.
+? Şu an ne kadar ödüyor? | 55 dolar | 35 dolar | 45 dolar
+? Şirketin teklifi? | 35 dolar ve 12 ay sonra telefon yenileme | Bedava ay | Yüzde 10 indirim
+! 4
+
+@ B2 | dialogue | Antikacıda pazarlık | Satıcı neden fiyatı düşürmüyor? | en-GB | normal | street
+A: This mirror's lovely, but four hundred's a bit steep. Would you consider three hundred?
+B: I wish I could, but it's genuinely Victorian and the glass is original. That's rare.
+A: There's a chip on the frame, though.
+B: Fair point. Three fifty, and I'll deliver it for free.
+A: You've got yourself a deal.
+? Satıcı neden değerli diyor? | Viktorya dönemi ve camı orijinal | Yeni yapılmış | Ünlü birine ait
+? Son anlaşma? | 350 ve ücretsiz teslimat | 300 | 400
+! 2
+
+@ B2 | overheard | Kasada tartışma | Neden gergin? | en-US | fast | none
+A: The sign says these are two for five, but you charged me six forty.
+B: The offer ended yesterday, ma'am. They just haven't taken the sign down.
+A: That's not my problem. If the sign's up, that's the price.
+B: Let me get my manager.
+A: Thank you. I'll wait.
+? Müşteri neden itiraz ediyor? | Tabeladaki kampanya fiyatı uygulanmamış | Ürün bozuk | Para üstü eksik
+? Kasiyerin açıklaması? | Kampanya dün bitti, tabela kaldırılmadı | Fiyat yanlış okutuldu | Sistem arızası
+! 1
+
+@ B2 | dialogue | Kiralık mı satın mı | Satıcı neyi öneriyor? | en-IN | normal | none
+A: We're opening a small café. Should we buy the coffee machine or lease it?
+B: It depends on your cash flow. Buying is around nine thousand upfront. Leasing is two hundred and fifty a month, including servicing.
+A: So after three years, leasing costs about the same.
+B: Right, but you don't own it at the end. On the other hand, if it breaks, it's our problem, not yours.
+? Satın alma ne kadar? | Yaklaşık 9.000 | 250 | 3.000
+? Kiralamanın avantajı? | Bozulursa sorun şirketin | Sonunda makine senin | Daha ucuz
+! 2
+
+@ B2 | dialogue | Hediye kartı sorunu | Neden kart çalışmıyor? | en-AU | normal | none
+A: I'm trying to use this gift card, but it says the balance is zero.
+B: Let me check. It was activated two years ago, and it looks like it expired last month.
+A: Nobody told me there was an expiry date. It was a present.
+B: I understand. I'll talk to my supervisor, but we've extended expired cards before for good customers.
+? Kart neden çalışmıyor? | Süresi geçen ay dolmuş | Bakiyesi harcanmış | Sahte
+? Görevli ne yapacak? | Amirine soracak | Hemen reddedecek | Yeni kart verecek
+! 2
+
+@ B2 | announcement | Mağaza taşınıyor | Ne zaman, nereye taşınıyor? | en-GB | normal | none
+A: To all our loyal customers: after twenty-two years on Market Street, we're moving.
+A: Our last day here will be Saturday the eighth. We'll reopen on Monday the seventeenth in the new Riverside development, opposite the station.
+A: Everything in the current store will be forty percent off until we close, so it's a great time to pick up a bargain.
+? Mağaza kaç yıldır orada? | 22 | 17 | 8
+? Yeni mağaza ne zaman açılıyor? | 17'si pazartesi | 8'i cumartesi | Gelecek ay
+? Yeni yer nerede? | İstasyonun karşısında | Market Caddesi'nde | Şehir dışında
+! 2
+
+@ B2 | dialogue | Satın alma sonrası pişmanlık | Ne hissediyor? | en-US | normal | none
+A: So, you finally bought the electric bike. How do you like it?
+B: I love riding it. But I keep looking at the bank statement and feeling sick. Two thousand dollars!
+A: Think about how much you'll save on the bus, though.
+B: I did the maths. It'll pay for itself in about eighteen months, if I use it every day.
+A: Then stop worrying and ride.
+? Ne aldı? | Elektrikli bisiklet | Araba | Scooter
+? Kendini ne zaman amorti eder? | Yaklaşık 18 ayda | 2 yılda | 8 ayda
+! 4
+
+@ B2 | dialogue | Yanlış ürün gönderilmiş | Müşteri ne talep ediyor? | en-GB | normal | none
+A: I ordered a grey sofa and you've delivered a green one. I've had to take the day off work for this.
+B: I'm very sorry. I can arrange a collection and redelivery for next week.
+A: That means another day off. Is there really no way to do it this week?
+B: Let me speak to the warehouse. If they can swap it on Friday after five, would that work?
+A: Yes, that would be much better.
+? Yanlış olan ne? | Kanepenin rengi | Kanepenin boyu | Adres
+? Çözüm ne? | Cuma saat 5'ten sonra değişim | Gelecek hafta | Para iadesi
+! 4
+
+@ B2 | dialogue | Mahalle dükkânı | Dükkân sahibi neyden endişeli? | en-IN | normal | street
+A: How's business since the supermarket opened down the road?
+B: Honestly, it's hard. We've lost about a third of our customers.
+A: What are you doing about it?
+B: We can't beat them on price, so we're focusing on things they don't do. Home delivery for older people, and fresh bread from a local bakery every morning.
+? Ne kadar müşteri kaybettiler? | Üçte biri | Yarısı | Dörtte biri
+? Stratejileri ne? | Süpermarketin yapmadığı hizmetler | Fiyat indirmek | Dükkânı kapatmak
+! 4
+
+@ B2 | dialogue | Garanti dışı tamir | Ne yapmaya karar veriyor? | en-AU | normal | none
+A: Your washing machine's motor has gone. The repair would be about three hundred dollars.
+B: And a new machine?
+A: Similar model, around five hundred. Honestly, at eight years old, I'd replace it. Something else will probably go soon.
+B: That's not what I wanted to hear, but I appreciate the honesty.
+? Tamir ne kadar? | 300 dolar | 500 dolar | 800 dolar
+? Teknisyenin tavsiyesi? | Yenisini almak | Tamir ettirmek | Beklemek
+! 3
+
+@ B2 | dialogue | Alışveriş bağımlılığı | Arkadaş ne öneriyor? | en-US | normal | none
+A: I think I need to stop online shopping. Another three parcels came today.
+B: What did you buy?
+A: That's the thing. I can't even remember.
+B: Try deleting your card details from the apps. It adds just enough effort that you stop and think.
+A: That's actually a good idea.
+? Bugün kaç paket geldi? | Üç | Beş | İki
+? B'nin önerisi? | Uygulamalardan kart bilgilerini silmek | Bütçe yapmak | Telefonu kapatmak
+! 4
+
+@ B2 | phone-menu | Banka kart kaybı | Kayıp kart için ne yapılmalı? | en-GB | normal | none
+A: You're through to Northway Bank. If your card has been lost or stolen, press one now. You can also freeze your card instantly in our mobile app.
+A: For questions about a recent payment, press two.
+A: For mortgages and loans, press three.
+A: Please be aware that we're experiencing high call volumes. Waiting times may be longer than usual.
+? Kayıp kart için? | 1'e basmak veya uygulamadan dondurmak | 2'ye basmak | 3'e basmak
+? Bekleme süresi neden uzun? | Çok fazla arama var | Sistem bakımda | Hafta sonu
+! 4
+
+@ B2 | story | Aynı ceket | Ne öğrendi? | en-IN | normal | none
+A: A few years ago I saved for months to buy a designer jacket. Three hundred pounds.
+A: The first day I wore it to work, a colleague came in wearing the exact same one.
+A: Except she'd got it from a supermarket for thirty pounds. Same factory, different label.
+A: I still wear mine, but I've never paid for a label since.
+? Ceket ne kadara alınmıştı? | 300 sterlin | 30 sterlin | 130 sterlin
+? İş arkadaşının ceketi nereden? | Süpermarketten | Aynı markadan | İkinci elden
+? Çıkardığı ders? | Marka için para ödememek | Hep ucuz almak | Ceket giymemek
+! 3
+
+@ C1 | discussion | İkinci el moda | Konuşmacıların ayrıldığı nokta ne? | en-GB | fast | none
+A: Second-hand clothing apps are being sold as the sustainable answer to fast fashion. I'm not convinced.
+B: Why not? Every item resold is one that isn't made from scratch.
+A: In theory. In practice, a lot of people buy cheap new clothes precisely because they know they can resell them. It's become an excuse to consume more.
+B: That's a behavioural problem, not a problem with resale itself.
+A: Maybe, but if the system encourages the behaviour, the distinction doesn't count for much.
+? A'nın şüphesi? | İkinci el uygulamaları daha fazla tüketime bahane oluyor | Kıyafetler kalitesiz | Fiyatlar yüksek
+? B'nin karşı argümanı? | Sorun davranışta, ikinci el satışta değil | İkinci el pahalı | Moda önemsiz
+! 3
+
+@ C1 | dialogue | Tedarikçiyle pazarlık | Müşteri neyi elde etmeye çalışıyor? | en-US | fast | office
+A: We've been ordering from you for five years, and the volume's doubled. I think that should be reflected in the price.
+B: It is. You're already on our second-tier discount.
+A: Second tier was set when we were half the size. Your third tier starts at a volume we'll hit by spring.
+B: By spring. Not now.
+A: True. So here's my suggestion: move us to tier three now, and if we don't hit the volume by June, we'll pay the difference.
+B: That's... actually reasonable. I'll need to run it past finance.
+? Müşteri ne istiyor? | Üçüncü kademe indirime şimdiden geçmek | Ücretsiz kargo | Daha uzun ödeme süresi
+? Garanti olarak ne öneriyor? | Hacme ulaşmazlarsa farkı ödemeyi | Peşin ödemeyi | Sözleşmeyi uzatmayı
+? Satıcının tepkisi? | Makul buluyor, finansa soracak | Reddediyor | Hemen kabul ediyor
+! 5
+
+@ C1 | meeting | Online mağaza iadeleri | Hangi ikilem tartışılıyor? | en-AU | fast | office
+A: Returns are now running at thirty-five percent on clothing. Free returns are killing our margins.
+B: But every competitor offers them. If we start charging, conversion drops. We tested it last year.
+A: I'm not suggesting charging everyone. What about free returns for loyalty members, and a small fee for everyone else?
+B: That could work, as long as joining is free. Otherwise it just looks like a penalty.
+? Giyimde iade oranı? | Yüzde 35 | Yüzde 15 | Yüzde 53
+? B neden ücrete karşı? | Rakipler ücretsiz, satışlar düşer | Müşteriler şikâyet eder | Yasak
+? Önerilen çözüm? | Sadakat üyelerine ücretsiz, diğerlerine küçük ücret | Herkese ücret | İadeyi kaldırmak
+! 3
+
+@ C1 | discussion | Nakitsiz toplum | Hangi risk vurgulanıyor? | en-IN | normal | none
+A: My local café stopped taking cash last month. Card only. I found it oddly upsetting.
+B: Really? I haven't carried cash in years.
+A: You and me, fine. But what about older people, or anyone who doesn't have a bank account? They're quietly being shut out.
+B: That's a fair point, though I suspect the café's thinking about security and the time it takes to count the till.
+A: Of course, and individually it makes sense. It's the cumulative effect that worries me.
+? A neyi rahatsız edici buluyor? | Kafenin nakit kabul etmemesi | Kart ücretleri | Fiyat artışı
+? Kimin dışlandığını düşünüyor? | Yaşlılar ve banka hesabı olmayanlar | Turistler | Gençler
+? A'nın asıl endişesi? | Tek tek mantıklı kararların toplu etkisi | Kafenin güvenliği | Kendi alışkanlığı
+! 3
+
+@ C1 | dialogue | Lüks mağazada | Satıcının ima ettiği ne? | en-GB | normal | none
+A: Could I see the brown leather bag in the window?
+B: Of course. Just so you're aware, that particular piece is from the limited collection.
+A: Meaning it's expensive.
+B: Meaning there are only forty made worldwide. But yes, it's at the upper end of our range.
+A: I appreciate the diplomacy. How much?
+B: Four thousand two hundred.
+? Satıcı neden "sınırlı koleksiyon" diyor? | Çok pahalı olduğunu kibarca belirtmek için | Satışta olmadığı için | İndirimde olduğu için
+? Dünyada kaç tane yapılmış? | 40 | 400 | 4.200
+! 4
+
+@ C1 | story | Pazarlık kültürü | Anlatıcının fark ettiği ne? | en-US | normal | street
+A: The first time I went to a market in Marrakech, I paid the first price I was offered for a lamp. The seller looked almost disappointed.
+A: A friend later explained that the haggling isn't just about money. It's a conversation, a bit of theatre, a way of getting to know each other.
+A: By skipping it, I'd been efficient, but slightly rude.
+A: Now, when I'm somewhere like that, I slow down. I usually end up with better prices and much better stories.
+? Satıcı neden hayal kırıklığına uğramıştı? | Pazarlık yapılmadığı için | Az para verildiği için | Lamba kırıldığı için
+? Pazarlık neyin parçası? | Sohbet ve tanışma | Sadece para | Kural
+! 2
+
+@ C1 | dialogue | Eksik teslimat ve muhasebe | Kim neyi sorumlu tutuyor? | en-AU | fast | office
+A: We've been invoiced for two hundred units, but the warehouse only signed for one eighty.
+B: Our driver's paperwork says two hundred were delivered.
+A: Then either your driver or our warehouse made a mistake, and I'm not paying for twenty units we can't find.
+B: I'm not asking you to, yet. Let me pull the loading records and the GPS log. If the pallet's missing, it's on us.
+? Fark ne kadar? | 20 birim | 200 birim | 180 birim
+? Tedarikçi ne kontrol edecek? | Yükleme kayıtları ve GPS kaydı | Faturayı | Depoyu
+! 4
+
+@ C1 | discussion | Abonelik ekonomisi | Konuşmacılar neyi eleştiriyor? | en-GB | fast | none
+A: I did an audit last weekend. I was paying for eleven subscriptions. Eleven! Three of them I'd forgotten existed.
+B: That's the business model, isn't it? Make it effortless to join and just slightly annoying to leave.
+A: The worst one made me phone them during office hours to cancel. In this day and age.
+B: There's legislation coming, apparently. Cancelling will have to be as easy as signing up.
+A: About time.
+? Kaç aboneliği varmış? | 11 | 3 | 8
+? İş modeli ne? | Katılmak kolay, ayrılmak zahmetli | Ucuz fiyat | Ücretsiz deneme
+? Yeni yasa ne getirecek? | İptal, kayıt kadar kolay olacak | Fiyat sınırı | Abonelik yasağı
+! 3
+
+@ C1 | voicemail | Müzayede evinden | Mesajın amacı ne? | en-US | normal | office
+A: Hello, this is Charlotte from Whitmore Auctions, returning your call about your grandmother's painting.
+A: Our specialist has had a look at the photos, and while we can't confirm anything without seeing it in person, there are some features that suggest it could be rather more significant than you thought.
+A: I'd strongly recommend not selling it privately in the meantime.
+A: Could you bring it in on Tuesday or Wednesday? Our specialist will be in all day.
+? Uzman ne düşünüyor? | Tablo düşünülenden daha değerli olabilir | Sahte | Değersiz
+? Ne tavsiye ediliyor? | Şimdilik özel olarak satmamak | Hemen satmak | Sigorta yaptırmak
+? Ne zaman getirilmeli? | Salı veya çarşamba | Pazartesi | Hafta sonu
+! 2
+
+@ C1 | dialogue | Mağaza müdürü ve çalışan | Müdürün asıl mesajı ne? | en-IN | normal | none
+A: Your sales numbers are the best on the floor, nobody's disputing that.
+B: But?
+A: But three customers this month have said they felt pressured. One returned everything the next day.
+B: I'm just being enthusiastic.
+A: I know you are. But a sale that comes back isn't a sale. I'd rather you sold a bit less and had people coming back because they want to.
+? Müdür neden konuşuyor? | Müşteriler baskı hissettiklerini söylemiş | Satışları düşük | Geç geliyor
+? Müdürün asıl mesajı? | Daha az ama kalıcı satış | Daha çok satış | İşten çıkarma
+! 5
+
+@ C1 | discussion | Fiyat algısı | Hangi psikolojik etki anlatılıyor? | en-US | normal | none
+A: Have you noticed the restaurant menus that have one absurdly expensive dish? A two-hundred-dollar steak?
+B: Nobody orders it, surely.
+A: That's the point. It's not there to be ordered. It makes the eighty-dollar steak next to it look reasonable.
+B: So it's an anchor.
+A: Exactly. And once you see it, you see it everywhere. Phone plans, cars, even coffee sizes.
+? Pahalı yemeğin amacı? | Diğer fiyatları makul göstermek | Satmak | Şefin reklamı
+? Bu etki nerelerde görülüyor? | Telefon paketleri, arabalar, kahve boyları | Sadece restoranlar | Hiçbir yerde
+! 3
+
+@ C1 | meeting | Mağaza zinciri ve sürdürülebilirlik | Kim neye itiraz ediyor? | en-GB | fast | office
+A: Removing plastic packaging from fruit and veg would be a strong message, and customers say they want it.
+B: Customers say a lot of things. Our trial store saw a twelve percent rise in food waste because produce went off faster.
+A: Then the problem is the trial design, not the idea. We need better storage, faster turnover.
+B: Which costs money. I'm not against it, I just want a plan that doesn't trade one environmental problem for another.
+? Denemede ne oldu? | Gıda israfı yüzde 12 arttı | Satışlar düştü | Müşteriler şikâyet etti
+? B'nin tutumu? | Karşı değil ama başka bir çevre sorununa yol açmayan plan istiyor | Tamamen karşı | Hemen uygulanmalı diyor
+! 2
+
+@ A2 | overheard | Markette çift | Ne unuttular? | en-AU | normal | none
+A: Did we get everything on the list?
+B(en-IN): I think so. Milk, bread, rice, onions...
+A: What about the eggs? We need them for the cake.
+B(en-IN): Oh no, I forgot. I'll go back. You wait in the queue.
+? Ne unutuldu? | Yumurta | Süt | Soğan
+? Yumurta ne için? | Kek için | Kahvaltı için | Komşu için
+! 3
+
+@ B1 | instructions | Ürün montajı | Montaj nasıl yapılıyor? | en-US | normal | none
+A: Before you start, check that all the parts are in the box. There should be four legs, one top and a bag of screws.
+A: Turn the top upside down on a soft surface, like a rug, so it doesn't get scratched.
+A: Screw each leg into the corners by hand. Don't use a power drill, or you might damage the wood.
+A: Turn the table over and you're done.
+? Kutuda kaç ayak olmalı? | Dört | Üç | Altı
+? Neden matkap kullanılmamalı? | Ahşaba zarar verebilir | Vida küçük | Gürültülü
+! 2
+
+@ B2 | overheard | Mağazada telefon konuşması | Kadın neye karar veremiyor? | en-GB | normal | none
+A: I'm standing in front of them right now. The cheaper one is fine, but the expensive one is so much nicer.
+A: No, I know we said we'd stick to the budget. But we'll have this sofa for ten years.
+A: Okay, okay. I'll take a photo of both and send them to you. You decide.
+? Neye karar veremiyor? | Ucuz ve pahalı kanepe arasında | Renk | Teslimat günü
+? Sonunda ne yapıyor? | Fotoğraf gönderip karşı tarafa karar bıraktırıyor | Pahalıyı alıyor | Hiçbirini almıyor
+! 2

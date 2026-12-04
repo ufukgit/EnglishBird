@@ -11998,5 +11998,5400 @@
    "disputing": "B2",
    "recipes": "B2"
   }
+ },
+ {
+  "id": "LIS-SHP-010",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Ayakkabı numarası",
+  "task": "Hangi numara, hangi renk?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I try these shoes, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. What size?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Size nine."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Here you go. Black or brown?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Brown, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç numara?",
+    "options": [
+     "9",
+     "5",
+     "10"
+    ]
+   },
+   {
+    "q": "Hangi renk?",
+    "options": [
+     "Kahverengi",
+     "Siyah",
+     "Beyaz"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-011",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Tişört fiyatı",
+  "task": "Tişört ne kadar?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Excuse me, how much is this T-shirt?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's fifteen dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And the blue one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The blue one is twelve."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, I'll take the blue one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mavi tişört ne kadar?",
+    "options": [
+     "12 dolar",
+     "15 dolar",
+     "20 dolar"
+    ]
+   },
+   {
+    "q": "Hangisini aldı?",
+    "options": [
+     "Mavi olanı",
+     "Beyaz olanı",
+     "İkisini de"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-012",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Çiçekçi",
+  "task": "Kaç çiçek, ne renk?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello. I'd like some flowers, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Roses or tulips?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Red roses. Six, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Six red roses. That's nine pounds."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne aldı?",
+    "options": [
+     "Kırmızı gül",
+     "Lale",
+     "Beyaz gül"
+    ]
+   },
+   {
+    "q": "Kaç tane?",
+    "options": [
+     "Altı",
+     "Dokuz",
+     "On"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "tulips": "B2",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-013",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kasada poşet",
+  "task": "Kart mı nakit mi?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's seven dollars, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Can I pay by card?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, of course."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "And can I have a bag?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sure. Here you are."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl ödedi?",
+    "options": [
+     "Kartla",
+     "Nakit",
+     "Telefonla"
+    ]
+   },
+   {
+    "q": "Ne istedi?",
+    "options": [
+     "Poşet",
+     "Fiş",
+     "İndirim"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-014",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kitapçıda",
+  "task": "Ne arıyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you have English books for children?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, they're over there, next to the window."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you. Are they expensive?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, they're five dollars each."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne arıyor?",
+    "options": [
+     "Çocuk kitapları",
+     "Sözlük",
+     "Dergi"
+    ]
+   },
+   {
+    "q": "Kitaplar nerede?",
+    "options": [
+     "Pencerenin yanında",
+     "Kasanın arkasında",
+     "Üst katta"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-015",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Şemsiye",
+  "task": "Neden şemsiye alıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's raining! Do you sell umbrellas?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes. This one is eight pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do you have a small one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, this one. Five pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Great, thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Küçük şemsiye ne kadar?",
+    "options": [
+     "5 sterlin",
+     "8 sterlin",
+     "3 sterlin"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-016",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hediye",
+  "task": "Kime hediye, ne alıyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I need a present for my mum."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "How about this scarf? It's very soft."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh, it's nice. Do you have it in green?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, here it is."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hediye kime?",
+    "options": [
+     "Annesine",
+     "Babasına",
+     "Kız kardeşine"
+    ]
+   },
+   {
+    "q": "Hangi renk istiyor?",
+    "options": [
+     "Yeşil",
+     "Mavi",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-017",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Mağazada kayıp çocuk",
+  "task": "Çocuk nerede bekliyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Attention, please. We have a little boy called Sam at the information desk."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "He's five years old and he has a red jacket."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sam's parents, please come to the information desk on the ground floor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çocuğun adı?",
+    "options": [
+     "Sam",
+     "Sami",
+     "Tom"
+    ]
+   },
+   {
+    "q": "Çocuk nerede?",
+    "options": [
+     "Zemin kattaki danışmada",
+     "Kasada",
+     "Oyuncak reyonunda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "sam": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-018",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Telefon kılıfı",
+  "task": "Hangi telefon için?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi. Do you have a case for this phone?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Let me see. Yes, we have black and pink."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Black, please. How much?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Ten dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi renk?",
+    "options": [
+     "Siyah",
+     "Pembe",
+     "Mavi"
+    ]
+   },
+   {
+    "q": "Ne kadar?",
+    "options": [
+     "10 dolar",
+     "20 dolar",
+     "12 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-019",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kasada sıra",
+  "task": "Hangi kasa açık?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, is this till open?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sorry, no. Please go to till number four."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Number four? Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi kasaya gitmeli?",
+    "options": [
+     "4",
+     "14",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-020",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Gözlükçü",
+  "task": "Ne alıyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you sell sunglasses?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, they're on this side."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I like these. Can I try them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course. There's a mirror here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne alıyor?",
+    "options": [
+     "Güneş gözlüğü",
+     "Numaralı gözlük",
+     "Şapka"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-021",
+  "domain": "shopping",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Market açık mı",
+  "task": "Market saat kaçta kapanıyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What time do you close today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We close at nine."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "And tomorrow? It's Sunday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Tomorrow we open at ten and close at six."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bugün saat kaçta kapanıyor?",
+    "options": [
+     "9",
+     "6",
+     "10"
+    ]
+   },
+   {
+    "q": "Pazar günü saat kaçta açılıyor?",
+    "options": [
+     "10",
+     "9",
+     "8"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-022",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kıyafet değiştirme",
+  "task": "Neden değiştiriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I bought this jumper yesterday, but it's too small."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Have you got the receipt?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, here it is."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Would you like a bigger size or your money back?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A bigger size, please. A large."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kazak küçük",
+     "Kazak yırtık",
+     "Rengi kötü"
+    ]
+   },
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Daha büyük beden",
+     "Para iadesi",
+     "Başka renk"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "jumper": "B1",
+   "bigger": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-023",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Elektronik mağazası",
+  "task": "Hangi kulaklık, neden?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm looking for some headphones for running."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "These wireless ones are popular. They don't fall out."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How long does the battery last?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "About eight hours. And they're waterproof."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sounds good. How much are they?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Fifty-nine ninety-nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne için kulaklık?",
+    "options": [
+     "Koşu için",
+     "Uçak için",
+     "Oyun için"
+    ]
+   },
+   {
+    "q": "Pil ne kadar dayanıyor?",
+    "options": [
+     "8 saat",
+     "18 saat",
+     "5 saat"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "wireless": "?",
+   "waterproof": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-024",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "İndirimli ceket",
+  "task": "Ne kadar indirim?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is this jacket in the sale?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, everything on this rail is thirty percent off."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So how much is it now?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It was a hundred, so now it's seventy dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Great. Do you have it in medium?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "İndirim ne kadar?",
+    "options": [
+     "Yüzde 30",
+     "Yüzde 13",
+     "Yüzde 50"
+    ]
+   },
+   {
+    "q": "Ceketin yeni fiyatı?",
+    "options": [
+     "70 dolar",
+     "100 dolar",
+     "30 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "rail": "B1",
+   "percent": "B1",
+   "medium": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-025",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Siparişin hazır",
+  "task": "Sipariş nereden, ne zamana kadar alınmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Garden World. Your order for the two plant pots is ready to collect."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can pick it up from the customer service desk any day this week."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're open until six, Monday to Saturday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please bring your order number. Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sipariş edilmiş?",
+    "options": [
+     "İki saksı",
+     "İki bitki",
+     "Bahçe masası"
+    ]
+   },
+   {
+    "q": "Ne getirmeli?",
+    "options": [
+     "Sipariş numarası",
+     "Kimlik",
+     "Fatura"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "pots": "B1",
+   "service": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-026",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Oyuncakçı",
+  "task": "Kaç yaş için oyuncak?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm looking for a present for my nephew. He's six."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What does he like?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Dinosaurs, cars, anything noisy."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Then how about this dinosaur? It walks and it roars."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Perfect. Does it need batteries?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, three AA batteries. They're not included."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yeğeni kaç yaşında?",
+    "options": [
+     "6",
+     "3",
+     "8"
+    ]
+   },
+   {
+    "q": "Pil dahil mi?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece biri"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "nephew": "B1",
+   "roars": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-027",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Markette tartı",
+  "task": "Sebze nasıl tartılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, how do I weigh these tomatoes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Put them on the scale and press the picture of the tomato."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh, and then?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It prints a sticker. Put it on the bag."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl tartılıyor?",
+    "options": [
+     "Teraziye koyup domates resmine basarak",
+     "Kasada",
+     "Görevliye vererek"
+    ]
+   },
+   {
+    "q": "Etiket nereye yapıştırılıyor?",
+    "options": [
+     "Poşete",
+     "Kasaya",
+     "Fişe"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "press": "B1",
+   "sticker": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-028",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Süpermarket kampanyası",
+  "task": "Hangi gün, ne indirimli?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Good morning, shoppers. Don't forget, every Tuesday is family day."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Get two pizzas for the price of one, and kids' snacks are half price."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You'll find all the offers at the front of the store."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kampanya hangi gün?",
+    "options": [
+     "Salı",
+     "Pazartesi",
+     "Cumartesi"
+    ]
+   },
+   {
+    "q": "Çocuk atıştırmalıkları?",
+    "options": [
+     "Yarı fiyat",
+     "Bedava",
+     "Yüzde 20 indirimli"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "shoppers": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-029",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bisiklet dükkânı",
+  "task": "Bisiklete ne olmuş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, my tyre's flat. Can you fix it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sure. Leave it with me. It'll be ready in about an hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How much will it cost?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Twelve pounds, including the new inner tube."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Lastik inik",
+     "Fren bozuk",
+     "Zincir koptu"
+    ]
+   },
+   {
+    "q": "Ne zaman hazır?",
+    "options": [
+     "Yaklaşık bir saatte",
+     "Yarın",
+     "Hemen"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "tyre": "?",
+   "pounds": "B1",
+   "including": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-030",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Online sipariş takibi",
+  "task": "Paket nerede?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I'm calling about my order. It was supposed to arrive yesterday."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Can I have the order number, please?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It's B-four-seven-two-nine."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Thank you. It's at the local depot. It'll arrive tomorrow before one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Paket şimdi nerede?",
+    "options": [
+     "Yerel depoda",
+     "Yolda",
+     "Gümrükte"
+    ]
+   },
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "Yarın saat 1'den önce",
+     "Bugün",
+     "Gelecek hafta"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "supposed": "B1",
+   "depot": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-031",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kuru temizleme",
+  "task": "Ne zaman hazır olacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd like to get this suit cleaned, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. Do you need it quickly?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I need it for a wedding on Saturday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It'll be ready on Thursday afternoon. That's eighteen dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden lazım?",
+    "options": [
+     "Düğün için",
+     "İş görüşmesi için",
+     "Tiyatro için"
+    ]
+   },
+   {
+    "q": "Ne zaman hazır?",
+    "options": [
+     "Perşembe öğleden sonra",
+     "Cumartesi",
+     "Cuma sabahı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-032",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Beden kabini",
+  "task": "Kaç parça alabilir?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can I try these on?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "How many items have you got?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Five."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sorry, you can only take four in at a time. I'll keep this one for you here."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En fazla kaç parça?",
+    "options": [
+     "Dört",
+     "Beş",
+     "Üç"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-033",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kırtasiye",
+  "task": "Ne lazım?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I need some things for school. Two notebooks and a pack of pens."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Blue or black pens?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Blue. And do you have a calculator?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, this one is eight ninety-nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç defter?",
+    "options": [
+     "İki",
+     "Bir",
+     "Dört"
+    ]
+   },
+   {
+    "q": "Hesap makinesi ne kadar?",
+    "options": [
+     "8,99 sterlin",
+     "9,80 sterlin",
+     "18,99 sterlin"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "calculator": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-034",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Pazar yerinde pazarlık",
+  "task": "Son fiyat ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much is this bag?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Forty dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's a bit expensive. Thirty?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thirty-five, and that's my best price."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, thirty-five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk fiyat neydi?",
+    "options": [
+     "40 dolar",
+     "35 dolar",
+     "30 dolar"
+    ]
+   },
+   {
+    "q": "Kaça anlaştılar?",
+    "options": [
+     "35 dolar",
+     "30 dolar",
+     "40 dolar"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-035",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Mobilya teslimatı",
+  "task": "Ne zaman teslim?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "When can you deliver the sofa?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We deliver on Tuesdays and Fridays."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Friday is better. Morning or afternoon?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We can't choose the time, sorry. But we'll text you an hour before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi gün teslim?",
+    "options": [
+     "Cuma",
+     "Salı",
+     "Çarşamba"
+    ]
+   },
+   {
+    "q": "Saat nasıl öğrenilecek?",
+    "options": [
+     "Bir saat önce mesaj gelecek",
+     "Saat seçilir",
+     "Sabah aranır"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "deliver": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-036",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Kütüphane kitabı",
+  "task": "Ne yapmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Westfield Library. The book you reserved is now available."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'll keep it for you for seven days."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can collect it from the front desk with your library card."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kitap kaç gün bekletilecek?",
+    "options": [
+     "Yedi",
+     "On dört",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Ne gerekli?",
+    "options": [
+     "Kütüphane kartı",
+     "Kimlik",
+     "Para"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reserved": "B1",
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-037",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hediye paketi",
+  "task": "Paket yapılıyor mu?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Could you gift-wrap this for me?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. It's two dollars for the wrapping."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's fine. Can you take the price off too?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course. Would you like a card with it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No, thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Paketleme ücreti?",
+    "options": [
+     "2 dolar",
+     "Ücretsiz",
+     "5 dolar"
+    ]
+   },
+   {
+    "q": "Neyi çıkarmasını istedi?",
+    "options": [
+     "Fiyat etiketini",
+     "Kutuyu",
+     "Kartı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gift-wrap": "B1",
+   "wrapping": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-038",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Market reyonunda yardım",
+  "task": "Ürün bitmiş mi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Excuse me, are there any more of these yogurts?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Sorry, we're out of stock. The next delivery is tomorrow morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Oh no. Is there something similar?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "These ones are nearly the same, and they're on offer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yoğurt ne zaman gelecek?",
+    "options": [
+     "Yarın sabah",
+     "Bu akşam",
+     "Haftaya"
+    ]
+   },
+   {
+    "q": "Görevli ne öneriyor?",
+    "options": [
+     "İndirimdeki benzer yoğurdu",
+     "Başka marketi",
+     "Beklemeyi"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stock": "B2",
+   "delivery": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-039",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kasada fazla para",
+  "task": "Ne hata oldu?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Here's your change. Seven dollars."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sorry, I gave you a fifty, not a twenty."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh, let me check. You're right. I'm so sorry. Here's another thirty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri ne vermişti?",
+    "options": [
+     "50 dolar",
+     "20 dolar",
+     "30 dolar"
+    ]
+   },
+   {
+    "q": "Kasiyer kaç dolar daha verdi?",
+    "options": [
+     "30",
+     "20",
+     "7"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-040",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Parfüm",
+  "task": "Kime, nasıl bir koku?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm looking for a perfume for my wife. Something fresh, not too sweet."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Try this one. It's lemon and green tea."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Mm, that's nice. How much is the small bottle?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Forty-five pounds for fifty millilitres."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl bir koku istiyor?",
+    "options": [
+     "Ferah, çok tatlı olmayan",
+     "Ağır",
+     "Çiçeksi"
+    ]
+   },
+   {
+    "q": "Küçük şişe kaç mililitre?",
+    "options": [
+     "50",
+     "15",
+     "45"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "pounds": "B1",
+   "millilitres": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-041",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sadakat puanı",
+  "task": "Puanla ne yapılabilir?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You've got enough points for a five-dollar voucher. Would you like to use it today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, please!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay, so your total is now twenty-three fifty."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Great. Can I still collect points on this shop?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Yes, you'll get points on the full amount."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kupon ne kadar?",
+    "options": [
+     "5 dolar",
+     "23,50 dolar",
+     "10 dolar"
+    ]
+   },
+   {
+    "q": "Kalan tutar?",
+    "options": [
+     "23,50 dolar",
+     "28,50 dolar",
+     "18,50 dolar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "voucher": "?",
+   "total": "B1",
+   "amount": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-042",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Bozuk ürün iadesi",
+  "task": "Ne bozuk, ne oluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I bought this kettle three weeks ago and it's stopped working."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry to hear that. Does it turn on at all?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The light comes on, but it doesn't heat the water."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's still under guarantee, so we can replace it or give you a refund. Which would you prefer?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A replacement, please. But a different model, if that's okay."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Su ısıtıcı suyu ısıtmıyor",
+     "Işığı yanmıyor",
+     "Su sızdırıyor"
+    ]
+   },
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Farklı model ile değişim",
+     "Para iadesi",
+     "Tamir"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "kettle": "B1",
+   "working": "B1",
+   "guarantee": "B1",
+   "refund": "B1",
+   "replacement": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-043",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefon tarifesi",
+  "task": "Hangi paketi seçiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm looking for a new phone plan. I use a lot of data, but I hardly ever call."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then the unlimited data plan is probably best. It's forty dollars a month."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there a contract?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Twelve months, or you can go month-to-month for five dollars more."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'll go month-to-month. I might move abroad next year."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl bir paket istiyor?",
+    "options": [
+     "Çok internet, az arama",
+     "Çok arama",
+     "Yurt dışı paketi"
+    ]
+   },
+   {
+    "q": "Neden sözleşmesiz seçiyor?",
+    "options": [
+     "Gelecek yıl yurt dışına taşınabilir",
+     "Ucuz",
+     "Telefonu değiştirecek"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "data": "B2",
+   "unlimited": "B2",
+   "contract": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-044",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Mağazadan randevu",
+  "task": "Ne için randevu, neler getirmeli?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, this is Neha from Bright Kitchens. I'm calling to confirm your design appointment on Saturday at eleven."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It'll take about an hour and a half."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you can, please bring measurements of your kitchen and a few photos."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you need to change the time, just reply to the text we sent you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Randevu ne için?",
+    "options": [
+     "Mutfak tasarımı",
+     "Mobilya teslimatı",
+     "Tamir"
+    ]
+   },
+   {
+    "q": "Ne kadar sürecek?",
+    "options": [
+     "Bir buçuk saat",
+     "Bir saat",
+     "İki saat"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "confirm": "B1",
+   "measurements": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-045",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Boş raflar",
+  "task": "Market neden boş?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Why is the shop so empty? There's no bread, no milk, nothing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The storm closed the main road. The trucks couldn't get through yesterday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When's the next delivery?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "They're saying tomorrow, if the road's open. People panic-bought everything."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Market neden boş?",
+    "options": [
+     "Fırtına yolu kapattı",
+     "Grev var",
+     "Market kapanıyor"
+    ]
+   },
+   {
+    "q": "Sonraki teslimat?",
+    "options": [
+     "Yol açılırsa yarın",
+     "Bugün akşam",
+     "Gelecek hafta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "main": "B1",
+   "delivery": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-046",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Fotoğraf makinesi seçimi",
+  "task": "Satıcı neyi öneriyor, neden?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I want a camera for travelling, but I don't want anything heavy."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Have you thought about just using your phone? The new ones are excellent."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've tried, but the zoom isn't good enough. I like photographing birds."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then I'd go for this compact one. It's got a thirty-times zoom and it fits in your pocket."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden telefon yetmiyor?",
+    "options": [
+     "Yakınlaştırma yetersiz",
+     "Pil az",
+     "Ekran küçük"
+    ]
+   },
+   {
+    "q": "Ne fotoğraflamayı seviyor?",
+    "options": [
+     "Kuşları",
+     "Binaları",
+     "İnsanları"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "zoom": "B2",
+   "compact": "?",
+   "thirty-times": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-047",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Fiyat garantisi",
+  "task": "Ne istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I bought this TV here last week for six hundred, and now I see it online for five hundred and fifty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We do have a price match policy. Is it on our website or another store?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your own website."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then we'll refund the difference. I just need your receipt and the card you paid with."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fiyat farkı ne kadar?",
+    "options": [
+     "50 dolar",
+     "100 dolar",
+     "150 dolar"
+    ]
+   },
+   {
+    "q": "Ne gerekiyor?",
+    "options": [
+     "Fiş ve ödeme yapılan kart",
+     "Kimlik",
+     "Kutu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "policy": "B1",
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-048",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Alışveriş merkezi",
+  "task": "Ne değişiyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Welcome to Harbour Shopping Centre."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please note that the car park on level two is closed for repairs until Friday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Extra parking is available on level four, and the first three hours are free."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Late-night shopping is on Thursday, with most stores open until nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi otopark kapalı?",
+    "options": [
+     "2. kat",
+     "4. kat",
+     "3. kat"
+    ]
+   },
+   {
+    "q": "Kaç saat ücretsiz?",
+    "options": [
+     "İlk 3 saat",
+     "İlk 2 saat",
+     "Tüm gün"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "parking": "B1",
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-049",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İkinci el satış",
+  "task": "Fiyatta anlaşıyorlar mı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I'm calling about the bike you're selling online. Is it still available?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, it is. It's only a year old."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Has it got any problems?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The back light doesn't work, but that's all. Everything else is fine."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Would you take a hundred and twenty?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I said one fifty in the ad. Let's say one thirty-five and it's yours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bisikletin sorunu?",
+    "options": [
+     "Arka lambası çalışmıyor",
+     "Freni bozuk",
+     "Lastiği eski"
+    ]
+   },
+   {
+    "q": "Satıcının son teklifi?",
+    "options": [
+     "135",
+     "120",
+     "150"
+    ]
+   }
+  ],
+  "dictation": 5,
+  "vocab": {
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-050",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kitap önerisi",
+  "task": "Satıcı ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've just finished a really good crime novel and I want something similar."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Which one did you read?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It was set in a small Scottish town, with a detective who's always in trouble."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then you'll love this series. It's got the same kind of atmosphere, and there are six books."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne tür kitap okumuş?",
+    "options": [
+     "Polisiye roman",
+     "Tarih kitabı",
+     "Bilim kurgu"
+    ]
+   },
+   {
+    "q": "Önerilen seride kaç kitap var?",
+    "options": [
+     "Altı",
+     "Üç",
+     "On"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "detective": "B1",
+   "series": "B1",
+   "atmosphere": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-051",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Kıyafet mağazasında arkadaşlar",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What do you think? Honestly."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Honestly? The color's great on you, but it's a bit tight around the shoulders."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I know. They don't have the next size up."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Maybe check online? Sometimes they have more sizes there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Omuzlardan dar",
+     "Renk kötü",
+     "Çok uzun"
+    ]
+   },
+   {
+    "q": "B ne öneriyor?",
+    "options": [
+     "Internetten bakmayı",
+     "Başka renk",
+     "Başka mağaza"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "honestly": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-052",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Mağaza kartı başvurusu",
+  "task": "Kasiyer ne öneriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Would you like to open a store card today? You'd get fifteen percent off this purchase."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What's the catch?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's no annual fee, but the interest rate is quite high if you don't pay it off each month."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thanks, but I think I'll pass."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kart açarsa ne kadar indirim?",
+    "options": [
+     "Yüzde 15",
+     "Yüzde 5",
+     "Yüzde 50"
+    ]
+   },
+   {
+    "q": "Dezavantaj ne?",
+    "options": [
+     "Faizi yüksek",
+     "Yıllık ücret var",
+     "Sadece burada geçerli"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "percent": "B1",
+   "purchase": "B2",
+   "annual": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-053",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ofis malzemesi siparişi",
+  "task": "Ne sipariş ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm putting in the stationery order. Do we need anything apart from paper?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "We're nearly out of printer ink. The black one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay. Anything else?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sticky notes, and maybe a new stapler. Ours keeps jamming."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi bitmek üzere?",
+    "options": [
+     "Siyah yazıcı mürekkebi",
+     "Kâğıt",
+     "Kalem"
+    ]
+   },
+   {
+    "q": "Zımbanın sorunu?",
+    "options": [
+     "Sürekli sıkışıyor",
+     "Kayıp",
+     "Kırık"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "stationery": "?",
+   "ink": "B1",
+   "sticky": "B1",
+   "stapler": "C1"
+  }
+ },
+ {
+  "id": "LIS-SHP-054",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İnternetten aldığı elbise",
+  "task": "Neden iade ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd like to return this dress I ordered online."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. What's the reason for the return?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The color looked completely different on the website. It's much darker in real life."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That happens sometimes. You can return it here, or send it back for free by mail."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Here's easier."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iade ediyor?",
+    "options": [
+     "Renk sitedekinden farklı",
+     "Beden küçük",
+     "Yırtık"
+    ]
+   },
+   {
+    "q": "Nasıl iade ediyor?",
+    "options": [
+     "Mağazada",
+     "Posta ile",
+     "İade etmiyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "completely": "B1",
+   "sometimes": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-055",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Tamir edilen saat",
+  "task": "Ne bulundu, maliyet ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Good afternoon, this is Ravi from Time & Co. about the watch you left with us."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It's not just the battery, I'm afraid. One of the small parts inside is broken."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We can order a new one, which would cost about sixty dollars and take two weeks."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Please let us know if you'd like us to go ahead."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "İçteki küçük bir parça kırık",
+     "Sadece pil",
+     "Kayış kopmuş"
+    ]
+   },
+   {
+    "q": "Ne kadar sürecek?",
+    "options": [
+     "İki hafta",
+     "İki gün",
+     "Bir hafta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-056",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Kargo şirketi",
+  "task": "Teslimatı değiştirmek için ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for calling Swift Parcels."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you've missed a delivery and want to arrange a new date, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To have your parcel left with a neighbour or in a safe place, please use our website or app."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To report a damaged parcel, press three. For anything else, press zero to speak to an adviser."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yeni teslim tarihi için?",
+    "options": [
+     "1'e basmak",
+     "3'e basmak",
+     "0'a basmak"
+    ]
+   },
+   {
+    "q": "Komşuya bırakmak için?",
+    "options": [
+     "Web sitesi veya uygulama",
+     "1'e basmak",
+     "Danışman"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "delivery": "B1",
+   "arrange": "B1",
+   "press": "B1",
+   "parcel": "B1",
+   "app": "?",
+   "damaged": "B1",
+   "zero": "?",
+   "adviser": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-057",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Self servis kasa",
+  "task": "Sorun olursa ne yapılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Scan each item and place it in the bagging area."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you're using your own bags, press \"I have my own bag\" before you start."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If the machine says \"unexpected item\", don't move anything. A member of staff will come and help."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "When you've finished, press \"Pay\" and choose card or cash."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kendi poşetini kullanıyorsan?",
+    "options": [
+     "Başlamadan önce tuşa bas",
+     "Kasiyere söyle",
+     "Poşeti tart"
+    ]
+   },
+   {
+    "q": "\"Beklenmeyen ürün\" uyarısında?",
+    "options": [
+     "Hiçbir şeyi oynatma, görevliyi bekle",
+     "Ürünü tekrar okut",
+     "Poşeti boşalt"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "scan": "B1",
+   "press": "B1",
+   "unexpected": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-058",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Mobilyada hasar",
+  "task": "Ne yapılacak?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, the table you delivered this morning has a big scratch on top."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh, I'm sorry. Did you sign for it as damaged?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No, it was wrapped up. I only saw it when I opened it."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's okay. Could you send us a photo? We'll either send a new table or give you twenty percent off if you keep it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Masanın üstünde büyük çizik",
+     "Ayağı kırık",
+     "Yanlış renk"
+    ]
+   },
+   {
+    "q": "Seçenekler neler?",
+    "options": [
+     "Yeni masa veya yüzde 20 indirim",
+     "Para iadesi",
+     "Tamir"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "delivered": "B1",
+   "scratch": "B1",
+   "damaged": "B1",
+   "wrapped": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-059",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Gözlük reçetesi",
+  "task": "Ne kadar sürecek?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "These are the frames I'd like, with my new prescription."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Great choice. Would you like the anti-glare coating? It's helpful if you work on a computer."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much extra is that?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Twenty-five dollars. And they'll be ready in about ten days."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, yes, add it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaplama ne için faydalı?",
+    "options": [
+     "Bilgisayarda çalışmak",
+     "Güneş",
+     "Spor"
+    ]
+   },
+   {
+    "q": "Ne zaman hazır olacak?",
+    "options": [
+     "Yaklaşık 10 gün",
+     "2 gün",
+     "1 ay"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "prescription": "B1",
+   "anti-glare": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-060",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Online mı mağaza mı",
+  "task": "Kim hangisini tercih ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I buy almost everything online now. It's cheaper and I don't have to leave the house."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Not me. I like to touch things before I buy them, especially clothes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But you can just return them."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure, but that's so much hassle. And I like supporting the shops on my street."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden mağazayı seviyor?",
+    "options": [
+     "Ürünlere dokunmak ve yerel dükkânları desteklemek",
+     "Ucuz",
+     "Hızlı"
+    ]
+   },
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Ucuz ve evden çıkmaya gerek yok",
+     "Kalite iyi",
+     "İade kolay değil"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "hassle": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-061",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Market kartındaki hata",
+  "task": "Ne olmuş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've just checked my receipt, and you've charged me for two packs of chicken, but I only bought one."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Let me have a look. Oh yes, it's been scanned twice."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can you refund it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. I'll put it back on your card. It might take three to five days to appear."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hata ne?",
+    "options": [
+     "Tavuk iki kez okutulmuş",
+     "Fiyat yanlış",
+     "İndirim yapılmamış"
+    ]
+   },
+   {
+    "q": "İade ne zaman görünür?",
+    "options": [
+     "3–5 gün içinde",
+     "Hemen",
+     "Bir ay sonra"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "charged": "B1",
+   "scanned": "B1",
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-062",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Bahçe merkezi",
+  "task": "Ne tavsiye ediliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I want some plants for my balcony, but it doesn't get much sun."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Then I'd avoid anything flowering. Ferns would be happy there, and these ivies."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do they need much water?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Not much. Once a week is fine, a bit more in summer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Balkonun özelliği?",
+    "options": [
+     "Fazla güneş almıyor",
+     "Çok rüzgârlı",
+     "Çok büyük"
+    ]
+   },
+   {
+    "q": "Ne sıklıkla sulanmalı?",
+    "options": [
+     "Haftada bir",
+     "Her gün",
+     "Ayda bir"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "ivies": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-063",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Kuaför iptali",
+  "task": "Ne istiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, this is Jess from Studio Nine. I'm really sorry, but your stylist is off sick tomorrow."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We can either move you to Mia at the same time, or book you in with Tom on Saturday morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Just give us a call back or reply to the text, whichever is easier."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden aradılar?",
+    "options": [
+     "Kuaför yarın hasta",
+     "Fiyat değişti",
+     "Salon kapalı"
+    ]
+   },
+   {
+    "q": "Seçeneklerden biri?",
+    "options": [
+     "Aynı saatte Mia",
+     "Pazartesi Tom",
+     "Para iadesi"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stylist": "B2",
+   "whichever": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-064",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Mağazada çocukla",
+  "task": "Ne pazarlığı yapılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Mom, can I get this?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "We came here for school shoes, not toys."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But I've been really good all week."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Okay, here's the deal. If you try on the shoes without complaining, you can choose one thing under five dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Deal!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden mağazadalar?",
+    "options": [
+     "Okul ayakkabısı almak için",
+     "Oyuncak almak için",
+     "Hediye için"
+    ]
+   },
+   {
+    "q": "Anlaşma ne?",
+    "options": [
+     "Ayakkabıları sızlanmadan denerse 5 dolar altı bir şey",
+     "Oyuncak alınmayacak",
+     "Ayakkabı almayacak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SHP-065",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Hatalı sipariş",
+  "task": "Ne oldu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Last month I ordered a small rug for my bedroom online. It was a really good price."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "When the box arrived, it was tiny. I mean, really tiny. It was a rug for a doll's house."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'd read \"ten by fifteen\" and assumed it meant feet, but it was centimetres."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I kept it, though. My niece loves it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sipariş etmişti?",
+    "options": [
+     "Küçük bir halı",
+     "Yatak",
+     "Oyuncak ev"
+    ]
+   },
+   {
+    "q": "Hata neydi?",
+    "options": [
+     "Ölçünün santimetre olduğunu fark etmemişti",
+     "Yanlış renk geldi",
+     "Paket kayboldu"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "rug": "B2",
+   "tiny": "B1",
+   "assumed": "B1",
+   "feet": "B1",
+   "niece": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-066",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Pil ve şarj aleti",
+  "task": "Ne alıyor, neden?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My laptop charger has stopped working. Do you sell them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "We do. Which model is your laptop?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm not sure. I've got a photo of the label, though."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Perfect. Ah, this one fits. The original is sixty pounds, or there's a cheaper one for thirty-five that works just as well."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The cheaper one, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne bozulmuş?",
+    "options": [
+     "Laptop şarj aleti",
+     "Telefon",
+     "Pil"
+    ]
+   },
+   {
+    "q": "Hangisini aldı?",
+    "options": [
+     "35 sterlinlik ucuz olanı",
+     "60 sterlinlik orijinal",
+     "Hiçbirini"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "laptop": "B2",
+   "charger": "B1",
+   "working": "B1",
+   "label": "B2",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-067",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "İade süresi geçmiş",
+  "task": "Mağaza ne teklif ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to return these boots. They're unworn, still in the box."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm afraid the receipt shows you bought them forty days ago. Our returns policy is thirty days."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know, I've been abroad for work. I really haven't worn them once."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I can't refund them, but since they're in perfect condition, I can offer you an exchange or store credit."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Store credit's fine. Thanks for being flexible."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Botlar ne zaman alınmış?",
+    "options": [
+     "40 gün önce",
+     "30 gün önce",
+     "14 gün önce"
+    ]
+   },
+   {
+    "q": "Ne teklif ediliyor?",
+    "options": [
+     "Değişim veya mağaza kredisi",
+     "Para iadesi",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "boots": "B1",
+   "unworn": "?",
+   "policy": "B1",
+   "refund": "B1",
+   "flexible": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-068",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Araba satıcısı",
+  "task": "Müşteri neden temkinli?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This one's a great deal. Low mileage, one previous owner, and I can knock a thousand off today only."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Today only? That always makes me nervous."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Well, the manager's offer ends at close of business."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'd still want my own mechanic to look at it before I sign anything."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Of course. But I can't promise it'll still be here tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then that's a risk I'll take."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Satıcı nasıl baskı yapıyor?",
+    "options": [
+     "İndirim sadece bugün geçerli diyerek",
+     "Fiyatı artırarak",
+     "Başka alıcı var diyerek"
+    ]
+   },
+   {
+    "q": "Müşteri ne istiyor?",
+    "options": [
+     "Kendi tamircisine kontrol ettirmek",
+     "Daha fazla indirim",
+     "Başka model"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "mileage": "?",
+   "previous": "B1",
+   "mechanic": "B1",
+   "risk": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-069",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Kredi kartı uyarısı",
+  "task": "Banka ne soruyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is an automated message from Coastal Bank's fraud team."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've noticed an unusual purchase on your card ending in four-seven-one-two: eight hundred and ninety dollars at an electronics store overseas."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you made this purchase, you don't need to do anything. If you don't recognise it, please call the number on the back of your card."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please note, we will never ask for your PIN over the phone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şüpheli harcama ne kadar?",
+    "options": [
+     "890 dolar",
+     "4712 dolar",
+     "89 dolar"
+    ]
+   },
+   {
+    "q": "Harcamayı tanımıyorsan?",
+    "options": [
+     "Kartın arkasındaki numarayı ara",
+     "Bu mesaja cevap ver",
+     "Hiçbir şey yapma"
+    ]
+   },
+   {
+    "q": "Banka asla ne istemez?",
+    "options": [
+     "Telefonda PIN",
+     "Kart numarası",
+     "Adres"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "automated": "C2",
+   "fraud": "B2",
+   "purchase": "B2",
+   "electronics": "B2",
+   "recognise": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-070",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Kara cuma",
+  "task": "Konuşmacılar neyi eleştiriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I refuse to buy anything on Black Friday now. Half those discounts aren't real."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What do you mean, not real?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Shops put the price up in October so the \"fifty percent off\" in November is just the normal price."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Some do, sure. But I got a genuine deal on a washing machine last year. You just have to check the price history."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Which most people don't do. That's what they're counting on."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın iddiası?",
+    "options": [
+     "İndirimlerin yarısı sahte",
+     "Ürünler kalitesiz",
+     "Mağazalar kalabalık"
+    ]
+   },
+   {
+    "q": "B'nin tavsiyesi?",
+    "options": [
+     "Fiyat geçmişine bakmak",
+     "Hiç alışveriş yapmamak",
+     "Erken gitmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "refuse": "B1",
+   "discounts": "B1",
+   "percent": "B1",
+   "genuine": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-071",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Mutfak tadilatı teklifi",
+  "task": "Müşteri neden memnun değil?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The quote you sent is about two thousand more than we discussed."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's because you chose the stone worktop rather than the laminate."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I asked about it, but I didn't actually choose it. I wanted to see both prices first."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ah, I see. My mistake. I'll send you two versions, one with each worktop, so you can compare."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fark neden oldu?",
+    "options": [
+     "Taş tezgâh eklenmiş",
+     "İşçilik pahalanmış",
+     "Yanlış ölçü"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "İki ayrı teklif gönderecek",
+     "İndirim yapacak",
+     "Laminat kullanacak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "quote": "B2",
+   "worktop": "?",
+   "laminate": "?",
+   "versions": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-072",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Mağaza düzeni",
+  "task": "Hangi değişiklik planlanıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sales data shows most customers never reach the back of the store. Our best margins are on the home section, and it's right at the back."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So we move home to the front?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Partly. I'd put a small home display near the entrance, with the full range still at the back. It draws people in."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What happens to the seasonal stuff that's there now?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It moves to the middle aisle, next to checkout. Impulse buys work best there anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Müşteriler mağazanın arkasına gitmiyor",
+     "Satışlar düşük",
+     "Personel az"
+    ]
+   },
+   {
+    "q": "Öneri ne?",
+    "options": [
+     "Girişe küçük ev ürünleri vitrini",
+     "Ev reyonunu kaldırmak",
+     "Mağazayı büyütmek"
+    ]
+   },
+   {
+    "q": "Mevsimlik ürünler nereye?",
+    "options": [
+     "Kasaların yanındaki orta koridora",
+     "Arkaya",
+     "Depoya"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "data": "B2",
+   "margins": "B2",
+   "seasonal": "B2",
+   "checkout": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-073",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefon şirketiyle",
+  "task": "Müşteri ne elde ediyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My contract ends this month, and I've seen a much cheaper deal with another network."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry to hear you're thinking of leaving. What's the offer you've seen?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Unlimited everything for thirty-five a month. I'm paying fifty-five with you."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let me see what I can do. I can match the thirty-five and add a free upgrade on your handset after twelve months."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. Put that in an email and you've got a deal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şu an ne kadar ödüyor?",
+    "options": [
+     "55 dolar",
+     "35 dolar",
+     "45 dolar"
+    ]
+   },
+   {
+    "q": "Şirketin teklifi?",
+    "options": [
+     "35 dolar ve 12 ay sonra telefon yenileme",
+     "Bedava ay",
+     "Yüzde 10 indirim"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "contract": "B2",
+   "network": "B1",
+   "unlimited": "B2",
+   "upgrade": "B2",
+   "handset": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-074",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Antikacıda pazarlık",
+  "task": "Satıcı neden fiyatı düşürmüyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This mirror's lovely, but four hundred's a bit steep. Would you consider three hundred?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I wish I could, but it's genuinely Victorian and the glass is original. That's rare."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There's a chip on the frame, though."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fair point. Three fifty, and I'll deliver it for free."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You've got yourself a deal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Satıcı neden değerli diyor?",
+    "options": [
+     "Viktorya dönemi ve camı orijinal",
+     "Yeni yapılmış",
+     "Ünlü birine ait"
+    ]
+   },
+   {
+    "q": "Son anlaşma?",
+    "options": [
+     "350 ve ücretsiz teslimat",
+     "300",
+     "400"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "steep": "B1",
+   "genuinely": "B2",
+   "rare": "B1",
+   "chip": "B2",
+   "deliver": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-075",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Kasada tartışma",
+  "task": "Neden gergin?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The sign says these are two for five, but you charged me six forty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The offer ended yesterday, ma'am. They just haven't taken the sign down."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's not my problem. If the sign's up, that's the price."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let me get my manager."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you. I'll wait."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri neden itiraz ediyor?",
+    "options": [
+     "Tabeladaki kampanya fiyatı uygulanmamış",
+     "Ürün bozuk",
+     "Para üstü eksik"
+    ]
+   },
+   {
+    "q": "Kasiyerin açıklaması?",
+    "options": [
+     "Kampanya dün bitti, tabela kaldırılmadı",
+     "Fiyat yanlış okutuldu",
+     "Sistem arızası"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "charged": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-076",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kiralık mı satın mı",
+  "task": "Satıcı neyi öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We're opening a small café. Should we buy the coffee machine or lease it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It depends on your cash flow. Buying is around nine thousand upfront. Leasing is two hundred and fifty a month, including servicing."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "So after three years, leasing costs about the same."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Right, but you don't own it at the end. On the other hand, if it breaks, it's our problem, not yours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Satın alma ne kadar?",
+    "options": [
+     "Yaklaşık 9.000",
+     "250",
+     "3.000"
+    ]
+   },
+   {
+    "q": "Kiralamanın avantajı?",
+    "options": [
+     "Bozulursa sorun şirketin",
+     "Sonunda makine senin",
+     "Daha ucuz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "opening": "B1",
+   "caf": "?",
+   "lease": "B2",
+   "flow": "B1",
+   "upfront": "?",
+   "including": "B1",
+   "servicing": "B1",
+   "leasing": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-077",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Hediye kartı sorunu",
+  "task": "Neden kart çalışmıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm trying to use this gift card, but it says the balance is zero."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let me check. It was activated two years ago, and it looks like it expired last month."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Nobody told me there was an expiry date. It was a present."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I understand. I'll talk to my supervisor, but we've extended expired cards before for good customers."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kart neden çalışmıyor?",
+    "options": [
+     "Süresi geçen ay dolmuş",
+     "Bakiyesi harcanmış",
+     "Sahte"
+    ]
+   },
+   {
+    "q": "Görevli ne yapacak?",
+    "options": [
+     "Amirine soracak",
+     "Hemen reddedecek",
+     "Yeni kart verecek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "trying": "C1",
+   "balance": "B1",
+   "zero": "?",
+   "activated": "?",
+   "expired": "C1",
+   "expiry": "?",
+   "supervisor": "B2",
+   "extended": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-078",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Mağaza taşınıyor",
+  "task": "Ne zaman, nereye taşınıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To all our loyal customers: after twenty-two years on Market Street, we're moving."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Our last day here will be Saturday the eighth. We'll reopen on Monday the seventeenth in the new Riverside development, opposite the station."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Everything in the current store will be forty percent off until we close, so it's a great time to pick up a bargain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mağaza kaç yıldır orada?",
+    "options": [
+     "22",
+     "17",
+     "8"
+    ]
+   },
+   {
+    "q": "Yeni mağaza ne zaman açılıyor?",
+    "options": [
+     "17'si pazartesi",
+     "8'i cumartesi",
+     "Gelecek ay"
+    ]
+   },
+   {
+    "q": "Yeni yer nerede?",
+    "options": [
+     "İstasyonun karşısında",
+     "Market Caddesi'nde",
+     "Şehir dışında"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "loyal": "B1",
+   "moving": "B2",
+   "eighth": "?",
+   "reopen": "?",
+   "seventeenth": "?",
+   "development": "B1",
+   "current": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-079",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Satın alma sonrası pişmanlık",
+  "task": "Ne hissediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So, you finally bought the electric bike. How do you like it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I love riding it. But I keep looking at the bank statement and feeling sick. Two thousand dollars!"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Think about how much you'll save on the bus, though."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I did the maths. It'll pay for itself in about eighteen months, if I use it every day."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then stop worrying and ride."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne aldı?",
+    "options": [
+     "Elektrikli bisiklet",
+     "Araba",
+     "Scooter"
+    ]
+   },
+   {
+    "q": "Kendini ne zaman amorti eder?",
+    "options": [
+     "Yaklaşık 18 ayda",
+     "2 yılda",
+     "8 ayda"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "riding": "B1",
+   "worrying": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-080",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yanlış ürün gönderilmiş",
+  "task": "Müşteri ne talep ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I ordered a grey sofa and you've delivered a green one. I've had to take the day off work for this."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm very sorry. I can arrange a collection and redelivery for next week."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That means another day off. Is there really no way to do it this week?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Let me speak to the warehouse. If they can swap it on Friday after five, would that work?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, that would be much better."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yanlış olan ne?",
+    "options": [
+     "Kanepenin rengi",
+     "Kanepenin boyu",
+     "Adres"
+    ]
+   },
+   {
+    "q": "Çözüm ne?",
+    "options": [
+     "Cuma saat 5'ten sonra değişim",
+     "Gelecek hafta",
+     "Para iadesi"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "delivered": "B1",
+   "arrange": "B1",
+   "redelivery": "?",
+   "means": "B2",
+   "warehouse": "?",
+   "swap": "C1"
+  }
+ },
+ {
+  "id": "LIS-SHP-081",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Mahalle dükkânı",
+  "task": "Dükkân sahibi neyden endişeli?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How's business since the supermarket opened down the road?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Honestly, it's hard. We've lost about a third of our customers."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What are you doing about it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "We can't beat them on price, so we're focusing on things they don't do. Home delivery for older people, and fresh bread from a local bakery every morning."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar müşteri kaybettiler?",
+    "options": [
+     "Üçte biri",
+     "Yarısı",
+     "Dörtte biri"
+    ]
+   },
+   {
+    "q": "Stratejileri ne?",
+    "options": [
+     "Süpermarketin yapmadığı hizmetler",
+     "Fiyat indirmek",
+     "Dükkânı kapatmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "honestly": "B1",
+   "beat": "B1",
+   "delivery": "B1",
+   "bakery": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-082",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Garanti dışı tamir",
+  "task": "Ne yapmaya karar veriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Your washing machine's motor has gone. The repair would be about three hundred dollars."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And a new machine?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Similar model, around five hundred. Honestly, at eight years old, I'd replace it. Something else will probably go soon."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's not what I wanted to hear, but I appreciate the honesty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tamir ne kadar?",
+    "options": [
+     "300 dolar",
+     "500 dolar",
+     "800 dolar"
+    ]
+   },
+   {
+    "q": "Teknisyenin tavsiyesi?",
+    "options": [
+     "Yenisini almak",
+     "Tamir ettirmek",
+     "Beklemek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "motor": "B1",
+   "honesty": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-083",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Alışveriş bağımlılığı",
+  "task": "Arkadaş ne öneriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think I need to stop online shopping. Another three parcels came today."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What did you buy?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's the thing. I can't even remember."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Try deleting your card details from the apps. It adds just enough effort that you stop and think."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's actually a good idea."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bugün kaç paket geldi?",
+    "options": [
+     "Üç",
+     "Beş",
+     "İki"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Uygulamalardan kart bilgilerini silmek",
+     "Bütçe yapmak",
+     "Telefonu kapatmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "parcels": "B1",
+   "deleting": "B1",
+   "apps": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-084",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Banka kart kaybı",
+  "task": "Kayıp kart için ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You're through to Northway Bank. If your card has been lost or stolen, press one now. You can also freeze your card instantly in our mobile app."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For questions about a recent payment, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For mortgages and loans, press three."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please be aware that we're experiencing high call volumes. Waiting times may be longer than usual."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kayıp kart için?",
+    "options": [
+     "1'e basmak veya uygulamadan dondurmak",
+     "2'ye basmak",
+     "3'e basmak"
+    ]
+   },
+   {
+    "q": "Bekleme süresi neden uzun?",
+    "options": [
+     "Çok fazla arama var",
+     "Sistem bakımda",
+     "Hafta sonu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "stolen": "?",
+   "press": "B1",
+   "instantly": "B2",
+   "app": "?",
+   "payment": "B2",
+   "mortgages": "B2",
+   "loans": "B2",
+   "aware": "B1",
+   "volumes": "B1",
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-085",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Aynı ceket",
+  "task": "Ne öğrendi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "A few years ago I saved for months to buy a designer jacket. Three hundred pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The first day I wore it to work, a colleague came in wearing the exact same one."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Except she'd got it from a supermarket for thirty pounds. Same factory, different label."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I still wear mine, but I've never paid for a label since."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ceket ne kadara alınmıştı?",
+    "options": [
+     "300 sterlin",
+     "30 sterlin",
+     "130 sterlin"
+    ]
+   },
+   {
+    "q": "İş arkadaşının ceketi nereden?",
+    "options": [
+     "Süpermarketten",
+     "Aynı markadan",
+     "İkinci elden"
+    ]
+   },
+   {
+    "q": "Çıkardığı ders?",
+    "options": [
+     "Marka için para ödememek",
+     "Hep ucuz almak",
+     "Ceket giymemek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "designer": "B1",
+   "pounds": "B1",
+   "colleague": "B2",
+   "exact": "B1",
+   "label": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-086",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "İkinci el moda",
+  "task": "Konuşmacıların ayrıldığı nokta ne?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Second-hand clothing apps are being sold as the sustainable answer to fast fashion. I'm not convinced."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Why not? Every item resold is one that isn't made from scratch."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In theory. In practice, a lot of people buy cheap new clothes precisely because they know they can resell them. It's become an excuse to consume more."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a behavioural problem, not a problem with resale itself."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe, but if the system encourages the behaviour, the distinction doesn't count for much."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın şüphesi?",
+    "options": [
+     "İkinci el uygulamaları daha fazla tüketime bahane oluyor",
+     "Kıyafetler kalitesiz",
+     "Fiyatlar yüksek"
+    ]
+   },
+   {
+    "q": "B'nin karşı argümanı?",
+    "options": [
+     "Sorun davranışta, ikinci el satışta değil",
+     "İkinci el pahalı",
+     "Moda önemsiz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "clothing": "B2",
+   "apps": "?",
+   "sustainable": "C1",
+   "convinced": "B2",
+   "resold": "?",
+   "scratch": "B1",
+   "theory": "B1",
+   "precisely": "B2",
+   "resell": "?",
+   "consume": "B1",
+   "behavioural": "?",
+   "resale": "?",
+   "distinction": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-087",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Tedarikçiyle pazarlık",
+  "task": "Müşteri neyi elde etmeye çalışıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We've been ordering from you for five years, and the volume's doubled. I think that should be reflected in the price."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It is. You're already on our second-tier discount."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Second tier was set when we were half the size. Your third tier starts at a volume we'll hit by spring."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "By spring. Not now."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "True. So here's my suggestion: move us to tier three now, and if we don't hit the volume by June, we'll pay the difference."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's... actually reasonable. I'll need to run it past finance."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri ne istiyor?",
+    "options": [
+     "Üçüncü kademe indirime şimdiden geçmek",
+     "Ücretsiz kargo",
+     "Daha uzun ödeme süresi"
+    ]
+   },
+   {
+    "q": "Garanti olarak ne öneriyor?",
+    "options": [
+     "Hacme ulaşmazlarsa farkı ödemeyi",
+     "Peşin ödemeyi",
+     "Sözleşmeyi uzatmayı"
+    ]
+   },
+   {
+    "q": "Satıcının tepkisi?",
+    "options": [
+     "Makul buluyor, finansa soracak",
+     "Reddediyor",
+     "Hemen kabul ediyor"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "volume": "B1",
+   "discount": "B1",
+   "reasonable": "B1",
+   "finance": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-088",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Online mağaza iadeleri",
+  "task": "Hangi ikilem tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Returns are now running at thirty-five percent on clothing. Free returns are killing our margins."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But every competitor offers them. If we start charging, conversion drops. We tested it last year."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm not suggesting charging everyone. What about free returns for loyalty members, and a small fee for everyone else?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That could work, as long as joining is free. Otherwise it just looks like a penalty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Giyimde iade oranı?",
+    "options": [
+     "Yüzde 35",
+     "Yüzde 15",
+     "Yüzde 53"
+    ]
+   },
+   {
+    "q": "B neden ücrete karşı?",
+    "options": [
+     "Rakipler ücretsiz, satışlar düşer",
+     "Müşteriler şikâyet eder",
+     "Yasak"
+    ]
+   },
+   {
+    "q": "Önerilen çözüm?",
+    "options": [
+     "Sadakat üyelerine ücretsiz, diğerlerine küçük ücret",
+     "Herkese ücret",
+     "İadeyi kaldırmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "percent": "B1",
+   "clothing": "B2",
+   "killing": "B1",
+   "margins": "B2",
+   "competitor": "B1",
+   "charging": "B1",
+   "conversion": "B2",
+   "loyalty": "B1",
+   "penalty": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-089",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Nakitsiz toplum",
+  "task": "Hangi risk vurgulanıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My local café stopped taking cash last month. Card only. I found it oddly upsetting."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Really? I haven't carried cash in years."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You and me, fine. But what about older people, or anyone who doesn't have a bank account? They're quietly being shut out."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's a fair point, though I suspect the café's thinking about security and the time it takes to count the till."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Of course, and individually it makes sense. It's the cumulative effect that worries me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi rahatsız edici buluyor?",
+    "options": [
+     "Kafenin nakit kabul etmemesi",
+     "Kart ücretleri",
+     "Fiyat artışı"
+    ]
+   },
+   {
+    "q": "Kimin dışlandığını düşünüyor?",
+    "options": [
+     "Yaşlılar ve banka hesabı olmayanlar",
+     "Turistler",
+     "Gençler"
+    ]
+   },
+   {
+    "q": "A'nın asıl endişesi?",
+    "options": [
+     "Tek tek mantıklı kararların toplu etkisi",
+     "Kafenin güvenliği",
+     "Kendi alışkanlığı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "caf": "?",
+   "oddly": "B2",
+   "suspect": "B1",
+   "security": "B1",
+   "individually": "B1",
+   "cumulative": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-090",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Lüks mağazada",
+  "task": "Satıcının ima ettiği ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Could I see the brown leather bag in the window?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. Just so you're aware, that particular piece is from the limited collection."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Meaning it's expensive."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Meaning there are only forty made worldwide. But yes, it's at the upper end of our range."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I appreciate the diplomacy. How much?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Four thousand two hundred."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Satıcı neden \"sınırlı koleksiyon\" diyor?",
+    "options": [
+     "Çok pahalı olduğunu kibarca belirtmek için",
+     "Satışta olmadığı için",
+     "İndirimde olduğu için"
+    ]
+   },
+   {
+    "q": "Dünyada kaç tane yapılmış?",
+    "options": [
+     "40",
+     "400",
+     "4.200"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "aware": "B1",
+   "particular": "B2",
+   "limited": "B1",
+   "upper": "B1",
+   "diplomacy": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-091",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Pazarlık kültürü",
+  "task": "Anlatıcının fark ettiği ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The first time I went to a market in Marrakech, I paid the first price I was offered for a lamp. The seller looked almost disappointed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A friend later explained that the haggling isn't just about money. It's a conversation, a bit of theatre, a way of getting to know each other."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "By skipping it, I'd been efficient, but slightly rude."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Now, when I'm somewhere like that, I slow down. I usually end up with better prices and much better stories."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Satıcı neden hayal kırıklığına uğramıştı?",
+    "options": [
+     "Pazarlık yapılmadığı için",
+     "Az para verildiği için",
+     "Lamba kırıldığı için"
+    ]
+   },
+   {
+    "q": "Pazarlık neyin parçası?",
+    "options": [
+     "Sohbet ve tanışma",
+     "Sadece para",
+     "Kural"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "seller": "B2",
+   "haggling": "C1",
+   "skipping": "B2",
+   "efficient": "B1",
+   "slightly": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-092",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Eksik teslimat ve muhasebe",
+  "task": "Kim neyi sorumlu tutuyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've been invoiced for two hundred units, but the warehouse only signed for one eighty."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Our driver's paperwork says two hundred were delivered."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Then either your driver or our warehouse made a mistake, and I'm not paying for twenty units we can't find."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm not asking you to, yet. Let me pull the loading records and the GPS log. If the pallet's missing, it's on us."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fark ne kadar?",
+    "options": [
+     "20 birim",
+     "200 birim",
+     "180 birim"
+    ]
+   },
+   {
+    "q": "Tedarikçi ne kontrol edecek?",
+    "options": [
+     "Yükleme kayıtları ve GPS kaydı",
+     "Faturayı",
+     "Depoyu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "invoiced": "C1",
+   "warehouse": "?",
+   "paperwork": "B2",
+   "delivered": "B1",
+   "log": "B1",
+   "pallet": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-093",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Abonelik ekonomisi",
+  "task": "Konuşmacılar neyi eleştiriyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I did an audit last weekend. I was paying for eleven subscriptions. Eleven! Three of them I'd forgotten existed."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's the business model, isn't it? Make it effortless to join and just slightly annoying to leave."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The worst one made me phone them during office hours to cancel. In this day and age."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's legislation coming, apparently. Cancelling will have to be as easy as signing up."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "About time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç aboneliği varmış?",
+    "options": [
+     "11",
+     "3",
+     "8"
+    ]
+   },
+   {
+    "q": "İş modeli ne?",
+    "options": [
+     "Katılmak kolay, ayrılmak zahmetli",
+     "Ucuz fiyat",
+     "Ücretsiz deneme"
+    ]
+   },
+   {
+    "q": "Yeni yasa ne getirecek?",
+    "options": [
+     "İptal, kayıt kadar kolay olacak",
+     "Fiyat sınırı",
+     "Abonelik yasağı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "audit": "B2",
+   "subscriptions": "?",
+   "forgotten": "?",
+   "effortless": "C1",
+   "slightly": "B1",
+   "cancel": "B1",
+   "legislation": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-094",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Müzayede evinden",
+  "task": "Mesajın amacı ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, this is Charlotte from Whitmore Auctions, returning your call about your grandmother's painting."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Our specialist has had a look at the photos, and while we can't confirm anything without seeing it in person, there are some features that suggest it could be rather more significant than you thought."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd strongly recommend not selling it privately in the meantime."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Could you bring it in on Tuesday or Wednesday? Our specialist will be in all day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uzman ne düşünüyor?",
+    "options": [
+     "Tablo düşünülenden daha değerli olabilir",
+     "Sahte",
+     "Değersiz"
+    ]
+   },
+   {
+    "q": "Ne tavsiye ediliyor?",
+    "options": [
+     "Şimdilik özel olarak satmamak",
+     "Hemen satmak",
+     "Sigorta yaptırmak"
+    ]
+   },
+   {
+    "q": "Ne zaman getirilmeli?",
+    "options": [
+     "Salı veya çarşamba",
+     "Pazartesi",
+     "Hafta sonu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "specialist": "B1",
+   "confirm": "B1",
+   "recommend": "B1",
+   "privately": "B2",
+   "meantime": "?"
+  }
+ },
+ {
+  "id": "LIS-SHP-095",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Mağaza müdürü ve çalışan",
+  "task": "Müdürün asıl mesajı ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Your sales numbers are the best on the floor, nobody's disputing that."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "But?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "But three customers this month have said they felt pressured. One returned everything the next day."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm just being enthusiastic."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I know you are. But a sale that comes back isn't a sale. I'd rather you sold a bit less and had people coming back because they want to."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müdür neden konuşuyor?",
+    "options": [
+     "Müşteriler baskı hissettiklerini söylemiş",
+     "Satışları düşük",
+     "Geç geliyor"
+    ]
+   },
+   {
+    "q": "Müdürün asıl mesajı?",
+    "options": [
+     "Daha az ama kalıcı satış",
+     "Daha çok satış",
+     "İşten çıkarma"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "disputing": "B2",
+   "enthusiastic": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-096",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Fiyat algısı",
+  "task": "Hangi psikolojik etki anlatılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Have you noticed the restaurant menus that have one absurdly expensive dish? A two-hundred-dollar steak?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Nobody orders it, surely."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's the point. It's not there to be ordered. It makes the eighty-dollar steak next to it look reasonable."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So it's an anchor."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Exactly. And once you see it, you see it everywhere. Phone plans, cars, even coffee sizes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pahalı yemeğin amacı?",
+    "options": [
+     "Diğer fiyatları makul göstermek",
+     "Satmak",
+     "Şefin reklamı"
+    ]
+   },
+   {
+    "q": "Bu etki nerelerde görülüyor?",
+    "options": [
+     "Telefon paketleri, arabalar, kahve boyları",
+     "Sadece restoranlar",
+     "Hiçbir yerde"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "absurdly": "B2",
+   "surely": "B1",
+   "reasonable": "B1",
+   "anchor": "B2"
+  }
+ },
+ {
+  "id": "LIS-SHP-097",
+  "domain": "shopping",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Mağaza zinciri ve sürdürülebilirlik",
+  "task": "Kim neye itiraz ediyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Removing plastic packaging from fruit and veg would be a strong message, and customers say they want it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Customers say a lot of things. Our trial store saw a twelve percent rise in food waste because produce went off faster."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then the problem is the trial design, not the idea. We need better storage, faster turnover."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Which costs money. I'm not against it, I just want a plan that doesn't trade one environmental problem for another."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Denemede ne oldu?",
+    "options": [
+     "Gıda israfı yüzde 12 arttı",
+     "Satışlar düştü",
+     "Müşteriler şikâyet etti"
+    ]
+   },
+   {
+    "q": "B'nin tutumu?",
+    "options": [
+     "Karşı değil ama başka bir çevre sorununa yol açmayan plan istiyor",
+     "Tamamen karşı",
+     "Hemen uygulanmalı diyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "removing": "B1",
+   "packaging": "B1",
+   "veg": "?",
+   "trial": "B2",
+   "percent": "B1",
+   "rise": "B1",
+   "waste": "B1",
+   "storage": "B1",
+   "turnover": "?",
+   "environmental": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-098",
+  "domain": "shopping",
+  "cefr": "A2",
+  "format": "overheard",
+  "title": "Markette çift",
+  "task": "Ne unuttular?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Did we get everything on the list?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I think so. Milk, bread, rice, onions..."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What about the eggs? We need them for the cake."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Oh no, I forgot. I'll go back. You wait in the queue."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne unutuldu?",
+    "options": [
+     "Yumurta",
+     "Süt",
+     "Soğan"
+    ]
+   },
+   {
+    "q": "Yumurta ne için?",
+    "options": [
+     "Kek için",
+     "Kahvaltı için",
+     "Komşu için"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "queue": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-099",
+  "domain": "shopping",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Ürün montajı",
+  "task": "Montaj nasıl yapılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Before you start, check that all the parts are in the box. There should be four legs, one top and a bag of screws."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Turn the top upside down on a soft surface, like a rug, so it doesn't get scratched."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Screw each leg into the corners by hand. Don't use a power drill, or you might damage the wood."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Turn the table over and you're done."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kutuda kaç ayak olmalı?",
+    "options": [
+     "Dört",
+     "Üç",
+     "Altı"
+    ]
+   },
+   {
+    "q": "Neden matkap kullanılmamalı?",
+    "options": [
+     "Ahşaba zarar verebilir",
+     "Vida küçük",
+     "Gürültülü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "upside": "?",
+   "surface": "B1",
+   "rug": "B2",
+   "scratched": "B1",
+   "damage": "B1"
+  }
+ },
+ {
+  "id": "LIS-SHP-100",
+  "domain": "shopping",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Mağazada telefon konuşması",
+  "task": "Kadın neye karar veremiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm standing in front of them right now. The cheaper one is fine, but the expensive one is so much nicer."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No, I know we said we'd stick to the budget. But we'll have this sofa for ten years."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay, okay. I'll take a photo of both and send them to you. You decide."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neye karar veremiyor?",
+    "options": [
+     "Ucuz ve pahalı kanepe arasında",
+     "Renk",
+     "Teslimat günü"
+    ]
+   },
+   {
+    "q": "Sonunda ne yapıyor?",
+    "options": [
+     "Fotoğraf gönderip karşı tarafa karar bıraktırıyor",
+     "Pahalıyı alıyor",
+     "Hiçbirini almıyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "standing": "C2",
+   "stick": "B1"
+  }
  }
 ]
