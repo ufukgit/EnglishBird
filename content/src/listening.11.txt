@@ -1,0 +1,830 @@
+# Dinleme metinleri — 11: services (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## services
+@ A1 | dialogue | Mektup göndermek | Nereye, ne kadar? | en-GB | slow | none
+A: I want to send this letter to Turkey, please.
+B: Okay. That's two pounds twenty.
+A: When will it arrive?
+B: In about five days.
+? Mektup nereye? | Türkiye | İngiltere | Almanya
+? Ne zaman varır? | Yaklaşık 5 gün | 2 gün | 2 hafta
+! 1
+
+@ A1 | dialogue | Saç kestirmek | Ne kadar kısa? | en-US | slow | none
+A: How would you like your hair today?
+B: Short, please. But not too short.
+A: Like this?
+B: Yes, that's good. Thank you.
+? Saçı nasıl istiyor? | Kısa ama çok kısa değil | Çok kısa | Uzun
+! 2
+
+@ A1 | dialogue | Bankada para çekmek | Ne kadar çekiyor? | en-IN | slow | none
+A: I want to take out some money, please.
+B(en-GB): How much?
+A: One hundred dollars.
+B(en-GB): Can I see your card and ID, please?
+? Ne kadar çekiyor? | 100 dolar | 1.000 dolar | 10 dolar
+? Ne istendi? | Kart ve kimlik | Pasaport | Fatura
+! 3
+
+@ A1 | dialogue | Kütüphane kartı | Kart için ne lazım? | en-AU | slow | none
+A: I want a library card, please.
+B: Sure. Do you have proof of address?
+A: Yes, here's my electricity bill.
+B: Great. Here's your card. You can take six books.
+? Ne gösterdi? | Elektrik faturası | Pasaport | Ehliyet
+? Kaç kitap alabilir? | Altı | Üç | On
+! 4
+
+@ A1 | dialogue | Ayakkabı tamiri | Ne zaman hazır? | en-GB | slow | street
+A: Can you fix these shoes?
+B: Yes. The heel is broken.
+A: When will they be ready?
+B: On Friday.
+? Ne bozuk? | Topuk | Bağcık | Taban
+? Ne zaman hazır? | Cuma | Perşembe | Yarın
+! 2
+
+@ A1 | dialogue | Kuru temizlemeci | Ne getirdi? | en-US | slow | none
+A: I'd like to clean this coat, please.
+B: Okay. It's twelve dollars.
+A: When can I pick it up?
+B: Tomorrow after three.
+? Ne getirdi? | Mont | Takım elbise | Elbise
+? Ne zaman alabilir? | Yarın 3'ten sonra | Bugün | Pazartesi
+! 1
+
+@ A1 | dialogue | Fotoğraf çektirmek | Ne için fotoğraf? | en-AU | slow | none
+A: I need passport photos, please.
+B(en-IN): Sure. Sit here and look at the camera.
+A: Can I smile?
+B(en-IN): No, sorry. No smile for passport photos.
+? Ne için? | Pasaport | Ehliyet | Öğrenci kartı
+? Gülümseyebilir mi? | Hayır | Evet | Biraz
+! 1
+
+@ A1 | dialogue | Postada paket | Paket ne kadar ağır? | en-IN | slow | none
+A: I have a parcel for Australia.
+B: Put it on the scale, please. It's two kilos.
+A: How much is it?
+B: Thirty-five dollars.
+? Paket nereye? | Avustralya | Amerika | Hindistan
+? Kaç kilo? | İki | Üç | Bir
+! 1
+
+@ A1 | dialogue | Telefon kontörü | Ne kadar yüklüyor? | en-GB | slow | none
+A: Can I top up my phone, please?
+B: How much?
+A: Twenty pounds.
+B: What's your number?
+? Ne kadar yükledi? | 20 sterlin | 10 sterlin | 12 sterlin
+! 3
+
+@ A1 | dialogue | Çilingir | Ne oldu? | en-US | slow | none
+A: Hello, I'm locked out of my house.
+B: Okay. What's the address?
+A: Fifteen Hill Street.
+B: I can be there in thirty minutes.
+? Adres? | 15 Hill Street | 50 Hill Street | 15 Mill Street
+? Çilingir ne zaman gelir? | 30 dakika | 13 dakika | 1 saat
+! 1
+
+@ A1 | announcement | Postane sırası | Ne yapmalı? | en-AU | slow | none
+A: Please take a number from the machine.
+A: Wait until your number is on the screen.
+A: Then go to the counter.
+? İlk ne yapmalı? | Makineden numara almak | Gişeye gitmek | Form doldurmak
+! 1
+
+@ A1 | dialogue | Veteriner | Köpeğin nesi var? | en-GB | slow | none
+A: My dog doesn't want to eat.
+B: How old is he?
+A: He's ten.
+B: Let me look at him. Open your mouth, boy.
+? Sorun ne? | Köpek yemek istemiyor | Köpek topallıyor | Köpek kusuyor
+? Köpek kaç yaşında? | On | İki | Beş
+! 1
+
+@ A2 | dialogue | Banka kartı kaybı | Ne yapılacak? | en-GB | normal | none
+A: I've lost my bank card. I think I left it in a shop.
+B: I'll cancel it now. Have you used it today?
+A: Only once, this morning, at the supermarket.
+B: Okay. Your new card will arrive in five working days.
+? Kart nerede kalmış olabilir? | Bir dükkânda | Evde | Otobüste
+? Yeni kart ne zaman? | 5 iş günü | 2 gün | 2 hafta
+! 4
+
+@ A2 | dialogue | Kuaförde renk | Ne istiyor? | en-AU | normal | none
+A: I'd like to change my hair color. Something lighter.
+B: How about a light brown with some blonde?
+A: How long does it take?
+B: About two hours. It's ninety-five dollars.
+? Ne istiyor? | Daha açık renk | Kısa saç | Kıvırcık saç
+? Ne kadar sürer? | Yaklaşık iki saat | Bir saat | Yarım saat
+! 1
+
+@ A2 | dialogue | Araba servisi | Araç ne zaman hazır? | en-US | normal | none
+A: I'd like to book my car in for a service.
+B: Sure. How about Monday morning?
+A: That's fine. How long does it take?
+B: About three hours. You can wait here or we can drive you to work.
+? Servis ne zaman? | Pazartesi sabahı | Salı | Cuma
+? Ne teklif ediliyor? | İşe bırakmak | Kiralık araba | İndirim
+! 4
+
+@ A2 | voicemail | Kütüphaneden gecikme | Ne yapmalı? | en-GB | normal | none
+A: Hello, this is Central Library. You have two books that are now one week late.
+A: The fine is twenty pence per book per day.
+A: Please return them as soon as possible, or renew them online.
+? Kitaplar ne kadar gecikmiş? | Bir hafta | Bir gün | Bir ay
+? Seçeneklerden biri? | Online yenilemek | Ceza ödememek | Telefonla aramak
+! 2
+
+@ A2 | dialogue | Postada form | Ne yazmalı? | en-IN | normal | none
+A: Do I need to fill in a form for this parcel?
+B: Yes, because it's going outside the EU. Write what's inside and the value.
+A: It's just two books. About thirty euros.
+B: Perfect. Write "gift" here, and sign at the bottom.
+? Neden form gerekli? | AB dışına gidiyor | Ağır | Değerli
+? Paketin içinde? | İki kitap | Kıyafet | Telefon
+! 2
+
+@ A2 | dialogue | Telefon dükkânı | Ekran tamiri ne kadar? | en-AU | normal | street
+A: My phone screen is cracked. Can you fix it?
+B(en-GB): Yes. For this model it's a hundred and twenty dollars.
+A: How long will it take?
+B(en-GB): About an hour. You can go for a coffee and come back.
+? Sorun ne? | Ekran çatlak | Pil bitiyor | Ses yok
+? Tamir ne kadar sürer? | Yaklaşık bir saat | Bir gün | Yarım saat
+! 1
+
+@ A2 | dialogue | Döviz kuru | Kur ne? | en-US | normal | none
+A: What's the exchange rate for euros today?
+B: One euro is one dollar and eight cents.
+A: Is there a fee?
+B: No fee if you change more than two hundred dollars.
+? Bir euro kaç dolar? | 1,08 | 1,80 | 1,18
+? Ne zaman ücret yok? | 200 dolardan fazlasında | Her zaman | Hiçbir zaman
+! 2
+
+@ A2 | dialogue | Dikiş tamiri | Ne yapılacak? | en-GB | normal | none
+A: These trousers are too long. Can you make them shorter?
+B: Of course. Put them on and I'll measure.
+A: About three centimetres shorter, I think.
+B: Okay. They'll be ready on Wednesday. Ten pounds.
+? Ne kadar kısalacak? | Yaklaşık 3 cm | 5 cm | 10 cm
+? Ne zaman hazır? | Çarşamba | Cuma | Yarın
+! 3
+
+@ A2 | announcement | Banka çalışma saatleri | Banka ne zaman açık? | en-AU | normal | none
+A: Thank you for banking with us.
+A: Our branch is open Monday to Friday from nine thirty to four, and Saturday from nine to twelve.
+A: You can use the cash machines outside twenty-four hours a day.
+? Cumartesi saatleri? | 9–12 | 9:30–4 | Kapalı
+? ATM ne zaman çalışır? | 24 saat | Sadece mesai saatinde | Hafta içi
+! 2
+
+@ A2 | dialogue | Belediye otopark izni | Ne lazım? | en-IN | normal | office
+A: I need a parking permit for my street.
+B: You'll need proof of address and your car registration document.
+A: How much is it?
+B: Sixty dollars a year. You can pay online too.
+? Ne gerekli? | Adres belgesi ve ruhsat | Ehliyet | Pasaport
+? Yıllık ücret? | 60 dolar | 16 dolar | 600 dolar
+! 2
+
+@ A2 | dialogue | Kayıp eşya bürosu | Ne kaybetti? | en-US | normal | station
+A: I lost my umbrella on the train yesterday.
+B: What color is it?
+A: Black, with a wooden handle.
+B: Let me check. Is this it?
+A: Yes! Thank you so much.
+? Ne kaybetti? | Şemsiye | Çanta | Telefon
+? Sapı nasıl? | Ahşap | Plastik | Metal
+! 3
+
+@ A2 | dialogue | Temizlik şirketi | Ne zaman gelecekler? | en-GB | normal | none
+A: I'd like a cleaner once a week, please. For three hours.
+B: That's fifteen pounds an hour. Which day is best?
+A: Thursdays, if possible.
+B: Thursday at ten is free. Do you have your own cleaning products?
+? Haftada kaç saat? | Üç | Bir | Beş
+? Hangi gün? | Perşembe | Salı | Cuma
+! 1
+
+@ A2 | voicemail | Araç muayenesi | Araba geçti mi? | en-AU | normal | none
+A: Hi, it's Steve from the garage. Your car passed its inspection.
+A: But one of the back tyres is quite worn, so you should change it soon.
+A: The car's ready. We're open until five thirty.
+? Araba geçti mi? | Evet | Hayır | Henüz değil
+? Ne değiştirilmeli? | Arka lastik | Ön lastik | Fren
+! 2
+
+@ A2 | dialogue | Kargo takip | Paket nerede? | en-IN | normal | none
+A: My parcel says "out for delivery", but it's eight pm.
+B(en-US): Our drivers work until nine. It should arrive before then.
+A: And if it doesn't?
+B(en-US): Then it'll come tomorrow morning. You'll get a text.
+? Sürücüler saat kaça kadar çalışır? | 21:00 | 20:00 | 18:00
+? Gelmezse? | Yarın sabah gelir | İade edilir | Depoda bekler
+! 2
+
+@ A2 | dialogue | Gözlükçüde ayar | Sorun ne? | en-US | normal | none
+A: My glasses keep falling down my nose.
+B: Let me adjust them. They're a bit loose.
+A: Is there a charge?
+B: No, it's free. Try them now.
+A: Much better, thanks.
+? Sorun ne? | Gözlük burnundan kayıyor | Cam çizik | Sap kırık
+? Ücret var mı? | Hayır | Evet, 5 dolar | Sadece ilk sefer
+! 1
+
+@ A2 | dialogue | Okul kaydı | Ne getirmeli? | en-GB | normal | office
+A: I'd like to register my son at the school.
+B: How old is he?
+A: Seven.
+B: Okay. Please bring his birth certificate and his vaccination record.
+? Oğlu kaç yaşında? | Yedi | Altı | On
+? Ne getirmeli? | Doğum belgesi ve aşı kartı | Pasaport | Fotoğraf
+! 4
+
+@ A2 | dialogue | Bankada randevu | Ne için? | en-AU | normal | none
+A: I'd like to talk to someone about a loan for a car.
+B: You'll need an appointment with our advisor. How about Tuesday at eleven?
+A: Can it be after five? I work during the day.
+B: We have late appointments on Thursdays until seven.
+? Ne için kredi? | Araba | Ev | Okul
+? Geç randevu hangi gün? | Perşembe | Salı | Cuma
+! 1
+
+@ A2 | dialogue | Bisiklet sigortası | Fiyat ne? | en-IN | normal | none
+A: How much is insurance for my bike?
+B: How much did the bike cost?
+A: Eight hundred dollars.
+B: Then it's about six dollars a month. It covers theft and damage.
+? Bisiklet ne kadar? | 800 dolar | 600 dolar | 80 dolar
+? Neyi kapsıyor? | Hırsızlık ve hasar | Sadece hırsızlık | Kaza
+! 4
+
+@ A2 | dialogue | Postane kutu | Kutu boyu? | en-US | normal | none
+A: Do you sell boxes?
+B: Yes. Small, medium and large.
+A: I need one for a pair of boots.
+B: The medium one should fit. It's three dollars fifty.
+? Ne gönderecek? | Bir çift bot | Kitap | Elbise
+? Hangi boy? | Orta | Küçük | Büyük
+! 4
+
+@ A2 | dialogue | Tamirci randevusu | Bulaşık makinesi ne zaman? | en-GB | normal | none
+A: My dishwasher is leaking. Can someone come and look at it?
+B: The engineer can come on Monday between eight and twelve.
+A: Can you be more exact?
+B: I'm afraid not, but he'll call you thirty minutes before.
+? Sorun ne? | Bulaşık makinesi sızdırıyor | Çalışmıyor | Gürültü
+? Tamirci ne zaman arayacak? | 30 dakika önce | 1 saat önce | Gelince
+! 1
+
+@ B1 | dialogue | Banka hesabı açmak | Ne gerekiyor? | en-GB | normal | office
+A: I'd like to open a current account. I've just moved here from Turkey.
+B: Welcome! I'll need your passport and proof of your UK address.
+A: I've only got a tenancy agreement. Is that okay?
+B: Yes, that's fine. You'll also need to tell us your employer's name. The card will arrive in about a week.
+? Adres belgesi olarak ne var? | Kira sözleşmesi | Fatura | Banka mektubu
+? Kart ne zaman gelir? | Yaklaşık bir hafta | Hemen | Bir ay
+! 2
+
+@ B1 | voicemail | Sigortadan bilgi | Ne isteniyor? | en-US | normal | office
+A: Hello, this is Mark from Shield Insurance about your claim for the water damage in your kitchen.
+A: We've received your photos, thank you. We'll also need a quote from a builder for the repair work.
+A: Once we have that, we can usually make a decision within ten working days.
+A: You can upload the quote through our website.
+? Hasar nerede? | Mutfakta | Banyoda | Yatak odasında
+? Ne eksik? | Ustadan fiyat teklifi | Fotoğraflar | Fatura
+! 2
+
+@ B1 | dialogue | Kuaförde yanlış kesim | Ne oluyor? | en-AU | normal | none
+A: Sorry, but this is much shorter than I asked for.
+B: Oh, I'm sorry. You said "a couple of centimetres off", didn't you?
+A: Yes, and you've taken off at least five.
+B: I really apologise. There's no charge today, and I'll give you a free treatment next time.
+? Ne istemişti? | Birkaç santim kesilmesini | Çok kısa | Renk
+? Telafi ne? | Bugün ücretsiz, bir sonrakinde bedava bakım | İndirim | Hiçbir şey
+! 1
+
+@ B1 | dialogue | Postada imzalı gönderi | Hangi seçenek? | en-IN | normal | none
+A: I need to send these documents to the embassy. They're important.
+B(en-GB): Then I'd recommend special delivery. It's guaranteed by one pm tomorrow, and it needs a signature.
+A: How much is that?
+B(en-GB): Seven pounds eighty-five. Or signed-for second class is two forty, but it takes three to five days.
+? Özel teslimat ne zaman ulaşır? | Yarın 13:00'e kadar | 3–5 gün | Bugün
+? İmzalı ikinci sınıf ne kadar? | 2,40 sterlin | 7,85 sterlin | 5 sterlin
+! 2
+
+@ B1 | dialogue | Çilingir ücreti | Neden pahalı? | en-US | normal | none
+A: A hundred and eighty dollars? For ten minutes?
+B: It's an emergency callout after ten pm. The night rate is higher.
+A: Nobody told me that on the phone.
+B: I'm sorry if it wasn't clear. I can take thirty off, but that's the best I can do.
+? Neden pahalı? | Gece acil ücreti | Kilit değişti | Uzak mesafe
+? Ne kadar indirim? | 30 dolar | 18 dolar | 80 dolar
+! 2
+
+@ B1 | announcement | Belediye duyurusu | Ne değişiyor? | en-GB | normal | none
+A: From next month, the council offices on High Street will only be open by appointment.
+A: You can book an appointment online or by phone.
+A: Most services, including paying council tax and reporting problems, are also available on our website.
+? Ne değişiyor? | Ofisler sadece randevuyla açık | Ofisler kapanıyor | Saatler uzuyor
+? Online ne yapılabilir? | Vergi ödemek ve sorun bildirmek | Pasaport almak | Hiçbir şey
+! 1
+
+@ B1 | dialogue | Araç tamiri teklifi | Tamirci ne öneriyor? | en-AU | normal | none
+A: So, what's wrong with it?
+B: The clutch is going. You've probably noticed it slipping.
+A: How much to fix?
+B: About nine hundred dollars with parts and labour. You can keep driving for a few weeks, but I wouldn't leave it longer.
+? Sorun ne? | Debriyaj | Fren | Motor
+? Ne kadar beklenebilir? | Birkaç hafta | Bir yıl | Hiç
+! 2
+
+@ B1 | dialogue | Veteriner faturası | Ne yapılmış? | en-IN | normal | none
+A: So, Luna's had her vaccinations and we've cleaned her teeth.
+B: How much do I owe you?
+A: That comes to a hundred and forty dollars. We've also booked her next check-up for six months' time.
+B: Do you have a payment plan? It's a bit much this month.
+A: Yes, we can split it over three months.
+? Ne yapılmış? | Aşılar ve diş temizliği | Ameliyat | Tıraş
+? Ödeme seçeneği? | Üç aya bölmek | İndirim | Sigorta
+! 3
+
+@ B1 | phone-menu | Belediye hattı | Çöp toplanmadıysa? | en-GB | normal | none
+A: Thank you for calling the city council.
+A: To report a missed bin collection, press one. Please wait until the end of your collection day before reporting.
+A: For parking permits and fines, press two.
+A: For council tax, press three. To hear these options again, press star.
+? Çöp toplanmadıysa? | 1 | 2 | 3
+? Ne zaman bildirilmeli? | Toplama gününün sonundan sonra | Sabah | Ertesi hafta
+! 2
+
+@ B1 | dialogue | Bankada şüpheli işlem | Ne bulunuyor? | en-US | normal | none
+A: I've noticed a payment on my account I don't recognize. Forty-nine ninety-nine to something called "StreamMax".
+B: Did you sign up for a free trial recently?
+A: Oh. Maybe. A month ago.
+B: That's probably it. Free trials often turn into paid subscriptions. You can cancel through their website, and I'd ask them for a refund.
+? Ödeme ne kadar? | 49,99 dolar | 19,99 dolar | 4,99 dolar
+? Muhtemel sebep? | Ücretsiz deneme ücretliye dönüşmüş | Dolandırıcılık | Banka hatası
+! 4
+
+@ B1 | dialogue | Çamaşırhane | Nasıl kullanılıyor? | en-AU | normal | street
+A: Excuse me, how do these machines work?
+B: Buy a card from the machine by the door, then put it in the washer.
+A: How long does a wash take?
+B: About forty minutes. The dryers are thirty minutes for four dollars.
+? Kart nereden alınır? | Kapının yanındaki makineden | Gişeden | Online
+? Kurutma ne kadar? | 30 dakika, 4 dolar | 40 dakika, 4 dolar | 30 dakika, 3 dolar
+! 2
+
+@ B1 | dialogue | Pasaport yenileme | Ne kadar sürer? | en-IN | normal | office
+A: I want to renew my passport. How long does it take?
+B: Normally three weeks. If you need it faster, there's a one-week fast-track service.
+A: How much extra is that?
+B: About seventy dollars more. You'd need to come in person with your old passport.
+? Normal süre? | Üç hafta | Bir hafta | İki ay
+? Hızlı servis farkı? | Yaklaşık 70 dolar | 7 dolar | 170 dolar
+! 2
+
+@ B1 | dialogue | Kargo hasarlı geldi | Ne yapılacak? | en-GB | normal | none
+A: My parcel arrived, but the box was crushed and the vase inside is broken.
+B(en-IN): I'm sorry about that. Did you take any photos?
+A: Yes, of the box and the vase.
+B(en-IN): Good. Please email them to us with your tracking number. We'll refund the sender's postage and the value of the item.
+? Ne kırılmış? | Vazo | Tabak | Lamba
+? Ne gönderilmeli? | Fotoğraflar ve takip numarası | Kutu | Fatura
+! 1
+
+@ B1 | dialogue | İnternet sağlayıcı değiştirme | Neden değiştiriyor? | en-US | normal | none
+A: I'd like to switch my internet to your company. My current one is really slow in the evenings.
+B(en-AU): Our fibre package gives you up to five hundred megabits, for forty-five a month.
+A: Is there an installation fee?
+B(en-AU): Normally sixty dollars, but it's free this month. An engineer needs to come to your home, about two hours.
+? Şu anki sorun? | Akşamları yavaş | Pahalı | Sık kesiliyor
+? Kurulum ücreti bu ay? | Ücretsiz | 60 dolar | 45 dolar
+! 2
+
+@ B1 | voicemail | Bankadan randevu hatırlatması | Ne getirilmeli? | en-AU | normal | office
+A: Hi, this is Jess from Coastal Bank, confirming your mortgage appointment on Wednesday at two.
+A: Please bring your last three payslips, three months of bank statements, and photo ID.
+A: The meeting usually takes about an hour.
+A: If anything changes, just reply to the confirmation email.
+? Randevu ne zaman? | Çarşamba 14:00 | Salı 14:00 | Çarşamba 12:00
+? Kaç maaş bordrosu? | Son üç | Son altı | Bir
+! 2
+
+@ B1 | dialogue | Kayıp kargo | Firma ne teklif ediyor? | en-IN | normal | none
+A: The tracking says my parcel was delivered yesterday, but I never received it.
+B(en-GB): The driver's photo shows it at a blue door. Is your door blue?
+A: No, mine's red.
+B(en-GB): Then it's been delivered to the wrong address. I'll ask the driver to collect it today. If he can't find it, we'll send a replacement.
+? Fotoğrafta kapı ne renk? | Mavi | Kırmızı | Beyaz
+? Çözüm? | Sürücü geri alacak, bulamazsa yenisi gelecek | Para iadesi | Bekleme
+! 3
+
+@ B1 | dialogue | Eczacıdan sigorta | Sorun ne? | en-US | normal | none
+A: Your insurance has declined this prescription. It says you need prior authorization.
+B: What does that mean?
+A: Your doctor has to call them and explain why you need this specific medication.
+B: How long does that take?
+A: Usually two or three days. In the meantime, I can give you a few days' supply if you pay out of pocket.
+? Sorun ne? | Sigorta ön onay istiyor | İlaç yok | Reçete hatalı
+? Bu arada? | Kendi cebinden birkaç günlük ilaç | Hiç ilaç yok | Başka eczane
+! 3
+
+@ B1 | dialogue | Kuaför randevusu iptali | Kural ne? | en-GB | normal | none
+A: I need to cancel my appointment tomorrow.
+B(en-AU): No problem. Just so you know, cancellations with less than twenty-four hours' notice are charged at half price.
+A: Oh. It's at ten tomorrow, so that's about twenty hours.
+B(en-AU): I'll waive it this time, since you've been coming here for years. Would you like to rebook?
+? Kural ne? | 24 saatten az kala iptal yarı fiyat | Ücretsiz iptal | Tam ücret
+? Neden ücret alınmadı? | Yıllardır müşteri | Hasta | Hata
+! 2
+
+@ B1 | dialogue | Belediye ağaç kesimi | Komşu neyi soruyor? | en-AU | normal | street
+A: Excuse me, are you cutting down this tree?
+B: Yes. It's diseased, and a large branch fell last month.
+A: Will you plant a new one?
+B: The council replaces every tree it removes. A new one should go in by the end of autumn.
+? Ağaç neden kesiliyor? | Hastalıklı | Yol yapılıyor | Çok büyük
+? Yeni ağaç ne zaman? | Sonbahar sonuna kadar | Hemen | Gelecek yıl
+! 2
+
+@ B1 | dialogue | Kafede çalışma izni | Ne öğreniyor? | en-IN | normal | office
+A: I'm on a student visa. Can I work part-time?
+B(en-GB): Yes, up to twenty hours a week during term time, and full-time during the holidays.
+A: Do I need to tell anyone?
+B(en-GB): Your employer will check your visa, and you'll need a National Insurance number.
+? Dönem içinde kaç saat? | Haftada 20 | Haftada 10 | Sınırsız
+? Ne gerekli? | Ulusal sigorta numarası | Banka hesabı | İş sözleşmesi
+! 2
+
+@ B1 | dialogue | Telefon sözleşmesi bitişi | Ne öneriliyor? | en-US | normal | none
+A: My phone contract ends this month. Should I get a new phone?
+B: Your phone's only two years old. You could keep it and switch to a SIM-only plan.
+A: Is that cheaper?
+B: Much cheaper. You'd pay about fifteen a month instead of fifty-five.
+? Telefon kaç yaşında? | İki | Bir | Dört
+? SIM-only aylık? | Yaklaşık 15 | 55 | 50
+! 2
+
+@ B1 | dialogue | Ev temizliği şikâyeti | Ne eksik kalmış? | en-AU | normal | none
+A: Hi, I'm calling about the clean yesterday. The kitchen was great, but the bathroom wasn't done at all.
+B: I'm sorry. Our cleaner may have run out of time. Would you like us to come back today?
+A: Yes, please. This afternoon if possible.
+B: We'll be there at three, free of charge.
+? Ne temizlenmemiş? | Banyo | Mutfak | Salon
+? Ne zaman gelecekler? | Bugün 3'te | Yarın | Gelecek hafta
+! 1
+
+@ B1 | instructions | ATM'den para yatırma | Nasıl yapılır? | en-GB | normal | none
+A: Insert your card and enter your PIN.
+A: Choose "deposit", then put the notes in the slot. Don't fold them, and don't include any coins.
+A: The machine will count the money and show you the total. Check it, then press "confirm".
+A: The money will be in your account immediately.
+? Ne yatırılamaz? | Bozuk para | Kâğıt para | Çek
+? Para ne zaman hesapta? | Hemen | Ertesi gün | 3 gün sonra
+! 2
+
+@ B1 | dialogue | Kütüphanede çalışma odası | Ne rezerve ediliyor? | en-US | normal | none
+A: Can I book one of the study rooms for tomorrow?
+B: Sure. They're available in two-hour blocks. Which time?
+A: From ten to twelve. There'll be four of us.
+B: Room B is free and fits six. You can book online next time too.
+? Ne kadar süre? | İki saat | Bir saat | Tüm gün
+? Hangi oda? | B | A | C
+! 2
+
+@ B1 | story | Yanlış adrese gelen tesisatçı | Ne oldu? | en-IN | normal | none
+A: Last week I waited all morning for a plumber, and he never came.
+A: When I called, they said he'd been and nobody answered. I'd been sitting by the door the whole time.
+A: It turned out he'd gone to number thirty, not thirteen.
+A: They sent him back that afternoon, and the repair was free.
+? Tesisatçı nereye gitmiş? | 30 numaraya | 13 numaraya | Komşuya
+? Sonuç? | Tamir ücretsiz yapıldı | İndirim | Hiç gelmedi
+! 3
+
+@ B2 | dialogue | Banka ücret itirazı | Müşteri ne elde ediyor? | en-GB | normal | none
+A: I've been charged a twenty-five-pound overdraft fee, but I was only overdrawn by three pounds for one day.
+B: I can see that. Unfortunately, the fee applies regardless of the amount.
+A: I've been with this bank for twelve years and that's the first time it's happened.
+B: In that case, I'll refund it as a goodwill gesture. I'd also suggest setting up a low-balance alert so it doesn't happen again.
+? Ne kadar eksiye düşmüş? | 3 sterlin | 25 sterlin | 12 sterlin
+? Neden iade ediliyor? | 12 yıllık müşteri, ilk kez | Hata | Yasa
+? Tavsiye? | Düşük bakiye uyarısı kurmak | Hesap kapatmak | Kredi kartı
+! 1
+
+@ B2 | dialogue | Garanti ve tamir | Firma neden reddediyor? | en-US | fast | none
+A: My laptop stopped working after eleven months. It should be under warranty.
+B: I'm afraid the technician found liquid damage. That's not covered.
+A: I've never spilled anything on it.
+B: There's corrosion near the keyboard. It can happen from humidity, but our policy treats it as accidental damage.
+A: Then I'd like that in writing, with photos. I'm not accepting a "no" without evidence.
+? Neden reddediliyor? | Sıvı hasarı bulunmuş | Garanti bitmiş | Darbe
+? Müşteri ne istiyor? | Yazılı açıklama ve fotoğraf | Yeni laptop | İndirim
+! 5
+
+@ B2 | voicemail | Gaz şirketinden uyarı | Ne yapılmalı? | en-AU | normal | none
+A: This is an important message from City Gas. We'll be replacing the gas main on your street next Tuesday.
+A: Your supply will be off from nine am until approximately three pm.
+A: An engineer will need access to your property afterwards to check your appliances and relight any pilot lights.
+A: If you won't be home, please call us to arrange a time.
+? Gaz ne zaman kesik? | Salı 9–15 arası | Salı tüm gün | Pazartesi
+? Sonrasında ne gerekli? | Teknisyenin eve girmesi | Hiçbir şey | Fatura ödemek
+! 2
+
+@ B2 | discussion | Banka şubeleri kapanıyor | Konuşmacıların görüşü? | en-IN | normal | none
+A: Another bank branch is closing in our town. That's the last one.
+B(en-GB): Most people bank online now, though.
+A: Most, but not all. My father's eighty-three. He's never used an app in his life.
+B(en-GB): That's a fair point. Some towns are trying shared banking hubs, where different banks take turns on different days.
+? Kapanan şube kaçıncı? | Sonuncusu | İlki | İkincisi
+? Önerilen çözüm? | Ortak bankacılık merkezleri | Mobil uygulama eğitimi | Postane
+! 3
+
+@ B2 | dialogue | Muhasebeci ile vergi | Muhasebeci ne buluyor? | en-GB | normal | office
+A: Looking at your figures, you've been paying tax on your freelance income, but you haven't claimed any expenses.
+B: Can I?
+A: Absolutely. A proportion of your rent and bills if you work from home, your laptop, software, even part of your phone bill.
+B: How much difference would that make?
+A: Probably eight hundred to a thousand pounds a year.
+? Ne talep edilmemiş? | Giderler | Vergi indirimi | İade
+? Ne kadar fark eder? | Yıllık 800–1.000 sterlin | 100 sterlin | 10.000 sterlin
+! 2
+
+@ B2 | dialogue | Abonelik iptali zorluğu | Müşteri nasıl ısrar ediyor? | en-US | fast | none
+A: I'd like to cancel my gym membership.
+B(en-IN): I can offer you three months at half price if you stay.
+A: That's kind, but no, thank you. I'd like to cancel.
+B(en-IN): What about freezing it instead? You wouldn't lose your rate.
+A: I appreciate the offers, but I've made my decision. Please confirm the cancellation and email me a reference number.
+? İlk teklif? | Üç ay yarı fiyat | Dondurma | Ücretsiz ay
+? Müşteri ne istiyor? | İptal onayı ve referans numarası | Dondurma | İndirim
+! 5
+
+@ B2 | dialogue | Hukuk danışmanlığı | Avukat ne öneriyor? | en-AU | normal | office
+A: The builder took a deposit of four thousand dollars and hasn't started work in three months.
+B: Do you have a written contract with a start date?
+A: Yes, it says work would start in March.
+B: Then he's in breach. I'd send a formal letter giving him fourteen days to start or return the deposit. If not, the small claims tribunal is quite straightforward for this amount.
+? Kapora ne kadar? | 4.000 dolar | 400 dolar | 14.000 dolar
+? İlk adım? | 14 gün süre veren resmî mektup | Dava | Polise gitmek
+! 4
+
+@ B2 | dialogue | Postane kuyruğu ve sistem | Neden gecikme var? | en-GB | normal | none
+A: Sorry for the wait, our system's been down for the last half hour.
+B: I've only got my lunch break. Can I just buy stamps?
+A: Stamps I can do by hand, yes. It's the parcels and bill payments that need the system.
+B: Great. Six first-class, please.
+? Neden gecikme? | Sistem çöktü | Personel az | Kalabalık
+? Sistem olmadan ne yapılabilir? | Pul satışı | Paket gönderimi | Fatura ödeme
+! 3
+
+@ B2 | announcement | Banka dolandırıcılık uyarısı | Ne uyarılıyor? | en-US | normal | none
+A: We're seeing an increase in scam calls from people pretending to be from our fraud team.
+A: They may know your name and even part of your card number.
+A: We will never ask you to move money to a "safe account" or to share a one-time passcode.
+A: If you're unsure, hang up and call the number on the back of your card.
+? Dolandırıcılar ne taklit ediyor? | Bankanın dolandırıcılık ekibini | Polisi | Vergi dairesini
+? Banka asla ne istemez? | Parayı "güvenli hesaba" taşımayı | Adres | Doğum tarihi
+! 3
+
+@ B2 | dialogue | Tamir için ikinci görüş | Müşteri neden şüpheli? | en-IN | normal | none
+A: The garage says I need a new gearbox. Three thousand five hundred dollars.
+B(en-US): That's a lot. What were the symptoms?
+A: A grinding noise when I change gear.
+B(en-US): That could be the clutch, which is much cheaper. I'd get a second opinion before you agree to anything.
+? Garajın teklifi? | Yeni şanzıman, 3.500 dolar | Debriyaj | Fren
+? B'nin tahmini? | Daha ucuz olan debriyaj olabilir | Motor | Hiçbir şey
+! 4
+
+@ B2 | dialogue | Vize başvurusu reddi | Ne yapılabilir? | en-GB | normal | office
+A: My visa application was refused. The letter says I didn't provide enough evidence of funds.
+B: Did you include six months of bank statements?
+A: Only three. I didn't realise it had to be six.
+B: Then the good news is that this is fixable. You can reapply with the full statements. I'd also add a letter from your employer.
+? Neden reddedildi? | Yeterli maddi kanıt yok | Fotoğraf | Pasaport süresi
+? Kaç aylık ekstre gerekli? | Altı | Üç | On iki
+! 2
+
+@ B2 | phone-menu | Vergi dairesi | Hangi seçenek? | en-AU | normal | none
+A: Welcome to the Australian Tax Office. Please note, our online services are available twenty-four hours a day.
+A: For individual tax returns, press one. For business enquiries, press two.
+A: If you've received a letter from us asking you to call, please have the reference number in the top right corner ready.
+A: Current wait times are approximately twenty-five minutes.
+? Bireysel beyanname için? | 1 | 2 | Online
+? Bekleme süresi? | Yaklaşık 25 dakika | 5 dakika | 1 saat
+! 3
+
+@ B2 | dialogue | Taşınma ve posta yönlendirme | Ne öneriliyor? | en-US | normal | none
+A: We're moving next month. How do we make sure our mail follows us?
+B: You can set up mail forwarding. It's about twenty dollars for six months.
+A: Is that enough time?
+B: It usually is, but use those months to update your address with your bank, doctor and anything official. Otherwise you'll be paying for forwarding forever.
+? Yönlendirme ücreti? | Altı ay için yaklaşık 20 dolar | Ücretsiz | Yıllık 60 dolar
+? Ne tavsiye ediliyor? | Bu sürede resmî adresleri güncellemek | Hep yönlendirmek | Postaneye gitmek
+! 2
+
+@ B2 | overheard | Bankada iki müşteri | Neden şikâyet ediyorlar? | en-GB | normal | none
+A: I've been waiting forty minutes just to pay in a cheque.
+B: They've cut the staff to two. Everyone's meant to use the machines now.
+A: The machine rejected it. Something about the signature.
+B: Same thing happened to me. Honestly, it's like they want us to leave.
+? Ne kadar beklemiş? | 40 dakika | 14 dakika | 4 dakika
+? Makine neden reddetmiş? | İmza ile ilgili sorun | Tutar yüksek | Kart yok
+! 1
+
+@ B2 | dialogue | Kayıp kimlik | Polis ne yapıyor? | en-IN | normal | office
+A: I need to report a lost wallet. My ID card and driving licence were in it.
+B(en-AU): When did you last see it?
+A: Last night, at a restaurant on George Street.
+B(en-AU): I'll give you a report number. Use it when you apply for replacements, and contact your bank in case anyone uses your cards.
+? Cüzdan nerede kaybolmuş olabilir? | George Street'teki restoranda | Otobüste | Evde
+? Rapor numarası ne için? | Yeni belgeler için | Sigorta | Ceza
+! 4
+
+@ B2 | dialogue | Tamirciden geç fatura | Müşteri neye itiraz ediyor? | en-GB | fast | none
+A: You quoted three hundred pounds, and the invoice is for four hundred and seventy.
+B: We found extra damage once we took the wall apart.
+A: You should have called me before doing extra work.
+B: You're right, we should have. I'll knock it down to three-fifty, and I apologise for not checking first.
+? Teklif ne kadardı? | 300 sterlin | 470 sterlin | 350 sterlin
+? Müşterinin itirazı? | Ek iş için önceden aranmadı | İş kötü | Geç bitti
+? Son tutar? | 350 sterlin | 300 sterlin | 470 sterlin
+! 4
+
+@ B2 | dialogue | Mahalle kreşi | Neler sorgulanıyor? | en-US | normal | none
+A: Before we sign up, can I ask about the staff-to-child ratio?
+B(en-IN): For two-year-olds, it's one adult to four children.
+A: And what happens if a child is sick?
+B(en-IN): We call the parents and ask them to pick up within an hour. They can come back forty-eight hours after the last symptoms.
+? İki yaş için oran? | Bir yetişkin dört çocuk | Bir yetişkin sekiz çocuk | Bire bir
+? Hastalıktan sonra ne zaman dönülebilir? | Son belirtiden 48 saat sonra | Ertesi gün | Bir hafta
+! 2
+
+@ B2 | story | Banka hesabındaki hata | Ne öğrendi? | en-AU | normal | none
+A: A few years ago, I noticed an extra two thousand dollars in my account. No explanation.
+A: I'll admit, for about an hour I imagined all the things I could buy.
+A: Then I called the bank. Turns out someone had typed one wrong digit in a payment.
+A: They said if I'd spent it, I'd have had to pay it all back anyway. So, a very short fantasy.
+? Hesapta ne vardı? | Fazladan 2.000 dolar | Eksik para | Bilinmeyen ödeme
+? Sebep? | Biri ödemede bir rakamı yanlış yazmış | Hediye | Faiz
+! 4
+
+@ B2 | meeting | Kütüphane bütçesi | Ne öneriliyor? | en-GB | normal | office
+A: The council has cut our budget by fifteen percent. We need to decide what changes.
+B: Reducing opening hours is the obvious one, but it hits working people hardest.
+A: What about volunteers?
+B: Volunteers can help, but they can't replace trained staff. I'd rather close on Mondays, our quietest day, and keep the late openings.
+? Bütçe kesintisi? | Yüzde 15 | Yüzde 50 | Yüzde 5
+? Öneri? | En sakin gün pazartesi kapatmak | Gönüllüler | Geç saatleri kaldırmak
+! 2
+
+@ B2 | dialogue | Kombi bakım sözleşmesi | Satıcı ne öneriyor, müşteri ne düşünüyor? | en-IN | normal | none
+A: For twelve dollars a month, our care plan covers your annual service and any repairs.
+B(en-GB): My boiler is only two years old. It's still under the manufacturer's warranty.
+A: True, but the warranty usually requires an annual service anyway.
+B(en-GB): Then I'll book a one-off service. I don't need a monthly plan until the warranty ends.
+? Bakım planı aylık? | 12 dolar | 20 dolar | 2 dolar
+? Müşteri ne yapacak? | Tek seferlik bakım | Planı alacak | Hiçbir şey
+! 4
+
+@ C1 | discussion | Kamu hizmetlerinin dijitalleşmesi | Hangi risk vurgulanıyor? | en-GB | fast | none
+A: Moving council services online saved millions, and for most people it's genuinely more convenient.
+B: For most. But "most" is doing a lot of work in that sentence. The people least able to use online services are often the ones who need them most.
+A: Which is why we kept a phone line.
+B: With a forty-minute wait. Convenience for the majority has quietly become exclusion for the minority.
+? Dijitalleşmenin faydası? | Milyonlarca tasarruf ve kolaylık | Daha çok personel | Daha hızlı ödeme
+? B'nin itirazı? | Hizmete en çok ihtiyacı olanlar en az kullanabilenler | Pahalı | Güvensiz
+? "Most is doing a lot of work" ne demek? | "Çoğu" kelimesi önemli bir azınlığı gizliyor | Çok çalışılıyor | Herkes memnun
+! 2
+
+@ C1 | dialogue | Sigorta talebinde müzakere | Müşteri ne başarıyor? | en-US | fast | office
+A: Your offer of six thousand doesn't reflect the actual replacement cost of the roof.
+B(en-IN): Our assessor valued it based on its age. It was eighteen years old.
+A: The policy says "new for old" for buildings, not depreciated value. I've got the clause highlighted here.
+B(en-IN): Let me look... You're right, I'll need to reassess. I'll escalate this and come back to you within five working days.
+? Teklif ne kadar? | 6.000 | 18.000 | 5.000
+? Müşterinin argümanı? | Poliçe "eskiye yeni" diyor | Çatı yeni | Değerlendirme geç
+? Sonuç? | Yeniden değerlendirilecek | Reddedildi | Kabul edildi
+! 3
+
+@ C1 | meeting | Banka şube stratejisi | Hangi değerler çatışıyor? | en-AU | fast | office
+A: Footfall at our regional branches is down sixty percent in five years. The numbers say close them.
+B: The numbers also say those branches serve a disproportionate share of our older customers and small businesses. They're the ones with the largest deposits.
+A: Then we offer them priority phone support.
+B: They don't want phone support. They want a person who knows their name. Close the branch, and they'll move to the credit union that hasn't.
+? Şubelere gelenler ne kadar azaldı? | Yüzde 60 | Yüzde 16 | Yüzde 6
+? B'nin argümanı? | Bu şubeler büyük mevduatlı yaşlıları ve küçük işletmeleri tutuyor | Kâr ediyorlar | Personel iyi
+? B'nin uyarısı? | Müşteriler kredi kooperatifine geçer | Şikâyet ederler | Dava açarlar
+! 2
+
+@ C1 | story | Postacının fark ettiği | Ne oldu? | en-IN | normal | street
+A: I've delivered post on the same route for twenty years. You notice patterns.
+A: There was an old man, Mr Evans, who always met me at the gate. One Monday, his Saturday post was still in the letterbox.
+A: Nobody else would have noticed. I knocked, got no answer, and called the police. He'd fallen on Saturday morning and couldn't reach the phone.
+A: He's fine now. He says I saved his life. I say I just paid attention.
+? Kaç yıldır aynı rota? | 20 | 12 | 10
+? Ne fark etti? | Cumartesi postası hâlâ kutudaydı | Kapı açıktı | Köpek havlıyordu
+? Anlatıcının vurgusu? | Sadece dikkat etmek | Kahramanlık | Şans
+! 2
+
+@ C1 | discussion | Müşteri hizmetinde yapay zekâ | Ne tartışılıyor? | en-GB | normal | none
+A: I asked a chatbot to change my delivery address, and it did it in ten seconds. I was genuinely impressed.
+B: That's the easy case. Try explaining a disputed charge involving three different departments.
+A: Fair. But if the bots handle the simple stuff, the humans are free for the complicated cases.
+B: In theory. In practice, companies use the savings to cut staff, so the complicated cases wait longer.
+? A'nın deneyimi? | Adres değişikliği 10 saniyede | Uzun bekleme | Hata
+? B'nin endişesi? | Tasarruf personel kesintisine gider, karmaşık işler uzar | Botlar hatalı | Gizlilik
+! 3
+
+@ C1 | voicemail | Belediye planlama itirazı | Mesajda ne söyleniyor? | en-AU | normal | office
+A: Hello, this is Tom Nguyen from the planning department regarding your objection to the proposed development on Hart Street.
+A: I wanted to let you know that your concerns about traffic and the loss of the heritage façade have been noted in the committee report.
+A: The application has been deferred, pending a revised design that retains the façade.
+A: There'll be a further consultation period, and you'll be notified by letter. Thank you for taking the time to engage.
+? Endişeler neydi? | Trafik ve tarihi cephe kaybı | Gürültü | Otopark
+? Başvuruya ne oldu? | Ertelendi, cepheyi koruyan yeni tasarım bekleniyor | Onaylandı | Reddedildi
+! 3
+
+@ C1 | dialogue | Avukatla sözleşme | Avukat neyi uyarıyor? | en-GB | fast | office
+A: Before you sign, look at clause fourteen. It says the company can change the price "at its discretion" with thirty days' notice.
+B(en-US): Isn't that standard?
+A: Some version of it is. But there's no cap, and no right for you to cancel if they do. In effect, you're agreeing to whatever price they choose for the next three years.
+B(en-US): So what should I ask for?
+A: Either a cap, say inflation plus two percent, or the right to exit without penalty if the price rises.
+? Sorunlu madde ne diyor? | Şirket fiyatı istediği gibi değiştirebilir | Sözleşme 30 gün | İptal yok
+? Avukatın önerisi? | Fiyat tavanı veya cezasız çıkış hakkı | İmzalamamak | Daha kısa sözleşme
+! 3
+
+@ C1 | discussion | Postanelerin geleceği | Konuşmacılar neyi savunuyor? | en-IN | normal | none
+A: In my village, the post office is also the shop, the bank, and frankly the social centre.
+B(en-GB): And it loses money every year.
+A: Narrowly, yes. But if it closes, older people lose the only place they can withdraw cash, and the bus service will be next, because fewer people come into the village.
+B(en-GB): So you'd subsidise it?
+A: I'd stop measuring it purely as a business. It's infrastructure.
+? Postanenin rolü? | Dükkân, banka ve sosyal merkez | Sadece posta | Kafe
+? A'nın son görüşü? | Ticari değil altyapı olarak görülmeli | Kapatılmalı | Özelleştirilmeli
+! 1
+
+@ C1 | dialogue | Bankadan kredi reddi açıklaması | Danışman neyi açıklıyor? | en-US | normal | office
+A: I'd like to understand why my business loan was declined. My revenue has grown every year.
+B: Your revenue, yes. The issue is cash flow. Most of your income arrives at the end of the year, while your costs are monthly.
+A: That's the nature of the business. It's seasonal.
+B: I understand. A revolving credit line might suit you better than a fixed loan. It's designed for exactly that kind of pattern.
+? Neden reddedilmiş? | Nakit akışı düzensiz | Gelir düşük | Borç fazla
+? Önerilen? | Döner kredi limiti | Daha küçük kredi | Kefil
+! 2
+
+@ C1 | meeting | Çağrı merkezi performansı | Hangi ölçüt sorgulanıyor? | en-GB | fast | office
+A: Average call time is down to four minutes. That's our best figure yet.
+B: And repeat calls are up twenty percent. People are being rushed off the phone and calling back.
+A: So we're measuring the wrong thing.
+B: We're measuring speed when we should be measuring whether the problem got solved the first time.
+? Ortalama çağrı süresi? | 4 dakika | 20 dakika | 2 dakika
+? Ne arttı? | Tekrar aramalar yüzde 20 | Şikâyetler | Bekleme süresi
+? Ne ölçülmeli? | Sorunun ilk seferde çözülmesi | Hız | Memnuniyet anketi
+! 2
+
+@ C1 | overheard | Avukat bürosunda iki stajyer | Ne fark ediliyor? | en-AU | normal | office
+A: The client keeps saying "I just want what's fair." But every draft we send, he rejects.
+B: Maybe "fair" for him means winning. Lots of people say fair when they mean "more than the other side".
+A: So how do we deal with that?
+B: Ask him what he'd accept if he were in his ex-partner's position. Sometimes it changes the conversation.
+? Müşteri ne diyor? | Sadece adil olanı istiyor | Hemen anlaşma | Daha çok para
+? B'nin önerisi? | Karşı tarafın yerinde olsa ne kabul ederdi diye sormak | Davayı bırakmak | Daha sert taslak
+! 2
+
+@ C1 | discussion | Bahşiş ve hizmet ücreti | Hangi ayrım yapılıyor? | en-US | normal | cafe
+A: More and more places add a "service charge" automatically. Then the card machine asks for a tip on top.
+B(en-GB): Which feels like being asked to pay twice.
+A: Exactly. And the service charge doesn't always go to the staff. Sometimes it's just revenue.
+B(en-GB): So the honest question to ask is: who actually receives it? If the answer's vague, I'd remove the charge and tip in cash.
+? Neyin iki kez ödendiği hissi var? | Servis ücreti üstüne bahşiş | Vergi | KDV
+? B'nin önerisi? | Kime gittiğini sormak, belirsizse kaldırıp nakit bahşiş | Hiç bahşiş vermemek | Şikâyet etmek
+! 3
+
+@ C1 | dialogue | Engelli erişimi talebi | Görevli nasıl yanıt veriyor? | en-IN | normal | office
+A: I use a wheelchair, and the only accessible entrance to your office has been locked for a fortnight.
+B(en-AU): I'm sorry. That shouldn't have happened. The ramp entrance was closed for building work, and clearly nobody thought through the consequences.
+A: That's rather the point. Nobody thought.
+B(en-AU): You're right, and I won't make excuses. I'll have it reopened today, and I'll raise it with facilities so any future closure comes with an alternative.
+? Sorun ne? | Erişilebilir giriş iki haftadır kilitli | Asansör bozuk | Rampa yok
+? Görevlinin tavrı? | Mazeret üretmeden sorumluluk alıyor | Savunmacı | Kayıtsız
+! 3
+
+@ B2 | dialogue | Postada gümrük ücreti | Neden ödeme isteniyor? | en-AU | normal | none
+A: There's a card saying I owe twenty-eight dollars before they'll deliver my parcel. It's a gift from my sister.
+B: Gifts over a certain value can still attract import duty, plus a handling fee.
+A: She said it was a sweater.
+B: If she declared a high value, you'll be charged on that. You can pay online, or dispute it if the declared value is wrong.
+? Ne kadar isteniyor? | 28 dolar | 18 dolar | 82 dolar
+? Neden ücret çıkmış? | Hediyenin beyan edilen değeri yüksek | Paket ağır | Hata
+! 2
