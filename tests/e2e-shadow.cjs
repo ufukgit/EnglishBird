@@ -48,7 +48,7 @@ const W = 'https://fake-worker.test';
   await p.waitForTimeout(300);
   await p.goto('http://localhost:4173/'); await p.waitForTimeout(800);
   await p.screenshot({ path: SHOT + 'home.png' });
-  await p.getByRole('button', { name: /Taklit/ }).click(); await p.waitForTimeout(900);
+  if (await p.getByRole('button', { name: /Daha fazla/ }).count()) await p.getByRole('button', { name: /Daha fazla/ }).click(); await p.getByRole('button', { name: /Taklit/ }).click(); await p.waitForTimeout(900);
   for (let i = 0; i < 5; i++) {
     const text = (await p.locator('.shadow-text').textContent()).trim();
     if (i === 0) await p.screenshot({ path: SHOT + 'listen.png' });

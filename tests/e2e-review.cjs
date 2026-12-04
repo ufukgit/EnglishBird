@@ -41,7 +41,7 @@ const SHOT = require('os').tmpdir() + '/rv-';
   await p.getByRole('button', { name: 'Tamam' }).click();
   await p.waitForTimeout(500);
   await p.screenshot({ path: SHOT + 'home.png' });
-  await p.getByRole('button', { name: /Kelime tekrarı/ }).click(); await p.waitForTimeout(700);
+  if (await p.getByRole('button', { name: /Daha fazla/ }).count()) await p.getByRole('button', { name: /Daha fazla/ }).click(); await p.getByRole('button', { name: /Kelime tekrarı/ }).click(); await p.waitForTimeout(700);
   await p.screenshot({ path: SHOT + 'menu.png' });
   console.log('menu:', (await p.locator('.review-opt').allTextContents()).join(' | '));
   await p.getByRole('button', { name: /Bugün öğrendiklerin/ }).click(); await p.waitForTimeout(800);
@@ -53,7 +53,7 @@ const SHOT = require('os').tmpdir() + '/rv-';
   console.log('after:', await p.evaluate(() => location.hash));
   // Kalıp tekrarı
   await p.goto('http://localhost:4173/'); await p.waitForTimeout(600);
-  await p.getByRole('button', { name: /Kalıp tekrarı/ }).click(); await p.waitForTimeout(700);
+  if (await p.getByRole('button', { name: /Daha fazla/ }).count()) await p.getByRole('button', { name: /Daha fazla/ }).click(); await p.getByRole('button', { name: /Kalıp tekrarı/ }).click(); await p.waitForTimeout(700);
   await p.screenshot({ path: SHOT + 'pmenu.png' });
   console.log('pattern menu:', (await p.locator('.review-opt').allTextContents()).join(' | '));
   await p.getByRole('button', { name: /Günün kalıbı/ }).click(); await p.waitForTimeout(800);

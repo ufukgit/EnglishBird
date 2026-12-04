@@ -21,6 +21,8 @@ const PATHS: Record<string, string> = {
   film: 'M4 5 H20 V19 H4 Z M8 5 V19 M16 5 V19 M4 9 H8 M4 15 H8 M16 9 H20 M16 15 H20',
   ear: 'M4 15 V12 a8 8 0 0 1 16 0 V15 M4 14 H7.5 V20.5 H4 Z M16.5 14 H20 V20.5 H16.5 Z',
   pen: 'M4 20 L4.5 16 L16 4.5 a2 2 0 0 1 3 3 L7.5 19 Z M14 7 L17 10 M4 20 H20',
+  cards: 'M7 6 H18 a2 2 0 0 1 2 2 V19 a2 2 0 0 1 -2 2 H7 a2 2 0 0 1 -2 -2 V8 a2 2 0 0 1 2 -2 Z M8 3 H19 a2 2 0 0 1 2 2',
+  more: 'M5 12 h0.01 M12 12 h0.01 M19 12 h0.01',
 };
 
 export default function Icon({ name, size = 24, stroke = 2.4 }: { name: keyof typeof PATHS | string; size?: number; stroke?: number }) {

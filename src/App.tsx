@@ -14,6 +14,7 @@ const Micro = lazy(() => import('./screens/Micro'));
 const Clips = lazy(() => import('./screens/Clips'));
 const FreeTalk = lazy(() => import('./screens/FreeTalk'));
 const Diag = lazy(() => import('./screens/Diag'));
+const Cards = lazy(() => import('./screens/Cards'));
 import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
@@ -64,6 +65,7 @@ function Screens() {
   if (hash === '#/micro') return <Micro key={hash} onExit={() => go('#/')} />;
   if (hash === '#/clips') return <Clips key={hash} onExit={() => go('#/')} />;
   if (hash === '#/talk') return <FreeTalk key={hash} onExit={() => go('#/')} />;
+  if (hash === '#/cards') return <Cards key={hash} onExit={() => go('#/')} />;
   if (hash === '#/diag') return <Diag key={hash} onExit={() => go('#/library')} />;
   if (hash === '#/level') return <LevelTest key={hash} onExit={() => go('#/')} />;
   const weekMatch = /^#\/week(?:\/(-?\d+))?$/.exec(hash);
@@ -78,7 +80,7 @@ function Screens() {
       <div className="page">
         {tab === 'home' && (
           <Home
-            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : k === 'shadow' ? '#/shadow' : k === 'micro' ? '#/micro' : k === 'clips' ? '#/clips' : k === 'talk' ? '#/talk' : `#/session/${k}`)}
+            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : k === 'shadow' ? '#/shadow' : k === 'micro' ? '#/micro' : k === 'clips' ? '#/clips' : k === 'talk' ? '#/talk' : k === 'cards' ? '#/cards' : `#/session/${k}`)}
           />
         )}
         <Suspense fallback={<Loading />}>

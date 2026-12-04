@@ -451,3 +451,11 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Ayrı parçalar, ilk gerektiklerinde: dinleme kataloğu (`loadListening`, 1,05 MB), senaryo kataloğu (`loadScenarios`, 0,6 MB; zayıf yön hesabı için ana ekran çizildikten sonra), temel alıştırmalar (`drills.ts`, 0,58 MB; ilk oturumda). Ana ekran dışındaki bütün ekranlar `React.lazy`.
 - Service worker hepsini yine önbelleğe alır: çevrimdışı çalışma değişmedi.
 - Ölçüm (masaüstü Chromium, 4× yavaş CPU, yerel ağ): ana ekran ~570 → ~470 ms. Asıl kazanç iPhone'da ilk açılışta ve güncellemeden sonra (indirilen/çözümlenen kod 4 kat az).
+
+## 32. Kartlar (çevrilebilir kelime ve kalıp kartları) ve sade ana ekran
+- **Deste** (`src/lib/deck.ts`, meta `deck`): mevcut tekrar sisteminden ayrı, kendi kutu takvimi (1→3→7→16→35 gün; bilemeyince kutu 1, aynı tur sonunda bir kez daha). Günde en fazla 15 yeni kart; vadesi gelenler önce.
+- **Kendiliğinden büyür:** 📘 derste öğrenilen kelime/kalıplar · ✏️ "+ Tekrara" ile eklenenler · 🎬 kesit kelimeleri + kesit metninde geçen kalıp/öbekler · 🎧 dinlenen metinlerin zor kelimeleri (Türkçesi yoksa yapay zekâ çevirir) + metinde geçen kalıp/öbekler · 💬 konuşmalarda karşındakinin ifadeleri + geçen kalıplar · 🌱 her gün havuzdan 5 kelime + 2 kalıp (zamanla bütün havuz).
+- Kalıp eşleştirme: `I'd rather… than…` → `\bi'd rather\b.*\bthan\b`; öbekler ve B1+ kelimeler de aranır; geçtiği cümle kartın örneği olur.
+- **Kart ekranı** (`#/cards`): dokun → çevir (3B dönüş), arkada Türkçesi + İngilizcesi; 🔊 dinle, 🐢 yavaş, "Örnek" (kelime/kalıp vurgulu, dokununca okunur). Bildim/Bilemedim (çevrilmiş kartı sağa/sola kaydırmak da olur). Kelime/Kalıp filtresi, 🇬🇧→🇹🇷 / 🇹🇷→🇬🇧 yön. Bitince "Serbest çalış".
+- **Ana ekran:** üstte küçük göstergeler; kuş + günün kalıbı; günün dersi (Derin/Hızlı); bildirimler; 4 büyük kutu: Konuş, Dinle, Kartlar (bugünkü kart rozeti), Sahneler; "Daha fazla" altında Taklit, Kulak, Cümle kur, Kelime tekrarı, Kalıp tekrarı, Seviye testi (açık/kapalı hatırlanır).
+- Test: `tests/deck.test.ts`, `tests/e2e-cards.cjs`; ana ekranı kullanan testler yeni düzene göre güncellendi.

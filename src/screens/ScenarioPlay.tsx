@@ -1,4 +1,5 @@
 // Sesli senaryo: kart → karakterle sohbet → analiz ve düzeltme kartları → (isteğe bağlı) ikinci tur.
+import { addFromConversation } from '../lib/deck';
 import { loadScenarios } from '../lib/content';
 import { saveFluency, summarize, turnFluency, type FluencyMetrics } from '../lib/fluency';
 import { buddyPrompt, getBuddy, updateBuddy } from '../lib/buddy';
@@ -284,6 +285,8 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
       }
       if (free !== 'chat') await rememberScenario(scenario, !!a?.goalAchieved, a?.twistHandled, ls.filter((t) => t.help > 0).length);
       if (a) await trackPractice('speak', a.goalAchieved ? 1 : 0);
+      // Kartlar destesine: karşındakinin ifadeleri ve konuşmada geçen kalıplar
+      await addFromConversation(a?.phrases ?? [], turns.filter((t) => t.speaker === 'A').map((t) => t.text)).catch(() => 0);
       setAnalysis(a);
       setPhase('result');
     } catch (e) {

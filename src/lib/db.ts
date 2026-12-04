@@ -120,7 +120,8 @@ interface MetaMap {
   clips: import('./clips').Clip[];
   levelTrack: { speak: number[]; listen: number[] }; // test sonrası günlük sonuçlar (ince ayar)
   fluency: import('./fluency').FluencyRecord[]; // konuşma başına akıcılık ölçüleri
-  buddy: import('./buddy').BuddyMemory; // serbest sohbet arkadaşının hafızası
+  buddy: import('./buddy').BuddyMemory;
+  deck: import('./deck').Deck; // çevrilebilir kartlar // serbest sohbet arkadaşının hafızası
 }
 
 export interface DrillCache {

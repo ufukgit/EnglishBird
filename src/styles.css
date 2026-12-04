@@ -719,3 +719,64 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .qm-fill.bad { background: var(--bad); }
 /* Ekran parçası yüklenirken (genelde anlık) */
 .screen-loading { min-height: 60vh; }
+/* Kartlar */
+.cards-home { display: grid; gap: 10px; justify-items: center; }
+.cards-home .segmented { width: 100%; }
+.deck-stack { position: relative; width: 150px; height: 190px; margin: 10px auto 4px; }
+.deck-stack span { position: absolute; inset: 0; border-radius: 22px; background: var(--surface); border: 2px solid var(--line); box-shadow: 0 6px 18px var(--shadow); }
+.deck-stack span:nth-child(1) { transform: rotate(-8deg) translate(-10px, 6px); background: var(--primary-soft); }
+.deck-stack span:nth-child(2) { transform: rotate(6deg) translate(10px, 4px); background: var(--mint-soft); }
+.deck-stack .top { display: grid; place-content: center; text-align: center; border-color: var(--primary); }
+.deck-stack .top b { font-size: 52px; line-height: 1; color: var(--primary-dark); }
+.deck-stack .top small { font-size: 14px; font-weight: 700; color: var(--muted); }
+.dir-chip { font-size: 18px; }
+.source-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.source-chip { font-size: 14px; font-weight: 700; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; }
+.cards-home .footer, .cards-done .footer { width: 100%; }
+
+.flip-step { display: grid; gap: 14px; }
+.flip { perspective: 1200px; height: min(50vh, 360px); touch-action: pan-y; transition: transform 0.15s; cursor: pointer; outline: none; }
+.flip-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.3, 1); transform-style: preserve-3d; }
+.flip.is-flipped .flip-inner { transform: rotateY(180deg); }
+.face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 28px; background: var(--surface); border: 2px solid var(--line); border-bottom-width: 6px; box-shadow: 0 10px 28px var(--shadow); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 24px; text-align: center; }
+.face.front.word { border-top: 10px solid var(--primary); }
+.face.front.pattern { border-top: 10px solid var(--purple); }
+.face.back { transform: rotateY(180deg); background: var(--mint-soft); border-color: var(--mint); }
+.face-tag { position: absolute; top: 14px; left: 16px; font-size: 13px; font-weight: 800; color: var(--muted); }
+.face-text { font-size: 34px; font-weight: 800; line-height: 1.2; color: var(--text); overflow-wrap: anywhere; }
+.face-text.long { font-size: 25px; }
+.face-note { font-size: 15px; font-weight: 700; color: var(--muted); }
+.card-tools { display: flex; justify-content: center; align-items: center; gap: 12px; }
+.card-tools .slow { font-size: 22px; }
+.card-tools button:disabled { opacity: 0.35; }
+.example-line { display: block; width: 100%; text-align: left; font-size: 17px; line-height: 1.45; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; color: var(--text); font-weight: 500; }
+.example-line mark { background: var(--sun); border-radius: 4px; padding: 0 2px; color: var(--text); }
+.session .footer.answer-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.session .footer.answer-row > :only-child { grid-column: 1 / -1; }
+.answer-row button { flex: 1; }
+.cards-score { display: flex; justify-content: center; gap: 24px; font-size: 26px; font-weight: 800; }
+.cards-score .good { color: var(--ok); }
+.cards-score .bad { color: var(--bad); }
+.face-sub { font-size: 16px; font-weight: 700; color: var(--mint-dark); }
+/* Ana ekran (sade düzen) */
+.home .home-top { justify-content: center; gap: 8px; }
+.home-hero { display: grid; grid-template-columns: 76px 1fr; align-items: center; gap: 10px; margin: 10px 0 14px; }
+.done-line { text-align: center; font-weight: 800; color: var(--ok); margin: 0 0 8px; }
+.home-hero .pattern-card { margin: 0; }
+.home-hero .pattern-card .text { font-size: 22px; }
+.notice-row { display: grid; gap: 8px; margin-top: 12px; }
+.notice { width: 100%; min-height: 48px; font-size: 15px; font-weight: 800; border-radius: 14px; background: var(--surface); border: 2px solid var(--sun-dark); border-bottom-width: 4px; color: var(--text); }
+.tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.tile { position: relative; display: grid; justify-items: start; align-content: start; gap: 2px; min-height: 104px; padding: 14px; text-align: left; border-radius: 20px; background: var(--surface); border: 2px solid var(--line); border-bottom-width: 5px; color: var(--text); }
+.tile b { font-size: 19px; margin-top: 6px; }
+.tile small { font-size: 13px; font-weight: 600; color: var(--muted); }
+.tile.talk svg { color: var(--mint-dark); }
+.tile.listen svg { color: var(--purple); }
+.tile.cards svg { color: var(--primary); }
+.tile.clips svg { color: var(--coral-dark); }
+.tile .badge { position: absolute; top: 10px; right: 10px; min-width: 26px; height: 26px; padding: 0 7px; border-radius: 999px; background: var(--primary); color: #fff; font-size: 14px; font-weight: 800; display: grid; place-items: center; }
+.more-toggle { display: block; margin: 14px auto 0; min-height: 40px; padding: 6px 16px; background: none; border: none; color: var(--muted); font-size: 15px; font-weight: 800; }
+.more-toggle .chev { font-size: 11px; }
+.more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+.small-tile { display: grid; justify-items: center; gap: 4px; min-height: 72px; padding: 10px 4px; font-size: 14px; font-weight: 700; line-height: 1.15; border-radius: 16px; background: var(--surface); border: 2px solid var(--line); border-bottom-width: 4px; color: var(--text); }
+.small-tile svg { color: var(--muted); }

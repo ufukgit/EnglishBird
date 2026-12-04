@@ -12,7 +12,7 @@ const SHOT = require('os').tmpdir() + '/ls-';
   const errs = []; p.on('pageerror', (e) => errs.push(e.message));
   await p.goto('http://localhost:4173/'); await p.waitForTimeout(800);
   await p.screenshot({ path: SHOT + 'home.png' });
-  await p.getByRole('button', { name: /Dinleme/ }).click(); await p.waitForTimeout(600);
+  await p.getByRole('button', { name: /^Dinle/ }).click(); await p.waitForTimeout(600);
   await p.screenshot({ path: SHOT + 'intro.png' });
   for (let item = 0; item < 2; item++) {
     console.log('item', item, await p.locator('.listen-title').textContent());

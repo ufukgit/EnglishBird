@@ -31,7 +31,7 @@ const TH = ['thin', 'tin', 'three', 'tree', 'thank', 'tank', 'both', 'boat', 'th
   console.log('report weakness ok');
 
   await p.goto('http://localhost:4173/#/'); await p.waitForTimeout(700);
-  await p.locator('.micro-btn').click();
+  if (await p.getByRole('button', { name: /Daha fazla/ }).count()) await p.getByRole('button', { name: /Daha fazla/ }).click(); await p.locator('.micro-btn').click();
   await p.waitForSelector('.micro-card');
   let right = 0, th = 0, kinds = {};
   for (let i = 0; i < 10; i++) {
