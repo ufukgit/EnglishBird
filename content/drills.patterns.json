@@ -4249,5 +4249,1604 @@
     "whyTr": "\"Will\" yok."
    }
   ]
+ },
+ "p-the-more-the-more": {
+  "situations": [
+   {
+    "tr": "Arkadaşına ne kadar pratik yaparsa o kadar iyi olacağını söylüyorsun",
+    "model": "The more you practise, the better you'll get."
+   },
+   {
+    "tr": "İş arkadaşına ne kadar erken başlarsanız o kadar iyi olduğunu söylüyorsun",
+    "model": "The sooner we start, the better."
+   },
+   {
+    "tr": "Arkadaşına ne kadar beklersen biletin o kadar pahalı olacağını söylüyorsun",
+    "model": "The longer you wait, the more expensive the tickets get."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Ne kadar çok okursan o kadar çok öğrenirsin.",
+    "en": "The more you read, the more you learn."
+   },
+   {
+    "tr": "Ne kadar erken olursa o kadar iyi.",
+    "en": "The sooner, the better."
+   }
+  ],
+  "gap": [
+   {
+    "a": "When should I send the application?",
+    "b": "The sooner, the better."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "More I eat, more I want.",
+    "right": "The more I eat, the more I want.",
+    "whyTr": "\"The\" iki tarafta."
+   }
+  ]
+ },
+ "p-its-not-as-as": {
+  "situations": [
+   {
+    "tr": "Arkadaşına şehrin düşündüğün kadar pahalı olmadığını söylüyorsun",
+    "model": "It's not as expensive as I thought."
+   },
+   {
+    "tr": "İş arkadaşına yeni sistemin eskisi kadar hızlı olmadığını söylüyorsun",
+    "model": "The new system isn't as fast as the old one."
+   },
+   {
+    "tr": "Arkadaşına filmin kitabı kadar iyi olmadığını söylüyorsun",
+    "model": "The film isn't as good as the book."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bugün dün kadar soğuk değil.",
+    "en": "It's not as cold as yesterday."
+   },
+   {
+    "tr": "Sandığım kadar zor değildi.",
+    "en": "It wasn't as hard as I thought."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is the new place far?",
+    "b": "Not really. It's not as far as the old one."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's not so big like mine.",
+    "right": "It's not as big as mine.",
+    "whyTr": "As … as."
+   }
+  ]
+ },
+ "p-id-prefer-to": {
+  "situations": [
+   {
+    "tr": "Arkadaşına bu akşam evde kalmayı tercih ettiğini söylüyorsun",
+    "model": "I'd prefer to stay in tonight."
+   },
+   {
+    "tr": "Garsona pencere kenarında oturmayı tercih ettiğini söylüyorsun",
+    "model": "I'd prefer to sit by the window."
+   },
+   {
+    "tr": "Yöneticine konuyu yüz yüze konuşmayı tercih ettiğini söylüyorsun",
+    "model": "I'd prefer to discuss it face to face."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Trenle gitmeyi tercih ederim.",
+    "en": "I'd prefer to go by train."
+   },
+   {
+    "tr": "Şimdi konuşmamayı tercih ederim.",
+    "en": "I'd prefer not to talk about it now."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Shall we eat out?",
+    "b": "I'd prefer to eat at home, if that's okay."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'd prefer go now.",
+    "right": "I'd prefer to go now.",
+    "whyTr": "\"To\"."
+   }
+  ]
+ },
+ "p-id-rather-you-didnt": {
+  "situations": [
+   {
+    "tr": "Misafirine evde sigara içmemesini kibarca rica ediyorsun",
+    "model": "I'd rather you didn't smoke in the flat."
+   },
+   {
+    "tr": "İş arkadaşına bunu şimdilik kimseye söylememesini rica ediyorsun",
+    "model": "I'd rather you didn't tell anyone yet."
+   },
+   {
+    "tr": "Ev arkadaşına odana girmemesini rica ediyorsun",
+    "model": "I'd rather you didn't come into my room."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bunu ona söylemesen daha iyi olur.",
+    "en": "I'd rather you didn't tell her."
+   },
+   {
+    "tr": "Arabayı bu gece almasan sevinirim.",
+    "en": "I'd rather you didn't take the car tonight."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Can I post this photo of us?",
+    "b": "I'd rather you didn't, to be honest."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'd rather you don't do that.",
+    "right": "I'd rather you didn't do that.",
+    "whyTr": "Geçmiş zaman."
+   }
+  ]
+ },
+ "p-its-too-to": {
+  "situations": [
+   {
+    "tr": "Arkadaşına dışarı çıkmak için havanın çok sıcak olduğunu söylüyorsun",
+    "model": "It's too hot to go out."
+   },
+   {
+    "tr": "Çocuğuna kutunun taşıyamayacağı kadar ağır olduğunu söylüyorsun",
+    "model": "The box is too heavy for you to carry."
+   },
+   {
+    "tr": "Arkadaşına filme gitmek için çok geç olduğunu söylüyorsun",
+    "model": "It's too late to go to the cinema."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bu çay içilemeyecek kadar sıcak.",
+    "en": "This tea is too hot to drink."
+   },
+   {
+    "tr": "Uyuyamayacak kadar yorgunum.",
+    "en": "I'm too tired to sleep."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Shall we walk home?",
+    "b": "It's too far to walk. Let's get a taxi."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's very expensive to buy.",
+    "right": "It's too expensive to buy.",
+    "whyTr": "Too … to."
+   }
+  ]
+ },
+ "p-it-was-so-that": {
+  "situations": [
+   {
+    "tr": "Arkadaşına filmin o kadar sıkıcı olduğunu ki uyuduğunu söylüyorsun",
+    "model": "The film was so boring that I fell asleep."
+   },
+   {
+    "tr": "Arkadaşına o kadar yorgun olduğunu ki yemek yemeden yattığını söylüyorsun",
+    "model": "I was so tired that I went to bed without dinner."
+   },
+   {
+    "tr": "İş arkadaşına toplantının o kadar uzun sürdüğünü ki öğle yemeğini kaçırdığını söylüyorsun",
+    "model": "The meeting went on so long that I missed lunch."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "O kadar komikti ki ağladım.",
+    "en": "It was so funny that I cried."
+   },
+   {
+    "tr": "O kadar kalabalıktı ki giremedik.",
+    "en": "It was so crowded that we couldn't get in."
+   }
+  ],
+  "gap": [
+   {
+    "a": "How was the food?",
+    "b": "It was so good that I ordered seconds."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It was very cold that I stayed home.",
+    "right": "It was so cold that I stayed home.",
+    "whyTr": "So … that."
+   }
+  ]
+ },
+ "p-im-not-sure-whether": {
+  "situations": [
+   {
+    "tr": "Arkadaşına partiye gelip gelemeyeceğinden emin olmadığını söylüyorsun",
+    "model": "I'm not sure whether I can come to the party."
+   },
+   {
+    "tr": "İş arkadaşına müşterinin teklifi kabul edip etmeyeceğini bilmediğini söylüyorsun",
+    "model": "I'm not sure whether the client will accept."
+   },
+   {
+    "tr": "Arkadaşına teklifi kabul edip etmemekte kararsız olduğunu söylüyorsun",
+    "model": "I'm not sure whether to take the offer."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Açık olup olmadığından emin değilim.",
+    "en": "I'm not sure whether it's open."
+   },
+   {
+    "tr": "Gitsem mi kalsam mı bilemiyorum.",
+    "en": "I'm not sure whether to go or stay."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is Tom joining us?",
+    "b": "I'm not sure whether he's free."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm not sure is it right.",
+    "right": "I'm not sure whether it's right.",
+    "whyTr": "Düz cümle sırası."
+   }
+  ]
+ },
+ "p-have-you-got-a-sec": {
+  "situations": [
+   {
+    "tr": "Yöneticinin masasına uğrayıp kısa bir vakti olup olmadığını soruyorsun",
+    "model": "Have you got a sec?"
+   },
+   {
+    "tr": "Ev arkadaşına konuşmak için vakti olup olmadığını soruyorsun",
+    "model": "Have you got a minute to talk?"
+   },
+   {
+    "tr": "İş arkadaşına bir şey göstermek için müsait olup olmadığını soruyorsun",
+    "model": "Have you got a sec? I want to show you something."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bir dakikan var mı? Bir şey soracağım.",
+    "en": "Have you got a minute? I've got a question."
+   },
+   {
+    "tr": "Müsait misin, kısa bir şey?",
+    "en": "Got a sec? It's quick."
+   }
+  ],
+  "gap": [
+   {
+    "a": "You look like you want to ask something.",
+    "b": "Yes, have you got a sec?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have one minute time?",
+    "right": "Have you got a minute?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "p-can-i-ask-you-something": {
+  "situations": [
+   {
+    "tr": "Yeni arkadaşına kişisel bir soru sormadan önce izin istiyorsun",
+    "model": "Can I ask you something personal?"
+   },
+   {
+    "tr": "Hocana dersten sonra soru sormak istiyorsun",
+    "model": "Can I ask you something about the homework?"
+   },
+   {
+    "tr": "Komşuna bir konuda danışmak istiyorsun",
+    "model": "Can I ask you something? I need your advice."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Sana bir şey sorabilir miyim?",
+    "en": "Can I ask you something?"
+   },
+   {
+    "tr": "Sorma bakımından sakıncası yoksa, kaç yaşındasın?",
+    "en": "Do you mind if I ask how old you are?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "You're quiet today.",
+    "b": "Yeah. Can I ask you something?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I ask to you something?",
+    "right": "Can I ask you something?",
+    "whyTr": "\"To\" yok."
+   }
+  ]
+ },
+ "p-you-wont-believe": {
+  "situations": [
+   {
+    "tr": "Arkadaşına bugün iş yerinde olan inanılmaz bir şeyi anlatmaya başlıyorsun",
+    "model": "You won't believe what happened at work today."
+   },
+   {
+    "tr": "Ailene kimi gördüğünü anlatmaya başlıyorsun",
+    "model": "You won't believe who I saw."
+   },
+   {
+    "tr": "Arkadaşına bilet fiyatını şaşkınlıkla anlatıyorsun",
+    "model": "You won't believe how much the tickets cost."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Ne olduğuna inanmayacaksın!",
+    "en": "You won't believe what happened!"
+   },
+   {
+    "tr": "Kimi gördüğümü tahmin edemezsin!",
+    "en": "You'll never guess who I saw!"
+   }
+  ],
+  "gap": [
+   {
+    "a": "How was your day?",
+    "b": "You won't believe it. I got the job!"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You won't believe what is happened.",
+    "right": "You won't believe what happened.",
+    "whyTr": "Geçmiş zaman."
+   }
+  ]
+ },
+ "p-its-a-shame-that": {
+  "situations": [
+   {
+    "tr": "Arkadaşına partiye gelemeyecek olmasına üzüldüğünü söylüyorsun",
+    "model": "It's a shame you can't come to the party."
+   },
+   {
+    "tr": "Arkadaşına tatilde yağmur yağmasına hayıflandığını söylüyorsun",
+    "model": "It's a shame it rained all week."
+   },
+   {
+    "tr": "İş arkadaşına iyi bir çalışanın ayrılmasına üzüldüğünü söylüyorsun",
+    "model": "It's a shame she's leaving."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bitmesi yazık oldu.",
+    "en": "It's a shame it's over."
+   },
+   {
+    "tr": "Tanışamamamız ne yazık.",
+    "en": "It's a shame we didn't get to meet."
+   }
+  ],
+  "gap": [
+   {
+    "a": "The concert's been cancelled.",
+    "b": "Oh no, what a shame!"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's shame.",
+    "right": "It's a shame.",
+    "whyTr": "\"A\" gerekli."
+   }
+  ]
+ },
+ "p-im-glad-that": {
+  "situations": [
+   {
+    "tr": "Arkadaşına geldiği için memnun olduğunu söylüyorsun",
+    "model": "I'm glad you came."
+   },
+   {
+    "tr": "Arkadaşına iyileştiğine sevindiğini söylüyorsun",
+    "model": "I'm glad you're feeling better."
+   },
+   {
+    "tr": "Müşteriye sorunun çözüldüğüne sevindiğini söylüyorsun",
+    "model": "I'm glad the problem's sorted."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Sevdiğine sevindim.",
+    "en": "I'm glad you liked it."
+   },
+   {
+    "tr": "Seni aradığıma sevindim.",
+    "en": "I'm glad I called you."
+   }
+  ],
+  "gap": [
+   {
+    "a": "I passed my driving test!",
+    "b": "I'm so glad! Well done!"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm glad for you passed.",
+    "right": "I'm glad you passed.",
+    "whyTr": "\"For\" yok."
+   }
+  ]
+ },
+ "p-im-not-too-keen-on": {
+  "situations": [
+   {
+    "tr": "Ev sahibine balığı pek sevmediğini kibarca söylüyorsun",
+    "model": "I'm not too keen on fish, I'm afraid."
+   },
+   {
+    "tr": "Arkadaşına korku filmlerini pek sevmediğini söylüyorsun",
+    "model": "I'm not too keen on horror films."
+   },
+   {
+    "tr": "İş arkadaşına erken toplantıları pek sevmediğini söylüyorsun",
+    "model": "I'm not too keen on early meetings."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Kalabalıkları pek sevmem.",
+    "en": "I'm not too keen on crowds."
+   },
+   {
+    "tr": "O fikri pek sevmedim.",
+    "en": "I'm not too keen on that idea."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Do you want to go to the club tonight?",
+    "b": "I'm not too keen on loud music, to be honest."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm not keen to football.",
+    "right": "I'm not keen on football.",
+    "whyTr": "\"On\"."
+   }
+  ]
+ },
+ "p-im-a-big-fan-of": {
+  "situations": [
+   {
+    "tr": "Arkadaşına İtalyan mutfağını çok sevdiğini söylüyorsun",
+    "model": "I'm a big fan of Italian food."
+   },
+   {
+    "tr": "Yeni tanıştığın birine o futbol takımının hayranı olduğunu söylüyorsun",
+    "model": "I'm a big fan of that team."
+   },
+   {
+    "tr": "İş arkadaşına bu yazarın büyük hayranı olduğunu söylüyorsun",
+    "model": "I'm a big fan of this writer."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Ben bu dizinin büyük hayranıyım.",
+    "en": "I'm a big fan of this show."
+   },
+   {
+    "tr": "Yürüyüşe bayılırım.",
+    "en": "I'm a big fan of hiking."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Do you like jazz?",
+    "b": "Yes, I'm a big fan of it."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm big fan this singer.",
+    "right": "I'm a big fan of this singer.",
+    "whyTr": "\"A … of\"."
+   }
+  ]
+ },
+ "p-could-you-do-me-a-favour": {
+  "situations": [
+   {
+    "tr": "Komşundan kediye bakmasını rica etmeden önce iyilik istiyorsun",
+    "model": "Could you do me a favour and feed my cat?"
+   },
+   {
+    "tr": "İş arkadaşından vardiyanı almasını istiyorsun",
+    "model": "Could you do me a favour and cover my shift?"
+   },
+   {
+    "tr": "Arkadaşından seni istasyona bırakmasını istiyorsun",
+    "model": "Could you do me a favour and drop me at the station?"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bana bir iyilik yapar mısın?",
+    "en": "Could you do me a favour?"
+   },
+   {
+    "tr": "Bir iyilik isteyebilir miyim?",
+    "en": "Can I ask you a favour?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "You look stressed. Need anything?",
+    "b": "Actually, could you do me a favour?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you make me a favour?",
+    "right": "Could you do me a favour?",
+    "whyTr": "Do a favour."
+   }
+  ]
+ },
+ "p-would-it-help-if-i": {
+  "situations": [
+   {
+    "tr": "Taşınan arkadaşına kutuları senin taşımanın işe yarayıp yaramayacağını soruyorsun",
+    "model": "Would it help if I carried some boxes?"
+   },
+   {
+    "tr": "Yöneticine raporu senin yazmanın kolaylaştırıp kolaylaştırmayacağını soruyorsun",
+    "model": "Would it help if I wrote the report?"
+   },
+   {
+    "tr": "Hasta arkadaşına alışverişini yapmanın işe yarayıp yaramayacağını soruyorsun",
+    "model": "Would it help if I did your shopping?"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Seni arasam işe yarar mı?",
+    "en": "Would it help if I called you?"
+   },
+   {
+    "tr": "Erken gelsem işine yarar mı?",
+    "en": "Would it help if I came early?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "I've got so much to do before the party.",
+    "b": "Would it help if I made the salad?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Will it help if I will come?",
+    "right": "Would it help if I came?",
+    "whyTr": "Would + geçmiş."
+   }
+  ]
+ },
+ "p-shall-i": {
+  "situations": [
+   {
+    "tr": "Misafirine pencereyi açmayı teklif ediyorsun",
+    "model": "Shall I open the window?"
+   },
+   {
+    "tr": "Arkadaşına taksi çağırmayı teklif ediyorsun",
+    "model": "Shall I call a taxi?"
+   },
+   {
+    "tr": "İş arkadaşına toplantı notlarını göndermeyi teklif ediyorsun",
+    "model": "Shall I send you the notes?"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Kahve yapayım mı?",
+    "en": "Shall I make some coffee?"
+   },
+   {
+    "tr": "Seni istasyona bırakayım mı?",
+    "en": "Shall I drop you at the station?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "These bags are really heavy.",
+    "b": "Shall I carry one for you?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do I help you?",
+    "right": "Shall I help you?",
+    "whyTr": "Teklif: shall."
+   }
+  ]
+ },
+ "p-i-didnt-realise": {
+  "situations": [
+   {
+    "tr": "Arkadaşına saatin bu kadar geç olduğunu fark etmediğini söylüyorsun",
+    "model": "I didn't realise it was so late."
+   },
+   {
+    "tr": "İş arkadaşına toplantının iptal edildiğini bilmediğini söylüyorsun",
+    "model": "I didn't realise the meeting was cancelled."
+   },
+   {
+    "tr": "Komşuna rahatsız ettiğinizi fark etmediğini söylüyorsun",
+    "model": "I didn't realise we were disturbing you."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Senin vejetaryen olduğunu bilmiyordum.",
+    "en": "I didn't realise you were vegetarian."
+   },
+   {
+    "tr": "Bu kadar pahalı olduğunu fark etmemiştim.",
+    "en": "I didn't realise it was so expensive."
+   }
+  ],
+  "gap": [
+   {
+    "a": "It's my birthday today.",
+    "b": "Oh! I didn't realise. Happy birthday!"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I didn't realise that it is closed.",
+    "right": "I didn't realise it was closed.",
+    "whyTr": "Zaman uyumu."
+   }
+  ]
+ },
+ "p-i-thought-you-said": {
+  "situations": [
+   {
+    "tr": "Arkadaşına buluşmanın saat yedi olduğunu söylediğini sandığını söylüyorsun",
+    "model": "I thought you said seven o'clock."
+   },
+   {
+    "tr": "İş arkadaşına toplantının yarın olduğunu sandığını söylüyorsun",
+    "model": "I thought you said the meeting was tomorrow."
+   },
+   {
+    "tr": "Garsona yemeğin acısız olduğunu söylediğini hatırlatıyorsun",
+    "model": "I thought you said it wasn't spicy."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Gelmeyeceğini söylediğini sanıyordum.",
+    "en": "I thought you said you weren't coming."
+   },
+   {
+    "tr": "Ücretsiz dediğini sanmıştım.",
+    "en": "I thought you said it was free."
+   }
+  ],
+  "gap": [
+   {
+    "a": "The tickets are fifty each.",
+    "b": "Really? I thought you said twenty."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I think you said Friday.",
+    "right": "I thought you said Friday.",
+    "whyTr": "Geçmiş."
+   }
+  ]
+ },
+ "p-correct-me-if-im-wrong-but": {
+  "situations": [
+   {
+    "tr": "Toplantıda tarihin yanlış söylendiğini kibarca belirtiyorsun",
+    "model": "Correct me if I'm wrong, but isn't it the 10th?"
+   },
+   {
+    "tr": "Garsona hesapta fazladan bir ürün olduğunu kibarca söylüyorsun",
+    "model": "Correct me if I'm wrong, but we didn't order this."
+   },
+   {
+    "tr": "Arkadaşına yolun yanlış olabileceğini kibarca söylüyorsun",
+    "model": "Correct me if I'm wrong, but I think we missed the turn."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Yanılıyorsam düzelt ama bu senin çantan değil mi?",
+    "en": "Correct me if I'm wrong, but isn't this your bag?"
+   },
+   {
+    "tr": "Yanılmıyorsam toplantı üçteydi.",
+    "en": "Unless I'm mistaken, the meeting was at three."
+   }
+  ],
+  "gap": [
+   {
+    "a": "So we've all agreed on the price.",
+    "b": "Correct me if I'm wrong, but I don't think Sarah agreed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You are wrong, it's Monday.",
+    "right": "Correct me if I'm wrong, but isn't it Monday?",
+    "whyTr": "Yumuşatma."
+   }
+  ]
+ },
+ "p-im-with-you-on": {
+  "situations": [
+   {
+    "tr": "İş arkadaşına bütçe konusunda ona katıldığını söylüyorsun",
+    "model": "I'm with you on the budget."
+   },
+   {
+    "tr": "Arkadaşına filmin çok uzun olduğu konusunda katıldığını söylüyorsun",
+    "model": "I'm with you on that — the film was too long."
+   },
+   {
+    "tr": "Ev arkadaşına ısıtmayı açma konusunda katıldığını söylüyorsun",
+    "model": "I'm with you on the heating."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bu konuda seninle aynı fikirdeyim.",
+    "en": "I'm with you on that."
+   },
+   {
+    "tr": "Fiyat konusunda sana katılıyorum.",
+    "en": "I'm with you on the price."
+   }
+  ],
+  "gap": [
+   {
+    "a": "I think we need a break.",
+    "b": "I'm with you on that. Coffee?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm agree with you.",
+    "right": "I'm with you on that. / I agree with you.",
+    "whyTr": "\"I'm agree\" yanlış."
+   }
+  ]
+ },
+ "p-theres-something-wrong-with": {
+  "situations": [
+   {
+    "tr": "Resepsiyona odadaki klimada sorun olduğunu söylüyorsun",
+    "model": "There's something wrong with the air conditioning."
+   },
+   {
+    "tr": "Arkadaşına arabanda bir sorun olduğunu söylüyorsun",
+    "model": "There's something wrong with my car."
+   },
+   {
+    "tr": "Teknik desteğe hesabında bir sorun olduğunu söylüyorsun",
+    "model": "There's something wrong with my account."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Kahve makinesinde bir sorun var.",
+    "en": "There's something wrong with the coffee machine."
+   },
+   {
+    "tr": "Bu faturada bir yanlışlık var.",
+    "en": "There's something wrong with this bill."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is everything all right with your room?",
+    "b": "Actually, there's something wrong with the TV."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My computer has a problem wrong.",
+    "right": "There's something wrong with my computer.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "p-it-keeps-ing": {
+  "situations": [
+   {
+    "tr": "Teknik desteğe internetin sürekli koptuğunu söylüyorsun",
+    "model": "The internet keeps cutting out."
+   },
+   {
+    "tr": "Arkadaşına kapının sürekli açıldığını söylüyorsun",
+    "model": "The door keeps opening."
+   },
+   {
+    "tr": "Doktora sürekli hapşırdığını söylüyorsun",
+    "model": "I keep sneezing."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Telefonum sürekli kapanıyor.",
+    "en": "My phone keeps switching off."
+   },
+   {
+    "tr": "Hep unutuyorum.",
+    "en": "I keep forgetting."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is the printer working now?",
+    "b": "No, it keeps jamming."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It keeps to stop.",
+    "right": "It keeps stopping.",
+    "whyTr": "-ing."
+   }
+  ]
+ },
+ "p-i-was-told-that": {
+  "situations": [
+   {
+    "tr": "Görevliye girişin ücretsiz olduğu söylendiğini belirtiyorsun",
+    "model": "I was told entry was free."
+   },
+   {
+    "tr": "Müşteri hizmetlerine iadenin üç gün süreceği söylendiğini hatırlatıyorsun",
+    "model": "I was told the refund would take three days."
+   },
+   {
+    "tr": "Resepsiyona odanın deniz manzaralı olacağı söylendiğini belirtiyorsun",
+    "model": "I was told the room had a sea view."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bana saat ikide hazır olacağı söylendi.",
+    "en": "I was told it would be ready at two."
+   },
+   {
+    "tr": "Burada bekleyebileceğim söylendi.",
+    "en": "I was told I could wait here."
+   }
+  ],
+  "gap": [
+   {
+    "a": "You can't park here.",
+    "b": "Sorry, I was told it was okay for visitors."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "They said me to wait.",
+    "right": "I was told to wait.",
+    "whyTr": "\"Say\" kişi nesnesi almaz."
+   }
+  ]
+ },
+ "p-ive-heard-that": {
+  "situations": [
+   {
+    "tr": "Arkadaşına yeni restoranın çok iyi olduğunu duyduğunu söylüyorsun",
+    "model": "I've heard the new restaurant is really good."
+   },
+   {
+    "tr": "İş arkadaşına müdürün ayrılacağını duyduğunu söylüyorsun",
+    "model": "I've heard the manager's leaving."
+   },
+   {
+    "tr": "Turiste müzenin pazartesi kapalı olduğunu duyduğunu söylüyorsun",
+    "model": "I've heard the museum's closed on Mondays."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Onun taşındığını duydum.",
+    "en": "I've heard she's moved."
+   },
+   {
+    "tr": "Filmin çok iyi olduğunu duydum.",
+    "en": "I've heard the film's really good."
+   }
+  ],
+  "gap": [
+   {
+    "a": "I'm thinking of going to Lisbon.",
+    "b": "Oh, I've heard it's beautiful."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I listened that he's ill.",
+    "right": "I've heard he's ill.",
+    "whyTr": "Hear."
+   }
+  ]
+ },
+ "p-its-about-time": {
+  "situations": [
+   {
+    "tr": "Ev arkadaşına odasını artık toplaması gerektiğini söylüyorsun",
+    "model": "It's about time you tidied your room."
+   },
+   {
+    "tr": "Arkadaşına artık bir iş bulması gerektiğini söylüyorsun",
+    "model": "It's about time you got a job."
+   },
+   {
+    "tr": "Belediyenin yolu nihayet tamir ettiğini söyleyen komşuna karşılık veriyorsun",
+    "model": "It's about time they fixed the road!"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Artık eve gitme vakti geldi.",
+    "en": "It's about time we went home."
+   },
+   {
+    "tr": "Nihayet! Zamanıydı!",
+    "en": "About time!"
+   }
+  ],
+  "gap": [
+   {
+    "a": "The train's finally here.",
+    "b": "It's about time! We've been waiting forty minutes."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's about time you go.",
+    "right": "It's about time you went.",
+    "whyTr": "Geçmiş zaman."
+   }
+  ]
+ },
+ "p-if-id-known-i-would-have": {
+  "situations": [
+   {
+    "tr": "Arkadaşına partiden haberin olsaydı geleceğini söylüyorsun",
+    "model": "If I'd known about the party, I would have come."
+   },
+   {
+    "tr": "İş arkadaşına toplantının iptal olduğunu bilseydin erken çıkmayacağını söylüyorsun",
+    "model": "If I'd known the meeting was cancelled, I wouldn't have come in early."
+   },
+   {
+    "tr": "Arkadaşına hasta olduğunu bilseydin çorba getireceğini söylüyorsun",
+    "model": "If I'd known you were ill, I would have brought soup."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bilseydim sana söylerdim.",
+    "en": "If I'd known, I would have told you."
+   },
+   {
+    "tr": "Erken kalksaydım treni kaçırmazdım.",
+    "en": "If I'd got up earlier, I wouldn't have missed the train."
+   }
+  ],
+  "gap": [
+   {
+    "a": "The concert was amazing last night.",
+    "b": "Was it? If I'd known, I would have bought a ticket."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "If I knew it, I would help.",
+    "right": "If I'd known, I would have helped.",
+    "whyTr": "Geçmiş koşul."
+   }
+  ]
+ },
+ "p-theres-a-chance-that": {
+  "situations": [
+   {
+    "tr": "Arkadaşına yarın yağmur yağma ihtimali olduğunu söylüyorsun",
+    "model": "There's a chance it'll rain tomorrow."
+   },
+   {
+    "tr": "Yöneticine teslimatın gecikme ihtimali olduğunu söylüyorsun",
+    "model": "There's a chance the delivery will be late."
+   },
+   {
+    "tr": "Arkadaşına biraz geç kalma ihtimalin olduğunu söylüyorsun",
+    "model": "There's a chance I'll be a bit late."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Toplantının iptal olma ihtimali var.",
+    "en": "There's a chance the meeting will be cancelled."
+   },
+   {
+    "tr": "Hiç bilet kalma ihtimali var mı?",
+    "en": "Is there any chance there are tickets left?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "Will you make it to dinner?",
+    "b": "There's a good chance, but I'll text you."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There's a chance that it will can be late.",
+    "right": "There's a chance it'll be late.",
+    "whyTr": "\"Will can\" yok."
+   }
+  ]
+ },
+ "p-would-you-be-able-to": {
+  "situations": [
+   {
+    "tr": "Tedarikçiye ürünü bu hafta gönderip gönderemeyeceklerini soruyorsun",
+    "model": "Would you be able to send it this week?"
+   },
+   {
+    "tr": "Doktor sekreterine randevuyu öne alıp alamayacaklarını soruyorsun",
+    "model": "Would you be able to move my appointment forward?"
+   },
+   {
+    "tr": "Müşteriye belgeyi imzalayıp geri gönderip gönderemeyeceğini soruyorsun",
+    "model": "Would you be able to sign and return the document?"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bunu cumaya kadar bitirebilir misiniz?",
+    "en": "Would you be able to finish this by Friday?"
+   },
+   {
+    "tr": "Bana yarın dönüş yapabilir misiniz?",
+    "en": "Would you be able to get back to me tomorrow?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is there anything else we can do?",
+    "b": "Would you be able to email me a receipt?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you be able to help?",
+    "right": "Would you be able to help?",
+    "whyTr": "Can + be able to olmaz."
+   }
+  ]
+ },
+ "p-i-hope-you-dont-mind-but": {
+  "situations": [
+   {
+    "tr": "İş arkadaşına onun kalemini aldığını söylüyorsun",
+    "model": "I hope you don't mind, but I borrowed your pen."
+   },
+   {
+    "tr": "Yeni tanıştığın birine kişisel bir soru sormadan önce izin ister gibi konuşuyorsun",
+    "model": "I hope you don't mind me asking, but where are you from?"
+   },
+   {
+    "tr": "Ev sahibine arkadaşını da getirdiğini söylüyorsun",
+    "model": "I hope you don't mind, but I've brought a friend."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Umarım sakıncası yoktur, pencereyi açtım.",
+    "en": "I hope you don't mind, but I opened the window."
+   },
+   {
+    "tr": "Sormamda sakınca yoksa, ne iş yapıyorsun?",
+    "en": "I hope you don't mind me asking, but what do you do?"
+   }
+  ],
+  "gap": [
+   {
+    "a": "Oh, you're here early!",
+    "b": "I hope you don't mind, but my meeting finished sooner."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I hope you don't mind for this.",
+    "right": "I hope you don't mind.",
+    "whyTr": "\"For\" yok."
+   }
+  ]
+ },
+ "p-on-second-thoughts": {
+  "situations": [
+   {
+    "tr": "Garsona kahve yerine çay istediğini söylüyorsun",
+    "model": "On second thoughts, I'll have tea instead."
+   },
+   {
+    "tr": "Arkadaşına yürümek yerine taksi tutmayı önerdiğini söylüyorsun",
+    "model": "On second thoughts, let's get a taxi."
+   },
+   {
+    "tr": "İş arkadaşına e-postayı göndermemesini, bekleyelim dediğini söylüyorsun",
+    "model": "On second thoughts, don't send that email yet."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bir daha düşündüm de, gelmeyeyim.",
+    "en": "On second thoughts, I won't come."
+   },
+   {
+    "tr": "Aslında vazgeçtim, kırmızıyı alayım.",
+    "en": "Actually, on second thoughts, I'll take the red one."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Shall I book the table for eight?",
+    "b": "On second thoughts, make it seven."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In second thinking, no.",
+    "right": "On second thoughts, no.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "p-before-i-forget": {
+  "situations": [
+   {
+    "tr": "Arkadaşına konuşmanın ortasında ödünç aldığın kitabı geri veriyorsun",
+    "model": "Before I forget, here's your book."
+   },
+   {
+    "tr": "İş arkadaşına toplantı saatinin değiştiğini hatırlatıyorsun",
+    "model": "Before I forget, the meeting's moved to three."
+   },
+   {
+    "tr": "Ev arkadaşına kiranın yarın ödeneceğini hatırlatıyorsun",
+    "model": "Before I forget, the rent's due tomorrow."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Unutmadan söyleyeyim, annen aradı.",
+    "en": "Before I forget, your mum called."
+   },
+   {
+    "tr": "Unutmadan, anahtarın burada.",
+    "en": "Before I forget, here's your key."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Right, I'll see you next week.",
+    "b": "Oh, before I forget, happy birthday for Saturday!"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Before I will forget…",
+    "right": "Before I forget…",
+    "whyTr": "\"Will\" yok."
+   }
+  ]
+ },
+ "p-to-cut-a-long-story-short": {
+  "situations": [
+   {
+    "tr": "Arkadaşına uçağı nasıl kaçırdığını anlatıp sonucu söylüyorsun",
+    "model": "To cut a long story short, we missed the flight."
+   },
+   {
+    "tr": "İş arkadaşına müşteriyle yaşanan karmaşayı özetliyorsun",
+    "model": "To cut a long story short, the client cancelled."
+   },
+   {
+    "tr": "Ailene tatildeki talihsizliği özetliyorsun",
+    "model": "To cut a long story short, we spent the holiday in the hotel."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Uzun lafın kısası, iş benim.",
+    "en": "To cut a long story short, I got the job."
+   },
+   {
+    "tr": "Kısacası, ayrıldılar.",
+    "en": "Long story short, they broke up."
+   }
+  ],
+  "gap": [
+   {
+    "a": "So what happened at the garage?",
+    "b": "To cut a long story short, I need a new engine."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For making it short…",
+    "right": "To cut a long story short…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "p-im-in-the-middle-of": {
+  "situations": [
+   {
+    "tr": "Arkadaşına yemek yaptığın için şimdi konuşamadığını söylüyorsun",
+    "model": "I'm in the middle of cooking."
+   },
+   {
+    "tr": "Yöneticine bir rapor yazmanın ortasında olduğunu söylüyorsun",
+    "model": "I'm in the middle of writing a report."
+   },
+   {
+    "tr": "Annene film izlediğini, sonra arayacağını söylüyorsun",
+    "model": "I'm in the middle of a film. I'll call you later."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Şu an bir toplantının ortasındayım.",
+    "en": "I'm in the middle of a meeting."
+   },
+   {
+    "tr": "Taşınmanın ortasındayız.",
+    "en": "We're in the middle of moving house."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Are you free now?",
+    "b": "Sorry, I'm in the middle of something. Ten minutes?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm in the middle of eat.",
+    "right": "I'm in the middle of eating.",
+    "whyTr": "-ing."
+   }
+  ]
+ },
+ "p-its-the-first-time-ive": {
+  "situations": [
+   {
+    "tr": "Garsona bu restorana ilk kez geldiğini söylüyorsun",
+    "model": "It's the first time I've been to this restaurant."
+   },
+   {
+    "tr": "Arkadaşına ilk kez sushi yediğini söylüyorsun",
+    "model": "It's the first time I've tried sushi."
+   },
+   {
+    "tr": "Rehbere İngiltere'ye ilk kez geldiğini söylüyorsun",
+    "model": "It's the first time I've been to England."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "İlk kez kayak yapıyorum.",
+    "en": "It's the first time I've been skiing."
+   },
+   {
+    "tr": "Onu ilk kez böyle görüyorum.",
+    "en": "It's the first time I've seen him like this."
+   }
+  ],
+  "gap": [
+   {
+    "a": "You look nervous.",
+    "b": "It's the first time I've given a presentation in English."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's the first time I see this.",
+    "right": "It's the first time I've seen this.",
+    "whyTr": "Present perfect."
+   }
+  ]
+ },
+ "p-not-only-but-also": {
+  "situations": [
+   {
+    "tr": "Müşteriye ürünün hem ucuz hem kaliteli olduğunu vurguluyorsun",
+    "model": "Not only is it cheap, but it's also very good quality."
+   },
+   {
+    "tr": "Arkadaşına otelin hem kirli hem gürültülü olduğunu söylüyorsun",
+    "model": "Not only was the hotel dirty, but it was also noisy."
+   },
+   {
+    "tr": "Mülakatta hem takımı yönettiğini hem bütçeyi küçülttüğünü söylüyorsun",
+    "model": "Not only did I lead the team, but I also cut the budget."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Sadece geç kalmadı, bir de özür dilemedi.",
+    "en": "Not only was he late, but he also didn't apologise."
+   },
+   {
+    "tr": "Hem hızlı hem de güvenilir.",
+    "en": "It's not only fast, but also reliable."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Why did you choose this flat?",
+    "b": "Not only is it near work, but it's also got a garden."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Not only it is fast, but also cheap.",
+    "right": "Not only is it fast, but it's also cheap.",
+    "whyTr": "Devrik yapı."
+   }
+  ]
+ },
+ "p-even-though": {
+  "situations": [
+   {
+    "tr": "Arkadaşına yorgun olmana rağmen partiye gittiğini söylüyorsun",
+    "model": "Even though I was tired, I went to the party."
+   },
+   {
+    "tr": "İş arkadaşına pahalı olmasına rağmen yeni yazılımı aldığınızı söylüyorsun",
+    "model": "Even though it was expensive, we bought the software."
+   },
+   {
+    "tr": "Arkadaşına yağmura rağmen dışarı çıktığınızı söylüyorsun",
+    "model": "Even though it was raining, we went out."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Hasta olmasına rağmen işe geldi.",
+    "en": "Even though she was ill, she came to work."
+   },
+   {
+    "tr": "Az uyumama rağmen enerjiğim.",
+    "en": "Even though I didn't sleep much, I feel energetic."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Did you enjoy the hike?",
+    "b": "Yes, even though it was really hard."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Even though it was late but I called.",
+    "right": "Even though it was late, I called.",
+    "whyTr": "\"But\" yok."
+   }
+  ]
+ },
+ "p-despite": {
+  "situations": [
+   {
+    "tr": "Arkadaşına yağmura rağmen maçın oynandığını söylüyorsun",
+    "model": "Despite the rain, the match went ahead."
+   },
+   {
+    "tr": "Yöneticine zorluklara rağmen projeyi bitirdiğinizi söylüyorsun",
+    "model": "Despite the problems, we finished the project."
+   },
+   {
+    "tr": "Arkadaşına yorgunluğuna rağmen eğlendiğini söylüyorsun",
+    "model": "Despite being tired, I had a great time."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Trafiğe rağmen zamanında geldik.",
+    "en": "Despite the traffic, we arrived on time."
+   },
+   {
+    "tr": "Pahalı olmasına rağmen aldım.",
+    "en": "Despite the price, I bought it."
+   }
+  ],
+  "gap": [
+   {
+    "a": "How was the trip?",
+    "b": "Great, despite the delays."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Despite of the cold, we swam.",
+    "right": "Despite the cold, we swam.",
+    "whyTr": "\"Of\" yok."
+   }
+  ]
+ },
+ "p-instead-of-ing": {
+  "situations": [
+   {
+    "tr": "Arkadaşına taksi yerine yürümeyi öneriyorsun",
+    "model": "Instead of taking a taxi, let's walk."
+   },
+   {
+    "tr": "Ev arkadaşına dışarıda yemek yerine evde yemek yapmayı öneriyorsun",
+    "model": "Instead of eating out, let's cook at home."
+   },
+   {
+    "tr": "İş arkadaşına e-posta yerine telefon etmeyi öneriyorsun",
+    "model": "Instead of emailing, why don't you call?"
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Endişelenmek yerine harekete geç.",
+    "en": "Instead of worrying, do something."
+   },
+   {
+    "tr": "Araba yerine bisikletle gittim.",
+    "en": "I went by bike instead of driving."
+   }
+  ],
+  "gap": [
+   {
+    "a": "I'm so bored.",
+    "b": "Instead of complaining, come for a walk with me."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Instead of go, stay here.",
+    "right": "Instead of going, stay here.",
+    "whyTr": "-ing."
+   }
+  ]
+ },
+ "p-id-appreciate-it-if-you-could": {
+  "situations": [
+   {
+    "tr": "Ev sahibine tamiri bu hafta yaptırmasını rica ediyorsun",
+    "model": "I'd appreciate it if you could fix it this week."
+   },
+   {
+    "tr": "Müşteriye ödemeyi cumaya kadar yapmasını rica ediyorsun",
+    "model": "I'd appreciate it if you could pay by Friday."
+   },
+   {
+    "tr": "İş arkadaşına toplantıdan önce dosyayı okumasını rica ediyorsun",
+    "model": "I'd appreciate it if you could read the file before the meeting."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Bana bilgi verirseniz sevinirim.",
+    "en": "I'd appreciate it if you could let me know."
+   },
+   {
+    "tr": "Bunu gizli tutarsanız minnettar olurum.",
+    "en": "I'd appreciate it if you could keep this confidential."
+   }
+  ],
+  "gap": [
+   {
+    "a": "Is there anything I can do for you?",
+    "b": "I'd appreciate it if you could call me back this afternoon."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will appreciate if you help.",
+    "right": "I'd appreciate it if you could help.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "p-id-like-to-make-a-complaint-about": {
+  "situations": [
+   {
+    "tr": "Otel müdürüne gürültülü oda hakkında şikâyette bulunuyorsun",
+    "model": "I'd like to make a complaint about the noise in my room."
+   },
+   {
+    "tr": "Müşteri hizmetlerine geciken kargo hakkında şikâyet ediyorsun",
+    "model": "I'd like to make a complaint about a late delivery."
+   },
+   {
+    "tr": "Restoran müdürüne kaba garson hakkında şikâyet ediyorsun",
+    "model": "I'd like to make a complaint about one of your waiters."
+   }
+  ],
+  "translate": [
+   {
+    "tr": "Fatura hakkında şikâyette bulunmak istiyorum.",
+    "en": "I'd like to make a complaint about my bill."
+   },
+   {
+    "tr": "Hizmetten memnun değilim.",
+    "en": "I'm not happy with the service."
+   }
+  ],
+  "gap": [
+   {
+    "a": "How can I help you today?",
+    "b": "I'd like to make a complaint about my internet connection."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to make complain for the room.",
+    "right": "I'd like to make a complaint about the room.",
+    "whyTr": "Make a complaint about."
+   }
+  ]
  }
 }

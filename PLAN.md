@@ -121,8 +121,8 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | İş | Durum |
 |---|---|
 | Proje iskeleti (PWA), iPhone ses testi, Worker | ✅ |
-| 300 kelime/öbek (12 alan × 25, CEFR etiketli) | ✅ `content/words.json` |
-| 60+ kalıp (67) | ✅ `content/patterns.json` |
+| 300 kelime/öbek (12 alan × 25, CEFR etiketli) | ✅ `content/words.json` — 04.12.2026: 996 öğeye genişletildi (content/WORDS-EXPANSION.md) |
+| 60+ kalıp (67) | ✅ `content/patterns.json` — 04.12.2026: 150 kalıba genişletildi |
 | 100+ konuşma senaryosu iskeleti (102) | ✅ `content/scenarios.speaking.json` |
 | Beklenmedik olay kütüphanesi | ✅ `content/twists.json` |
 | Sistem talimatları (tur, yardım, daha doğal, analiz, seviye kuralları) | ✅ `content/prompts/` |
@@ -223,7 +223,7 @@ durumda kur (yapay zekâ değerlendirir) → dinle-tekrar et ya da diyalogda cev
 
 Kütüphane → Kelimeler/Kalıplar → **Seç ve tekrar et** → işaretle (en fazla 15 kelime / 8 kalıp) → **Seçilenleri tekrar et**.
 Seçim kelime/kalıp tekrarıyla aynı turlarla oynanır; bitince Kütüphane'ye dönülür.
-Güncelleme: Kütüphane bütün içeriği gösterir (300 kelime / 67 kalıp), Tümü / Öğrendiğim / Yeni filtresi, arama ve alan başlıkları vardır.
+Güncelleme: Kütüphane bütün içeriği gösterir (996 kelime / 150 kalıp), Tümü / Öğrendiğim / Yeni filtresi, arama ve alan başlıkları vardır.
 Henüz öğrenilmemiş bir öğe seçilirse tekrar onu önce tanıtır (kelime: tanıt+tanı; kalıp: kart+dinle-tekrar et) ve tekrar takvimine ekler;
 o öğe müfredatta artık "yeni" olarak tekrar gelmez.
 

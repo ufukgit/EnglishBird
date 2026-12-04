@@ -33,4 +33,13 @@ Kullanıcı kararı (04.12.2026): "Kelime ve kalıp havuzunu genişlet; işler b
 | Dosya | Durum |
 |---|---|
 | patterns.2.txt (1. yarı) | ✅ |
-| patterns.2.txt (2. yarı) | ⏳ |
+| patterns.2.txt (2. yarı) | ✅ |
+
+## Sonuç (04.12.2026)
+
+- **Kelime/öbek: 996** (300 → 996; 12 alan × 83). CEFR: A1 34 · A2 221 · B1 431 · B2 283 · C1 27. Tek kelime 490, öbek 506.
+  Her öğenin temel alıştırma seti var (996/996).
+- **Müfredat: 102 gün** (30 → 102). İlk 30 gün aynen korundu; 31. günden sonra alan alan, kolaydan zora 10'arlı (son günler 8).
+- **Kalıp: 150** (67 → 150). CEFR: A2 44 · B1 74 · B2 30 · C1 2. Her kalıbın alıştırması var (150/150).
+- **Günün kalıbı sırası:** önce temel 67 (eski sıra, ilk 67 gün değişmedi), sonra yeni 83. Müfredat (102 gün) bittiğinde de
+  bütün kalıplar sırayla döner (`PATTERN_ORDER`, src/lib/content.ts — content/build.mjs ile aynı sıralama).

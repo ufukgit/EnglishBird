@@ -251,3 +251,249 @@ var: Once I've… / Once it's… / Once we…
 err: Once you will finish, call me. -> Once you've finished, call me. :: "Once" sonrası geniş zaman ya da present perfect.
 sit: Arkadaşına uygulamayı indirdikten sonra kaydolmasını söylüyorsun / Yeni çalışana formu doldurduktan sonra kart alacağını söylüyorsun / Kardeşine alıştıktan sonra işin kolaylaşacağını söylüyorsun
 scene: A: This new software is so confusing. / B: Once you get used to it, it's really quick.
+
+@ The more…, the more… | orantılı karşılaştırma | neutral | B2
+var: The more…, the less… / The sooner…, the better. / The older…, the…
+err: More you practise, more you learn. -> The more you practise, the more you learn. :: İki tarafta da "the" gerekir.
+sit: Arkadaşına ne kadar pratik yaparsa o kadar iyi olacağını söylüyorsun / İş arkadaşına ne kadar erken başlarsanız o kadar iyi olduğunu söylüyorsun / Arkadaşına ne kadar beklersen biletin o kadar pahalı olacağını söylüyorsun
+scene: A: I'm so nervous about speaking English. / B: The more you speak, the easier it gets. Trust me.
+
+@ It's not as… as… | eşit olmayan karşılaştırma | neutral | A2
+var: It isn't as… as I thought. / It's not nearly as… as… / It's just as… as…
+err: It's not so expensive like London. -> It's not as expensive as London. :: Kalıp "as + sıfat + as".
+sit: Arkadaşına şehrin düşündüğün kadar pahalı olmadığını söylüyorsun / İş arkadaşına yeni sistemin eskisi kadar hızlı olmadığını söylüyorsun / Arkadaşına filmin kitabı kadar iyi olmadığını söylüyorsun
+scene: A: How was the hotel? / B: Nice, but it wasn't as close to the beach as the website said.
+
+@ I'd prefer to… | kibar tercih | neutral | B1
+var: I'd prefer not to… / I'd prefer it if… / I'd prefer…
+err: I prefer to stay at home tonight, if possible. -> I'd prefer to stay in tonight, if that's okay. :: Belirli bir durumdaki tercih için "I'd prefer".
+sit: Arkadaşına bu akşam evde kalmayı tercih ettiğini söylüyorsun / Garsona pencere kenarında oturmayı tercih ettiğini söylüyorsun / Yöneticine konuyu yüz yüze konuşmayı tercih ettiğini söylüyorsun
+scene: A: Shall we sit outside? / B: I'd prefer to sit inside, actually. It's a bit cold.
+
+@ I'd rather you didn't… | kibar yasak | neutral | B2
+var: I'd rather you didn't. / I'd rather you… / I'd rather we didn't…
+err: I prefer you don't smoke here. -> I'd rather you didn't smoke here. :: "I'd rather + kişi + geçmiş zaman" kibar ve doğal.
+sit: Misafirine evde sigara içmemesini kibarca rica ediyorsun / İş arkadaşına bunu şimdilik kimseye söylememesini rica ediyorsun / Ev arkadaşına odana girmemesini rica ediyorsun
+scene: A: Mind if I open the window? / B: I'd rather you didn't. The baby's got a cold.
+
+@ It's too… to… | aşırılık ve yapamama | neutral | A2
+var: It's too… for me to… / It's far too… / It was too… to…
+err: It's very hot to go out. -> It's too hot to go out. :: "Very" değil; yapılamayacak kadar = "too … to".
+sit: Arkadaşına dışarı çıkmak için havanın çok sıcak olduğunu söylüyorsun / Çocuğuna kutunun taşıyamayacağı kadar ağır olduğunu söylüyorsun / Arkadaşına filme gitmek için çok geç olduğunu söylüyorsun
+scene: A: Shall we go for a run? / B: It's too hot to run now. Let's go this evening.
+
+@ It was so… that… | sonuç vurgusu | neutral | B1
+var: It was such a… that… / I was so… I… / So…, I couldn't…
+err: It was very boring that I slept. -> It was so boring that I fell asleep. :: Sonuç bildirmek için "so … that".
+sit: Arkadaşına filmin o kadar sıkıcı olduğunu ki uyuduğunu söylüyorsun / Arkadaşına o kadar yorgun olduğunu ki yemek yemeden yattığını söylüyorsun / İş arkadaşına toplantının o kadar uzun sürdüğünü ki öğle yemeğini kaçırdığını söylüyorsun
+scene: A: How was the concert? / B: It was so loud that my ears are still ringing.
+
+@ I'm not sure whether… | belirsizlik | neutral | B1
+var: I'm not sure if… / I'm not sure whether or not… / I can't decide whether…
+err: I'm not sure will he come. -> I'm not sure whether he'll come. :: "Whether/if" sonrası düz cümle sırası.
+sit: Arkadaşına partiye gelip gelemeyeceğinden emin olmadığını söylüyorsun / İş arkadaşına müşterinin teklifi kabul edip etmeyeceğini bilmediğini söylüyorsun / Arkadaşına teklifi kabul edip etmemekte kararsız olduğunu söylüyorsun
+scene: A: Are you coming on Saturday? / B: I'm not sure whether I can. I might have to work.
+
+@ Have you got a sec? | dikkat çekme | casual | A2
+var: Have you got a minute? / Got a sec? / Can I borrow you for a minute?
+err: Do you have one second time? -> Have you got a sec? :: Kısa ve samimi kalıp.
+sit: Yöneticinin masasına uğrayıp kısa bir vakti olup olmadığını soruyorsun / Ev arkadaşına konuşmak için vakti olup olmadığını soruyorsun / İş arkadaşına bir şey göstermek için müsait olup olmadığını soruyorsun
+scene: A: Have you got a sec? / B: Sure, what's up? / A: I just wanted to ask about the rota.
+
+@ Can I ask you something? | konu açma | casual | A2
+var: Can I ask you a question? / Do you mind if I ask… / Can I ask you a favour?
+err: I want to ask you a thing. -> Can I ask you something? :: Konu açarken soru biçimi daha nazik.
+sit: Yeni arkadaşına kişisel bir soru sormadan önce izin istiyorsun / Hocana dersten sonra soru sormak istiyorsun / Komşuna bir konuda danışmak istiyorsun
+scene: A: Can I ask you something? / B: Of course. / A: Where did you learn to cook like this?
+
+@ You won't believe… | şaşırtıcı haber | casual | B1
+var: You'll never guess… / You won't believe what happened. / Guess what…
+err: You will not believe what is happened. -> You won't believe what happened. :: "Happen" geçmişte "happened", "is" yok.
+sit: Arkadaşına bugün iş yerinde olan inanılmaz bir şeyi anlatmaya başlıyorsun / Ailene kimi gördüğünü anlatmaya başlıyorsun / Arkadaşına bilet fiyatını şaşkınlıkla anlatıyorsun
+scene: A: You won't believe who I saw at the airport! / B: Who? / A: My old maths teacher!
+
+@ It's a shame (that)… | hayıflanma | neutral | B1
+var: It's a pity (that)… / What a shame! / Shame you couldn't…
+err: It's a shame that you can't to come. -> It's a shame you can't come. :: "Can't"tan sonra "to" gelmez.
+sit: Arkadaşına partiye gelemeyecek olmasına üzüldüğünü söylüyorsun / Arkadaşına tatilde yağmur yağmasına hayıflandığını söylüyorsun / İş arkadaşına iyi bir çalışanın ayrılmasına üzüldüğünü söylüyorsun
+scene: A: I can't make it on Friday, sorry. / B: Oh, that's a shame. Maybe next time?
+
+@ I'm glad (that)… | memnuniyet | neutral | A2
+var: I'm so glad… / I'm really glad you… / Glad to hear…
+err: I'm happy for you came. -> I'm glad you came. :: "I'm glad + cümle"; "for" gereksiz.
+sit: Arkadaşına geldiği için memnun olduğunu söylüyorsun / Arkadaşına iyileştiğine sevindiğini söylüyorsun / Müşteriye sorunun çözüldüğüne sevindiğini söylüyorsun
+scene: A: The test results came back fine. / B: Oh, I'm so glad. You must be relieved.
+
+@ I'm not too keen on… | kibar hoşlanmama | neutral | B2
+var: I'm not very keen on… / I'm not a big fan of… / … isn't really my thing.
+err: I don't like too much fish. -> I'm not too keen on fish. :: "Not keen on" kibar ve doğal.
+sit: Ev sahibine balığı pek sevmediğini kibarca söylüyorsun / Arkadaşına korku filmlerini pek sevmediğini söylüyorsun / İş arkadaşına erken toplantıları pek sevmediğini söylüyorsun
+scene: A: Shall we get sushi? / B: I'm not too keen on raw fish. How about Thai?
+
+@ I'm a big fan of… | büyük beğeni | casual | B1
+var: I'm a huge fan of… / I'm really into… / I absolutely love…
+err: I am big fan from this band. -> I'm a big fan of this band. :: "Fan of"; "a" unutulmaz.
+sit: Arkadaşına İtalyan mutfağını çok sevdiğini söylüyorsun / Yeni tanıştığın birine o futbol takımının hayranı olduğunu söylüyorsun / İş arkadaşına bu yazarın büyük hayranı olduğunu söylüyorsun
+scene: A: Have you read her new book? / B: Not yet, but I'm a big fan of her work.
+
+@ Could you do me a favour? | iyilik isteme | casual | B1
+var: Can I ask you a favour? / Would you do me a favour? / I need a favour.
+err: Can you make me a favour? -> Could you do me a favour? :: İyilik "do a favour" ile.
+sit: Komşundan kediye bakmasını rica etmeden önce iyilik istiyorsun / İş arkadaşından vardiyanı almasını istiyorsun / Arkadaşından seni istasyona bırakmasını istiyorsun
+scene: A: Could you do me a favour? / B: Sure, what is it? / A: Could you water my plants while I'm away?
+
+@ Would it help if I…? | yardım önerme | neutral | B2
+var: Would it help if… / Would it be easier if I… / Does it help if I…
+err: Will it help if I will call? -> Would it help if I called? :: Varsayımsal öneride "would… if + geçmiş zaman".
+sit: Taşınan arkadaşına kutuları senin taşımanın işe yarayıp yaramayacağını soruyorsun / Yöneticine raporu senin yazmanın kolaylaştırıp kolaylaştırmayacağını soruyorsun / Hasta arkadaşına alışverişini yapmanın işe yarayıp yaramayacağını soruyorsun
+scene: A: I'm so behind with this report. / B: Would it help if I did the charts? / A: That would be amazing.
+
+@ Shall I…? | yardım teklifi | neutral | A2
+var: Shall we… / Should I… / Do you want me to…
+err: Do I open the window? -> Shall I open the window? :: Teklif ederken "Shall I…?".
+sit: Misafirine pencereyi açmayı teklif ediyorsun / Arkadaşına taksi çağırmayı teklif ediyorsun / İş arkadaşına toplantı notlarını göndermeyi teklif ediyorsun
+scene: A: It's really warm in here. / B: Shall I open a window? / A: Yes, please.
+
+@ I didn't realise… | farkındalık | neutral | B1
+var: I didn't know… / I hadn't realised… / I never realised…
+err: I didn't realise that it is so late. -> I didn't realise it was so late. :: Geçmişteki farkındalıkta zaman uyumu: "was".
+sit: Arkadaşına saatin bu kadar geç olduğunu fark etmediğini söylüyorsun / İş arkadaşına toplantının iptal edildiğini bilmediğini söylüyorsun / Komşuna rahatsız ettiğinizi fark etmediğini söylüyorsun
+scene: A: It's nearly midnight! / B: Really? I didn't realise it was so late. I'd better go.
+
+@ I thought you said… | yanlış anlamayı netleştirme | casual | B1
+var: I thought you said… / Didn't you say… / I could have sworn you said…
+err: I think you said yesterday Monday. -> I thought you said Monday. :: Geçmişteki düşünce: "I thought".
+sit: Arkadaşına buluşmanın saat yedi olduğunu söylediğini sandığını söylüyorsun / İş arkadaşına toplantının yarın olduğunu sandığını söylüyorsun / Garsona yemeğin acısız olduğunu söylediğini hatırlatıyorsun
+scene: A: Where are you? We're all here! / B: I thought you said eight o'clock! / A: No, seven!
+
+@ Correct me if I'm wrong, but… | kibar düzeltme | neutral | B2
+var: Correct me if I'm wrong… / Unless I'm mistaken… / If I remember rightly…
+err: You are wrong, the meeting is Tuesday. -> Correct me if I'm wrong, but isn't the meeting on Tuesday? :: Düzeltmeyi kibarlaştırır.
+sit: Toplantıda tarihin yanlış söylendiğini kibarca belirtiyorsun / Garsona hesapta fazladan bir ürün olduğunu kibarca söylüyorsun / Arkadaşına yolun yanlış olabileceğini kibarca söylüyorsun
+scene: A: So the deadline's the 15th. / B: Correct me if I'm wrong, but I thought it was the 10th.
+
+@ I'm with you on… | katılma | casual | B2
+var: I'm with you on that. / I'm with you there. / I agree with you on…
+err: I'm agree with you. -> I'm with you on that. :: "Agree" fiil; "I'm agree" yanlış.
+sit: İş arkadaşına bütçe konusunda ona katıldığını söylüyorsun / Arkadaşına filmin çok uzun olduğu konusunda katıldığını söylüyorsun / Ev arkadaşına ısıtmayı açma konusunda katıldığını söylüyorsun
+scene: A: I think we should cancel the trip. It's too expensive. / B: I'm with you on that.
+
+@ There's something wrong with… | sorun bildirme | neutral | A2
+var: Something's wrong with… / There's a problem with… / … isn't working properly.
+err: My phone has a wrong. -> There's something wrong with my phone. :: "Wrong" sıfat; kalıp "something wrong with".
+sit: Resepsiyona odadaki klimada sorun olduğunu söylüyorsun / Arkadaşına arabanda bir sorun olduğunu söylüyorsun / Teknik desteğe hesabında bir sorun olduğunu söylüyorsun
+scene: A: Front desk, how can I help? / B: Hi, there's something wrong with the shower in room 305.
+
+@ It keeps …-ing. | tekrarlayan sorun | casual | B1
+var: It keeps on… / They keep… / I keep…
+err: It continues to stop always. -> It keeps stopping. :: Sürekli tekrar için "keep + -ing".
+sit: Teknik desteğe internetin sürekli koptuğunu söylüyorsun / Arkadaşına kapının sürekli açıldığını söylüyorsun / Doktora sürekli hapşırdığını söylüyorsun
+scene: A: How's the new laptop? / B: Not great. It keeps freezing when I open emails.
+
+@ I was told (that)… | duyulan bilgiyi aktarma | neutral | B2
+var: I've been told… / Someone told me… / We were told…
+err: They said me that it's free. -> I was told it was free. :: "Say" kişi nesnesi almaz; edilgen "I was told" doğal.
+sit: Görevliye girişin ücretsiz olduğu söylendiğini belirtiyorsun / Müşteri hizmetlerine iadenin üç gün süreceği söylendiğini hatırlatıyorsun / Resepsiyona odanın deniz manzaralı olacağı söylendiğini belirtiyorsun
+scene: A: That'll be twenty pounds. / B: Oh, I was told the parking was free for guests.
+
+@ I've heard (that)… | duyum | casual | B1
+var: I heard… / Rumour has it… / Someone said…
+err: I listened that he's leaving. -> I've heard he's leaving. :: Haber için "hear", "listen" değil.
+sit: Arkadaşına yeni restoranın çok iyi olduğunu duyduğunu söylüyorsun / İş arkadaşına müdürün ayrılacağını duyduğunu söylüyorsun / Turiste müzenin pazartesi kapalı olduğunu duyduğunu söylüyorsun
+scene: A: Any idea where to eat tonight? / B: I've heard the new Thai place is really good.
+
+@ It's about time… | sabırsızlık ve geç kalma | casual | C1
+var: It's about time you… / It's high time… / About time!
+err: It's about time that you go to bed. -> It's about time you went to bed. :: "It's about time + kişi + geçmiş zaman".
+sit: Ev arkadaşına odasını artık toplaması gerektiğini söylüyorsun / Arkadaşına artık bir iş bulması gerektiğini söylüyorsun / Belediyenin yolu nihayet tamir ettiğini söyleyen komşuna karşılık veriyorsun
+scene: A: They're finally fixing the lift. / B: It's about time! It's been broken for a month.
+
+@ If I'd known…, I would have… | geçmişe dair pişmanlık | neutral | B2
+var: If I'd known… / If you'd told me… / I wouldn't have… if…
+err: If I knew, I would come. -> If I'd known, I would have come. :: Geçmiş için "if + had + 3. hal, would have + 3. hal".
+sit: Arkadaşına partiden haberin olsaydı geleceğini söylüyorsun / İş arkadaşına toplantının iptal olduğunu bilseydin erken çıkmayacağını söylüyorsun / Arkadaşına hasta olduğunu bilseydin çorba getireceğini söylüyorsun
+scene: A: We had a party for Ali on Friday. / B: Really? If I'd known, I would have come!
+
+@ There's a chance (that)… | olasılık | neutral | B1
+var: There's a good chance… / There's a slight chance… / Is there any chance…
+err: There's a possibility that it will can rain. -> There's a chance it'll rain. :: "Will can" olmaz.
+sit: Arkadaşına yarın yağmur yağma ihtimali olduğunu söylüyorsun / Yöneticine teslimatın gecikme ihtimali olduğunu söylüyorsun / Arkadaşına biraz geç kalma ihtimalin olduğunu söylüyorsun
+scene: A: Are we still on for the picnic? / B: Yes, but there's a chance it'll rain, so bring a jacket.
+
+@ Would you be able to…? | kibar ve resmî rica | formal | B1
+var: Would you be able to… / Would it be possible for you to… / Are you able to…
+err: Can you be able to send it? -> Would you be able to send it? :: "Can" ve "be able to" birlikte kullanılmaz.
+sit: Tedarikçiye ürünü bu hafta gönderip gönderemeyeceklerini soruyorsun / Doktor sekreterine randevuyu öne alıp alamayacaklarını soruyorsun / Müşteriye belgeyi imzalayıp geri gönderip gönderemeyeceğini soruyorsun
+scene: A: Would you be able to deliver it by Friday? / B: Let me check… Yes, Friday should be fine.
+
+@ I hope you don't mind, but… | kibar ön açıklama | neutral | B2
+var: I hope you don't mind me asking, but… / I hope it's okay, but… / I hope that's all right.
+err: I hope you don't mind for borrowing your pen. -> I hope you don't mind, but I borrowed your pen. :: "Mind"dan sonra "for" gelmez; açıklamayı "but" ile ekle.
+sit: İş arkadaşına onun kalemini aldığını söylüyorsun / Yeni tanıştığın birine kişisel bir soru sormadan önce izin ister gibi konuşuyorsun / Ev sahibine arkadaşını da getirdiğini söylüyorsun
+scene: A: Hi, come in! / B: I hope you don't mind, but I've brought my sister along. / A: Not at all!
+
+@ On second thoughts,… | fikir değiştirme | casual | B2
+var: Actually, on second thoughts… / Come to think of it… / Actually, scrap that.
+err: In second thinking, I'll take tea. -> On second thoughts, I'll have tea. :: Kalıp "on second thoughts".
+sit: Garsona kahve yerine çay istediğini söylüyorsun / Arkadaşına yürümek yerine taksi tutmayı önerdiğini söylüyorsun / İş arkadaşına e-postayı göndermemesini, bekleyelim dediğini söylüyorsun
+scene: A: So, a coffee? / B: Yes, please. Actually, on second thoughts, I'll have a tea.
+
+@ Before I forget,… | araya önemli bilgi sokma | casual | B1
+var: Oh, before I forget… / While I remember… / Oh, I nearly forgot…
+err: Before I will forget, here's your key. -> Before I forget, here's your key. :: Zaman bağlacından sonra "will" yok.
+sit: Arkadaşına konuşmanın ortasında ödünç aldığın kitabı geri veriyorsun / İş arkadaşına toplantı saatinin değiştiğini hatırlatıyorsun / Ev arkadaşına kiranın yarın ödeneceğini hatırlatıyorsun
+scene: A: Okay, see you on Monday. / B: Oh, before I forget, here's the book you lent me.
+
+@ To cut a long story short,… | uzun hikâyeyi özetleme | casual | B2
+var: Long story short… / Anyway, to cut a long story short… / In short…
+err: For making the story short… -> To cut a long story short… :: Kalıp sabittir.
+sit: Arkadaşına uçağı nasıl kaçırdığını anlatıp sonucu söylüyorsun / İş arkadaşına müşteriyle yaşanan karmaşayı özetliyorsun / Ailene tatildeki talihsizliği özetliyorsun
+scene: A: So what happened with the flight? / B: Well, to cut a long story short, we spent the night at the airport.
+
+@ I'm in the middle of… | meşguliyet | casual | B1
+var: I'm right in the middle of… / I'm busy with… / I'm halfway through…
+err: I'm in the middle of cook. -> I'm in the middle of cooking. :: "Of"tan sonra -ing ya da isim.
+sit: Arkadaşına yemek yaptığın için şimdi konuşamadığını söylüyorsun / Yöneticine bir rapor yazmanın ortasında olduğunu söylüyorsun / Annene film izlediğini, sonra arayacağını söylüyorsun
+scene: A: Can you talk? / B: Not really, I'm in the middle of a meeting. Can I call you back?
+
+@ It's the first time I've… | ilk deneyim | neutral | B1
+var: This is the first time I've… / It's my first time… / I've never… before.
+err: It's the first time I come here. -> It's the first time I've been here. :: "First time" ile present perfect.
+sit: Garsona bu restorana ilk kez geldiğini söylüyorsun / Arkadaşına ilk kez sushi yediğini söylüyorsun / Rehbere İngiltere'ye ilk kez geldiğini söylüyorsun
+scene: A: Have you been here before? / B: No, it's the first time I've been to Scotland. It's beautiful.
+
+@ Not only…, but also… | güçlü vurgu | formal | C1
+var: Not only that, but… / Not only did…, but… / …and on top of that…
+err: Not only it is cheap, but also good. -> Not only is it cheap, but it's also good. :: Başta "not only" varsa soru sırası gelir.
+sit: Müşteriye ürünün hem ucuz hem kaliteli olduğunu vurguluyorsun / Arkadaşına otelin hem kirli hem gürültülü olduğunu söylüyorsun / Mülakatta hem takımı yönettiğini hem bütçeyi küçülttüğünü söylüyorsun
+scene: A: Why do you recommend this one? / B: Not only is it cheaper, but it also lasts twice as long.
+
+@ Even though… | zıtlık | neutral | B1
+var: Although… / Even if… / Though…
+err: Even though it was raining, but we went out. -> Even though it was raining, we went out. :: "Even though" ile "but" birlikte kullanılmaz.
+sit: Arkadaşına yorgun olmana rağmen partiye gittiğini söylüyorsun / İş arkadaşına pahalı olmasına rağmen yeni yazılımı aldığınızı söylüyorsun / Arkadaşına yağmura rağmen dışarı çıktığınızı söylüyorsun
+scene: A: You went for a run? It's freezing! / B: I know. Even though it was cold, it felt great.
+
+@ Despite… | zıtlık (isimle) | neutral | B2
+var: In spite of… / Despite the fact that… / Despite…-ing
+err: Despite of the rain, we played. -> Despite the rain, we played. :: "Despite" sonrası "of" yok.
+sit: Arkadaşına yağmura rağmen maçın oynandığını söylüyorsun / Yöneticine zorluklara rağmen projeyi bitirdiğinizi söylüyorsun / Arkadaşına yorgunluğuna rağmen eğlendiğini söylüyorsun
+scene: A: How was the wedding? / B: Lovely, despite the weather. We danced all night.
+
+@ Instead of …-ing | alternatif | neutral | B1
+var: Instead of… / …instead. / Rather than…
+err: Instead of take a taxi, let's walk. -> Instead of taking a taxi, let's walk. :: "Of"tan sonra -ing.
+sit: Arkadaşına taksi yerine yürümeyi öneriyorsun / Ev arkadaşına dışarıda yemek yerine evde yemek yapmayı öneriyorsun / İş arkadaşına e-posta yerine telefon etmeyi öneriyorsun
+scene: A: Shall we order a pizza? / B: Instead of ordering, why don't we cook something together?
+
+@ I'd appreciate it if you could… | resmî rica | formal | B2
+var: I would appreciate it if… / I'd be grateful if you could… / It would be great if you could…
+err: I will be appreciate if you send it. -> I'd appreciate it if you could send it. :: Kalıp "I'd appreciate it if you could…".
+sit: Ev sahibine tamiri bu hafta yaptırmasını rica ediyorsun / Müşteriye ödemeyi cumaya kadar yapmasını rica ediyorsun / İş arkadaşına toplantıdan önce dosyayı okumasını rica ediyorsun
+scene: A: Is there anything else? / B: Yes, I'd appreciate it if you could send me a copy of the contract.
+
+@ I'd like to make a complaint about… | resmî şikâyet | formal | B2
+var: I'd like to complain about… / I'm not happy with… / I want to report a problem with…
+err: I want to do complaint for the service. -> I'd like to make a complaint about the service. :: "Make a complaint about".
+sit: Otel müdürüne gürültülü oda hakkında şikâyette bulunuyorsun / Müşteri hizmetlerine geciken kargo hakkında şikâyet ediyorsun / Restoran müdürüne kaba garson hakkında şikâyet ediyorsun
+scene: A: Customer services, how can I help? / B: Hi, I'd like to make a complaint about a delivery. It's two weeks late.

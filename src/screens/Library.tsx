@@ -51,7 +51,7 @@ function ItemList({ states, accent, type }: { states: Map<string, ItemState>; ac
   const max = CUSTOM_MAX[type];
   const noun = type === 'word' ? 'kelime' : 'kalıp';
 
-  // Bütün içerik (300 kelime / 67 kalıp), öğrenme durumuyla birlikte
+  // Bütün içerik (996 kelime / 150 kalıp), öğrenme durumuyla birlikte
   const rows = useMemo(() => {
     const base =
       type === 'word'

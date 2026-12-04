@@ -293,3 +293,290 @@ t: Bir kez alıştın mı çok kolay. => Once you get used to it, it's really ea
 t: Bitirdikten sonra bana gönder. => Once you've finished, send it to me.
 g: How do I get to the hotel? ## Once you're off the train, it's a five-minute walk.
 e: Once you will see it, you'll love it. ## Once you see it, you'll love it. ## "Will" yok.
+
+@ The more…, the more…
+m: The more you practise, the better you'll get. / The sooner we start, the better. / The longer you wait, the more expensive the tickets get.
+t: Ne kadar çok okursan o kadar çok öğrenirsin. => The more you read, the more you learn.
+t: Ne kadar erken olursa o kadar iyi. => The sooner, the better.
+g: When should I send the application? ## The sooner, the better.
+e: More I eat, more I want. ## The more I eat, the more I want. ## "The" iki tarafta.
+
+@ It's not as… as…
+m: It's not as expensive as I thought. / The new system isn't as fast as the old one. / The film isn't as good as the book.
+t: Bugün dün kadar soğuk değil. => It's not as cold as yesterday.
+t: Sandığım kadar zor değildi. => It wasn't as hard as I thought.
+g: Is the new place far? ## Not really. It's not as far as the old one.
+e: It's not so big like mine. ## It's not as big as mine. ## As … as.
+
+@ I'd prefer to…
+m: I'd prefer to stay in tonight. / I'd prefer to sit by the window. / I'd prefer to discuss it face to face.
+t: Trenle gitmeyi tercih ederim. => I'd prefer to go by train.
+t: Şimdi konuşmamayı tercih ederim. => I'd prefer not to talk about it now.
+g: Shall we eat out? ## I'd prefer to eat at home, if that's okay.
+e: I'd prefer go now. ## I'd prefer to go now. ## "To".
+
+@ I'd rather you didn't…
+m: I'd rather you didn't smoke in the flat. / I'd rather you didn't tell anyone yet. / I'd rather you didn't come into my room.
+t: Bunu ona söylemesen daha iyi olur. => I'd rather you didn't tell her.
+t: Arabayı bu gece almasan sevinirim. => I'd rather you didn't take the car tonight.
+g: Can I post this photo of us? ## I'd rather you didn't, to be honest.
+e: I'd rather you don't do that. ## I'd rather you didn't do that. ## Geçmiş zaman.
+
+@ It's too… to…
+m: It's too hot to go out. / The box is too heavy for you to carry. / It's too late to go to the cinema.
+t: Bu çay içilemeyecek kadar sıcak. => This tea is too hot to drink.
+t: Uyuyamayacak kadar yorgunum. => I'm too tired to sleep.
+g: Shall we walk home? ## It's too far to walk. Let's get a taxi.
+e: It's very expensive to buy. ## It's too expensive to buy. ## Too … to.
+
+@ It was so… that…
+m: The film was so boring that I fell asleep. / I was so tired that I went to bed without dinner. / The meeting went on so long that I missed lunch.
+t: O kadar komikti ki ağladım. => It was so funny that I cried.
+t: O kadar kalabalıktı ki giremedik. => It was so crowded that we couldn't get in.
+g: How was the food? ## It was so good that I ordered seconds.
+e: It was very cold that I stayed home. ## It was so cold that I stayed home. ## So … that.
+
+@ I'm not sure whether…
+m: I'm not sure whether I can come to the party. / I'm not sure whether the client will accept. / I'm not sure whether to take the offer.
+t: Açık olup olmadığından emin değilim. => I'm not sure whether it's open.
+t: Gitsem mi kalsam mı bilemiyorum. => I'm not sure whether to go or stay.
+g: Is Tom joining us? ## I'm not sure whether he's free.
+e: I'm not sure is it right. ## I'm not sure whether it's right. ## Düz cümle sırası.
+
+@ Have you got a sec?
+m: Have you got a sec? / Have you got a minute to talk? / Have you got a sec? I want to show you something.
+t: Bir dakikan var mı? Bir şey soracağım. => Have you got a minute? I've got a question.
+t: Müsait misin, kısa bir şey? => Got a sec? It's quick.
+g: You look like you want to ask something. ## Yes, have you got a sec?
+e: Do you have one minute time? ## Have you got a minute? ## Kalıp.
+
+@ Can I ask you something?
+m: Can I ask you something personal? / Can I ask you something about the homework? / Can I ask you something? I need your advice.
+t: Sana bir şey sorabilir miyim? => Can I ask you something?
+t: Sorma bakımından sakıncası yoksa, kaç yaşındasın? => Do you mind if I ask how old you are?
+g: You're quiet today. ## Yeah. Can I ask you something?
+e: Can I ask to you something? ## Can I ask you something? ## "To" yok.
+
+@ You won't believe…
+m: You won't believe what happened at work today. / You won't believe who I saw. / You won't believe how much the tickets cost.
+t: Ne olduğuna inanmayacaksın! => You won't believe what happened!
+t: Kimi gördüğümü tahmin edemezsin! => You'll never guess who I saw!
+g: How was your day? ## You won't believe it. I got the job!
+e: You won't believe what is happened. ## You won't believe what happened. ## Geçmiş zaman.
+
+@ It's a shame (that)…
+m: It's a shame you can't come to the party. / It's a shame it rained all week. / It's a shame she's leaving.
+t: Bitmesi yazık oldu. => It's a shame it's over.
+t: Tanışamamamız ne yazık. => It's a shame we didn't get to meet.
+g: The concert's been cancelled. ## Oh no, what a shame!
+e: It's shame. ## It's a shame. ## "A" gerekli.
+
+@ I'm glad (that)…
+m: I'm glad you came. / I'm glad you're feeling better. / I'm glad the problem's sorted.
+t: Sevdiğine sevindim. => I'm glad you liked it.
+t: Seni aradığıma sevindim. => I'm glad I called you.
+g: I passed my driving test! ## I'm so glad! Well done!
+e: I'm glad for you passed. ## I'm glad you passed. ## "For" yok.
+
+@ I'm not too keen on…
+m: I'm not too keen on fish, I'm afraid. / I'm not too keen on horror films. / I'm not too keen on early meetings.
+t: Kalabalıkları pek sevmem. => I'm not too keen on crowds.
+t: O fikri pek sevmedim. => I'm not too keen on that idea.
+g: Do you want to go to the club tonight? ## I'm not too keen on loud music, to be honest.
+e: I'm not keen to football. ## I'm not keen on football. ## "On".
+
+@ I'm a big fan of…
+m: I'm a big fan of Italian food. / I'm a big fan of that team. / I'm a big fan of this writer.
+t: Ben bu dizinin büyük hayranıyım. => I'm a big fan of this show.
+t: Yürüyüşe bayılırım. => I'm a big fan of hiking.
+g: Do you like jazz? ## Yes, I'm a big fan of it.
+e: I'm big fan this singer. ## I'm a big fan of this singer. ## "A … of".
+
+@ Could you do me a favour?
+m: Could you do me a favour and feed my cat? / Could you do me a favour and cover my shift? / Could you do me a favour and drop me at the station?
+t: Bana bir iyilik yapar mısın? => Could you do me a favour?
+t: Bir iyilik isteyebilir miyim? => Can I ask you a favour?
+g: You look stressed. Need anything? ## Actually, could you do me a favour?
+e: Can you make me a favour? ## Could you do me a favour? ## Do a favour.
+
+@ Would it help if I…?
+m: Would it help if I carried some boxes? / Would it help if I wrote the report? / Would it help if I did your shopping?
+t: Seni arasam işe yarar mı? => Would it help if I called you?
+t: Erken gelsem işine yarar mı? => Would it help if I came early?
+g: I've got so much to do before the party. ## Would it help if I made the salad?
+e: Will it help if I will come? ## Would it help if I came? ## Would + geçmiş.
+
+@ Shall I…?
+m: Shall I open the window? / Shall I call a taxi? / Shall I send you the notes?
+t: Kahve yapayım mı? => Shall I make some coffee?
+t: Seni istasyona bırakayım mı? => Shall I drop you at the station?
+g: These bags are really heavy. ## Shall I carry one for you?
+e: Do I help you? ## Shall I help you? ## Teklif: shall.
+
+@ I didn't realise…
+m: I didn't realise it was so late. / I didn't realise the meeting was cancelled. / I didn't realise we were disturbing you.
+t: Senin vejetaryen olduğunu bilmiyordum. => I didn't realise you were vegetarian.
+t: Bu kadar pahalı olduğunu fark etmemiştim. => I didn't realise it was so expensive.
+g: It's my birthday today. ## Oh! I didn't realise. Happy birthday!
+e: I didn't realise that it is closed. ## I didn't realise it was closed. ## Zaman uyumu.
+
+@ I thought you said…
+m: I thought you said seven o'clock. / I thought you said the meeting was tomorrow. / I thought you said it wasn't spicy.
+t: Gelmeyeceğini söylediğini sanıyordum. => I thought you said you weren't coming.
+t: Ücretsiz dediğini sanmıştım. => I thought you said it was free.
+g: The tickets are fifty each. ## Really? I thought you said twenty.
+e: I think you said Friday. ## I thought you said Friday. ## Geçmiş.
+
+@ Correct me if I'm wrong, but…
+m: Correct me if I'm wrong, but isn't it the 10th? / Correct me if I'm wrong, but we didn't order this. / Correct me if I'm wrong, but I think we missed the turn.
+t: Yanılıyorsam düzelt ama bu senin çantan değil mi? => Correct me if I'm wrong, but isn't this your bag?
+t: Yanılmıyorsam toplantı üçteydi. => Unless I'm mistaken, the meeting was at three.
+g: So we've all agreed on the price. ## Correct me if I'm wrong, but I don't think Sarah agreed.
+e: You are wrong, it's Monday. ## Correct me if I'm wrong, but isn't it Monday? ## Yumuşatma.
+
+@ I'm with you on…
+m: I'm with you on the budget. / I'm with you on that — the film was too long. / I'm with you on the heating.
+t: Bu konuda seninle aynı fikirdeyim. => I'm with you on that.
+t: Fiyat konusunda sana katılıyorum. => I'm with you on the price.
+g: I think we need a break. ## I'm with you on that. Coffee?
+e: I'm agree with you. ## I'm with you on that. / I agree with you. ## "I'm agree" yanlış.
+
+@ There's something wrong with…
+m: There's something wrong with the air conditioning. / There's something wrong with my car. / There's something wrong with my account.
+t: Kahve makinesinde bir sorun var. => There's something wrong with the coffee machine.
+t: Bu faturada bir yanlışlık var. => There's something wrong with this bill.
+g: Is everything all right with your room? ## Actually, there's something wrong with the TV.
+e: My computer has a problem wrong. ## There's something wrong with my computer. ## Kalıp.
+
+@ It keeps …-ing.
+m: The internet keeps cutting out. / The door keeps opening. / I keep sneezing.
+t: Telefonum sürekli kapanıyor. => My phone keeps switching off.
+t: Hep unutuyorum. => I keep forgetting.
+g: Is the printer working now? ## No, it keeps jamming.
+e: It keeps to stop. ## It keeps stopping. ## -ing.
+
+@ I was told (that)…
+m: I was told entry was free. / I was told the refund would take three days. / I was told the room had a sea view.
+t: Bana saat ikide hazır olacağı söylendi. => I was told it would be ready at two.
+t: Burada bekleyebileceğim söylendi. => I was told I could wait here.
+g: You can't park here. ## Sorry, I was told it was okay for visitors.
+e: They said me to wait. ## I was told to wait. ## "Say" kişi nesnesi almaz.
+
+@ I've heard (that)…
+m: I've heard the new restaurant is really good. / I've heard the manager's leaving. / I've heard the museum's closed on Mondays.
+t: Onun taşındığını duydum. => I've heard she's moved.
+t: Filmin çok iyi olduğunu duydum. => I've heard the film's really good.
+g: I'm thinking of going to Lisbon. ## Oh, I've heard it's beautiful.
+e: I listened that he's ill. ## I've heard he's ill. ## Hear.
+
+@ It's about time…
+m: It's about time you tidied your room. / It's about time you got a job. / It's about time they fixed the road!
+t: Artık eve gitme vakti geldi. => It's about time we went home.
+t: Nihayet! Zamanıydı! => About time!
+g: The train's finally here. ## It's about time! We've been waiting forty minutes.
+e: It's about time you go. ## It's about time you went. ## Geçmiş zaman.
+
+@ If I'd known…, I would have…
+m: If I'd known about the party, I would have come. / If I'd known the meeting was cancelled, I wouldn't have come in early. / If I'd known you were ill, I would have brought soup.
+t: Bilseydim sana söylerdim. => If I'd known, I would have told you.
+t: Erken kalksaydım treni kaçırmazdım. => If I'd got up earlier, I wouldn't have missed the train.
+g: The concert was amazing last night. ## Was it? If I'd known, I would have bought a ticket.
+e: If I knew it, I would help. ## If I'd known, I would have helped. ## Geçmiş koşul.
+
+@ There's a chance (that)…
+m: There's a chance it'll rain tomorrow. / There's a chance the delivery will be late. / There's a chance I'll be a bit late.
+t: Toplantının iptal olma ihtimali var. => There's a chance the meeting will be cancelled.
+t: Hiç bilet kalma ihtimali var mı? => Is there any chance there are tickets left?
+g: Will you make it to dinner? ## There's a good chance, but I'll text you.
+e: There's a chance that it will can be late. ## There's a chance it'll be late. ## "Will can" yok.
+
+@ Would you be able to…?
+m: Would you be able to send it this week? / Would you be able to move my appointment forward? / Would you be able to sign and return the document?
+t: Bunu cumaya kadar bitirebilir misiniz? => Would you be able to finish this by Friday?
+t: Bana yarın dönüş yapabilir misiniz? => Would you be able to get back to me tomorrow?
+g: Is there anything else we can do? ## Would you be able to email me a receipt?
+e: Can you be able to help? ## Would you be able to help? ## Can + be able to olmaz.
+
+@ I hope you don't mind, but…
+m: I hope you don't mind, but I borrowed your pen. / I hope you don't mind me asking, but where are you from? / I hope you don't mind, but I've brought a friend.
+t: Umarım sakıncası yoktur, pencereyi açtım. => I hope you don't mind, but I opened the window.
+t: Sormamda sakınca yoksa, ne iş yapıyorsun? => I hope you don't mind me asking, but what do you do?
+g: Oh, you're here early! ## I hope you don't mind, but my meeting finished sooner.
+e: I hope you don't mind for this. ## I hope you don't mind. ## "For" yok.
+
+@ On second thoughts,…
+m: On second thoughts, I'll have tea instead. / On second thoughts, let's get a taxi. / On second thoughts, don't send that email yet.
+t: Bir daha düşündüm de, gelmeyeyim. => On second thoughts, I won't come.
+t: Aslında vazgeçtim, kırmızıyı alayım. => Actually, on second thoughts, I'll take the red one.
+g: Shall I book the table for eight? ## On second thoughts, make it seven.
+e: In second thinking, no. ## On second thoughts, no. ## Kalıp.
+
+@ Before I forget,…
+m: Before I forget, here's your book. / Before I forget, the meeting's moved to three. / Before I forget, the rent's due tomorrow.
+t: Unutmadan söyleyeyim, annen aradı. => Before I forget, your mum called.
+t: Unutmadan, anahtarın burada. => Before I forget, here's your key.
+g: Right, I'll see you next week. ## Oh, before I forget, happy birthday for Saturday!
+e: Before I will forget… ## Before I forget… ## "Will" yok.
+
+@ To cut a long story short,…
+m: To cut a long story short, we missed the flight. / To cut a long story short, the client cancelled. / To cut a long story short, we spent the holiday in the hotel.
+t: Uzun lafın kısası, iş benim. => To cut a long story short, I got the job.
+t: Kısacası, ayrıldılar. => Long story short, they broke up.
+g: So what happened at the garage? ## To cut a long story short, I need a new engine.
+e: For making it short… ## To cut a long story short… ## Kalıp.
+
+@ I'm in the middle of…
+m: I'm in the middle of cooking. / I'm in the middle of writing a report. / I'm in the middle of a film. I'll call you later.
+t: Şu an bir toplantının ortasındayım. => I'm in the middle of a meeting.
+t: Taşınmanın ortasındayız. => We're in the middle of moving house.
+g: Are you free now? ## Sorry, I'm in the middle of something. Ten minutes?
+e: I'm in the middle of eat. ## I'm in the middle of eating. ## -ing.
+
+@ It's the first time I've…
+m: It's the first time I've been to this restaurant. / It's the first time I've tried sushi. / It's the first time I've been to England.
+t: İlk kez kayak yapıyorum. => It's the first time I've been skiing.
+t: Onu ilk kez böyle görüyorum. => It's the first time I've seen him like this.
+g: You look nervous. ## It's the first time I've given a presentation in English.
+e: It's the first time I see this. ## It's the first time I've seen this. ## Present perfect.
+
+@ Not only…, but also…
+m: Not only is it cheap, but it's also very good quality. / Not only was the hotel dirty, but it was also noisy. / Not only did I lead the team, but I also cut the budget.
+t: Sadece geç kalmadı, bir de özür dilemedi. => Not only was he late, but he also didn't apologise.
+t: Hem hızlı hem de güvenilir. => It's not only fast, but also reliable.
+g: Why did you choose this flat? ## Not only is it near work, but it's also got a garden.
+e: Not only it is fast, but also cheap. ## Not only is it fast, but it's also cheap. ## Devrik yapı.
+
+@ Even though…
+m: Even though I was tired, I went to the party. / Even though it was expensive, we bought the software. / Even though it was raining, we went out.
+t: Hasta olmasına rağmen işe geldi. => Even though she was ill, she came to work.
+t: Az uyumama rağmen enerjiğim. => Even though I didn't sleep much, I feel energetic.
+g: Did you enjoy the hike? ## Yes, even though it was really hard.
+e: Even though it was late but I called. ## Even though it was late, I called. ## "But" yok.
+
+@ Despite…
+m: Despite the rain, the match went ahead. / Despite the problems, we finished the project. / Despite being tired, I had a great time.
+t: Trafiğe rağmen zamanında geldik. => Despite the traffic, we arrived on time.
+t: Pahalı olmasına rağmen aldım. => Despite the price, I bought it.
+g: How was the trip? ## Great, despite the delays.
+e: Despite of the cold, we swam. ## Despite the cold, we swam. ## "Of" yok.
+
+@ Instead of …-ing
+m: Instead of taking a taxi, let's walk. / Instead of eating out, let's cook at home. / Instead of emailing, why don't you call?
+t: Endişelenmek yerine harekete geç. => Instead of worrying, do something.
+t: Araba yerine bisikletle gittim. => I went by bike instead of driving.
+g: I'm so bored. ## Instead of complaining, come for a walk with me.
+e: Instead of go, stay here. ## Instead of going, stay here. ## -ing.
+
+@ I'd appreciate it if you could…
+m: I'd appreciate it if you could fix it this week. / I'd appreciate it if you could pay by Friday. / I'd appreciate it if you could read the file before the meeting.
+t: Bana bilgi verirseniz sevinirim. => I'd appreciate it if you could let me know.
+t: Bunu gizli tutarsanız minnettar olurum. => I'd appreciate it if you could keep this confidential.
+g: Is there anything I can do for you? ## I'd appreciate it if you could call me back this afternoon.
+e: I will appreciate if you help. ## I'd appreciate it if you could help. ## Kalıp.
+
+@ I'd like to make a complaint about…
+m: I'd like to make a complaint about the noise in my room. / I'd like to make a complaint about a late delivery. / I'd like to make a complaint about one of your waiters.
+t: Fatura hakkında şikâyette bulunmak istiyorum. => I'd like to make a complaint about my bill.
+t: Hizmetten memnun değilim. => I'm not happy with the service.
+g: How can I help you today? ## I'd like to make a complaint about my internet connection.
+e: I want to make complain for the room. ## I'd like to make a complaint about the room. ## Make a complaint about.
