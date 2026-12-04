@@ -1,7 +1,7 @@
 import { currentStep, logLevels, stepLabel } from '../lib/placement';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DOMAIN_TR, getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
-import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
+import { allItems, deleteItem, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
 import { backupToCloud, enableReminders, listCloudBackups, restoreFromCloud, testReminder, testWorker, type CloudBackup } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
 import { setAsrEngine } from '../lib/asr';
@@ -34,12 +34,46 @@ export default function Library() {
           </button>
         ))}
       </div>
+      {tab === 'word' && <MyWords states={states} onDelete={(id) => setStates((m) => new Map([...m].filter(([k]) => k !== id)))} />}
       {tab !== 'settings' && <ItemList key={tab} type={tab} states={states} accent={settings?.accent ?? 'en-US'} />}
       {tab === 'settings' && settings && <SettingsPanel initial={settings} />}
     </main>
   );
 }
 
+
+/** Kesit ve sohbetlerden "+ Tekrara" ile eklenen kelime kartları */
+function MyWords({ states, onDelete }: { states: Map<string, ItemState>; onDelete: (id: string) => void }) {
+  const [open, setOpen] = useState(false);
+  const mine = [...states.values()].filter((i) => i.error?.kind === 'vocab').sort((a, b) => b.introducedOn.localeCompare(a.introducedOn));
+  if (!mine.length) return null;
+  return (
+    <div className="card my-words">
+      <button className="link" onClick={() => setOpen(!open)}>
+        <b>Kendi kelimelerim ({mine.length})</b> {open ? '▲' : '▼'}
+      </button>
+      {open &&
+        mine.map((i) => (
+          <div key={i.id} className="vocab-row">
+            <span>
+              <b>{i.error!.better}</b> <span className="muted">{i.error!.quote}</span>
+            </span>
+            <button
+              className="link"
+              aria-label="Sil"
+              onClick={async () => {
+                if (!confirm(`"${i.error!.better}" tekrardan çıkarılsın mı?`)) return;
+                await deleteItem(i.id);
+                onDelete(i.id);
+              }}
+            >
+              ✕
+            </button>
+          </div>
+        ))}
+    </div>
+  );
+}
 
 type Filter = 'all' | 'learned' | 'new';
 

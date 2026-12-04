@@ -120,7 +120,8 @@ function reviewSteps(it: ItemState, ai: boolean, pool: (x: string) => string[]):
 async function buildReview(source: ReviewSource): Promise<Built> {
   const ai = await workerConfigured();
   const pools = await reviewPools();
-  const ids = pools[source].slice(0, source === 'custom' ? CUSTOM_MAX.word : 10);
+  const vocab = pools.due.filter((id) => id.startsWith('voc-')).slice(0, 8);
+  const ids = pools[source].filter((id) => !id.startsWith('voc-')).slice(0, source === 'custom' ? CUSTOM_MAX.word : 10);
   const dueSet = new Set(pools.due);
   await withTimeout(ensureDailyDrills(ids, null), 6000);
   const pool = (exclude: string) => shuffle(WORDS.map((w) => w.id)).filter((x) => x !== exclude).slice(0, 6);
@@ -144,6 +145,7 @@ async function buildReview(source: ReviewSource): Promise<Built> {
   // Tur 3: üretim yönü
   const r3: StepType[] = ai ? ['use', 'errhunt', 'ownlife', 'explain'] : ['use', 'errhunt'];
   for (const [i, id] of shuffle(ids).entries()) steps.push({ t: r3[(i + (await n(id))) % r3.length], id, variant: (await n(id)) + 2 });
+  if (source === 'due') vocab.forEach((id) => steps.push({ t: 'fix', id }));
   return { steps, newIds: unseen, patternId: '', domains: [], todayIds: [] };
 }
 
@@ -178,7 +180,7 @@ async function buildPatternReview(source: ReviewSource): Promise<Built> {
 /** Cümle kurma (yazarak): öğrendiğin 6 kelime; serbest, durumlu ve iki kelimeli görevler */
 async function buildWriting(): Promise<Built> {
   const pools = await reviewPools();
-  const order = [...new Set([...pools.weak, ...pools.due, ...pools.mixed])];
+  const order = [...new Set([...pools.weak, ...pools.due, ...pools.mixed])].filter((id) => !id.startsWith('voc-'));
   const ids = order.slice(0, 6);
   await withTimeout(ensureDailyDrills(ids, null), 5000);
   const modes: WriteMode[] = ['free', 'situation', 'pair'];
@@ -217,7 +219,7 @@ async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<B
   const patternReviews = due.filter((i) => i.type === 'pattern').slice(0, deep ? 2 : 1);
   const weakTag = (i: ItemState) => (focus.tags.includes(normalizeTag(i.error?.tag, i.error?.kind ?? '', i.error?.whyTr)) ? 1 : 0);
   const fixes = due
-    .filter((i) => i.type === 'error' && i.error)
+    .filter((i) => i.type === 'error' && i.error && i.error.kind !== 'vocab')
     .map((i, k) => ({ i, k }))
     .sort((a, b) => weakTag(b.i) - weakTag(a.i) || a.k - b.k)
     .map((x) => x.i)
@@ -242,6 +244,11 @@ async function buildSession(kind: Kind, source: ReviewSource = 'due'): Promise<B
   blind.filter((b) => !reviewIds.has(b.id)).forEach((b) => steps.push({ t: 'blind', id: b.id }));
   // Geçmiş senaryolardaki hatalar
   fixes.forEach((f) => steps.push({ t: 'fix', id: f.id }));
+  // Kesit ve sohbetlerden eklenen kendi kelimelerin (kelime kartı)
+  due
+    .filter((i) => i.error?.kind === 'vocab')
+    .slice(0, deep ? 4 : 2)
+    .forEach((f) => steps.push({ t: 'fix', id: f.id }));
 
   // 2. Günün kalıbı: sahne → kart → dinle-tekrar et → durumlarda kur (değerlendirmeli) → diyalog, çeviri, hata avı
   const p = getPattern(plan.patternId)!;

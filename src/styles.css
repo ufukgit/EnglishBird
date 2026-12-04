@@ -681,3 +681,10 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .diag-checks li.bad b { color: var(--coral-dark); }
 .diag-log li { display: grid; gap: 2px; padding: 6px 0; border-bottom: 1px solid var(--line); }
 .diag-log small { word-break: break-word; }
+/* Kendi kelimelerim */
+.vocab-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.vocab-row .link { text-align: left; flex: 1; }
+.phrases .vocab-row { padding: 6px 0; border-top: 1px solid var(--line); }
+.add-word { flex: none; font-size: 13px; padding: 6px 10px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); white-space: nowrap; }
+.add-word.done { color: var(--ok); border-color: transparent; background: transparent; }
+.vocab-card .tr-big { font-size: 22px; font-weight: 700; margin: 4px 0; }

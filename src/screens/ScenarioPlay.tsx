@@ -1,4 +1,5 @@
 // Sesli senaryo: kart → karakterle sohbet → analiz ve düzeltme kartları → (isteğe bağlı) ikinci tur.
+import AddWord from '../components/AddWord';
 import { useEffect, useRef, useState } from 'react';
 import Bird from '../components/Bird';
 import Character, { propForRole } from '../components/Character';
@@ -510,6 +511,19 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
           <p className="muted small">{c.whyTr}</p>
         </div>
       ))}
+      {a && a.phrases.length > 0 && (
+        <div className="card phrases">
+          <p className="label">Karşındakinin kullandığı işe yarar ifadeler</p>
+          {a.phrases.map((p) => (
+            <div key={p.en} className="vocab-row">
+              <button className="link" onClick={() => void speak(p.en, { accent })}>
+                <b>{p.en}</b> <span className="muted">{p.tr}</span>
+              </button>
+              <AddWord en={p.en} tr={p.tr} example={p.line} />
+            </div>
+          ))}
+        </div>
+      )}
       {!a && <p className="muted center">Hiç konuşmadın, analiz yok.</p>}
       <div className="footer">
         {canSecond && (

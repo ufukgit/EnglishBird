@@ -169,6 +169,7 @@ export const getDrillCache = async (id: string) => (await db()).get('drills', id
 export const putDrillCache = async (c: DrillCache) => (await db()).put('drills', c);
 export const allItems = async () => (await db()).getAll('items');
 export const putItem = async (item: ItemState) => (await db()).put('items', item);
+export const deleteItem = async (id: string) => (await db()).delete('items', id);
 export const putSession = async (s: SessionRecord) => (await db()).put('sessions', s);
 export const allSessions = async () => (await db()).getAll('sessions');
 

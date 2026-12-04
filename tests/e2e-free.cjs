@@ -33,7 +33,7 @@ function sse(obj) {
         return route.fulfill({ status: 200, headers: { ...h, 'content-type': 'text/event-stream' }, body: sse({ reply: `Oh nice! Tell me more, turn ${turn}?`, notes: { errors: [], targetWordsUsed: [], patternUsed: false, goalProgress: 0.3 }, done: false }) });
       }
       let content;
-      if (body.purpose === 'analysis') content = JSON.stringify({ goalAchieved: true, corrections: [{ quote: 'I want try Japanese food', better: 'I want to try Japanese food.', whyTr: '"want" fiilinden sonra "to" gelir.', kind: 'grammar', tag: 'missing-word' }], goodUse: { quote: 'My mother makes the best soup', whyTr: 'Doğal.' }, itemEvidence: [], patternSpontaneous: false, weakSpotsTr: [] });
+      if (body.purpose === 'analysis') content = JSON.stringify({ goalAchieved: true, corrections: [{ quote: 'I want try Japanese food', better: 'I want to try Japanese food.', whyTr: '"want" fiilinden sonra "to" gelir.', kind: 'grammar', tag: 'missing-word' }], goodUse: { quote: 'My mother makes the best soup', whyTr: 'Doğal.' }, itemEvidence: [], patternSpontaneous: false, weakSpotsTr: [], phrases: [{ en: 'hit the spot', tr: 'tam ilaç gibi gelmek', line: 'A bowl of soup really hits the spot.' }, { en: 'figure out', tr: 'çözmek, anlamak', line: 'Let me figure out the recipe.' }] });
       else content = JSON.stringify({ help: 'cook, recipe' });
       return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ choices: [{ message: { content } }] }) });
     }
@@ -108,6 +108,17 @@ function sse(obj) {
   await p.screenshot({ path: SHOT + 'result.png', fullPage: true });
   console.log('result:', await p.locator('.bubble-say, .bird-say').first().textContent().catch(() => '-'), '|', await p.locator('.fix-card .now').first().textContent());
   if (await p.getByRole('button', { name: /İkinci tur/ }).count()) fail('second round in chat');
+  // İşe yarar ifadeler → "+ Tekrara": havuzda yoksa kelime kartı, varsa yeni kelime sırası
+  const phr = await p.locator('.phrases .vocab-row').allTextContents();
+  console.log('phrases:', phr.join(' | '));
+  for (const b of await p.locator('.phrases .add-word').all()) await b.click();
+  await p.waitForTimeout(300);
+  const added = await p.locator('.phrases .add-word').allTextContents();
+  const idb = (store, key) => p.evaluate(([store, key]) => new Promise((r) => { const q = indexedDB.open('englishbird'); q.onsuccess = () => { const t = q.result.transaction(store).objectStore(store).get(key); t.onsuccess = () => r(t.result); }; }), [store, key]);
+  const card = await idb('items', 'voc-hit-the-spot');
+  const queue = await idb('meta', 'queue');
+  console.log('added:', added.join(' / '), '| card:', JSON.stringify(card?.error), '| due set:', !!card?.card, '| queue head:', queue?.[0]);
+  if (phr.length !== 2 || card?.error?.kind !== 'vocab' || card.error.quote !== 'tam ilaç gibi gelmek' || !card.card || queue?.[0] !== 'w-figure-out' || !/Tekrarda/.test(added[0]) || !/Yeni kelimelere/.test(added[1])) fail('add to review');
   await p.getByRole('button', { name: 'Devam' }).click(); await p.waitForTimeout(400);
   if (!(await p.getByRole('button', { name: 'Başla' }).count())) fail('back to picker');
   const s = await p.evaluate(() => new Promise((r) => { const q = indexedDB.open('englishbird'); q.onsuccess = () => { const t = q.result.transaction('meta').objectStore('meta').get('settings'); t.onsuccess = () => r(t.result); }; }));

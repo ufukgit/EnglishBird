@@ -213,5 +213,7 @@ export async function reviewPools(type: 'word' | 'pattern' = 'word'): Promise<Re
   const mixed = words.map((i) => i.id).sort(() => Math.random() - 0.5);
   const sel = await getMeta('customReview');
   const custom = sel?.type === type ? sel.ids : [];
+  // Kendi kelimelerin (kelime kartları) "vadesi gelenler" turunun sonuna eklenir
+  if (type === 'word') due.push(...(await dueItems()).filter((i) => i.error?.kind === 'vocab').map((i) => i.id));
   return { due, weak, today, mixed, custom };
 }

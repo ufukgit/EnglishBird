@@ -172,6 +172,7 @@ export interface Analysis {
   itemEvidence: { id: string; rung: number }[];
   patternSpontaneous: boolean;
   weakSpotsTr: string[];
+  phrases: { en: string; tr: string; line?: string }[]; // karşı tarafın kullandığı, öğrenmeye değer ifadeler
 }
 
 export interface TurnRecord {
@@ -205,6 +206,7 @@ export async function analyse(s: ScenarioSkeleton, level: Cefr, targets: string[
     itemEvidence: a.itemEvidence ?? [],
     patternSpontaneous: !!a.patternSpontaneous,
     weakSpotsTr: a.weakSpotsTr ?? [],
+    phrases: (Array.isArray(a.phrases) ? a.phrases : []).filter((p) => p?.en && p?.tr).slice(0, 5),
   };
 }
 

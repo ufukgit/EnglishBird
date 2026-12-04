@@ -1,5 +1,6 @@
 // Dizi/film kesitleri: kütüphane, kesit ekleme (YouTube bağlantısı + aralık) ve alıştırma
 // (altyazısız izle → Türkçe sorular → dikte → transkript + kelimeler).
+import AddWord from '../components/AddWord';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
@@ -300,9 +301,12 @@ function ClipPractice({ clip, settings, onDone }: { clip: Clip; settings: Settin
       {vocab.length > 0 && (
         <div className="word-chips">
           {vocab.map(([w, tr]) => (
-            <button key={w} className="word-chip small" onClick={() => void speak(w, { accent: settings.accent, rate: 0.8 })}>
-              <b>{w}</b> <span className="muted">{tr}</span>
-            </button>
+            <div key={w} className="word-chip small vocab-row">
+              <button className="link" onClick={() => void speak(w, { accent: settings.accent, rate: 0.8 })}>
+                <b>{w}</b> <span className="muted">{tr}</span>
+              </button>
+              <AddWord en={w} tr={tr} example={clip.lines.find((l) => l.text.toLowerCase().includes(w.toLowerCase()))?.text} />
+            </div>
           ))}
         </div>
       )}

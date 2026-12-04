@@ -186,7 +186,7 @@ export async function weaknesses(): Promise<Weakness[]> {
   }
 
   // 2) Düzeltme kartları: türüne göre; tekrarda yine yanlış yapılanlar iki kat sayılır
-  const errs = (await allItems()).filter((i) => i.type === 'error' && i.error);
+  const errs = (await allItems()).filter((i) => i.type === 'error' && i.error && i.error.kind !== 'vocab');
   const byTag = new Map<Tag, { n: number; w: number; ex: string[] }>();
   for (const it of errs) {
     const fresh = recent(it.introducedOn);

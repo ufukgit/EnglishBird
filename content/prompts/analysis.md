@@ -15,6 +15,7 @@ Rules
 - For each target item, decide the evidence level reached in THIS session:
   4 = used correctly after being prompted, 5 = used correctly and spontaneously, 0 = not used or wrong.
 - Judge goal success strictly.
+- phrases: up to 5 useful words or phrases the OTHER person (A) used that a {{cefr}} learner may not know yet or would sound natural to reuse (idioms, phrasal verbs, collocations). Copy them exactly as used, give the Turkish meaning, and the A line they came from. Skip very basic words.
 - twistHandled: did the learner notice and deal with the hidden complication (true), or did it derail them / get ignored (false)?
 
 Return ONLY JSON:
@@ -25,5 +26,6 @@ Return ONLY JSON:
  "goodUse": {"quote": "...", "whyTr": "..."},
  "itemEvidence": [{"id": "...", "rung": 0|4|5}],
  "patternSpontaneous": true|false,
- "weakSpotsTr": ["<max 2 short Turkish phrases>"]
+ "weakSpotsTr": ["<max 2 short Turkish phrases>"],
+ "phrases": [{"en": "...", "tr": "...", "line": "..."}]
 }

@@ -418,3 +418,10 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - **Testler:** Worker `GET /api/health` (anahtarların varlığı — değerleri asla dönmez —, model adları, bugünkü insan sesi kullanımı/bütçe) → kısa yapay zekâ isteği (süre + sağlayıcı) → "Test." insan sesi → bulut yedeği listesi.
 - **Son hatalar:** `src/lib/diag.ts` (localStorage `eb-diag`, son 60). Yapay zekâ, insan sesi, Whisper, yedek ve kesit hazırlama hataları buraya düşer; ses tanıma kaydındaki gerçek hatalar da eklenir. "Hepsini kopyala" ile metin olarak paylaşılır.
 - Test: `tests/e2e-diag.cjs`.
+
+## 27. Kendi kelimelerim: kesit ve sohbet kelimeleri tekrara (`src/lib/mywords.ts`)
+- **Nereden:** kesit metin ekranındaki kelimeler ve her konuşma (senaryo/serbest sohbet) sonundaki "Karşındakinin kullandığı işe yarar ifadeler" (analiz çıktısına `phrases`: en fazla 5, Türkçesi ve geçtiği cümleyle). Her birinde "+ Tekrara".
+- **Nasıl:** kelime havuzunda varsa yeni kelime sırasının başına girer (bütün basamak merdiveniyle öğrenilir). Yoksa *kelime kartı* olur: hata kartı altyapısı, `kind: 'vocab'`, id `voc-…`. Ertesi gün vadesi gelir.
+- **Tekrarda:** Türkçesi görünür, İngilizcesi söylenir; "Hatırlamıyorum, göster" yardım sayılır (FSRS Hard/Again). Günlük oturumda hata kartlarından ayrı sırada (hızlı 2 / derin 4), "Tekrar → Vadesi gelenler" turunun sonunda en fazla 8.
+- Zayıf yön motoru kelime kartlarını dilbilgisi hatası saymaz. Kütüphane → Kelimeler → "Kendi kelimelerim": liste ve silme.
+- Test: `tests/e2e-free.cjs` (ifadeleri ekleme), `tests/e2e-mywords.cjs` (kart tekrarı, listeleme, silme).

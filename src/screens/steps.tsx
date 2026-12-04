@@ -505,11 +505,53 @@ export function PatternUseStep({ patternId, situation, micMode, onDone }: { patt
 export function FixStep({ id, micMode, accent, onDone }: { id: string } & Common) {
   const [err, setErr] = useState<import('../lib/db').ErrorData | null>(null);
   const [heard, setHeard] = useState<HeardResult | null>(null);
+  const [peek, setPeek] = useState(false);
   useEffect(() => {
     void import('../lib/db').then(async (m) => setErr((await m.getItem(id))?.error ?? null));
   }, [id]);
   if (!err) return null;
   const ok = heard ? containsTarget(heard.transcript, err.better).ok : false;
+  if (err.kind === 'vocab')
+    // Kendi kelimen (kesit/sohbetten eklenen): Türkçesini gör, İngilizcesini söyle
+    return (
+      <div className="step">
+        <Coach mood={!heard ? 'think' : ok ? 'happy' : 'sad'} say="İngilizcesi neydi?" />
+        <div className="fix-card vocab-card">
+          <p className="label">Kendi kelimen</p>
+          <p className="tr-big">{err.quote}</p>
+          {(heard || peek) && <p className="now">{err.better}</p>}
+          {(heard || peek) && err.whyTr && <p className="muted small">“{err.whyTr}”</p>}
+        </div>
+        {!heard ? (
+          <>
+            <TalkButton mode={micMode} onResult={setHeard} />
+            {!peek && (
+              <button
+                className="link center"
+                onClick={() => {
+                  setPeek(true);
+                  void speak(err.better, { accent });
+                }}
+              >
+                Hatırlamıyorum, göster
+              </button>
+            )}
+          </>
+        ) : (
+          <>
+            <Feedback good={ok} title={ok ? (peek ? 'Söyledin, yarın yine sorarım' : 'Hatırladın!') : 'Tam değil'}>
+              <span className="you">Sen: {heard.transcript || '—'}</span>
+            </Feedback>
+            <div className="row center">
+              <button className="round small soft" aria-label="Dinle" onClick={() => void speak(err.better, { accent })}>
+                <Icon name="speaker" size={24} />
+              </button>
+            </div>
+            <Continue good={ok} onClick={() => onDone({ correct: ok && !peek, helped: peek, speakingMs: heard.durationMs })} />
+          </>
+        )}
+      </div>
+    );
   return (
     <div className="step">
       <Coach mood={!heard ? 'think' : ok ? 'happy' : 'sad'} say="Düzelt ve söyle!" />
