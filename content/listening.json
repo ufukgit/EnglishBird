@@ -44506,5 +44506,5297 @@
    "charged": "B1",
    "dispute": "B2"
   }
+ },
+ {
+  "id": "LIS-WRK-010",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Ofiste tanışma",
+  "task": "Kim, hangi bölüm?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I'm Emma. I work in marketing."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Nice to meet you. I'm Arjun. I'm new."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Which team are you in?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The IT team, on the third floor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Emma hangi bölümde?",
+    "options": [
+     "Pazarlama",
+     "IT",
+     "Muhasebe"
+    ]
+   },
+   {
+    "q": "IT ekibi kaçıncı katta?",
+    "options": [
+     "Üç",
+     "İki",
+     "Dört"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "marketing": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-011",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Toplantı saati",
+  "task": "Toplantı ne zaman?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What time is the meeting?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "At ten thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Where?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "In room five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Toplantı saat kaçta?",
+    "options": [
+     "10:30",
+     "10:00",
+     "11:30"
+    ]
+   },
+   {
+    "q": "Hangi oda?",
+    "options": [
+     "5",
+     "15",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-012",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Öğle arası",
+  "task": "Nerede yiyecekler?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you want to have lunch together?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. Where?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The café downstairs. At one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, see you at one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede?",
+    "options": [
+     "Alt kattaki kafe",
+     "Restoran",
+     "Ofis"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "1",
+     "12",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "caf": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-013",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Bilgisayar şifresi",
+  "task": "Sorun ne?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I can't log in to my computer."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Did you forget your password?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, I think so."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Call the IT help desk. The number is four-five-six."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Şifresini unuttu",
+     "Bilgisayar bozuk",
+     "İnternet yok"
+    ]
+   },
+   {
+    "q": "Yardım masası numarası?",
+    "options": [
+     "456",
+     "465",
+     "546"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "log": "B1",
+   "password": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-014",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "İşe geç kalmak",
+  "task": "Neden geç?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Tom. I'm going to be late today."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What happened?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My bus didn't come. I'll be there at nine thirty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, no problem."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç kalacak?",
+    "options": [
+     "Otobüs gelmedi",
+     "Hasta",
+     "Uyuyakaldı"
+    ]
+   },
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "9:30",
+     "9:00",
+     "10:30"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-015",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kahve makinesi",
+  "task": "Nasıl kullanılır?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How does this coffee machine work?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Put your cup here and press the green button."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is it free?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, coffee is free for all staff."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi düğme?",
+    "options": [
+     "Yeşil",
+     "Kırmızı",
+     "Mavi"
+    ]
+   },
+   {
+    "q": "Kahve ücretli mi?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece öğleden sonra"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-016",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Yeni iş",
+  "task": "İşi nasıl?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How's your new job?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I like it. The people are nice."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is it far from your house?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, it's twenty minutes by bike."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İşi nasıl?",
+    "options": [
+     "Seviyor",
+     "Sevmiyor",
+     "Bilmiyor"
+    ]
+   },
+   {
+    "q": "Bisikletle kaç dakika?",
+    "options": [
+     "20",
+     "12",
+     "30"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-017",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Yangın tatbikatı",
+  "task": "Ne zaman?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, everyone."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There is a fire drill today at eleven o'clock."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "When you hear the alarm, please leave the building."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tatbikat saat kaçta?",
+    "options": [
+     "11",
+     "1",
+     "10"
+    ]
+   },
+   {
+    "q": "Alarm çalınca ne yapılmalı?",
+    "options": [
+     "Binadan çıkmak",
+     "Masada kalmak",
+     "Asansöre binmek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-018",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kalem ödünç",
+  "task": "Ne istiyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I borrow a pen, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. Blue or black?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Black, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Here you go."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Kalem",
+     "Kâğıt",
+     "Telefon"
+    ]
+   },
+   {
+    "q": "Hangi renk?",
+    "options": [
+     "Siyah",
+     "Mavi",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-019",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Çalışma saatleri",
+  "task": "Ne zaman çalışıyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What are your working hours?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Nine to five, Monday to Friday."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you work on Saturdays?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No, never."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çalışma saatleri?",
+    "options": [
+     "9–5",
+     "8–4",
+     "10–6"
+    ]
+   },
+   {
+    "q": "Cumartesi çalışıyor mu?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Bazen"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-020",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Ofis tuvaleti",
+  "task": "Nerede?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, where's the toilet?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Go down the corridor. It's the second door on the right."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tuvalet nerede?",
+    "options": [
+     "Koridorda sağdaki ikinci kapı",
+     "Soldaki ilk kapı",
+     "Alt katta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "corridor": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-021",
+  "domain": "work",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Tatil izni",
+  "task": "Ne zaman tatil?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can I take a holiday next week?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Which days?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Monday to Wednesday."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's fine. Enjoy!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç gün izin?",
+    "options": [
+     "Üç",
+     "İki",
+     "Beş"
+    ]
+   },
+   {
+    "q": "İzin verildi mi?",
+    "options": [
+     "Evet",
+     "Hayır",
+     "Belki"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-022",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "İş görüşmesine çağrı",
+  "task": "Görüşme ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, is that Mr Yılmaz? I'm calling from Green Solutions about the sales job."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, speaking."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'd like to invite you for an interview on Tuesday at two pm."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's great. Where is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At our office on King Street, on the fourth floor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi iş?",
+    "options": [
+     "Satış",
+     "Muhasebe",
+     "Pazarlama"
+    ]
+   },
+   {
+    "q": "Görüşme ne zaman?",
+    "options": [
+     "Salı 14:00",
+     "Perşembe 14:00",
+     "Salı 12:00"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "fourth": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-023",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yazıcı kâğıdı",
+  "task": "Kâğıt nerede?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The printer's out of paper again."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There's more in the cupboard next to the kitchen."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I looked. It's empty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then send an email to Lisa. She orders office supplies."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yazıcıda kâğıt yok",
+     "Yazıcı bozuk",
+     "Mürekkep bitti"
+    ]
+   },
+   {
+    "q": "Kim sipariş veriyor?",
+    "options": [
+     "Lisa",
+     "Mark",
+     "Anna"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "supplies": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-024",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Patrondan mesaj",
+  "task": "Ne isteniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Karen. Can you send me the sales report before lunch tomorrow?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I need it for a meeting with the director at two."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And please add the numbers from March. Thanks!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rapor ne zamana kadar?",
+    "options": [
+     "Yarın öğleden önce",
+     "Bugün",
+     "Yarın 2'de"
+    ]
+   },
+   {
+    "q": "Ne eklenmeli?",
+    "options": [
+     "Mart rakamları",
+     "Nisan rakamları",
+     "Grafik"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-025",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Maaş günü",
+  "task": "Maaş ne zaman yatıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "When do we get paid?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "On the last Friday of every month."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do we get a payslip?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, by email, a few days before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Maaş ne zaman?",
+    "options": [
+     "Her ayın son cuması",
+     "Ayın biri",
+     "Her pazartesi"
+    ]
+   },
+   {
+    "q": "Bordro nasıl gelir?",
+    "options": [
+     "E-postayla",
+     "Kâğıtla",
+     "Uygulamada"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "payslip": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-026",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kart ile giriş",
+  "task": "Kart çalışmıyor",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My door card isn't working."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Did you leave it next to your phone? Sometimes that stops it working."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, I did!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Go to reception. They'll give you a new one in five minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden çalışmıyor olabilir?",
+    "options": [
+     "Telefonun yanında durmuş",
+     "Kırık",
+     "Süresi dolmuş"
+    ]
+   },
+   {
+    "q": "Nereye gitmeli?",
+    "options": [
+     "Resepsiyona",
+     "IT'ye",
+     "Müdüre"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "working": "B1",
+   "reception": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-027",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hasta izni",
+  "task": "Ne yapmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Maria. I'm sorry, I'm sick today. I've got a bad cold."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh no. Stay home and rest."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do I need a doctor's note?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Only if you're off for more than three days."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi var?",
+    "options": [
+     "Ağır soğuk algınlığı",
+     "Baş ağrısı",
+     "Mide"
+    ]
+   },
+   {
+    "q": "Doktor raporu ne zaman gerekli?",
+    "options": [
+     "Üç günden fazla",
+     "Her zaman",
+     "Hiç"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "rest": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-028",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yeni proje",
+  "task": "Proje ne zaman bitecek?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Are you working on the new website?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. It's a big project."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When does it finish?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The end of June. We have about eight weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Proje ne?",
+    "options": [
+     "Yeni web sitesi",
+     "Uygulama",
+     "Reklam"
+    ]
+   },
+   {
+    "q": "Ne zaman bitecek?",
+    "options": [
+     "Haziran sonu",
+     "Temmuz başı",
+     "Mayıs sonu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "working": "B1",
+   "project": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-029",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Ofis kapanışı",
+  "task": "Ofis ne zaman kapalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Just a reminder that the office will be closed on Monday for the bank holiday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you need to work, you can log in from home."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'll open again on Tuesday at eight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ofis ne zaman kapalı?",
+    "options": [
+     "Pazartesi",
+     "Salı",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "Ne zaman açılacak?",
+    "options": [
+     "Salı 8'de",
+     "Pazartesi 8'de",
+     "Salı 9'da"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "reminder": "B2",
+   "log": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-030",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Toplantı odası rezervasyonu",
+  "task": "Hangi oda?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I need a meeting room for tomorrow at three, for six people."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Room A is too small. Room C is free and has a projector."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Perfect. For one hour, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Done. I'll send you the booking."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kişilik?",
+    "options": [
+     "Altı",
+     "Üç",
+     "Sekiz"
+    ]
+   },
+   {
+    "q": "Hangi oda?",
+    "options": [
+     "C",
+     "A",
+     "B"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "projector": "?",
+   "booking": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-031",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Uzaktan çalışma günü",
+  "task": "Hangi gün evden?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I work from home on Fridays?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Our policy is two days a week from home. Which other day?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Wednesday, if that's okay."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's fine. Just be online from nine to five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Haftada kaç gün evden?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Hangi günler?",
+    "options": [
+     "Çarşamba ve cuma",
+     "Pazartesi ve cuma",
+     "Salı ve perşembe"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "policy": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-032",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Müşteri telefonu",
+  "task": "Mesaj ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good morning, Smith and Co."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Hi, can I speak to David Brown, please?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm sorry, he's in a meeting. Can I take a message?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, please ask him to call Sarah back. My number is oh-four-one-two, five-five-five, eight-nine-one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimi arıyor?",
+    "options": [
+     "David Brown",
+     "Sarah",
+     "Mark"
+    ]
+   },
+   {
+    "q": "Mesaj ne?",
+    "options": [
+     "Sarah'yı geri araması",
+     "Toplantıya gelmesi",
+     "E-posta atması"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "oh-four-one-two": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-033",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "İş kıyafeti",
+  "task": "Ne giymeli?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What do people wear in your office?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Most people wear jeans and a nice shirt."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No suits?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Only when we meet clients."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ofiste ne giyiliyor?",
+    "options": [
+     "Kot ve güzel gömlek",
+     "Takım elbise",
+     "Spor kıyafet"
+    ]
+   },
+   {
+    "q": "Takım ne zaman?",
+    "options": [
+     "Müşteri görüşmelerinde",
+     "Hiç",
+     "Pazartesileri"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "clients": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-034",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "İnsan kaynakları",
+  "task": "Ne getirmeli?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is Priya from HR. Welcome to the company!"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "On your first day, please bring your passport and your bank details."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Come to reception at eight forty-five. I'll meet you there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne getirmeli?",
+    "options": [
+     "Pasaport ve banka bilgileri",
+     "Diploma",
+     "Fotoğraf"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "8:45",
+     "8:15",
+     "9:45"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "passport": "B1",
+   "reception": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-035",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ofiste doğum günü",
+  "task": "Ne planlanıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's Jenny's birthday on Thursday. Let's buy a cake."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Good idea. Should we get a card too?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes. I'll get the card, you get the cake?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. Chocolate, I think. She loves chocolate."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Doğum günü ne zaman?",
+    "options": [
+     "Perşembe",
+     "Salı",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "B ne alacak?",
+    "options": [
+     "Pasta",
+     "Kart",
+     "Çiçek"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-036",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bilgisayar yavaş",
+  "task": "Ne öneriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My computer's so slow today."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "When did you last restart it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Um, maybe two weeks ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's probably it. Restart it and it should be faster."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır kapatılmamış?",
+    "options": [
+     "Yaklaşık iki hafta",
+     "İki gün",
+     "Bir ay"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Yeniden başlatmak",
+     "IT'yi aramak",
+     "Yeni bilgisayar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "restart": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-037",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Fazla mesai",
+  "task": "Ne zaman çalışacak?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can you work late on Thursday? We have a big order."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Until what time?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "About eight. We'll pay overtime, and we'll order pizza."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, I can do that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç çalışma?",
+    "options": [
+     "Büyük sipariş",
+     "Toplantı",
+     "Rapor"
+    ]
+   },
+   {
+    "q": "Saat kaça kadar?",
+    "options": [
+     "Yaklaşık 8",
+     "6",
+     "10"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "overtime": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-038",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Staj başvurusu",
+  "task": "Ne kadar sürüyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm interested in your summer internship."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Great. It's ten weeks, from June to August."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is it paid?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, it's paid. Send us your CV by the end of March."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Staj kaç hafta?",
+    "options": [
+     "On",
+     "Altı",
+     "On iki"
+    ]
+   },
+   {
+    "q": "CV ne zamana kadar?",
+    "options": [
+     "Mart sonu",
+     "Haziran",
+     "Ağustos"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "internship": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-039",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Toplantı notları",
+  "task": "Kim not alacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Who's taking notes today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I did it last week. It's your turn."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Okay. Should I send them to everyone after?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, before the end of the day, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bugün kim not alacak?",
+    "options": [
+     "A",
+     "B",
+     "Müdür"
+    ]
+   },
+   {
+    "q": "Notlar ne zaman gönderilmeli?",
+    "options": [
+     "Gün sonundan önce",
+     "Yarın",
+     "Haftaya"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-040",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Asansör bakımı",
+  "task": "Ne kullanılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good morning. Lift two will be out of service today for maintenance."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please use lift one or the stairs."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're sorry for any inconvenience."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi asansör bozuk?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Ne kullanılmalı?",
+    "options": [
+     "Bir numaralı asansör veya merdiven",
+     "Hiçbiri",
+     "Yük asansörü"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "service": "B1",
+   "maintenance": "B1",
+   "lift": "B1",
+   "inconvenience": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-041",
+  "domain": "work",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Telefonla iş araması",
+  "task": "Hangi saatler?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, I saw your sign. Are you looking for staff?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, we need someone for weekends."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What hours?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Saturday and Sunday, from ten to four. Can you come in for a chat tomorrow?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi günler?",
+    "options": [
+     "Hafta sonu",
+     "Hafta içi",
+     "Sadece cumartesi"
+    ]
+   },
+   {
+    "q": "Saatler?",
+    "options": [
+     "10–4",
+     "9–5",
+     "12–6"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-042",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İş görüşmesi soruları",
+  "task": "Aday neyi vurguluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So, why do you want to work for us?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I've followed your company for a while, and I really like your focus on sustainable products."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And what's your biggest strength?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd say I'm very organised. In my last job, I managed three projects at the same time and delivered all of them on time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şirketin neyini beğeniyor?",
+    "options": [
+     "Sürdürülebilir ürünler",
+     "Maaş",
+     "Konum"
+    ]
+   },
+   {
+    "q": "En güçlü yönü?",
+    "options": [
+     "Düzenli olmak",
+     "Yaratıcılık",
+     "Liderlik"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "sustainable": "C1",
+   "biggest": "?",
+   "projects": "B2",
+   "delivered": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-043",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Toplantı değişikliği",
+  "task": "Ne değişti?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi team, it's Jason. Quick change to tomorrow's schedule."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The client meeting has moved from ten to two pm, because their flight was delayed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We'll still meet at nine thirty to prepare, so please bring your slides."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks, and sorry for the short notice."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri toplantısı ne zaman?",
+    "options": [
+     "14:00",
+     "10:00",
+     "9:30"
+    ]
+   },
+   {
+    "q": "Neden değişti?",
+    "options": [
+     "Müşterinin uçuşu gecikti",
+     "Oda yok",
+     "Jason hasta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "client": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-044",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yeni yazılım eğitimi",
+  "task": "Eğitim nasıl olacak?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Have you heard about the new project management software?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. We're switching next month, right?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's a training session on Thursday. It's two hours, online."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Two hours? I hope they record it. I've got a client call at three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eğitim ne zaman?",
+    "options": [
+     "Perşembe",
+     "Cuma",
+     "Salı"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Saat 3'teki müşteri araması",
+     "Yazılım zor",
+     "İnternet yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "project": "B2",
+   "management": "B1",
+   "switching": "B1",
+   "session": "B1",
+   "client": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-045",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Geç teslim",
+  "task": "Ne oluyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm sorry, but the report won't be ready by Friday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What's the problem?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We're still waiting for data from the finance team. They said Monday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. Send me what you have on Friday, and we'll add the finance numbers after."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden gecikiyor?",
+    "options": [
+     "Finans ekibinden veri bekleniyor",
+     "Hasta",
+     "Bilgisayar bozuk"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "Cuma eldekini göndermek, sonra eklemek",
+     "Teslimi iptal",
+     "Hafta sonu çalışmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "data": "B2",
+   "finance": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-046",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ekip yemeği",
+  "task": "Nerede, ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're planning a team dinner to celebrate the project. Any preferences?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Somewhere with vegetarian options. Half the team doesn't eat meat."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How about the Italian place on Bridge Street?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Good idea. And not Friday, please. People have plans."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neye dikkat edilmeli?",
+    "options": [
+     "Vejetaryen seçenekler",
+     "Fiyat",
+     "Uzaklık"
+    ]
+   },
+   {
+    "q": "Hangi gün olmasın?",
+    "options": [
+     "Cuma",
+     "Perşembe",
+     "Pazartesi"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "planning": "B2",
+   "project": "B2",
+   "preferences": "B1",
+   "vegetarian": "B1",
+   "options": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-047",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yıllık izin planı",
+  "task": "Neden reddedildi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I asked for two weeks off in August, but my manager said no."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Why?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Three other people on the team are already off then."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Could you take one week in August and one in September?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Maybe. I'll ask."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç hafta istemiş?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Neden reddedilmiş?",
+    "options": [
+     "Ekipten üç kişi zaten izinde",
+     "Proje var",
+     "Yeni çalışan"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-WRK-048",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Masraf formu",
+  "task": "Masraflar nasıl gönderilir?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "To claim expenses, fill in the online form within thirty days of the purchase."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Attach a photo of every receipt. Without a receipt, we can't pay you back."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Your manager needs to approve it first, then finance pays it with your next salary."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "For anything over two hundred dollars, you need approval before you buy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Form ne zamana kadar?",
+    "options": [
+     "Alımdan sonraki 30 gün",
+     "7 gün",
+     "60 gün"
+    ]
+   },
+   {
+    "q": "200 dolar üstü için?",
+    "options": [
+     "Önceden onay",
+     "Fiş yeterli",
+     "İki fiş"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "expenses": "B1",
+   "purchase": "B2",
+   "attach": "B1",
+   "approve": "B1",
+   "finance": "B1",
+   "salary": "B2",
+   "approval": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-049",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ofis sıcaklığı",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's freezing in here. Can we turn the air conditioning down?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm actually quite warm."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You're sitting next to the window, in the sun."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fair point. Why don't we swap desks for the afternoon?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın şikâyeti?",
+    "options": [
+     "Çok soğuk",
+     "Çok sıcak",
+     "Gürültü"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "Öğleden sonra masa değiştirmek",
+     "Klimayı kapatmak",
+     "Pencereyi açmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "freezing": "B1",
+   "swap": "C1"
+  }
+ },
+ {
+  "id": "LIS-WRK-050",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Freelance iş",
+  "task": "Ödeme nasıl?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'd like you to design our new logo. What do you charge?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "For a logo, I usually charge six hundred dollars. That includes three design options and two rounds of changes."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you need payment upfront?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Half before I start, half when you're happy with it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fiyat?",
+    "options": [
+     "600 dolar",
+     "300 dolar",
+     "1.000 dolar"
+    ]
+   },
+   {
+    "q": "Kaç tasarım seçeneği?",
+    "options": [
+     "Üç",
+     "İki",
+     "Bir"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "logo": "B1",
+   "charge": "B1",
+   "options": "B1",
+   "payment": "B2",
+   "upfront": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-051",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Şirket arabası",
+  "task": "Kurallar ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You can use the company car for client visits, but not for personal trips."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What about fuel?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Use the fuel card in the glove box. Keep all the receipts."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And if I get a parking ticket?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's on you, I'm afraid."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Araba ne için?",
+    "options": [
+     "Müşteri ziyaretleri",
+     "Kişisel gezi",
+     "Hafta sonu"
+    ]
+   },
+   {
+    "q": "Park cezası?",
+    "options": [
+     "Çalışan öder",
+     "Şirket öder",
+     "Yarı yarıya"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "client": "B2",
+   "fuel": "B1",
+   "parking": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-052",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yeni çalışana yardım",
+  "task": "Neyi açıklıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How's your first week going?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Good, thanks. There's just so much to learn."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Don't worry, it takes everyone a month or so. If you get stuck, just ask me or Tom."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thanks. Where are the shared files saved?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "On the team drive. I'll send you the link."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Alışmak ne kadar sürer?",
+    "options": [
+     "Yaklaşık bir ay",
+     "Bir hafta",
+     "Bir yıl"
+    ]
+   },
+   {
+    "q": "Dosyalar nerede?",
+    "options": [
+     "Ekip sürücüsünde",
+     "Masaüstünde",
+     "E-postada"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "stuck": "B1",
+   "link": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-053",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Mutfakta iki çalışan",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you heard? They're moving us to the new building in March."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The one by the station? That's great, I'll save twenty minutes every morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Not for me. It's further from my kids' school."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, I didn't think of that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Taşınma ne zaman?",
+    "options": [
+     "Mart",
+     "Mayıs",
+     "Haziran"
+    ]
+   },
+   {
+    "q": "A neden memnun değil?",
+    "options": [
+     "Çocuklarının okulundan uzak",
+     "Bina eski",
+     "Otopark yok"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "moving": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-054",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Performans görüşmesi",
+  "task": "Müdür ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Overall, it's been a strong year. Your clients are very happy with you."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Thank you. Is there anything I should work on?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to see you speak up more in team meetings. You often have good ideas, but you share them with me afterwards."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's fair. I sometimes feel nervous in big groups."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Start small. One comment per meeting."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi geliştirmeli?",
+    "options": [
+     "Toplantılarda daha çok konuşmak",
+     "Müşteri ilişkileri",
+     "Zaman yönetimi"
+    ]
+   },
+   {
+    "q": "Müdürün önerisi?",
+    "options": [
+     "Her toplantıda bir yorum",
+     "Eğitim",
+     "Sunum yapmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "overall": "B2",
+   "clients": "B2",
+   "afterwards": "B1",
+   "sometimes": "B1",
+   "comment": "B1",
+   "per": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-055",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "İş teklifi",
+  "task": "Teklifin detayları",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Rachel from Blue Ocean Media. I'm happy to say we'd like to offer you the role of content writer."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The salary is sixty-two thousand, with four weeks' annual leave and the option to work from home two days a week."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'll send the full contract by email this afternoon."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Could you let me know your decision by Friday?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Maaş?",
+    "options": [
+     "62.000",
+     "26.000",
+     "52.000"
+    ]
+   },
+   {
+    "q": "Evden kaç gün?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "content": "B1",
+   "salary": "B2",
+   "annual": "B1",
+   "option": "B1",
+   "contract": "B2",
+   "decision": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-056",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Toplantıda söz kesmek",
+  "task": "Ne oluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sorry, can I just finish my point? I was saying that the budget is too tight for the launch."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. Sorry, go ahead."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks. So if we want to launch in May, we need another ten thousand, or we cut the advertising."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Understood. Let's discuss that with finance."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Sözünü bitirmek",
+     "Toplantıyı bitirmek",
+     "Daha çok zaman"
+    ]
+   },
+   {
+    "q": "Seçenekler?",
+    "options": [
+     "10.000 daha veya reklamı kısmak",
+     "Lansmanı ertelemek",
+     "Hiçbiri"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "launch": "B1",
+   "finance": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-057",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Esnek çalışma talebi",
+  "task": "İsteği ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'd like to talk about my hours. My son starts school in September."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What are you thinking?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Could I start at eight and finish at four, instead of nine to five?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I don't see why not. Your clients are mostly in the morning anyway. Let's try it for three months."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden değişiklik istiyor?",
+    "options": [
+     "Oğlu okula başlıyor",
+     "Uzun yol",
+     "Sağlık"
+    ]
+   },
+   {
+    "q": "Yeni saatler?",
+    "options": [
+     "8–4",
+     "9–5",
+     "10–6"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "clients": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-058",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İş seyahati planı",
+  "task": "Nereye, ne kadar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I need you to go to the Berlin office next month. Three days."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Which dates?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The twelfth to the fourteenth. You'll be training the new sales team."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Will the company book the flights and hotel?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, our travel team will email you the details."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç gün?",
+    "options": [
+     "Üç",
+     "İki",
+     "Beş"
+    ]
+   },
+   {
+    "q": "Görev ne?",
+    "options": [
+     "Yeni satış ekibini eğitmek",
+     "Müşteri görüşmesi",
+     "Konferans"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "twelfth": "?",
+   "fourteenth": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-059",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İşten ayrılma",
+  "task": "Neden ayrılıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you have a minute? I wanted to tell you that I'm resigning."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh! I'm sorry to hear that. Can I ask why?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've been offered a job in Melbourne, closer to my family."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That makes sense. How much notice can you give?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Four weeks, as in my contract."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden ayrılıyor?",
+    "options": [
+     "Ailesine yakın iş",
+     "Maaş",
+     "Müdür"
+    ]
+   },
+   {
+    "q": "İhbar süresi?",
+    "options": [
+     "Dört hafta",
+     "İki hafta",
+     "Bir ay"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "resigning": "B2",
+   "contract": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-060",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Müşteri şikâyeti",
+  "task": "Nasıl ele alınıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've had an angry email from Mr Lopez. His order arrived a week late."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What did you tell him?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Nothing yet. What do you think?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Apologise first, explain the delay was our supplier's fault, and offer free delivery on his next order."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Sipariş bir hafta gecikmiş",
+     "Yanlış ürün",
+     "Fiyat"
+    ]
+   },
+   {
+    "q": "Önerilen?",
+    "options": [
+     "Özür, açıklama ve ücretsiz teslimat",
+     "İndirim",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "supplier": "B2",
+   "delivery": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-061",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Proje güncellemesi",
+  "task": "Proje durumu ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Where are we with the mobile app?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The design is finished. The developers are about seventy percent done."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Will we make the September deadline?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "If testing goes well, yes. But we have no time for any extra features."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Geliştiriciler ne kadar tamamladı?",
+    "options": [
+     "Yüzde 70",
+     "Yüzde 17",
+     "Yüzde 90"
+    ]
+   },
+   {
+    "q": "Şart ne?",
+    "options": [
+     "Testlerin iyi gitmesi",
+     "Ek bütçe",
+     "Yeni çalışan"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "app": "?",
+   "developers": "?",
+   "percent": "B1",
+   "deadline": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-062",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Şirket duyurusu",
+  "task": "Ne değişiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good afternoon, everyone. From next month, we're introducing a four-day week trial for six months."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You'll work the same hours, but over four days instead of five."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Each team will decide which day they take off, as long as the office is covered every day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Deneme ne kadar?",
+    "options": [
+     "Altı ay",
+     "Üç ay",
+     "Bir yıl"
+    ]
+   },
+   {
+    "q": "Kim günü seçiyor?",
+    "options": [
+     "Her ekip",
+     "Müdür",
+     "Çalışan"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "trial": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-063",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Video toplantı sorunu",
+  "task": "Sorun ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you hear me? Your video is frozen."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I can hear you. My internet's really slow today."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Try turning your camera off. That sometimes helps."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Better? I'll stay on audio only."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "İnternet yavaş",
+     "Mikrofon bozuk",
+     "Ses yok"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Kamerayı kapatmak",
+     "Yeniden başlatmak",
+     "Telefonla aramak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "frozen": "B1",
+   "turning": "B1",
+   "sometimes": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-064",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İş arkadaşına yardım",
+  "task": "Ne rica ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Could you possibly cover my shift on Saturday? My sister's getting married."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Saturday morning or all day?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Just the morning, eight till one."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. But you owe me one!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden izin istiyor?",
+    "options": [
+     "Kız kardeşinin düğünü",
+     "Hasta",
+     "Tatil"
+    ]
+   },
+   {
+    "q": "Vardiya saatleri?",
+    "options": [
+     "8–13",
+     "9–17",
+     "Tüm gün"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "shift": "B1",
+   "owe": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-065",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "story",
+  "title": "İlk iş",
+  "task": "Ne öğrendi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My first job was in a busy restaurant. On the first day, I dropped a full tray of drinks."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I wanted to go home and never come back."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The manager just laughed and said, \"Everyone does it once. Just don't do it twice.\""
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I worked there for three years, and I never dropped a tray again."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk gün ne oldu?",
+    "options": [
+     "İçecek tepsisini düşürdü",
+     "Geç kaldı",
+     "Müşteriyle tartıştı"
+    ]
+   },
+   {
+    "q": "Orada ne kadar çalıştı?",
+    "options": [
+     "Üç yıl",
+     "Bir yıl",
+     "Üç ay"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "tray": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-066",
+  "domain": "work",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ofis gürültüsü",
+  "task": "Çözüm ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I can't concentrate. The sales team is so loud."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "They're always on the phone, it's their job."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I know. Is there a quiet room I could use?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's the library on the second floor. Or book a phone booth for an hour."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Satış ekibi çok gürültülü",
+     "Soğuk",
+     "Işık"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "İkinci kattaki kütüphane veya telefon kabini",
+     "Kulaklık",
+     "Evden çalışmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "loud": "B1",
+   "booth": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-067",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Maaş pazarlığı",
+  "task": "Aday ne elde ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'd like to offer you the position at forty-eight thousand."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thank you, I'm really pleased. I was hoping for something closer to fifty-five, based on my experience and the market rate."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fifty-five is above our band for this role. I could go to fifty-one."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Could we say fifty-one, with a salary review after six months?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think that's reasonable."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk teklif?",
+    "options": [
+     "48.000",
+     "51.000",
+     "55.000"
+    ]
+   },
+   {
+    "q": "Anlaşma?",
+    "options": [
+     "51.000 ve 6 ay sonra maaş değerlendirmesi",
+     "55.000",
+     "48.000"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "hoping": "B1",
+   "salary": "B2",
+   "reasonable": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-068",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Görev dağılımı tartışması",
+  "task": "Gerilim neden?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've just seen I'm leading the client presentation on Monday. Nobody asked me."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sorry, I assumed you'd be fine with it. You know the account best."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's not the point. I've already got two deadlines this week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You're right, I should have checked. What if I take one of the deadlines off you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That would help. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden rahatsız?",
+    "options": [
+     "Sorulmadan görev verildi",
+     "Sunumu sevmiyor",
+     "Müşteriyi tanımıyor"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "B bir teslimi üstlenecek",
+     "Sunum iptal",
+     "Başkası sunacak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "leading": "B1",
+   "client": "B2",
+   "presentation": "B1",
+   "assumed": "B1",
+   "deadlines": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-069",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "İşe alım uzmanı",
+  "task": "Ne teklif ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Ben from TechTalent. I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It's fully remote, and the salary range is a hundred and twenty to a hundred and forty thousand."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "They're moving quickly, so if you're interested, could you call me back today or tomorrow?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pozisyon?",
+    "options": [
+     "Kıdemli yazılımcı",
+     "Proje müdürü",
+     "Tasarımcı"
+    ]
+   },
+   {
+    "q": "Çalışma şekli?",
+    "options": [
+     "Tamamen uzaktan",
+     "Ofiste",
+     "Hibrit"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "profile": "B2",
+   "clients": "B2",
+   "salary": "B2",
+   "moving": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-070",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Bütçe kesintisi",
+  "task": "Hangi karar alınıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We've been asked to cut our department's budget by ten percent."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Where do we start? We're already lean."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Travel is the biggest flexible cost. Most client meetings could be video calls."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Agreed, except for new clients. First meetings should be face to face."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Fine. Travel for new clients only. That gets us most of the way there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kesinti ne kadar?",
+    "options": [
+     "Yüzde 10",
+     "Yüzde 20",
+     "Yüzde 5"
+    ]
+   },
+   {
+    "q": "Ne azaltılacak?",
+    "options": [
+     "Seyahat",
+     "Maaşlar",
+     "Eğitim"
+    ]
+   },
+   {
+    "q": "İstisna?",
+    "options": [
+     "Yeni müşterilerle ilk görüşme",
+     "Tüm müşteriler",
+     "Konferanslar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "department": "B1",
+   "percent": "B1",
+   "lean": "B1",
+   "biggest": "?",
+   "flexible": "B2",
+   "client": "B2",
+   "clients": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-071",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Hatayı kabul etmek",
+  "task": "Çalışan ne yapıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I need to tell you something. I sent the client the wrong price list yesterday. The old one."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Have they placed an order?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, for two hundred units at last year's prices."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay. Thanks for telling me straight away. Call them, explain the mistake, and offer to honour the old price for this order only. It's cheaper than losing the client."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hata ne?",
+    "options": [
+     "Eski fiyat listesi gönderilmiş",
+     "Yanlış ürün",
+     "Geç teslim"
+    ]
+   },
+   {
+    "q": "Müdürün kararı?",
+    "options": [
+     "Bu sipariş için eski fiyatı kabul etmek",
+     "Siparişi iptal",
+     "Yeni fiyat"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "client": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-072",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Dört günlük çalışma haftası",
+  "task": "Kim ne düşünüyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The trial results are in. Productivity stayed the same, and sick days dropped by a third."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's impressive. But our customer service team can't just disappear on Fridays."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "They'd rotate. Some take Monday off, some Friday."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That works on paper. In practice, it means fewer people every day, and longer wait times."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hastalık izni ne kadar azaldı?",
+    "options": [
+     "Üçte bir",
+     "Yarı yarıya",
+     "Yüzde 10"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Müşteri hizmetinde her gün az kişi olması",
+     "Verimlilik",
+     "Maaş"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "trial": "B2",
+   "impressive": "B1",
+   "service": "B1",
+   "rotate": "C1",
+   "means": "B2",
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-073",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ofiste fikir hırsızlığı",
+  "task": "Nasıl ele alıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In the meeting, Mark presented the cost-saving idea as his own. It was mine."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Do you have anything in writing?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I sent it to him by email two weeks ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then forward that email to your manager, calmly, with a note saying you're happy to help develop the idea further. It makes your point without starting a war."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Mark fikri kendisininmiş gibi sunmuş",
+     "Mark toplantıya gelmemiş",
+     "Fikir reddedilmiş"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "E-postayı müdüre sakin bir notla iletmek",
+     "Mark'la kavga",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "cost-saving": "B2",
+   "calmly": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-074",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Şirket insan kaynakları hattı",
+  "task": "Bordro sorusu için?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You're through to the People Services line."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For questions about your payslip or tax code, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To report sickness, press two. Please call before ten am on your first day of absence."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For anything relating to a grievance or confidential matter, press three to speak to an adviser directly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hastalık bildirimi ne zamana kadar?",
+    "options": [
+     "İlk gün sabah 10'dan önce",
+     "Öğlen",
+     "Ertesi gün"
+    ]
+   },
+   {
+    "q": "Gizli konular için?",
+    "options": [
+     "3",
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "payslip": "?",
+   "tax": "B1",
+   "press": "B1",
+   "sickness": "B1",
+   "absence": "B1",
+   "relating": "B1",
+   "grievance": "C2",
+   "confidential": "?",
+   "adviser": "B1",
+   "directly": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-075",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Uzaktan ekip yönetimi",
+  "task": "Yönetici ne fark etmiş?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Since we went fully remote, the team's output is fine, but I've noticed nobody talks unless it's in a meeting."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "People are probably just getting on with their work."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Maybe. But two people told me in one-to-ones that they feel isolated."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What about a weekly call with no agenda? Just coffee and chat, optional."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yönetici ne fark etmiş?",
+    "options": [
+     "Toplantı dışında kimse konuşmuyor",
+     "Verim düşmüş",
+     "Geç kalınıyor"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Haftalık gündemsiz, isteğe bağlı kahve görüşmesi",
+     "Ofise dönmek",
+     "Daha çok toplantı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "output": "B2",
+   "unless": "B1",
+   "isolated": "C1",
+   "agenda": "B1",
+   "optional": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-076",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Referans mektubu",
+  "task": "Ne isteniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm applying for a job in Canada. Would you be willing to write me a reference?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Of course. You've been one of my best team members. What do they need?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A letter about my role, how long I've worked here, and my main strengths."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Send me the job description so I can focus on what's relevant. When's the deadline?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The end of next week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye başvuruyor?",
+    "options": [
+     "Kanada",
+     "Avustralya",
+     "İngiltere"
+    ]
+   },
+   {
+    "q": "B ne istiyor?",
+    "options": [
+     "İş tanımını",
+     "CV",
+     "Maaş bilgisi"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "willing": "B2",
+   "reference": "B2",
+   "main": "B1",
+   "relevant": "B2",
+   "deadline": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-077",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Toplantı fazlalığı",
+  "task": "Ne öneriliyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I counted. Last week I had nineteen hours of meetings. When am I supposed to do actual work?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You're not the only one. What if we made Wednesday afternoons meeting-free?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Across the whole department?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes. And any meeting without an agenda gets cancelled automatically."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Geçen hafta kaç saat toplantı?",
+    "options": [
+     "19",
+     "9",
+     "90"
+    ]
+   },
+   {
+    "q": "Öneriler?",
+    "options": [
+     "Çarşamba öğleden sonra toplantısız ve gündemsiz toplantı iptali",
+     "Toplantıları kısaltmak",
+     "Evden çalışmak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "supposed": "B1",
+   "actual": "B2",
+   "department": "B1",
+   "agenda": "B1",
+   "cancelled": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-078",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Şirket birleşmesi",
+  "task": "Çalışanlara ne söyleniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I want to share some news before you read it online. We've agreed to merge with Horizon Group."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I know the first question on everyone's mind is about jobs. No role changes are planned for at least twelve months."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "There'll be a full Q&A session on Thursday, and you can send questions anonymously beforehand."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne oluyor?",
+    "options": [
+     "Horizon Group ile birleşme",
+     "Şirket kapanıyor",
+     "Yeni müdür"
+    ]
+   },
+   {
+    "q": "İşler hakkında?",
+    "options": [
+     "En az 12 ay değişiklik planlanmıyor",
+     "İşten çıkarma var",
+     "Belli değil"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "merge": "B2",
+   "session": "B1",
+   "anonymously": "B2",
+   "beforehand": "C1"
+  }
+ },
+ {
+  "id": "LIS-WRK-079",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tükenmişlik",
+  "task": "Arkadaş ne öneriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm exhausted. I've been working weekends for two months."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Does your manager know?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "She knows I'm busy. I don't think she knows how bad it is."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Then tell her. Be specific. List what you're working on and ask her what she'd like you to drop."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır hafta sonu çalışıyor?",
+    "options": [
+     "İki ay",
+     "İki hafta",
+     "Bir yıl"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Müdüre somut liste sunup neyi bırakacağını sormak",
+     "İstifa",
+     "İzin almak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "exhausted": "B1",
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-080",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yeni müşteri sunumu",
+  "task": "Müşteri ne soruyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Your proposal looks strong. What makes you different from the other two agencies we're talking to?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Honestly, our team is smaller, which means you'd work directly with senior people, not juniors."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And the price is higher."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Slightly. But in our experience, clients save money in the long run because fewer things need to be redone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Farkı ne?",
+    "options": [
+     "Doğrudan kıdemli kişilerle çalışma",
+     "Daha ucuz",
+     "Daha büyük ekip"
+    ]
+   },
+   {
+    "q": "Fiyat argümanı?",
+    "options": [
+     "Uzun vadede daha az tekrar iş",
+     "İndirim",
+     "Ücretsiz deneme"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "proposal": "B1",
+   "honestly": "B1",
+   "means": "B2",
+   "directly": "B1",
+   "slightly": "B1",
+   "clients": "B2",
+   "redone": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-081",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Asansörde iki yönetici",
+  "task": "Ne ima ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Did you see the results from the staff survey?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I did. \"Communication from leadership\" got the lowest score again."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And yet we've sent more emails than ever."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe that's the problem. More emails isn't the same as better communication."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En düşük puan ne?",
+    "options": [
+     "Yönetimden iletişim",
+     "Maaş",
+     "Ofis"
+    ]
+   },
+   {
+    "q": "B ne ima ediyor?",
+    "options": [
+     "Çok e-posta iyi iletişim değil",
+     "Daha çok e-posta lazım",
+     "Anket hatalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "leadership": "B1",
+   "score": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-082",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Terfi reddedildi",
+  "task": "Müdür ne açıklıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I was surprised I didn't get the team lead role. Can you tell me why?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Your technical work is excellent. The panel felt you haven't had enough experience managing people yet."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How can I get that experience if I'm not given the chance?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's fair. I'd like you to mentor our two new hires this year. That would make a strong case next time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden alamadı?",
+    "options": [
+     "Yönetim deneyimi yetersiz",
+     "Teknik bilgi",
+     "Geç kalma"
+    ]
+   },
+   {
+    "q": "Müdürün önerisi?",
+    "options": [
+     "İki yeni çalışana mentorluk",
+     "Kurs",
+     "Başka departman"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "technical": "B2",
+   "panel": "B2",
+   "mentor": "B2",
+   "hires": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-083",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kültürel fark iş yerinde",
+  "task": "Ne yanlış anlaşıldı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I think I upset our Japanese clients. I disagreed with their director quite directly in the meeting."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "How did they react?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Very politely. But the mood changed."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "In many cultures, open disagreement in front of others can be embarrassing. Next time, raise concerns privately, before the meeting."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yapmış?",
+    "options": [
+     "Direktöre açıkça itiraz etmiş",
+     "Geç kalmış",
+     "Hediye vermemiş"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Endişeleri toplantıdan önce özelde dile getirmek",
+     "Özür mektubu",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "clients": "B2",
+   "directly": "B1",
+   "react": "B1",
+   "politely": "B1",
+   "disagreement": "B1",
+   "privately": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-084",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Zor iş arkadaşı",
+  "task": "Nasıl konuşuyorlar?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can we talk about the report? You changed my section without telling me."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I tidied it up a bit. The deadline was tight."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I appreciate that, but you changed some of the numbers, and two of them are now wrong."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh. I didn't realise. Sorry, let's go through it together now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Bölümü habersiz değiştirilmiş, iki rakam yanlış",
+     "Rapor geç",
+     "Bölüm silinmiş"
+    ]
+   },
+   {
+    "q": "Sonuç?",
+    "options": [
+     "Birlikte gözden geçirecekler",
+     "Müdüre gidecek",
+     "Tartışma"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "deadline": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-085",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "story",
+  "title": "İş görüşmesi felaketi",
+  "task": "Ne oldu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I once had a video interview, and halfway through, my neighbour started drilling through the wall."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I apologised, tried to keep going, but I couldn't hear a word they were saying."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In the end I said, \"I'm so sorry, can I call you back in ten minutes from my car?\""
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I got the job. They said the way I handled it told them more than any of my answers."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne oldu?",
+    "options": [
+     "Komşu duvar deliyordu",
+     "İnternet koptu",
+     "Köpek havladı"
+    ]
+   },
+   {
+    "q": "Neden işi aldı?",
+    "options": [
+     "Durumu iyi yönetti",
+     "Cevapları mükemmeldi",
+     "Tanıdık vardı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "halfway": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-086",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gizlilik sözleşmesi",
+  "task": "Çalışan ne soruyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Before you start, we need you to sign this non-disclosure agreement."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What exactly does it cover?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Any client information and our internal processes. It applies for two years after you leave."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Does it stop me working for a competitor?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No, that's a separate clause, and there isn't one in your contract."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kapsam?",
+    "options": [
+     "Müşteri bilgileri ve iç süreçler",
+     "Maaş",
+     "Kişisel hayat"
+    ]
+   },
+   {
+    "q": "Ayrıldıktan sonra ne kadar?",
+    "options": [
+     "İki yıl",
+     "Beş yıl",
+     "Bir yıl"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "non-disclosure": "?",
+   "agreement": "B1",
+   "client": "B2",
+   "internal": "B1",
+   "processes": "B1",
+   "working": "B1",
+   "competitor": "B1",
+   "clause": "B2",
+   "contract": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-087",
+  "domain": "work",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kapanış sonrası iş e-postası",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My manager sends emails at eleven at night and expects replies by morning."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "In some countries, that's actually against the law now. There's a \"right to disconnect\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Not here, though."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, but you can still set expectations. Reply first thing in the morning, every time. People adjust."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Müdür gece e-posta atıp sabaha cevap bekliyor",
+     "Müdür yok",
+     "Fazla toplantı"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Her seferinde sabah ilk iş cevaplamak",
+     "Gece cevaplamak",
+     "Şikâyet"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "disconnect": "B2",
+   "expectations": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-088",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Yapay zekâ ve işler",
+  "task": "Konuşmacılar nasıl ayrışıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Every technological wave has destroyed jobs and created more in the long run. I don't see why this one's different."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The long run is doing a lot of heavy lifting there. The weavers replaced by machines didn't become engineers. Their grandchildren did."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fair, but that's an argument for retraining, not for slowing the technology down."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm not arguing for slowing it down. I'm arguing that \"it'll work out eventually\" is cold comfort to a forty-five-year-old with a mortgage."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Her teknoloji dalgası uzun vadede daha çok iş yaratır",
+     "Yapay zekâ tehlikeli",
+     "İşler azalacak"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Uzun vade, işini kaybeden bugünkü insana teselli değil",
+     "Teknoloji durdurulmalı",
+     "Yeniden eğitim işe yaramaz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "technological": "B1",
+   "lifting": "B1",
+   "weavers": "?",
+   "grandchildren": "?",
+   "retraining": "?",
+   "eventually": "B1",
+   "comfort": "B1",
+   "mortgage": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-089",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Ofise dönüş politikası",
+  "task": "Hangi gerilim tartışılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Leadership wants everyone back in the office four days a week from January."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Our engagement scores went up during hybrid working. Attrition went down. What problem are we solving?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They're worried about culture, especially for junior staff who've never worked alongside senior people."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's a real concern. But four days for everyone is a blunt instrument. Why not two anchor days where whole teams come in together?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yönetim ne istiyor?",
+    "options": [
+     "Haftada dört gün ofis",
+     "Tam uzaktan",
+     "Değişiklik yok"
+    ]
+   },
+   {
+    "q": "Yönetimin endişesi?",
+    "options": [
+     "Özellikle yeni çalışanlar için kültür",
+     "Verimlilik",
+     "Maliyet"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Ekiplerin birlikte geldiği iki sabit gün",
+     "Tamamen evden",
+     "Her gün ofis"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "leadership": "B1",
+   "engagement": "B2",
+   "scores": "B1",
+   "hybrid": "B2",
+   "working": "B1",
+   "alongside": "B2",
+   "blunt": "?",
+   "anchor": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-090",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Zor geri bildirim vermek",
+  "task": "Yönetici nasıl yaklaşıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I want to talk about the client call yesterday. How do you think it went?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Fine, I thought. Why?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The client emailed me afterwards. They felt you were dismissive when they raised the delivery issue."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I wasn't trying to be. I just knew we'd already solved it."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I believe you. But they didn't know that. From their side, it sounded like you weren't listening. Next time, acknowledge the concern first, then explain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri ne hissetmiş?",
+    "options": [
+     "Küçümsendiğini",
+     "Memnun",
+     "Kafası karışık"
+    ]
+   },
+   {
+    "q": "Önerilen yaklaşım?",
+    "options": [
+     "Önce endişeyi kabul etmek, sonra açıklamak",
+     "Özür mektubu",
+     "Hiç cevap vermemek"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "client": "B2",
+   "afterwards": "B1",
+   "dismissive": "?",
+   "delivery": "B1",
+   "trying": "C1",
+   "acknowledge": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-091",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Maaş şeffaflığı",
+  "task": "Ne savunuluyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Some companies now publish every employee's salary internally. I find that fascinating."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It sounds like a recipe for resentment."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Initially, maybe. But the research suggests it narrows pay gaps, particularly between men and women, because unjustified differences become visible."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Unless the differences are justified and people still resent them."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Then the company has to explain its reasoning, which is a healthy discipline in itself."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'ya göre şeffaflık ne sağlar?",
+    "options": [
+     "Maaş farklarını, özellikle cinsiyet farkını azaltır",
+     "Herkes aynı maaşı alır",
+     "Kâr artar"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Kıskançlık ve kırgınlık",
+     "Gizlilik",
+     "Maliyet"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "employee": "B2",
+   "salary": "B2",
+   "internally": "B1",
+   "recipe": "B2",
+   "resentment": "?",
+   "initially": "B1",
+   "narrows": "B1",
+   "gaps": "B1",
+   "particularly": "B1",
+   "unjustified": "?",
+   "visible": "B1",
+   "unless": "B1",
+   "justified": "B2",
+   "resent": "C1",
+   "discipline": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-092",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Kariyer değişikliği",
+  "task": "Anlatıcı neyi fark etti?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At thirty-eight, I left a well-paid job in finance to train as a teacher. My family thought I'd lost my mind."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The first year was humbling. Thirty teenagers can spot insecurity faster than any client I ever had."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What surprised me most was how tired I was, and how little that bothered me. In finance, I'd come home drained but restless. Now I come home exhausted but satisfied."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It turns out I didn't want an easier job. I wanted one that felt like it mattered."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yaşında değiştirdi?",
+    "options": [
+     "38",
+     "28",
+     "48"
+    ]
+   },
+   {
+    "q": "En çok neye şaşırdı?",
+    "options": [
+     "Yorgunluğun onu rahatsız etmemesine",
+     "Maaşın düşüklüğüne",
+     "Öğrencilerin uslu olmasına"
+    ]
+   },
+   {
+    "q": "Asıl istediği?",
+    "options": [
+     "Anlamlı hissettiren bir iş",
+     "Kolay iş",
+     "Daha çok para"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "finance": "B1",
+   "humbling": "B2",
+   "insecurity": "?",
+   "client": "B2",
+   "bothered": "B2",
+   "drained": "B2",
+   "restless": "?",
+   "exhausted": "B1",
+   "satisfied": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-093",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Sendika ve yönetim",
+  "task": "Taraflar neyi müzakere ediyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The company's offer of a three percent increase is, frankly, a real-terms pay cut with inflation at five."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "We understand. But the company has had two difficult years. Three percent is what we can sustain."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then let's look at non-pay elements. An extra two days' leave, and a commitment to review again in six months if profits recover."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The review we can do. The leave I'd need to take back to the board."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Teklif?",
+    "options": [
+     "Yüzde 3",
+     "Yüzde 5",
+     "Yüzde 2"
+    ]
+   },
+   {
+    "q": "Sendika neden itiraz ediyor?",
+    "options": [
+     "Enflasyon yüzde 5, reel kayıp",
+     "Çalışma saatleri",
+     "İşten çıkarma"
+    ]
+   },
+   {
+    "q": "Hangisine olumlu bakılıyor?",
+    "options": [
+     "Altı ay sonra yeniden değerlendirme",
+     "Ek izin",
+     "Yüzde 5"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "percent": "B1",
+   "frankly": "B2",
+   "real-terms": "B1",
+   "inflation": "B2",
+   "sustain": "B2",
+   "non-pay": "?",
+   "elements": "B1",
+   "profits": "B2",
+   "recover": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-094",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Yönetici koçu",
+  "task": "Mesajın özü ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Sam, it's Claire. I've been thinking about what you said in our last session, about feeling you have to have all the answers as a new manager."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd gently push back on that. Your team doesn't need you to know everything. They need you to know who to ask, and to make it safe for them to say \"I don't know\" too."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Something to reflect on before we meet on Thursday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sam neyi hissediyor?",
+    "options": [
+     "Her cevabı bilmesi gerektiğini",
+     "Ekibin onu sevmediğini",
+     "Yorgun olduğunu"
+    ]
+   },
+   {
+    "q": "Claire'in mesajı?",
+    "options": [
+     "Kime soracağını bilmek ve \"bilmiyorum\" demeyi güvenli kılmak",
+     "Daha çok çalışmak",
+     "Eğitim almak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "session": "B1",
+   "gently": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-095",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Çeşitlilik ve işe alım",
+  "task": "Hangi yöntem tartışılıyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Our hiring panels keep choosing candidates who look and sound like us. It's not deliberate, but the pattern is clear."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So what do you propose? Quotas?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "No. Structured interviews. Every candidate gets the same questions, scored against the same criteria, before the panel discusses them."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It sounds rather mechanical."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It is, deliberately. \"Gut feeling\" is precisely where bias hides."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Paneller kendilerine benzeyenleri seçiyor",
+     "Aday yok",
+     "Maaşlar düşük"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Yapılandırılmış mülakatlar",
+     "Kotalar",
+     "Dış firma"
+    ]
+   },
+   {
+    "q": "A'ya göre önyargı nerede saklanır?",
+    "options": [
+     "İçgüdüsel hislerde",
+     "Kurallarda",
+     "CV'lerde"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "hiring": "B1",
+   "panels": "B2",
+   "candidates": "B2",
+   "deliberate": "B2",
+   "pattern": "B1",
+   "propose": "B1",
+   "candidate": "B2",
+   "scored": "B1",
+   "criteria": "C1",
+   "panel": "B2",
+   "mechanical": "B1",
+   "deliberately": "B2",
+   "precisely": "B2",
+   "bias": "?"
+  }
+ },
+ {
+  "id": "LIS-WRK-096",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Yan iş kültürü",
+  "task": "Hangi gerilim var?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Half my friends have a side hustle now. Selling things online, freelancing at night."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Isn't that just entrepreneurship?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For some of them. For most, it's because one salary doesn't cover rent anymore. We've rebranded financial necessity as ambition."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's a bit cynical. Some people genuinely enjoy it."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Some do. But I'd be more convinced if they had the choice not to."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın iddiası?",
+    "options": [
+     "Ekonomik zorunluluk hırs gibi gösteriliyor",
+     "Herkes girişimci",
+     "Yan iş yasaklanmalı"
+    ]
+   },
+   {
+    "q": "A'yı ne ikna ederdi?",
+    "options": [
+     "Yapmama seçeneklerinin olması",
+     "Daha çok para kazanmaları",
+     "Mutlu olmaları"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "hustle": "?",
+   "freelancing": "?",
+   "entrepreneurship": "?",
+   "salary": "B2",
+   "rebranded": "?",
+   "financial": "B1",
+   "necessity": "B2",
+   "cynical": "C1",
+   "genuinely": "B2",
+   "convinced": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-097",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Görev reddetmek",
+  "task": "Çalışan nasıl hayır diyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like you to take on the Henderson account as well. They're demanding, but you're the best person for it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I appreciate the confidence. If I take it on, something else has to give. Which of my current clients would you like me to hand over?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I was hoping you could manage both."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I could, for a few weeks. But not well, and not sustainably. I'd rather do three accounts properly than four badly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden reddediyor?",
+    "options": [
+     "Dört hesabı iyi yönetemeyecek",
+     "Müşteriyi sevmiyor",
+     "Tatile gidecek"
+    ]
+   },
+   {
+    "q": "Stratejisi?",
+    "options": [
+     "Hangi işin bırakılacağını sormak",
+     "Doğrudan hayır",
+     "İstifa"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "demanding": "B2",
+   "confidence": "B1",
+   "current": "B1",
+   "clients": "B2",
+   "hoping": "B1",
+   "sustainably": "C1",
+   "properly": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-098",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "overheard",
+  "title": "Konferans arasında iki uzman",
+  "task": "Ne eleştiriliyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Every panel today has said \"disruption\" at least ten times. I've started counting."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's become a word that means nothing. Or everything."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What they actually mean, most of the time, is \"doing the same thing, but with an app\"."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And charging investors for the privilege."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne sayıyor?",
+    "options": [
+     "\"Disruption\" kelimesini",
+     "Konuşmacıları",
+     "Kahve molalarını"
+    ]
+   },
+   {
+    "q": "Kelimenin gerçek anlamı (A'ya göre)?",
+    "options": [
+     "Aynı şeyi bir uygulamayla yapmak",
+     "Devrim",
+     "Yenilik"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "panel": "B2",
+   "disruption": "?",
+   "times": "B2",
+   "means": "B2",
+   "app": "?",
+   "charging": "B1",
+   "investors": "B2",
+   "privilege": "B2"
+  }
+ },
+ {
+  "id": "LIS-WRK-099",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Ekip içi güven krizi",
+  "task": "Yönetici neyi kabul ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've heard from a few people that the restructuring announcement came as a shock. That's on me."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Honestly, the shock wasn't the change itself. It was finding out from a press release."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I know. Legal advice was to say nothing until it was public. In hindsight, I should have pushed back harder."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "People can handle bad news. What they struggle with is feeling like the last to know."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then from now on, you'll hear things from me first, even if all I can say is that something's coming."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çalışanları asıl ne üzdü?",
+    "options": [
+     "Haberi basın bülteninden öğrenmek",
+     "Yeniden yapılanma",
+     "Maaş kesintisi"
+    ]
+   },
+   {
+    "q": "Yönetici neden sessiz kalmış?",
+    "options": [
+     "Hukuki tavsiye",
+     "Kendisi de bilmiyordu",
+     "Unutmuş"
+    ]
+   },
+   {
+    "q": "Yöneticinin sözü?",
+    "options": [
+     "Bundan sonra haberleri önce ondan duyacaklar",
+     "Kimse ayrılmayacak",
+     "Toplantı yapılacak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "restructuring": "?",
+   "announcement": "B1",
+   "honestly": "B1",
+   "finding": "B1",
+   "press": "B1",
+   "hindsight": "C2",
+   "struggle": "B1"
+  }
+ },
+ {
+  "id": "LIS-WRK-100",
+  "domain": "work",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Toplantıda sessiz kalanlar",
+  "task": "Konuşmacılar ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Our meetings reward whoever thinks fastest out loud, which isn't the same as whoever thinks best."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "So what's the alternative? We can't wait for everyone to write an essay."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Send the question a day before. Start with two minutes of silent writing. Then go round the table."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It might feel a bit like school."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe. But last time we tried it, the best idea came from someone who hadn't spoken in a meeting for months."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın eleştirisi?",
+    "options": [
+     "Toplantılar en hızlı düşüneni ödüllendiriyor",
+     "Toplantılar çok uzun",
+     "Kimse gelmiyor"
+    ]
+   },
+   {
+    "q": "Önerinin bir parçası?",
+    "options": [
+     "İki dakika sessiz yazma",
+     "Toplantıyı iptal etmek",
+     "Daha çok sunum"
+    ]
+   },
+   {
+    "q": "Denemenin sonucu?",
+    "options": [
+     "En iyi fikir aylardır konuşmayan birinden geldi",
+     "Kimse katılmadı",
+     "Toplantı uzadı"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "reward": "B1",
+   "whoever": "B1",
+   "loud": "B1",
+   "alternative": "B1",
+   "silent": "B1"
+  }
  }
 ]

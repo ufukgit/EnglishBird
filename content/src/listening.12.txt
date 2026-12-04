@@ -1,0 +1,836 @@
+# Dinleme metinleri — 12: work (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## work
+@ A1 | dialogue | Ofiste tanışma | Kim, hangi bölüm? | en-GB | slow | office
+A: Hi, I'm Emma. I work in marketing.
+B(en-IN): Nice to meet you. I'm Arjun. I'm new.
+A: Which team are you in?
+B(en-IN): The IT team, on the third floor.
+? Emma hangi bölümde? | Pazarlama | IT | Muhasebe
+? IT ekibi kaçıncı katta? | Üç | İki | Dört
+! 1
+
+@ A1 | dialogue | Toplantı saati | Toplantı ne zaman? | en-US | slow | office
+A: What time is the meeting?
+B: At ten thirty.
+A: Where?
+B: In room five.
+? Toplantı saat kaçta? | 10:30 | 10:00 | 11:30
+? Hangi oda? | 5 | 15 | 3
+! 1
+
+@ A1 | dialogue | Öğle arası | Nerede yiyecekler? | en-AU | slow | office
+A: Do you want to have lunch together?
+B: Sure. Where?
+A: The café downstairs. At one?
+B: Okay, see you at one.
+? Nerede? | Alt kattaki kafe | Restoran | Ofis
+? Saat kaçta? | 1 | 12 | 2
+! 1
+
+@ A1 | dialogue | Bilgisayar şifresi | Sorun ne? | en-GB | slow | office
+A: I can't log in to my computer.
+B: Did you forget your password?
+A: Yes, I think so.
+B: Call the IT help desk. The number is four-five-six.
+? Sorun ne? | Şifresini unuttu | Bilgisayar bozuk | İnternet yok
+? Yardım masası numarası? | 456 | 465 | 546
+! 4
+
+@ A1 | dialogue | İşe geç kalmak | Neden geç? | en-US | slow | none
+A: Hi, it's Tom. I'm going to be late today.
+B: What happened?
+A: My bus didn't come. I'll be there at nine thirty.
+B: Okay, no problem.
+? Neden geç kalacak? | Otobüs gelmedi | Hasta | Uyuyakaldı
+? Ne zaman gelecek? | 9:30 | 9:00 | 10:30
+! 3
+
+@ A1 | dialogue | Kahve makinesi | Nasıl kullanılır? | en-IN | slow | office
+A: How does this coffee machine work?
+B: Put your cup here and press the green button.
+A: Is it free?
+B: Yes, coffee is free for all staff.
+? Hangi düğme? | Yeşil | Kırmızı | Mavi
+? Kahve ücretli mi? | Hayır | Evet | Sadece öğleden sonra
+! 2
+
+@ A1 | dialogue | Yeni iş | İşi nasıl? | en-AU | slow | none
+A: How's your new job?
+B: I like it. The people are nice.
+A: Is it far from your house?
+B: No, it's twenty minutes by bike.
+? İşi nasıl? | Seviyor | Sevmiyor | Bilmiyor
+? Bisikletle kaç dakika? | 20 | 12 | 30
+! 2
+
+@ A1 | announcement | Yangın tatbikatı | Ne zaman? | en-GB | slow | office
+A: Hello, everyone.
+A: There is a fire drill today at eleven o'clock.
+A: When you hear the alarm, please leave the building.
+? Tatbikat saat kaçta? | 11 | 1 | 10
+? Alarm çalınca ne yapılmalı? | Binadan çıkmak | Masada kalmak | Asansöre binmek
+! 2
+
+@ A1 | dialogue | Kalem ödünç | Ne istiyor? | en-US | slow | office
+A: Can I borrow a pen, please?
+B: Sure. Blue or black?
+A: Black, please.
+B: Here you go.
+? Ne istiyor? | Kalem | Kâğıt | Telefon
+? Hangi renk? | Siyah | Mavi | Kırmızı
+! 1
+
+@ A1 | dialogue | Çalışma saatleri | Ne zaman çalışıyor? | en-IN | slow | none
+A: What are your working hours?
+B: Nine to five, Monday to Friday.
+A: Do you work on Saturdays?
+B: No, never.
+? Çalışma saatleri? | 9–5 | 8–4 | 10–6
+? Cumartesi çalışıyor mu? | Hayır | Evet | Bazen
+! 2
+
+@ A1 | dialogue | Ofis tuvaleti | Nerede? | en-GB | slow | office
+A: Excuse me, where's the toilet?
+B: Go down the corridor. It's the second door on the right.
+A: Thanks.
+? Tuvalet nerede? | Koridorda sağdaki ikinci kapı | Soldaki ilk kapı | Alt katta
+! 2
+
+@ A1 | dialogue | Tatil izni | Ne zaman tatil? | en-AU | slow | office
+A: Can I take a holiday next week?
+B: Which days?
+A: Monday to Wednesday.
+B: That's fine. Enjoy!
+? Kaç gün izin? | Üç | İki | Beş
+? İzin verildi mi? | Evet | Hayır | Belki
+! 1
+
+@ A2 | dialogue | İş görüşmesine çağrı | Görüşme ne zaman? | en-GB | normal | none
+A: Hello, is that Mr Yılmaz? I'm calling from Green Solutions about the sales job.
+B: Yes, speaking.
+A: We'd like to invite you for an interview on Tuesday at two pm.
+B: That's great. Where is it?
+A: At our office on King Street, on the fourth floor.
+? Hangi iş? | Satış | Muhasebe | Pazarlama
+? Görüşme ne zaman? | Salı 14:00 | Perşembe 14:00 | Salı 12:00
+! 3
+
+@ A2 | dialogue | Yazıcı kâğıdı | Kâğıt nerede? | en-US | normal | office
+A: The printer's out of paper again.
+B: There's more in the cupboard next to the kitchen.
+A: I looked. It's empty.
+B: Then send an email to Lisa. She orders office supplies.
+? Sorun ne? | Yazıcıda kâğıt yok | Yazıcı bozuk | Mürekkep bitti
+? Kim sipariş veriyor? | Lisa | Mark | Anna
+! 4
+
+@ A2 | voicemail | Patrondan mesaj | Ne isteniyor? | en-AU | normal | none
+A: Hi, it's Karen. Can you send me the sales report before lunch tomorrow?
+A: I need it for a meeting with the director at two.
+A: And please add the numbers from March. Thanks!
+? Rapor ne zamana kadar? | Yarın öğleden önce | Bugün | Yarın 2'de
+? Ne eklenmeli? | Mart rakamları | Nisan rakamları | Grafik
+! 1
+
+@ A2 | dialogue | Maaş günü | Maaş ne zaman yatıyor? | en-IN | normal | office
+A: When do we get paid?
+B(en-GB): On the last Friday of every month.
+A: Do we get a payslip?
+B(en-GB): Yes, by email, a few days before.
+? Maaş ne zaman? | Her ayın son cuması | Ayın biri | Her pazartesi
+? Bordro nasıl gelir? | E-postayla | Kâğıtla | Uygulamada
+! 2
+
+@ A2 | dialogue | Kart ile giriş | Kart çalışmıyor | en-GB | normal | office
+A: My door card isn't working.
+B: Did you leave it next to your phone? Sometimes that stops it working.
+A: Yes, I did!
+B: Go to reception. They'll give you a new one in five minutes.
+? Neden çalışmıyor olabilir? | Telefonun yanında durmuş | Kırık | Süresi dolmuş
+? Nereye gitmeli? | Resepsiyona | IT'ye | Müdüre
+! 2
+
+@ A2 | dialogue | Hasta izni | Ne yapmalı? | en-US | normal | none
+A: Hi, it's Maria. I'm sorry, I'm sick today. I've got a bad cold.
+B: Oh no. Stay home and rest.
+A: Do I need a doctor's note?
+B: Only if you're off for more than three days.
+? Neyi var? | Ağır soğuk algınlığı | Baş ağrısı | Mide
+? Doktor raporu ne zaman gerekli? | Üç günden fazla | Her zaman | Hiç
+! 4
+
+@ A2 | dialogue | Yeni proje | Proje ne zaman bitecek? | en-AU | normal | office
+A: Are you working on the new website?
+B: Yes. It's a big project.
+A: When does it finish?
+B: The end of June. We have about eight weeks.
+? Proje ne? | Yeni web sitesi | Uygulama | Reklam
+? Ne zaman bitecek? | Haziran sonu | Temmuz başı | Mayıs sonu
+! 2
+
+@ A2 | announcement | Ofis kapanışı | Ofis ne zaman kapalı? | en-GB | normal | office
+A: Just a reminder that the office will be closed on Monday for the bank holiday.
+A: If you need to work, you can log in from home.
+A: We'll open again on Tuesday at eight.
+? Ofis ne zaman kapalı? | Pazartesi | Salı | Cuma
+? Ne zaman açılacak? | Salı 8'de | Pazartesi 8'de | Salı 9'da
+! 1
+
+@ A2 | dialogue | Toplantı odası rezervasyonu | Hangi oda? | en-IN | normal | office
+A: I need a meeting room for tomorrow at three, for six people.
+B: Room A is too small. Room C is free and has a projector.
+A: Perfect. For one hour, please.
+B: Done. I'll send you the booking.
+? Kaç kişilik? | Altı | Üç | Sekiz
+? Hangi oda? | C | A | B
+! 1
+
+@ A2 | dialogue | Uzaktan çalışma günü | Hangi gün evden? | en-US | normal | office
+A: Can I work from home on Fridays?
+B: Our policy is two days a week from home. Which other day?
+A: Wednesday, if that's okay.
+B: That's fine. Just be online from nine to five.
+? Haftada kaç gün evden? | İki | Bir | Üç
+? Hangi günler? | Çarşamba ve cuma | Pazartesi ve cuma | Salı ve perşembe
+! 2
+
+@ A2 | dialogue | Müşteri telefonu | Mesaj ne? | en-GB | normal | office
+A: Good morning, Smith and Co.
+B(en-AU): Hi, can I speak to David Brown, please?
+A: I'm sorry, he's in a meeting. Can I take a message?
+B(en-AU): Yes, please ask him to call Sarah back. My number is oh-four-one-two, five-five-five, eight-nine-one.
+? Kimi arıyor? | David Brown | Sarah | Mark
+? Mesaj ne? | Sarah'yı geri araması | Toplantıya gelmesi | E-posta atması
+! 4
+
+@ A2 | dialogue | İş kıyafeti | Ne giymeli? | en-AU | normal | none
+A: What do people wear in your office?
+B: Most people wear jeans and a nice shirt.
+A: No suits?
+B: Only when we meet clients.
+? Ofiste ne giyiliyor? | Kot ve güzel gömlek | Takım elbise | Spor kıyafet
+? Takım ne zaman? | Müşteri görüşmelerinde | Hiç | Pazartesileri
+! 2
+
+@ A2 | voicemail | İnsan kaynakları | Ne getirmeli? | en-IN | normal | office
+A: Hello, this is Priya from HR. Welcome to the company!
+A: On your first day, please bring your passport and your bank details.
+A: Come to reception at eight forty-five. I'll meet you there.
+? Ne getirmeli? | Pasaport ve banka bilgileri | Diploma | Fotoğraf
+? Saat kaçta? | 8:45 | 8:15 | 9:45
+! 2
+
+@ A2 | dialogue | Ofiste doğum günü | Ne planlanıyor? | en-US | normal | office
+A: It's Jenny's birthday on Thursday. Let's buy a cake.
+B: Good idea. Should we get a card too?
+A: Yes. I'll get the card, you get the cake?
+B: Okay. Chocolate, I think. She loves chocolate.
+? Doğum günü ne zaman? | Perşembe | Salı | Cuma
+? B ne alacak? | Pasta | Kart | Çiçek
+! 1
+
+@ A2 | dialogue | Bilgisayar yavaş | Ne öneriliyor? | en-GB | normal | office
+A: My computer's so slow today.
+B: When did you last restart it?
+A: Um, maybe two weeks ago.
+B: That's probably it. Restart it and it should be faster.
+? Ne zamandır kapatılmamış? | Yaklaşık iki hafta | İki gün | Bir ay
+? Öneri? | Yeniden başlatmak | IT'yi aramak | Yeni bilgisayar
+! 3
+
+@ A2 | dialogue | Fazla mesai | Ne zaman çalışacak? | en-AU | normal | office
+A: Can you work late on Thursday? We have a big order.
+B: Until what time?
+A: About eight. We'll pay overtime, and we'll order pizza.
+B: Okay, I can do that.
+? Neden geç çalışma? | Büyük sipariş | Toplantı | Rapor
+? Saat kaça kadar? | Yaklaşık 8 | 6 | 10
+! 3
+
+@ A2 | dialogue | Staj başvurusu | Ne kadar sürüyor? | en-IN | normal | none
+A: I'm interested in your summer internship.
+B: Great. It's ten weeks, from June to August.
+A: Is it paid?
+B: Yes, it's paid. Send us your CV by the end of March.
+? Staj kaç hafta? | On | Altı | On iki
+? CV ne zamana kadar? | Mart sonu | Haziran | Ağustos
+! 2
+
+@ A2 | dialogue | Toplantı notları | Kim not alacak? | en-US | normal | office
+A: Who's taking notes today?
+B: I did it last week. It's your turn.
+A: Okay. Should I send them to everyone after?
+B: Yes, before the end of the day, please.
+? Bugün kim not alacak? | A | B | Müdür
+? Notlar ne zaman gönderilmeli? | Gün sonundan önce | Yarın | Haftaya
+! 4
+
+@ A2 | announcement | Asansör bakımı | Ne kullanılmalı? | en-GB | normal | office
+A: Good morning. Lift two will be out of service today for maintenance.
+A: Please use lift one or the stairs.
+A: We're sorry for any inconvenience.
+? Hangi asansör bozuk? | İki | Bir | Üç
+? Ne kullanılmalı? | Bir numaralı asansör veya merdiven | Hiçbiri | Yük asansörü
+! 1
+
+@ A2 | dialogue | Telefonla iş araması | Hangi saatler? | en-AU | normal | none
+A: Hi, I saw your sign. Are you looking for staff?
+B: Yes, we need someone for weekends.
+A: What hours?
+B: Saturday and Sunday, from ten to four. Can you come in for a chat tomorrow?
+? Hangi günler? | Hafta sonu | Hafta içi | Sadece cumartesi
+? Saatler? | 10–4 | 9–5 | 12–6
+! 2
+
+@ B1 | dialogue | İş görüşmesi soruları | Aday neyi vurguluyor? | en-GB | normal | office
+A: So, why do you want to work for us?
+B: I've followed your company for a while, and I really like your focus on sustainable products.
+A: And what's your biggest strength?
+B: I'd say I'm very organised. In my last job, I managed three projects at the same time and delivered all of them on time.
+? Şirketin neyini beğeniyor? | Sürdürülebilir ürünler | Maaş | Konum
+? En güçlü yönü? | Düzenli olmak | Yaratıcılık | Liderlik
+! 4
+
+@ B1 | voicemail | Toplantı değişikliği | Ne değişti? | en-US | normal | office
+A: Hi team, it's Jason. Quick change to tomorrow's schedule.
+A: The client meeting has moved from ten to two pm, because their flight was delayed.
+A: We'll still meet at nine thirty to prepare, so please bring your slides.
+A: Thanks, and sorry for the short notice.
+? Müşteri toplantısı ne zaman? | 14:00 | 10:00 | 9:30
+? Neden değişti? | Müşterinin uçuşu gecikti | Oda yok | Jason hasta
+! 2
+
+@ B1 | dialogue | Yeni yazılım eğitimi | Eğitim nasıl olacak? | en-AU | normal | office
+A: Have you heard about the new project management software?
+B: Yes. We're switching next month, right?
+A: There's a training session on Thursday. It's two hours, online.
+B: Two hours? I hope they record it. I've got a client call at three.
+? Eğitim ne zaman? | Perşembe | Cuma | Salı
+? B'nin endişesi? | Saat 3'teki müşteri araması | Yazılım zor | İnternet yok
+! 3
+
+@ B1 | dialogue | Geç teslim | Ne oluyor? | en-IN | normal | office
+A: I'm sorry, but the report won't be ready by Friday.
+B(en-US): What's the problem?
+A: We're still waiting for data from the finance team. They said Monday.
+B(en-US): Okay. Send me what you have on Friday, and we'll add the finance numbers after.
+? Neden gecikiyor? | Finans ekibinden veri bekleniyor | Hasta | Bilgisayar bozuk
+? Çözüm? | Cuma eldekini göndermek, sonra eklemek | Teslimi iptal | Hafta sonu çalışmak
+! 4
+
+@ B1 | dialogue | Ekip yemeği | Nerede, ne zaman? | en-GB | normal | office
+A: We're planning a team dinner to celebrate the project. Any preferences?
+B: Somewhere with vegetarian options. Half the team doesn't eat meat.
+A: How about the Italian place on Bridge Street?
+B: Good idea. And not Friday, please. People have plans.
+? Neye dikkat edilmeli? | Vejetaryen seçenekler | Fiyat | Uzaklık
+? Hangi gün olmasın? | Cuma | Perşembe | Pazartesi
+! 2
+
+@ B1 | dialogue | Yıllık izin planı | Neden reddedildi? | en-US | normal | office
+A: I asked for two weeks off in August, but my manager said no.
+B: Why?
+A: Three other people on the team are already off then.
+B: Could you take one week in August and one in September?
+A: Maybe. I'll ask.
+? Kaç hafta istemiş? | İki | Bir | Üç
+? Neden reddedilmiş? | Ekipten üç kişi zaten izinde | Proje var | Yeni çalışan
+! 3
+
+@ B1 | instructions | Masraf formu | Masraflar nasıl gönderilir? | en-AU | normal | office
+A: To claim expenses, fill in the online form within thirty days of the purchase.
+A: Attach a photo of every receipt. Without a receipt, we can't pay you back.
+A: Your manager needs to approve it first, then finance pays it with your next salary.
+A: For anything over two hundred dollars, you need approval before you buy.
+? Form ne zamana kadar? | Alımdan sonraki 30 gün | 7 gün | 60 gün
+? 200 dolar üstü için? | Önceden onay | Fiş yeterli | İki fiş
+! 2
+
+@ B1 | dialogue | Ofis sıcaklığı | Ne tartışılıyor? | en-GB | normal | office
+A: It's freezing in here. Can we turn the air conditioning down?
+B: I'm actually quite warm.
+A: You're sitting next to the window, in the sun.
+B: Fair point. Why don't we swap desks for the afternoon?
+? A'nın şikâyeti? | Çok soğuk | Çok sıcak | Gürültü
+? Çözüm? | Öğleden sonra masa değiştirmek | Klimayı kapatmak | Pencereyi açmak
+! 4
+
+@ B1 | dialogue | Freelance iş | Ödeme nasıl? | en-IN | normal | none
+A: I'd like you to design our new logo. What do you charge?
+B(en-AU): For a logo, I usually charge six hundred dollars. That includes three design options and two rounds of changes.
+A: Do you need payment upfront?
+B(en-AU): Half before I start, half when you're happy with it.
+? Fiyat? | 600 dolar | 300 dolar | 1.000 dolar
+? Kaç tasarım seçeneği? | Üç | İki | Bir
+! 2
+
+@ B1 | dialogue | Şirket arabası | Kurallar ne? | en-US | normal | office
+A: You can use the company car for client visits, but not for personal trips.
+B: What about fuel?
+A: Use the fuel card in the glove box. Keep all the receipts.
+B: And if I get a parking ticket?
+A: That's on you, I'm afraid.
+? Araba ne için? | Müşteri ziyaretleri | Kişisel gezi | Hafta sonu
+? Park cezası? | Çalışan öder | Şirket öder | Yarı yarıya
+! 1
+
+@ B1 | dialogue | Yeni çalışana yardım | Neyi açıklıyor? | en-AU | normal | office
+A: How's your first week going?
+B: Good, thanks. There's just so much to learn.
+A: Don't worry, it takes everyone a month or so. If you get stuck, just ask me or Tom.
+B: Thanks. Where are the shared files saved?
+A: On the team drive. I'll send you the link.
+? Alışmak ne kadar sürer? | Yaklaşık bir ay | Bir hafta | Bir yıl
+? Dosyalar nerede? | Ekip sürücüsünde | Masaüstünde | E-postada
+! 3
+
+@ B1 | overheard | Mutfakta iki çalışan | Ne konuşuluyor? | en-GB | normal | office
+A: Have you heard? They're moving us to the new building in March.
+B: The one by the station? That's great, I'll save twenty minutes every morning.
+A: Not for me. It's further from my kids' school.
+B: Oh, I didn't think of that.
+? Taşınma ne zaman? | Mart | Mayıs | Haziran
+? A neden memnun değil? | Çocuklarının okulundan uzak | Bina eski | Otopark yok
+! 1
+
+@ B1 | dialogue | Performans görüşmesi | Müdür ne öneriyor? | en-GB | normal | office
+A: Overall, it's been a strong year. Your clients are very happy with you.
+B(en-IN): Thank you. Is there anything I should work on?
+A: I'd like to see you speak up more in team meetings. You often have good ideas, but you share them with me afterwards.
+B(en-IN): That's fair. I sometimes feel nervous in big groups.
+A: Start small. One comment per meeting.
+? Neyi geliştirmeli? | Toplantılarda daha çok konuşmak | Müşteri ilişkileri | Zaman yönetimi
+? Müdürün önerisi? | Her toplantıda bir yorum | Eğitim | Sunum yapmak
+! 3
+
+@ B1 | voicemail | İş teklifi | Teklifin detayları | en-AU | normal | none
+A: Hi, it's Rachel from Blue Ocean Media. I'm happy to say we'd like to offer you the role of content writer.
+A: The salary is sixty-two thousand, with four weeks' annual leave and the option to work from home two days a week.
+A: I'll send the full contract by email this afternoon.
+A: Could you let me know your decision by Friday?
+? Maaş? | 62.000 | 26.000 | 52.000
+? Evden kaç gün? | İki | Bir | Üç
+! 2
+
+@ B1 | dialogue | Toplantıda söz kesmek | Ne oluyor? | en-US | normal | office
+A: Sorry, can I just finish my point? I was saying that the budget is too tight for the launch.
+B(en-GB): Of course. Sorry, go ahead.
+A: Thanks. So if we want to launch in May, we need another ten thousand, or we cut the advertising.
+B(en-GB): Understood. Let's discuss that with finance.
+? A ne istiyor? | Sözünü bitirmek | Toplantıyı bitirmek | Daha çok zaman
+? Seçenekler? | 10.000 daha veya reklamı kısmak | Lansmanı ertelemek | Hiçbiri
+! 3
+
+@ B1 | dialogue | Esnek çalışma talebi | İsteği ne? | en-IN | normal | office
+A: I'd like to talk about my hours. My son starts school in September.
+B: What are you thinking?
+A: Could I start at eight and finish at four, instead of nine to five?
+B: I don't see why not. Your clients are mostly in the morning anyway. Let's try it for three months.
+? Neden değişiklik istiyor? | Oğlu okula başlıyor | Uzun yol | Sağlık
+? Yeni saatler? | 8–4 | 9–5 | 10–6
+! 3
+
+@ B1 | dialogue | İş seyahati planı | Nereye, ne kadar? | en-GB | normal | office
+A: I need you to go to the Berlin office next month. Three days.
+B: Which dates?
+A: The twelfth to the fourteenth. You'll be training the new sales team.
+B: Will the company book the flights and hotel?
+A: Yes, our travel team will email you the details.
+? Kaç gün? | Üç | İki | Beş
+? Görev ne? | Yeni satış ekibini eğitmek | Müşteri görüşmesi | Konferans
+! 3
+
+@ B1 | dialogue | İşten ayrılma | Neden ayrılıyor? | en-AU | normal | office
+A: Do you have a minute? I wanted to tell you that I'm resigning.
+B: Oh! I'm sorry to hear that. Can I ask why?
+A: I've been offered a job in Melbourne, closer to my family.
+B: That makes sense. How much notice can you give?
+A: Four weeks, as in my contract.
+? Neden ayrılıyor? | Ailesine yakın iş | Maaş | Müdür
+? İhbar süresi? | Dört hafta | İki hafta | Bir ay
+! 3
+
+@ B1 | dialogue | Müşteri şikâyeti | Nasıl ele alınıyor? | en-US | normal | office
+A: I've had an angry email from Mr Lopez. His order arrived a week late.
+B: What did you tell him?
+A: Nothing yet. What do you think?
+B: Apologise first, explain the delay was our supplier's fault, and offer free delivery on his next order.
+? Sorun ne? | Sipariş bir hafta gecikmiş | Yanlış ürün | Fiyat
+? Önerilen? | Özür, açıklama ve ücretsiz teslimat | İndirim | Hiçbir şey
+! 4
+
+@ B1 | dialogue | Proje güncellemesi | Proje durumu ne? | en-IN | normal | office
+A: Where are we with the mobile app?
+B(en-US): The design is finished. The developers are about seventy percent done.
+A: Will we make the September deadline?
+B(en-US): If testing goes well, yes. But we have no time for any extra features.
+? Geliştiriciler ne kadar tamamladı? | Yüzde 70 | Yüzde 17 | Yüzde 90
+? Şart ne? | Testlerin iyi gitmesi | Ek bütçe | Yeni çalışan
+! 2
+
+@ B1 | announcement | Şirket duyurusu | Ne değişiyor? | en-GB | normal | office
+A: Good afternoon, everyone. From next month, we're introducing a four-day week trial for six months.
+A: You'll work the same hours, but over four days instead of five.
+A: Each team will decide which day they take off, as long as the office is covered every day.
+? Deneme ne kadar? | Altı ay | Üç ay | Bir yıl
+? Kim günü seçiyor? | Her ekip | Müdür | Çalışan
+! 1
+
+@ B1 | dialogue | Video toplantı sorunu | Sorun ne? | en-US | normal | none
+A: Can you hear me? Your video is frozen.
+B: I can hear you. My internet's really slow today.
+A: Try turning your camera off. That sometimes helps.
+B: Better? I'll stay on audio only.
+? Sorun ne? | İnternet yavaş | Mikrofon bozuk | Ses yok
+? Öneri? | Kamerayı kapatmak | Yeniden başlatmak | Telefonla aramak
+! 3
+
+@ B1 | dialogue | İş arkadaşına yardım | Ne rica ediyor? | en-AU | normal | office
+A: Could you possibly cover my shift on Saturday? My sister's getting married.
+B: Saturday morning or all day?
+A: Just the morning, eight till one.
+B: Sure. But you owe me one!
+? Neden izin istiyor? | Kız kardeşinin düğünü | Hasta | Tatil
+? Vardiya saatleri? | 8–13 | 9–17 | Tüm gün
+! 1
+
+@ B1 | story | İlk iş | Ne öğrendi? | en-GB | normal | none
+A: My first job was in a busy restaurant. On the first day, I dropped a full tray of drinks.
+A: I wanted to go home and never come back.
+A: The manager just laughed and said, "Everyone does it once. Just don't do it twice."
+A: I worked there for three years, and I never dropped a tray again.
+? İlk gün ne oldu? | İçecek tepsisini düşürdü | Geç kaldı | Müşteriyle tartıştı
+? Orada ne kadar çalıştı? | Üç yıl | Bir yıl | Üç ay
+! 3
+
+@ B1 | dialogue | Ofis gürültüsü | Çözüm ne? | en-IN | normal | office
+A: I can't concentrate. The sales team is so loud.
+B(en-GB): They're always on the phone, it's their job.
+A: I know. Is there a quiet room I could use?
+B(en-GB): There's the library on the second floor. Or book a phone booth for an hour.
+? Sorun ne? | Satış ekibi çok gürültülü | Soğuk | Işık
+? Öneri? | İkinci kattaki kütüphane veya telefon kabini | Kulaklık | Evden çalışmak
+! 3
+
+@ B2 | dialogue | Maaş pazarlığı | Aday ne elde ediyor? | en-GB | normal | office
+A: We'd like to offer you the position at forty-eight thousand.
+B: Thank you, I'm really pleased. I was hoping for something closer to fifty-five, based on my experience and the market rate.
+A: Fifty-five is above our band for this role. I could go to fifty-one.
+B: Could we say fifty-one, with a salary review after six months?
+A: I think that's reasonable.
+? İlk teklif? | 48.000 | 51.000 | 55.000
+? Anlaşma? | 51.000 ve 6 ay sonra maaş değerlendirmesi | 55.000 | 48.000
+! 2
+
+@ B2 | dialogue | Görev dağılımı tartışması | Gerilim neden? | en-US | fast | office
+A: I've just seen I'm leading the client presentation on Monday. Nobody asked me.
+B: Sorry, I assumed you'd be fine with it. You know the account best.
+A: That's not the point. I've already got two deadlines this week.
+B: You're right, I should have checked. What if I take one of the deadlines off you?
+A: That would help. Thanks.
+? A neden rahatsız? | Sorulmadan görev verildi | Sunumu sevmiyor | Müşteriyi tanımıyor
+? Çözüm? | B bir teslimi üstlenecek | Sunum iptal | Başkası sunacak
+! 4
+
+@ B2 | voicemail | İşe alım uzmanı | Ne teklif ediyor? | en-AU | normal | none
+A: Hi, this is Ben from TechTalent. I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients.
+A: It's fully remote, and the salary range is a hundred and twenty to a hundred and forty thousand.
+A: They're moving quickly, so if you're interested, could you call me back today or tomorrow?
+? Pozisyon? | Kıdemli yazılımcı | Proje müdürü | Tasarımcı
+? Çalışma şekli? | Tamamen uzaktan | Ofiste | Hibrit
+! 1
+
+@ B2 | meeting | Bütçe kesintisi | Hangi karar alınıyor? | en-IN | normal | office
+A: We've been asked to cut our department's budget by ten percent.
+B(en-US): Where do we start? We're already lean.
+A: Travel is the biggest flexible cost. Most client meetings could be video calls.
+B(en-US): Agreed, except for new clients. First meetings should be face to face.
+A: Fine. Travel for new clients only. That gets us most of the way there.
+? Kesinti ne kadar? | Yüzde 10 | Yüzde 20 | Yüzde 5
+? Ne azaltılacak? | Seyahat | Maaşlar | Eğitim
+? İstisna? | Yeni müşterilerle ilk görüşme | Tüm müşteriler | Konferanslar
+! 3
+
+@ B2 | dialogue | Hatayı kabul etmek | Çalışan ne yapıyor? | en-GB | normal | office
+A: I need to tell you something. I sent the client the wrong price list yesterday. The old one.
+B: Have they placed an order?
+A: Yes, for two hundred units at last year's prices.
+B: Okay. Thanks for telling me straight away. Call them, explain the mistake, and offer to honour the old price for this order only. It's cheaper than losing the client.
+? Hata ne? | Eski fiyat listesi gönderilmiş | Yanlış ürün | Geç teslim
+? Müdürün kararı? | Bu sipariş için eski fiyatı kabul etmek | Siparişi iptal | Yeni fiyat
+! 1
+
+@ B2 | discussion | Dört günlük çalışma haftası | Kim ne düşünüyor? | en-AU | normal | office
+A: The trial results are in. Productivity stayed the same, and sick days dropped by a third.
+B: That's impressive. But our customer service team can't just disappear on Fridays.
+A: They'd rotate. Some take Monday off, some Friday.
+B: That works on paper. In practice, it means fewer people every day, and longer wait times.
+? Hastalık izni ne kadar azaldı? | Üçte bir | Yarı yarıya | Yüzde 10
+? B'nin endişesi? | Müşteri hizmetinde her gün az kişi olması | Verimlilik | Maaş
+! 1
+
+@ B2 | dialogue | Ofiste fikir hırsızlığı | Nasıl ele alıyor? | en-US | normal | office
+A: In the meeting, Mark presented the cost-saving idea as his own. It was mine.
+B: Do you have anything in writing?
+A: I sent it to him by email two weeks ago.
+B: Then forward that email to your manager, calmly, with a note saying you're happy to help develop the idea further. It makes your point without starting a war.
+? Ne olmuş? | Mark fikri kendisininmiş gibi sunmuş | Mark toplantıya gelmemiş | Fikir reddedilmiş
+? Öneri? | E-postayı müdüre sakin bir notla iletmek | Mark'la kavga | Hiçbir şey
+! 4
+
+@ B2 | phone-menu | Şirket insan kaynakları hattı | Bordro sorusu için? | en-GB | normal | none
+A: You're through to the People Services line.
+A: For questions about your payslip or tax code, press one.
+A: To report sickness, press two. Please call before ten am on your first day of absence.
+A: For anything relating to a grievance or confidential matter, press three to speak to an adviser directly.
+? Hastalık bildirimi ne zamana kadar? | İlk gün sabah 10'dan önce | Öğlen | Ertesi gün
+? Gizli konular için? | 3 | 1 | 2
+! 3
+
+@ B2 | dialogue | Uzaktan ekip yönetimi | Yönetici ne fark etmiş? | en-IN | normal | none
+A: Since we went fully remote, the team's output is fine, but I've noticed nobody talks unless it's in a meeting.
+B(en-AU): People are probably just getting on with their work.
+A: Maybe. But two people told me in one-to-ones that they feel isolated.
+B(en-AU): What about a weekly call with no agenda? Just coffee and chat, optional.
+? Yönetici ne fark etmiş? | Toplantı dışında kimse konuşmuyor | Verim düşmüş | Geç kalınıyor
+? Öneri? | Haftalık gündemsiz, isteğe bağlı kahve görüşmesi | Ofise dönmek | Daha çok toplantı
+! 2
+
+@ B2 | dialogue | Referans mektubu | Ne isteniyor? | en-US | normal | office
+A: I'm applying for a job in Canada. Would you be willing to write me a reference?
+B: Of course. You've been one of my best team members. What do they need?
+A: A letter about my role, how long I've worked here, and my main strengths.
+B: Send me the job description so I can focus on what's relevant. When's the deadline?
+A: The end of next week.
+? Nereye başvuruyor? | Kanada | Avustralya | İngiltere
+? B ne istiyor? | İş tanımını | CV | Maaş bilgisi
+! 4
+
+@ B2 | dialogue | Toplantı fazlalığı | Ne öneriliyor? | en-GB | fast | office
+A: I counted. Last week I had nineteen hours of meetings. When am I supposed to do actual work?
+B: You're not the only one. What if we made Wednesday afternoons meeting-free?
+A: Across the whole department?
+B: Yes. And any meeting without an agenda gets cancelled automatically.
+? Geçen hafta kaç saat toplantı? | 19 | 9 | 90
+? Öneriler? | Çarşamba öğleden sonra toplantısız ve gündemsiz toplantı iptali | Toplantıları kısaltmak | Evden çalışmak
+! 1
+
+@ B2 | announcement | Şirket birleşmesi | Çalışanlara ne söyleniyor? | en-US | normal | office
+A: I want to share some news before you read it online. We've agreed to merge with Horizon Group.
+A: I know the first question on everyone's mind is about jobs. No role changes are planned for at least twelve months.
+A: There'll be a full Q&A session on Thursday, and you can send questions anonymously beforehand.
+? Ne oluyor? | Horizon Group ile birleşme | Şirket kapanıyor | Yeni müdür
+? İşler hakkında? | En az 12 ay değişiklik planlanmıyor | İşten çıkarma var | Belli değil
+! 2
+
+@ B2 | dialogue | Tükenmişlik | Arkadaş ne öneriyor? | en-AU | normal | none
+A: I'm exhausted. I've been working weekends for two months.
+B: Does your manager know?
+A: She knows I'm busy. I don't think she knows how bad it is.
+B: Then tell her. Be specific. List what you're working on and ask her what she'd like you to drop.
+? Ne zamandır hafta sonu çalışıyor? | İki ay | İki hafta | Bir yıl
+? Öneri? | Müdüre somut liste sunup neyi bırakacağını sormak | İstifa | İzin almak
+! 4
+
+@ B2 | dialogue | Yeni müşteri sunumu | Müşteri ne soruyor? | en-IN | normal | office
+A: Your proposal looks strong. What makes you different from the other two agencies we're talking to?
+B(en-GB): Honestly, our team is smaller, which means you'd work directly with senior people, not juniors.
+A: And the price is higher.
+B(en-GB): Slightly. But in our experience, clients save money in the long run because fewer things need to be redone.
+? Farkı ne? | Doğrudan kıdemli kişilerle çalışma | Daha ucuz | Daha büyük ekip
+? Fiyat argümanı? | Uzun vadede daha az tekrar iş | İndirim | Ücretsiz deneme
+! 2
+
+@ B2 | overheard | Asansörde iki yönetici | Ne ima ediliyor? | en-GB | normal | office
+A: Did you see the results from the staff survey?
+B: I did. "Communication from leadership" got the lowest score again.
+A: And yet we've sent more emails than ever.
+B: Maybe that's the problem. More emails isn't the same as better communication.
+? En düşük puan ne? | Yönetimden iletişim | Maaş | Ofis
+? B ne ima ediyor? | Çok e-posta iyi iletişim değil | Daha çok e-posta lazım | Anket hatalı
+! 2
+
+@ B2 | dialogue | Terfi reddedildi | Müdür ne açıklıyor? | en-US | normal | office
+A: I was surprised I didn't get the team lead role. Can you tell me why?
+B: Your technical work is excellent. The panel felt you haven't had enough experience managing people yet.
+A: How can I get that experience if I'm not given the chance?
+B: That's fair. I'd like you to mentor our two new hires this year. That would make a strong case next time.
+? Neden alamadı? | Yönetim deneyimi yetersiz | Teknik bilgi | Geç kalma
+? Müdürün önerisi? | İki yeni çalışana mentorluk | Kurs | Başka departman
+! 4
+
+@ B2 | dialogue | Kültürel fark iş yerinde | Ne yanlış anlaşıldı? | en-AU | normal | office
+A: I think I upset our Japanese clients. I disagreed with their director quite directly in the meeting.
+B: How did they react?
+A: Very politely. But the mood changed.
+B: In many cultures, open disagreement in front of others can be embarrassing. Next time, raise concerns privately, before the meeting.
+? Ne yapmış? | Direktöre açıkça itiraz etmiş | Geç kalmış | Hediye vermemiş
+? Öneri? | Endişeleri toplantıdan önce özelde dile getirmek | Özür mektubu | Hiçbir şey
+! 1
+
+@ B2 | dialogue | Zor iş arkadaşı | Nasıl konuşuyorlar? | en-IN | fast | office
+A: Can we talk about the report? You changed my section without telling me.
+B(en-US): I tidied it up a bit. The deadline was tight.
+A: I appreciate that, but you changed some of the numbers, and two of them are now wrong.
+B(en-US): Oh. I didn't realise. Sorry, let's go through it together now.
+? Sorun ne? | Bölümü habersiz değiştirilmiş, iki rakam yanlış | Rapor geç | Bölüm silinmiş
+? Sonuç? | Birlikte gözden geçirecekler | Müdüre gidecek | Tartışma
+! 3
+
+@ B2 | story | İş görüşmesi felaketi | Ne oldu? | en-GB | normal | none
+A: I once had a video interview, and halfway through, my neighbour started drilling through the wall.
+A: I apologised, tried to keep going, but I couldn't hear a word they were saying.
+A: In the end I said, "I'm so sorry, can I call you back in ten minutes from my car?"
+A: I got the job. They said the way I handled it told them more than any of my answers.
+? Sorun ne oldu? | Komşu duvar deliyordu | İnternet koptu | Köpek havladı
+? Neden işi aldı? | Durumu iyi yönetti | Cevapları mükemmeldi | Tanıdık vardı
+! 3
+
+@ B2 | dialogue | Gizlilik sözleşmesi | Çalışan ne soruyor? | en-US | normal | office
+A: Before you start, we need you to sign this non-disclosure agreement.
+B: What exactly does it cover?
+A: Any client information and our internal processes. It applies for two years after you leave.
+B: Does it stop me working for a competitor?
+A: No, that's a separate clause, and there isn't one in your contract.
+? Kapsam? | Müşteri bilgileri ve iç süreçler | Maaş | Kişisel hayat
+? Ayrıldıktan sonra ne kadar? | İki yıl | Beş yıl | Bir yıl
+! 3
+
+@ B2 | dialogue | Kapanış sonrası iş e-postası | Ne tartışılıyor? | en-AU | normal | office
+A: My manager sends emails at eleven at night and expects replies by morning.
+B: In some countries, that's actually against the law now. There's a "right to disconnect".
+A: Not here, though.
+B: No, but you can still set expectations. Reply first thing in the morning, every time. People adjust.
+? Sorun ne? | Müdür gece e-posta atıp sabaha cevap bekliyor | Müdür yok | Fazla toplantı
+? B'nin önerisi? | Her seferinde sabah ilk iş cevaplamak | Gece cevaplamak | Şikâyet
+! 4
+
+@ C1 | discussion | Yapay zekâ ve işler | Konuşmacılar nasıl ayrışıyor? | en-GB | fast | office
+A: Every technological wave has destroyed jobs and created more in the long run. I don't see why this one's different.
+B: The long run is doing a lot of heavy lifting there. The weavers replaced by machines didn't become engineers. Their grandchildren did.
+A: Fair, but that's an argument for retraining, not for slowing the technology down.
+B: I'm not arguing for slowing it down. I'm arguing that "it'll work out eventually" is cold comfort to a forty-five-year-old with a mortgage.
+? A'nın argümanı? | Her teknoloji dalgası uzun vadede daha çok iş yaratır | Yapay zekâ tehlikeli | İşler azalacak
+? B'nin itirazı? | Uzun vade, işini kaybeden bugünkü insana teselli değil | Teknoloji durdurulmalı | Yeniden eğitim işe yaramaz
+! 2
+
+@ C1 | meeting | Ofise dönüş politikası | Hangi gerilim tartışılıyor? | en-US | fast | office
+A: Leadership wants everyone back in the office four days a week from January.
+B: Our engagement scores went up during hybrid working. Attrition went down. What problem are we solving?
+A: They're worried about culture, especially for junior staff who've never worked alongside senior people.
+B: That's a real concern. But four days for everyone is a blunt instrument. Why not two anchor days where whole teams come in together?
+? Yönetim ne istiyor? | Haftada dört gün ofis | Tam uzaktan | Değişiklik yok
+? Yönetimin endişesi? | Özellikle yeni çalışanlar için kültür | Verimlilik | Maliyet
+? B'nin önerisi? | Ekiplerin birlikte geldiği iki sabit gün | Tamamen evden | Her gün ofis
+! 3
+
+@ C1 | dialogue | Zor geri bildirim vermek | Yönetici nasıl yaklaşıyor? | en-AU | normal | office
+A: I want to talk about the client call yesterday. How do you think it went?
+B: Fine, I thought. Why?
+A: The client emailed me afterwards. They felt you were dismissive when they raised the delivery issue.
+B: I wasn't trying to be. I just knew we'd already solved it.
+A: I believe you. But they didn't know that. From their side, it sounded like you weren't listening. Next time, acknowledge the concern first, then explain.
+? Müşteri ne hissetmiş? | Küçümsendiğini | Memnun | Kafası karışık
+? Önerilen yaklaşım? | Önce endişeyi kabul etmek, sonra açıklamak | Özür mektubu | Hiç cevap vermemek
+! 5
+
+@ C1 | discussion | Maaş şeffaflığı | Ne savunuluyor? | en-IN | normal | office
+A: Some companies now publish every employee's salary internally. I find that fascinating.
+B(en-GB): It sounds like a recipe for resentment.
+A: Initially, maybe. But the research suggests it narrows pay gaps, particularly between men and women, because unjustified differences become visible.
+B(en-GB): Unless the differences are justified and people still resent them.
+A: Then the company has to explain its reasoning, which is a healthy discipline in itself.
+? A'ya göre şeffaflık ne sağlar? | Maaş farklarını, özellikle cinsiyet farkını azaltır | Herkes aynı maaşı alır | Kâr artar
+? B'nin endişesi? | Kıskançlık ve kırgınlık | Gizlilik | Maliyet
+! 3
+
+@ C1 | story | Kariyer değişikliği | Anlatıcı neyi fark etti? | en-GB | normal | none
+A: At thirty-eight, I left a well-paid job in finance to train as a teacher. My family thought I'd lost my mind.
+A: The first year was humbling. Thirty teenagers can spot insecurity faster than any client I ever had.
+A: What surprised me most was how tired I was, and how little that bothered me. In finance, I'd come home drained but restless. Now I come home exhausted but satisfied.
+A: It turns out I didn't want an easier job. I wanted one that felt like it mattered.
+? Kaç yaşında değiştirdi? | 38 | 28 | 48
+? En çok neye şaşırdı? | Yorgunluğun onu rahatsız etmemesine | Maaşın düşüklüğüne | Öğrencilerin uslu olmasına
+? Asıl istediği? | Anlamlı hissettiren bir iş | Kolay iş | Daha çok para
+! 3
+
+@ C1 | dialogue | Sendika ve yönetim | Taraflar neyi müzakere ediyor? | en-GB | fast | office
+A: The company's offer of a three percent increase is, frankly, a real-terms pay cut with inflation at five.
+B(en-US): We understand. But the company has had two difficult years. Three percent is what we can sustain.
+A: Then let's look at non-pay elements. An extra two days' leave, and a commitment to review again in six months if profits recover.
+B(en-US): The review we can do. The leave I'd need to take back to the board.
+? Teklif? | Yüzde 3 | Yüzde 5 | Yüzde 2
+? Sendika neden itiraz ediyor? | Enflasyon yüzde 5, reel kayıp | Çalışma saatleri | İşten çıkarma
+? Hangisine olumlu bakılıyor? | Altı ay sonra yeniden değerlendirme | Ek izin | Yüzde 5
+! 1
+
+@ C1 | voicemail | Yönetici koçu | Mesajın özü ne? | en-AU | normal | office
+A: Hi Sam, it's Claire. I've been thinking about what you said in our last session, about feeling you have to have all the answers as a new manager.
+A: I'd gently push back on that. Your team doesn't need you to know everything. They need you to know who to ask, and to make it safe for them to say "I don't know" too.
+A: Something to reflect on before we meet on Thursday.
+? Sam neyi hissediyor? | Her cevabı bilmesi gerektiğini | Ekibin onu sevmediğini | Yorgun olduğunu
+? Claire'in mesajı? | Kime soracağını bilmek ve "bilmiyorum" demeyi güvenli kılmak | Daha çok çalışmak | Eğitim almak
+! 2
+
+@ C1 | meeting | Çeşitlilik ve işe alım | Hangi yöntem tartışılıyor? | en-IN | fast | office
+A: Our hiring panels keep choosing candidates who look and sound like us. It's not deliberate, but the pattern is clear.
+B(en-GB): So what do you propose? Quotas?
+A: No. Structured interviews. Every candidate gets the same questions, scored against the same criteria, before the panel discusses them.
+B(en-GB): It sounds rather mechanical.
+A: It is, deliberately. "Gut feeling" is precisely where bias hides.
+? Sorun ne? | Paneller kendilerine benzeyenleri seçiyor | Aday yok | Maaşlar düşük
+? Öneri? | Yapılandırılmış mülakatlar | Kotalar | Dış firma
+? A'ya göre önyargı nerede saklanır? | İçgüdüsel hislerde | Kurallarda | CV'lerde
+! 3
+
+@ C1 | discussion | Yan iş kültürü | Hangi gerilim var? | en-US | normal | none
+A: Half my friends have a side hustle now. Selling things online, freelancing at night.
+B: Isn't that just entrepreneurship?
+A: For some of them. For most, it's because one salary doesn't cover rent anymore. We've rebranded financial necessity as ambition.
+B: That's a bit cynical. Some people genuinely enjoy it.
+A: Some do. But I'd be more convinced if they had the choice not to.
+? A'nın iddiası? | Ekonomik zorunluluk hırs gibi gösteriliyor | Herkes girişimci | Yan iş yasaklanmalı
+? A'yı ne ikna ederdi? | Yapmama seçeneklerinin olması | Daha çok para kazanmaları | Mutlu olmaları
+! 3
+
+@ C1 | dialogue | Görev reddetmek | Çalışan nasıl hayır diyor? | en-GB | normal | office
+A: I'd like you to take on the Henderson account as well. They're demanding, but you're the best person for it.
+B: I appreciate the confidence. If I take it on, something else has to give. Which of my current clients would you like me to hand over?
+A: I was hoping you could manage both.
+B: I could, for a few weeks. But not well, and not sustainably. I'd rather do three accounts properly than four badly.
+? Neden reddediyor? | Dört hesabı iyi yönetemeyecek | Müşteriyi sevmiyor | Tatile gidecek
+? Stratejisi? | Hangi işin bırakılacağını sormak | Doğrudan hayır | İstifa
+! 4
+
+@ C1 | overheard | Konferans arasında iki uzman | Ne eleştiriliyor? | en-AU | fast | none
+A: Every panel today has said "disruption" at least ten times. I've started counting.
+B: It's become a word that means nothing. Or everything.
+A: What they actually mean, most of the time, is "doing the same thing, but with an app".
+B: And charging investors for the privilege.
+? A ne sayıyor? | "Disruption" kelimesini | Konuşmacıları | Kahve molalarını
+? Kelimenin gerçek anlamı (A'ya göre)? | Aynı şeyi bir uygulamayla yapmak | Devrim | Yenilik
+! 1
+
+@ C1 | dialogue | Ekip içi güven krizi | Yönetici neyi kabul ediyor? | en-US | normal | office
+A: I've heard from a few people that the restructuring announcement came as a shock. That's on me.
+B(en-AU): Honestly, the shock wasn't the change itself. It was finding out from a press release.
+A: I know. Legal advice was to say nothing until it was public. In hindsight, I should have pushed back harder.
+B(en-AU): People can handle bad news. What they struggle with is feeling like the last to know.
+A: Then from now on, you'll hear things from me first, even if all I can say is that something's coming.
+? Çalışanları asıl ne üzdü? | Haberi basın bülteninden öğrenmek | Yeniden yapılanma | Maaş kesintisi
+? Yönetici neden sessiz kalmış? | Hukuki tavsiye | Kendisi de bilmiyordu | Unutmuş
+? Yöneticinin sözü? | Bundan sonra haberleri önce ondan duyacaklar | Kimse ayrılmayacak | Toplantı yapılacak
+! 2
+
+@ C1 | discussion | Toplantıda sessiz kalanlar | Konuşmacılar ne öneriyor? | en-GB | normal | office
+A: Our meetings reward whoever thinks fastest out loud, which isn't the same as whoever thinks best.
+B(en-IN): So what's the alternative? We can't wait for everyone to write an essay.
+A: Send the question a day before. Start with two minutes of silent writing. Then go round the table.
+B(en-IN): It might feel a bit like school.
+A: Maybe. But last time we tried it, the best idea came from someone who hadn't spoken in a meeting for months.
+? A'nın eleştirisi? | Toplantılar en hızlı düşüneni ödüllendiriyor | Toplantılar çok uzun | Kimse gelmiyor
+? Önerinin bir parçası? | İki dakika sessiz yazma | Toplantıyı iptal etmek | Daha çok sunum
+? Denemenin sonucu? | En iyi fikir aylardır konuşmayan birinden geldi | Kimse katılmadı | Toplantı uzadı
+! 1
