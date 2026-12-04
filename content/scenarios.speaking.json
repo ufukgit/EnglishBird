@@ -8749,5 +8749,2144 @@
    "accent": "en-US"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-005-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Pasaport kontrolünde soru-cevap",
+  "userRole": "Yolcu",
+  "aiRole": "Sınır kontrol memuru",
+  "goal": "Ziyaret amacını, kalış süreni ve kalacağın yeri açıkla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; memur üç kısa soru sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-005-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Pasaport kontrolünde soru-cevap",
+  "userRole": "Yolcu",
+  "aiRole": "Sınır kontrol memuru",
+  "goal": "Ziyaret amacını, kalış süreni ve kalacağın yeri açıkla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Memur \"What's the purpose of your visit?\" diye sorar, sen kalış süresini söylersin",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-005-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Pasaport kontrolünde soru-cevap",
+  "userRole": "Yolcu",
+  "aiRole": "Sınır kontrol memuru",
+  "goal": "Ziyaret amacını, kalış süreni ve kalacağın yeri açıkla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Memur dönüş biletini ve otel rezervasyonunu göstermeni ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-006-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde havlu ve yastık istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Telefonla ek havlu ve bir yastık daha iste",
+  "functions": [
+   "rica",
+   "sayı",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli on dakika içinde getirecek",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-006-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde havlu ve yastık istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Telefonla ek havlu ve bir yastık daha iste",
+  "functions": [
+   "rica",
+   "sayı",
+   "teşekkür"
+  ],
+  "twist": "Görevli oda numaranı yanlış duyar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-006-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde havlu ve yastık istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Telefonla ek havlu ve bir yastık daha iste",
+  "functions": [
+   "rica",
+   "sayı",
+   "teşekkür"
+  ],
+  "twist": "Ek yastık kalmamış; görevli battaniye önerir",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-007-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havalimanında bagaj vermek",
+  "userRole": "Yolcu",
+  "aiRole": "Check-in görevlisi",
+  "goal": "Bavulunu ver, cam kenarı koltuk iste ve kapı numarasını öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli bavulu tartar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-007-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havalimanında bagaj vermek",
+  "userRole": "Yolcu",
+  "aiRole": "Check-in görevlisi",
+  "goal": "Bavulunu ver, cam kenarı koltuk iste ve kapı numarasını öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Bavul 3 kilo fazla; ek ücret ödemen ya da eşya çıkarman gerekir",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-007-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havalimanında bagaj vermek",
+  "userRole": "Yolcu",
+  "aiRole": "Check-in görevlisi",
+  "goal": "Bavulunu ver, cam kenarı koltuk iste ve kapı numarasını öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli bavulda pil ya da powerbank olup olmadığını sorar; powerbank'in bavulda olduğunu hatırlarsın",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-008-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Turist bilgilendirme ofisi",
+  "userRole": "Turist",
+  "aiRole": "Bilgilendirme ofisi görevlisi",
+  "goal": "Ücretsiz şehir haritası al ve bugün gezilecek üç yer öğren",
+  "functions": [
+   "soru sorma",
+   "öneri isteme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli haritada işaretler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-008-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Turist bilgilendirme ofisi",
+  "userRole": "Turist",
+  "aiRole": "Bilgilendirme ofisi görevlisi",
+  "goal": "Ücretsiz şehir haritası al ve bugün gezilecek üç yer öğren",
+  "functions": [
+   "soru sorma",
+   "öneri isteme",
+   "teşekkür"
+  ],
+  "twist": "Görevli şehir kartı satmaya çalışır",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-008-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Turist bilgilendirme ofisi",
+  "userRole": "Turist",
+  "aiRole": "Bilgilendirme ofisi görevlisi",
+  "goal": "Ücretsiz şehir haritası al ve bugün gezilecek üç yer öğren",
+  "functions": [
+   "soru sorma",
+   "öneri isteme",
+   "teşekkür"
+  ],
+  "twist": "Kaleye nasıl gidileceğini sorduğunda \"It's a nice walk\" der; mesafe ve süreyi netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-009-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Müzede bilet almak",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Müze gişe görevlisi",
+  "goal": "İki yetişkin bilet al ve sesli rehber iste",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Olay yok; görevli fiyatı söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-009-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Müzede bilet almak",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Müze gişe görevlisi",
+  "goal": "İki yetişkin bilet al ve sesli rehber iste",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Görevli öğrenci indirimini sadece yerel öğrenci kartına uyguladığını söyler",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-009-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Müzede bilet almak",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Müze gişe görevlisi",
+  "goal": "İki yetişkin bilet al ve sesli rehber iste",
+  "functions": [
+   "sipariş",
+   "soru sorma",
+   "ödeme"
+  ],
+  "twist": "Sesli rehberin Türkçesi yok ve bir galeri restorasyon için kapalı",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-010-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Yabancıdan fotoğraf çekmesini rica etmek",
+  "userRole": "Turist",
+  "aiRole": "Meydandaki bir yabancı",
+  "goal": "Bir yabancıdan fotoğrafını çekmesini kibarca rica et ve nasıl çekeceğini anlat",
+  "functions": [
+   "rica",
+   "tarif etme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; kişi seve seve çeker",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-010-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Yabancıdan fotoğraf çekmesini rica etmek",
+  "userRole": "Turist",
+  "aiRole": "Meydandaki bir yabancı",
+  "goal": "Bir yabancıdan fotoğrafını çekmesini kibarca rica et ve nasıl çekeceğini anlat",
+  "functions": [
+   "rica",
+   "tarif etme",
+   "teşekkür"
+  ],
+  "twist": "Kişi yatay yerine dikey çeker; nazikçe tekrar rica etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-010-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Yabancıdan fotoğraf çekmesini rica etmek",
+  "userRole": "Turist",
+  "aiRole": "Meydandaki bir yabancı",
+  "goal": "Bir yabancıdan fotoğrafını çekmesini kibarca rica et ve nasıl çekeceğini anlat",
+  "functions": [
+   "rica",
+   "tarif etme",
+   "teşekkür"
+  ],
+  "twist": "Kişi karşılığında grubunun fotoğrafını çekmeni ve telefonunu kullanmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-011-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde kahvaltı ve çıkış saatini öğrenmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Kahvaltı saatini sor ve geç çıkış iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; görevli saatleri söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-011-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde kahvaltı ve çıkış saatini öğrenmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Kahvaltı saatini sor ve geç çıkış iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Geç çıkış ücretsiz değil; görevli saatlik ücret söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-011-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde kahvaltı ve çıkış saatini öğrenmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Kahvaltı saatini sor ve geç çıkış iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Görevli üyelik programına kaydolursan geç çıkışın ücretsiz olacağını söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-012-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Döviz bürosunda para bozdurmak",
+  "userRole": "Müşteri",
+  "aiRole": "Döviz bürosu memuru",
+  "goal": "200 euroyu yerel paraya çevir ve kuru sor",
+  "functions": [
+   "sayı",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Olay yok; memur kuru gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-012-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Döviz bürosunda para bozdurmak",
+  "userRole": "Müşteri",
+  "aiRole": "Döviz bürosu memuru",
+  "goal": "200 euroyu yerel paraya çevir ve kuru sor",
+  "functions": [
+   "sayı",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Memur alış ve satış kurlarını karıştırarak anlatır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-012-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Döviz bürosunda para bozdurmak",
+  "userRole": "Müşteri",
+  "aiRole": "Döviz bürosu memuru",
+  "goal": "200 euroyu yerel paraya çevir ve kuru sor",
+  "functions": [
+   "sayı",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Tabelada \"0% commission\" yazıyor ama kur çok düşük; nedenini sorman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaygan",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-013-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta görevliden yardım istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Kabin görevlisi",
+  "goal": "Su, battaniye iste ve vejetaryen yemeğini sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; görevli getirir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-013-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta görevliden yardım istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Kabin görevlisi",
+  "goal": "Su, battaniye iste ve vejetaryen yemeğini sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Vejetaryen yemeğin listede görünmüyor; görevli seçenekleri anlatır",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-013-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta görevliden yardım istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Kabin görevlisi",
+  "goal": "Su, battaniye iste ve vejetaryen yemeğini sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Türbülans anonsu yüzünden görevli konuşmanızı yarıda keser ve sonra geri dönmez",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-014-A1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Hostelde yatak ve dolap",
+  "userRole": "Misafir",
+  "aiRole": "Hostel resepsiyonisti",
+  "goal": "Yatağını ve dolabını öğren, kilit kirala",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Olay yok; resepsiyonist odayı gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-014-A2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Hostelde yatak ve dolap",
+  "userRole": "Misafir",
+  "aiRole": "Hostel resepsiyonisti",
+  "goal": "Yatağını ve dolabını öğren, kilit kirala",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Resepsiyonist nevresimleri kendin takmanı ve depozito bırakmanı söyler",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-014-B1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Hostelde yatak ve dolap",
+  "userRole": "Misafir",
+  "aiRole": "Hostel resepsiyonisti",
+  "goal": "Yatağını ve dolabını öğren, kilit kirala",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "ödeme"
+  ],
+  "twist": "Odada biri senin yatağına eşyalarını yaymış ve yer değiştirmek istemiyor",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ukala",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-015-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta koltuk değişimi rica etmek",
+  "userRole": "Yolcu",
+  "aiRole": "Yanındaki yolcu",
+  "goal": "Arkadaşınla yan yana oturmak için yerini değiştirmeyi rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; yolcu kabul eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-015-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta koltuk değişimi rica etmek",
+  "userRole": "Yolcu",
+  "aiRole": "Yanındaki yolcu",
+  "goal": "Arkadaşınla yan yana oturmak için yerini değiştirmeyi rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Yolcu koridor koltuğunu bilerek seçtiğini söyleyip reddeder",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar ama kararlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-015-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Uçakta koltuk değişimi rica etmek",
+  "userRole": "Yolcu",
+  "aiRole": "Yanındaki yolcu",
+  "goal": "Arkadaşınla yan yana oturmak için yerini değiştirmeyi rica et",
+  "functions": [
+   "rica",
+   "açıklama",
+   "teşekkür"
+  ],
+  "twist": "Yolcu değişime razı ama karşılığında senin ekstra bacak mesafeli koltuğunu istiyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-016-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gümrükte beyan",
+  "userRole": "Yolcu",
+  "aiRole": "Gümrük memuru",
+  "goal": "Bavulundaki yiyecekleri ve hediyeleri beyan et",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Memur \"Anything to declare?\" der; ne anlama geldiğini anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-016-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gümrükte beyan",
+  "userRole": "Yolcu",
+  "aiRole": "Gümrük memuru",
+  "goal": "Bavulundaki yiyecekleri ve hediyeleri beyan et",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Memur bavulundaki baklavayı ve peyniri görmek ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-016-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gümrükte beyan",
+  "userRole": "Yolcu",
+  "aiRole": "Gümrük memuru",
+  "goal": "Bavulundaki yiyecekleri ve hediyeleri beyan et",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Getirdiğin kurutulmuş et yasaklıymış; memur ceza ile el koyma arasında seçim yapacağını söyler",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-017-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Temizlenmemiş otel odası",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kat hizmetleri sorumlusu",
+  "goal": "Odanın temizlenmediğini bildir ve ne zaman yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; sorumlu hemen birini gönderir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-017-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Temizlenmemiş otel odası",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kat hizmetleri sorumlusu",
+  "goal": "Odanın temizlenmediğini bildir ve ne zaman yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "netleştirme"
+  ],
+  "twist": "Kapıdaki \"Do not disturb\" kartı yanlışlıkla asılı kalmış",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-017-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Temizlenmemiş otel odası",
+  "userRole": "Otel misafiri",
+  "aiRole": "Kat hizmetleri sorumlusu",
+  "goal": "Odanın temizlenmediğini bildir ve ne zaman yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "netleştirme"
+  ],
+  "twist": "Sorumlu \"We're short-staffed today\" der ve saat vermez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-018-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tur rehberine soru sormak",
+  "userRole": "Turist",
+  "aiRole": "Şehir turu rehberi",
+  "goal": "Tarihi bir binayla ilgili soru sor ve buluşma saatini netleştir",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ilgi gösterme"
+  ],
+  "twist": "Olay yok; rehber kısa bir hikâye anlatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "coşkulu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-018-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tur rehberine soru sormak",
+  "userRole": "Turist",
+  "aiRole": "Şehir turu rehberi",
+  "goal": "Tarihi bir binayla ilgili soru sor ve buluşma saatini netleştir",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ilgi gösterme"
+  ],
+  "twist": "Rehber sorunu cevaplamak yerine kendi esprilerine ve başka binalara geçer",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "gösterişçi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-018-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tur rehberine soru sormak",
+  "userRole": "Turist",
+  "aiRole": "Şehir turu rehberi",
+  "goal": "Tarihi bir binayla ilgili soru sor ve buluşma saatini netleştir",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ilgi gösterme"
+  ],
+  "twist": "Rehber cevap verirken grup dağılır ve buluşma saatini kimse duymamış olur",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "telaşlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-019-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kamp alanında yer ayırtmak",
+  "userRole": "Kampçı",
+  "aiRole": "Kamp alanı yöneticisi",
+  "goal": "İki gece için çadır yeri ayırt ve kuralları öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; yönetici fiyatı söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-019-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kamp alanında yer ayırtmak",
+  "userRole": "Kampçı",
+  "aiRole": "Kamp alanı yöneticisi",
+  "goal": "İki gece için çadır yeri ayırt ve kuralları öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Göl kenarındaki yerler dolu; sadece yol kenarında yer kalmış",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-019-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kamp alanında yer ayırtmak",
+  "userRole": "Kampçı",
+  "aiRole": "Kamp alanı yöneticisi",
+  "goal": "İki gece için çadır yeri ayırt ve kuralları öğren",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Yönetici ateş yakma yasağı ve \"quiet hours\" kuralını sert bir dille anlatır; geçen hafta Türk bir grupla sorun yaşadığını ima eder",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "önyargılı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-020-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Rezervasyonu bulunamayan otel",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Rezervasyon onayını göster ve gece için oda garantile",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "çözüm isteme"
+  ],
+  "twist": "Rezervasyon soyadın yerine adınla kayıtlı",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-020-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Rezervasyonu bulunamayan otel",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Rezervasyon onayını göster ve gece için oda garantile",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "çözüm isteme"
+  ],
+  "twist": "Görevli rezervasyonu sistemde göremediğini ama \"something might open up later\" dediğini söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-020-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Rezervasyonu bulunamayan otel",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Rezervasyon onayını göster ve gece için oda garantile",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "çözüm isteme"
+  ],
+  "twist": "Görevli rezervasyon sitesiyle otelin ayrı şirketler olduğunu ve sorumluluk almadığını söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-021-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kayak merkezinde ekipman kiralamak",
+  "userRole": "Turist",
+  "aiRole": "Kayak ekipmanı kiralama dükkânı çalışanı",
+  "goal": "Bedenine uygun kayak, bot ve kask kirala",
+  "functions": [
+   "açıklama",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Çalışan ayak numarasını farklı bir sistemle sorar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-021-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kayak merkezinde ekipman kiralamak",
+  "userRole": "Turist",
+  "aiRole": "Kayak ekipmanı kiralama dükkânı çalışanı",
+  "goal": "Bedenine uygun kayak, bot ve kask kirala",
+  "functions": [
+   "açıklama",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Çalışan kilo ve seviyeni sorar; bağlamaların ayarı için dürüst olman gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-021-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kayak merkezinde ekipman kiralamak",
+  "userRole": "Turist",
+  "aiRole": "Kayak ekipmanı kiralama dükkânı çalışanı",
+  "goal": "Bedenine uygun kayak, bot ve kask kirala",
+  "functions": [
+   "açıklama",
+   "ölçü",
+   "soru sorma"
+  ],
+  "twist": "Çalışan hasar sigortasını \"optional but recommended\" diye sunar ve sigortasız kırılırsa tam ücret ödeneceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-022-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Plajda şezlong ve şemsiye kiralamak",
+  "userRole": "Tatilci",
+  "aiRole": "Plaj görevlisi",
+  "goal": "İki şezlong ve bir şemsiye kirala, fiyatı netleştir",
+  "functions": [
+   "rica",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Olay yok; görevli fiyatı söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-022-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Plajda şezlong ve şemsiye kiralamak",
+  "userRole": "Tatilci",
+  "aiRole": "Plaj görevlisi",
+  "goal": "İki şezlong ve bir şemsiye kirala, fiyatı netleştir",
+  "functions": [
+   "rica",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Öndeki şezlonglar sadece restoranda harcama yapanlara ayrılmış",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-022-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Plajda şezlong ve şemsiye kiralamak",
+  "userRole": "Tatilci",
+  "aiRole": "Plaj görevlisi",
+  "goal": "İki şezlong ve bir şemsiye kirala, fiyatı netleştir",
+  "functions": [
+   "rica",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Havlu koyarak yer tutan bir turist şezlongun kendisine ait olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "kaba",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-023-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gürültülü otel odasını değiştirmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece müdürü",
+  "goal": "Asansörün yanındaki gürültülü odadan başka bir odaya geç",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; müdür başka oda verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-023-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gürültülü otel odasını değiştirmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece müdürü",
+  "goal": "Asansörün yanındaki gürültülü odadan başka bir odaya geç",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Otel tamamen dolu; müdür kulak tıkacı önerir",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-023-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Gürültülü otel odasını değiştirmek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece müdürü",
+  "goal": "Asansörün yanındaki gürültülü odadan başka bir odaya geç",
+  "functions": [
+   "şikâyet",
+   "rica",
+   "pazarlık"
+  ],
+  "twist": "Müdür ücret farkı ödersen sessiz bir süite geçebileceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-024-A2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tekne turunun iptali ve iade",
+  "userRole": "Turist",
+  "aiRole": "Tur şirketi çalışanı",
+  "goal": "Hava yüzünden iptal edilen turun paranı geri al",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Çalışan yarın aynı turu önerir ama sen yarın dönüyorsun",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-024-B1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tekne turunun iptali ve iade",
+  "userRole": "Turist",
+  "aiRole": "Tur şirketi çalışanı",
+  "goal": "Hava yüzünden iptal edilen turun paranı geri al",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Çalışan iadenin \"processed in due course\" olacağını söyler ama tarih vermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-024-B2-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Tekne turunun iptali ve iade",
+  "userRole": "Turist",
+  "aiRole": "Tur şirketi çalışanı",
+  "goal": "Hava yüzünden iptal edilen turun paranı geri al",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Çalışan iade yerine sadece kredi verebileceklerini söyler ve sözleşmeyi gösterir",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-025-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Vize görüşmesi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Konsolosluk vize memuru",
+  "goal": "Seyahat amacını, işini ve geri döneceğini ikna edici şekilde açıkla",
+  "functions": [
+   "açıklama",
+   "ikna",
+   "soru cevaplama"
+  ],
+  "twist": "Memur iş yerinin adını başka bir şirketle karıştırır ve sorularını buna göre sorar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-025-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Vize görüşmesi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Konsolosluk vize memuru",
+  "goal": "Seyahat amacını, işini ve geri döneceğini ikna edici şekilde açıkla",
+  "functions": [
+   "açıklama",
+   "ikna",
+   "soru cevaplama"
+  ],
+  "twist": "Memur sorularını hızla ve arka arkaya sorar, cevaplarını yarıda keser",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-025-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Vize görüşmesi",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Konsolosluk vize memuru",
+  "goal": "Seyahat amacını, işini ve geri döneceğini ikna edici şekilde açıkla",
+  "functions": [
+   "açıklama",
+   "ikna",
+   "soru cevaplama"
+  ],
+  "twist": "Memur başvurunun \"administrative processing\" aşamasına alındığını söyler; ne demek olduğunu ve ne yapman gerektiğini öğrenmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-026-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kaybolan pasaport için konsolosluk",
+  "userRole": "Vatandaş",
+  "aiRole": "Konsolosluk görevlisi",
+  "goal": "Pasaportunun kaybolduğunu bildir ve geçici seyahat belgesi iste",
+  "functions": [
+   "açıklama",
+   "belge",
+   "aciliyet"
+  ],
+  "twist": "Görevli önce yerel polisten kayıp tutanağı almanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-026-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kaybolan pasaport için konsolosluk",
+  "userRole": "Vatandaş",
+  "aiRole": "Konsolosluk görevlisi",
+  "goal": "Pasaportunun kaybolduğunu bildir ve geçici seyahat belgesi iste",
+  "functions": [
+   "açıklama",
+   "belge",
+   "aciliyet"
+  ],
+  "twist": "Uçağın yarın sabah ama belge en erken üç iş gününde hazır olabilir",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-026-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kaybolan pasaport için konsolosluk",
+  "userRole": "Vatandaş",
+  "aiRole": "Konsolosluk görevlisi",
+  "goal": "Pasaportunun kaybolduğunu bildir ve geçici seyahat belgesi iste",
+  "functions": [
+   "açıklama",
+   "belge",
+   "aciliyet"
+  ],
+  "twist": "Görevli soğuk davranırken sen paniğe kapılmışsın; sakin kalıp acil durumunu ikna edici anlatman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "bıkkın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-027-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kiralık ev sahibiyle depozito anlaşmazlığı",
+  "userRole": "Kiracı turist",
+  "aiRole": "Kısa süreli kiralık ev sahibi",
+  "goal": "Depozitonun kesilmesine itiraz et",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Ev sahibi kırık bardağın senin kaldığın dönemden olduğunu düşünüyor; giriş fotoğrafların var",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-027-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kiralık ev sahibiyle depozito anlaşmazlığı",
+  "userRole": "Kiracı turist",
+  "aiRole": "Kısa süreli kiralık ev sahibi",
+  "goal": "Depozitonun kesilmesine itiraz et",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Ev sahibi temizlik ücretini ilanda yazmayan bir \"deep clean\" ile açıklar",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar ama kararlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-027-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Kiralık ev sahibiyle depozito anlaşmazlığı",
+  "userRole": "Kiracı turist",
+  "aiRole": "Kısa süreli kiralık ev sahibi",
+  "goal": "Depozitonun kesilmesine itiraz et",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Ev sahibi platforma kötü yorum yazarsan senin hakkında da yazacağını ima eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "tehditkâr",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-028-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Fazla satılmış uçuşta gönüllü olmak",
+  "userRole": "Yolcu",
+  "aiRole": "Kapı görevlisi",
+  "goal": "Bir sonraki uçağa geçmek karşılığında en iyi tazminatı al",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli gönüllü arar ve seni doğrudan sorar",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-028-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Fazla satılmış uçuşta gönüllü olmak",
+  "userRole": "Yolcu",
+  "aiRole": "Kapı görevlisi",
+  "goal": "Bir sonraki uçağa geçmek karşılığında en iyi tazminatı al",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli 300 dolarlık kupon önerir ama son kullanma tarihini ve kısıtlarını söylemez",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-028-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Fazla satılmış uçuşta gönüllü olmak",
+  "userRole": "Yolcu",
+  "aiRole": "Kapı görevlisi",
+  "goal": "Bir sonraki uçağa geçmek karşılığında en iyi tazminatı al",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Kabul ettikten sonra bir sonraki uçağın da dolu olduğu ortaya çıkar; otel ve yemek hakkını pazarlık etmen gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "stresli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-029-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Grup turunda programı değiştirmek",
+  "userRole": "Tur katılımcısı",
+  "aiRole": "Tur lideri",
+  "goal": "Grup adına bir müze ziyaretini başka bir aktiviteyle değiştirmeyi öner",
+  "functions": [
+   "öneri",
+   "ikna",
+   "uzlaşma"
+  ],
+  "twist": "Tur lideri öneriyi dinlemek yerine şirket politikasını uzun uzun anlatır",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-029-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Grup turunda programı değiştirmek",
+  "userRole": "Tur katılımcısı",
+  "aiRole": "Tur lideri",
+  "goal": "Grup adına bir müze ziyaretini başka bir aktiviteyle değiştirmeyi öner",
+  "functions": [
+   "öneri",
+   "ikna",
+   "uzlaşma"
+  ],
+  "twist": "Gruptan biri senin önerine sert şekilde karşı çıkar ve herkesi kendi tarafına çekmeye çalışır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-029-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Grup turunda programı değiştirmek",
+  "userRole": "Tur katılımcısı",
+  "aiRole": "Tur lideri",
+  "goal": "Grup adına bir müze ziyaretini başka bir aktiviteyle değiştirmeyi öner",
+  "functions": [
+   "öneri",
+   "ikna",
+   "uzlaşma"
+  ],
+  "twist": "Lider değişikliğin mümkün olduğunu ama herkesin ek ücret ödemesi gerektiğini söyler; grubun yarısı buna karşı",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "diplomatik",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-030-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Seyahat sigortasından tazminat istemek",
+  "userRole": "Sigortalı",
+  "aiRole": "Seyahat sigortası temsilcisi",
+  "goal": "Hastane masraflarının geri ödenmesi için talep oluştur",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci tüm faturaların İngilizce çevirisini ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-030-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Seyahat sigortasından tazminat istemek",
+  "userRole": "Sigortalı",
+  "aiRole": "Seyahat sigortası temsilcisi",
+  "goal": "Hastane masraflarının geri ödenmesi için talep oluştur",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci \"pre-existing condition\" maddesinin geçerli olup olmadığına \"it's under assessment\" der",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-030-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Seyahat sigortasından tazminat istemek",
+  "userRole": "Sigortalı",
+  "aiRole": "Seyahat sigortası temsilcisi",
+  "goal": "Hastane masraflarının geri ödenmesi için talep oluştur",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci tedavinin acil sayılmadığını ve kapsam dışı olduğunu söyler; poliçe maddelerine dayanarak itiraz etmen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-031-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde gizli ücretler",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon müdürü",
+  "goal": "Faturada gördüğün \"resort fee\" ve diğer ek ücretleri sorgula",
+  "functions": [
+   "itiraz",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Müdür ücretlerin rezervasyon sitesinde yazılı olduğunu ve küçük harflerle göstermeye çalışır",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-031-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde gizli ücretler",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon müdürü",
+  "goal": "Faturada gördüğün \"resort fee\" ve diğer ek ücretleri sorgula",
+  "functions": [
+   "itiraz",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Müdür ücreti kaldırmayı reddeder ve sesini yükseltmen halinde güvenliği çağıracağını ima eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sert",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-031-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelde gizli ücretler",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon müdürü",
+  "goal": "Faturada gördüğün \"resort fee\" ve diğer ek ücretleri sorgula",
+  "functions": [
+   "itiraz",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Müdür ücreti kaldırmak yerine aynı tutarda \"hotel credit\" önerir; bunun gerçek bir çözüm olmadığını ikna edici anlatman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "diplomatik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-032-B1-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Sokakta bileklik dolandırıcılığı",
+  "userRole": "Turist",
+  "aiRole": "Sokakta yaklaşan bir yabancı",
+  "goal": "Zorla takılan \"bedava\" bileklik için para isteyen kişiyi kararlı şekilde reddet",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "güvenlik"
+  ],
+  "twist": "Kişi önce samimi şekilde nereden geldiğini sorar, sonra hızla bilekliği takar",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "sinsi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-032-B2-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Sokakta bileklik dolandırıcılığı",
+  "userRole": "Turist",
+  "aiRole": "Sokakta yaklaşan bir yabancı",
+  "goal": "Zorla takılan \"bedava\" bileklik için para isteyen kişiyi kararlı şekilde reddet",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "güvenlik"
+  ],
+  "twist": "Kişi para vermezsen bağırıp etrafı toplayacağını ima eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "saldırgan",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-032-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Sokakta bileklik dolandırıcılığı",
+  "userRole": "Turist",
+  "aiRole": "Sokakta yaklaşan bir yabancı",
+  "goal": "Zorla takılan \"bedava\" bileklik için para isteyen kişiyi kararlı şekilde reddet",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "güvenlik"
+  ],
+  "twist": "Kişinin arkadaşı da gelir ve ikisi birden seni ikna etmeye çalışır; güvenli bir şekilde uzaklaşman gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-TRV-033-B2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havayolundan gecikme tazminatı istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Havayolu müşteri ilişkileri temsilcisi",
+  "goal": "Beş saat gecikme için yasal tazminatını talep et",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci gecikmenin \"extraordinary circumstances\" yüzünden olduğunu söyler ama ne olduğunu açıklamaz",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-033-C1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havayolundan gecikme tazminatı istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Havayolu müşteri ilişkileri temsilcisi",
+  "goal": "Beş saat gecikme için yasal tazminatını talep et",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci nakit yerine iki katı değerinde kupon önerir; hangisinin işine yarayacağını tartışman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-033-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Havayolundan gecikme tazminatı istemek",
+  "userRole": "Yolcu",
+  "aiRole": "Havayolu müşteri ilişkileri temsilcisi",
+  "goal": "Beş saat gecikme için yasal tazminatını talep et",
+  "functions": [
+   "açıklama",
+   "haklarını savunma",
+   "ısrar"
+  ],
+  "twist": "Temsilci aynı cümleleri tekrarlar ve bir üst yöneticiye bağlamayı reddeder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "robotik",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-034-B2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelin seni başka otele yönlendirmesi",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece resepsiyon müdürü",
+  "goal": "Fazla rezervasyon yüzünden başka otele gönderilirken haklarını koru",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Müdür yakın bir otelde yer ayırdığını ama oranın şehir merkezine 40 dakika olduğunu söyler",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-034-C1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelin seni başka otele yönlendirmesi",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece resepsiyon müdürü",
+  "goal": "Fazla rezervasyon yüzünden başka otele gönderilirken haklarını koru",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Müdür taksi ücretini karşılamayı reddeder; kibarca ama kararlı şekilde ısrar etmen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-034-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Otelin seni başka otele yönlendirmesi",
+  "userRole": "Otel misafiri",
+  "aiRole": "Gece resepsiyon müdürü",
+  "goal": "Fazla rezervasyon yüzünden başka otele gönderilirken haklarını koru",
+  "functions": [
+   "itiraz",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Gecenin ikisinde, yorgun ve sinirlisin; müdür de üzgün ve çaresiz; ikiniz için de işe yarayacak bir çözüm bulman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "bitkin",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-035-B2-a",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Bozulan balayı paketi için acenteyle görüşmek",
+  "userRole": "Müşteri",
+  "aiRole": "Seyahat acentesi müdürü",
+  "goal": "Vaat edilen deniz manzaralı odanın verilmemesi için telafi iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Müdür broşürdeki fotoğrafların \"for illustration purposes\" olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-035-C1-b",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Bozulan balayı paketi için acenteyle görüşmek",
+  "userRole": "Müşteri",
+  "aiRole": "Seyahat acentesi müdürü",
+  "goal": "Vaat edilen deniz manzaralı odanın verilmemesi için telafi iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Müdür kısmi iade önerir ama karşılığında olumsuz yorum yazmamanı ister",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-TRV-035-C1-c",
+  "modality": "speaking",
+  "domain": "travel",
+  "situation": "Bozulan balayı paketi için acenteyle görüşmek",
+  "userRole": "Müşteri",
+  "aiRole": "Seyahat acentesi müdürü",
+  "goal": "Vaat edilen deniz manzaralı odanın verilmemesi için telafi iste",
+  "functions": [
+   "şikâyet",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Müdür sorumluluğu otele, otel de acenteye atıyor; görüşmeyi tek bir taahhüde bağlaman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kaçamak",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]

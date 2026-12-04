@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 5: travel
+# Biçim için content/EXPANSION.md
+
+## travel
+= Pasaport kontrolünde soru-cevap | Yolcu | Sınır kontrol memuru | Ziyaret amacını, kalış süreni ve kalacağın yeri açıkla | açıklama, soru cevaplama, netleştirme
+- none | A1 | quick | Olay yok; memur üç kısa soru sorar | slow | resmi | en-GB
+- misunderstanding | A2 | quick | Memur "What's the purpose of your visit?" diye sorar, sen kalış süresini söylersin | normal | sıkılmış | en-US
+- unexpected-request | B1 | quick | Memur dönüş biletini ve otel rezervasyonunu göstermeni ister | normal | şüpheci | en-GB
+= Otelde havlu ve yastık istemek | Otel misafiri | Resepsiyon görevlisi | Telefonla ek havlu ve bir yastık daha iste | rica, sayı, teşekkür
+- none | A1 | quick | Olay yok; görevli on dakika içinde getirecek | slow | nazik | en-US
+- misunderstanding | A2 | quick | Görevli oda numaranı yanlış duyar | normal | aceleci | en-IN
+- plan-breaks | B1 | quick | Ek yastık kalmamış; görevli battaniye önerir | normal | özür dileyen | en-GB
+= Havalimanında bagaj vermek | Yolcu | Check-in görevlisi | Bavulunu ver, cam kenarı koltuk iste ve kapı numarasını öğren | rica, soru sorma, netleştirme
+- none | A1 | quick | Olay yok; görevli bavulu tartar | slow | rutin | en-US
+- saying-no | A2 | quick | Bavul 3 kilo fazla; ek ücret ödemen ya da eşya çıkarman gerekir | normal | kurallara bağlı | en-GB
+- unexpected-request | B1 | quick | Görevli bavulda pil ya da powerbank olup olmadığını sorar; powerbank'in bavulda olduğunu hatırlarsın | normal | dikkatli | en-AU
+= Turist bilgilendirme ofisi | Turist | Bilgilendirme ofisi görevlisi | Ücretsiz şehir haritası al ve bugün gezilecek üç yer öğren | soru sorma, öneri isteme, teşekkür
+- none | A1 | quick | Olay yok; görevli haritada işaretler | slow | neşeli | en-AU
+- topic-drift | A2 | quick | Görevli şehir kartı satmaya çalışır | normal | satıcı ağızlı | en-GB
+- vague-answer | B1 | quick | Kaleye nasıl gidileceğini sorduğunda "It's a nice walk" der; mesafe ve süreyi netleştirmen gerekir | normal | rahat | en-GB
+= Müzede bilet almak | Ziyaretçi | Müze gişe görevlisi | İki yetişkin bilet al ve sesli rehber iste | sipariş, soru sorma, ödeme
+- none | A1 | quick | Olay yok; görevli fiyatı söyler | slow | sakin | en-US
+- cultural-trap | A2 | quick | Görevli öğrenci indirimini sadece yerel öğrenci kartına uyguladığını söyler | normal | kurallara bağlı | en-GB
+- plan-breaks | B1 | quick | Sesli rehberin Türkçesi yok ve bir galeri restorasyon için kapalı | normal | özür dileyen | en-US
+= Yabancıdan fotoğraf çekmesini rica etmek | Turist | Meydandaki bir yabancı | Bir yabancıdan fotoğrafını çekmesini kibarca rica et ve nasıl çekeceğini anlat | rica, tarif etme, teşekkür
+- none | A1 | quick | Olay yok; kişi seve seve çeker | slow | neşeli | en-AU
+- misunderstanding | A2 | quick | Kişi yatay yerine dikey çeker; nazikçe tekrar rica etmen gerekir | normal | dalgın | en-GB
+- unexpected-request | B1 | quick | Kişi karşılığında grubunun fotoğrafını çekmeni ve telefonunu kullanmanı ister | normal | samimi | en-IN
+= Otelde kahvaltı ve çıkış saatini öğrenmek | Otel misafiri | Resepsiyon görevlisi | Kahvaltı saatini sor ve geç çıkış iste | soru sorma, rica, pazarlık
+- none | A1 | quick | Olay yok; görevli saatleri söyler | slow | profesyonel | en-GB
+- saying-no | A2 | quick | Geç çıkış ücretsiz değil; görevli saatlik ücret söyler | normal | kurallara bağlı | en-US
+- grey-area | B1 | quick | Görevli üyelik programına kaydolursan geç çıkışın ücretsiz olacağını söyler | normal | satıcı ağızlı | en-US
+= Döviz bürosunda para bozdurmak | Müşteri | Döviz bürosu memuru | 200 euroyu yerel paraya çevir ve kuru sor | sayı, soru sorma, karşılaştırma
+- none | A1 | quick | Olay yok; memur kuru gösterir | slow | rutin | en-GB
+- misunderstanding | A2 | quick | Memur alış ve satış kurlarını karıştırarak anlatır | normal | aceleci | en-GB
+- grey-area | B1 | quick | Tabelada "0% commission" yazıyor ama kur çok düşük; nedenini sorman gerekir | normal | kaygan | en-AU
+= Uçakta görevliden yardım istemek | Yolcu | Kabin görevlisi | Su, battaniye iste ve vejetaryen yemeğini sor | rica, soru sorma, teşekkür
+- none | A1 | quick | Olay yok; görevli getirir | slow | güler yüzlü | en-US
+- plan-breaks | A2 | quick | Vejetaryen yemeğin listede görünmüyor; görevli seçenekleri anlatır | normal | özür dileyen | en-GB
+- interruption | B1 | quick | Türbülans anonsu yüzünden görevli konuşmanızı yarıda keser ve sonra geri dönmez | fast | koşuşturan | en-AU
+= Hostelde yatak ve dolap | Misafir | Hostel resepsiyonisti | Yatağını ve dolabını öğren, kilit kirala | soru sorma, rica, ödeme
+- none | A1 | quick | Olay yok; resepsiyonist odayı gösterir | slow | rahat | en-AU
+- unexpected-request | A2 | quick | Resepsiyonist nevresimleri kendin takmanı ve depozito bırakmanı söyler | normal | sıkılmış | en-AU
+- difficult-person | B1 | quick | Odada biri senin yatağına eşyalarını yaymış ve yer değiştirmek istemiyor | normal | ukala | en-GB
+= Uçakta koltuk değişimi rica etmek | Yolcu | Yanındaki yolcu | Arkadaşınla yan yana oturmak için yerini değiştirmeyi rica et | rica, açıklama, teşekkür
+- none | A2 | quick | Olay yok; yolcu kabul eder | normal | nazik | en-GB
+- saying-no | B1 | quick | Yolcu koridor koltuğunu bilerek seçtiğini söyleyip reddeder | normal | kibar ama kararlı | en-US
+- grey-area | B2 | quick | Yolcu değişime razı ama karşılığında senin ekstra bacak mesafeli koltuğunu istiyor | normal | pazarlıkçı | en-AU
+= Gümrükte beyan | Yolcu | Gümrük memuru | Bavulundaki yiyecekleri ve hediyeleri beyan et | açıklama, soru cevaplama, netleştirme
+- misunderstanding | A2 | quick | Memur "Anything to declare?" der; ne anlama geldiğini anlaman gerekir | normal | resmi | en-AU
+- unexpected-request | B1 | quick | Memur bavulundaki baklavayı ve peyniri görmek ister | normal | titiz | en-AU
+- cultural-trap | B2 | deep | Getirdiğin kurutulmuş et yasaklıymış; memur ceza ile el koyma arasında seçim yapacağını söyler | normal | katı | en-AU
+= Temizlenmemiş otel odası | Otel misafiri | Kat hizmetleri sorumlusu | Odanın temizlenmediğini bildir ve ne zaman yapılacağını öğren | şikâyet, rica, netleştirme
+- none | A2 | quick | Olay yok; sorumlu hemen birini gönderir | normal | özür dileyen | en-IN
+- misunderstanding | B1 | quick | Kapıdaki "Do not disturb" kartı yanlışlıkla asılı kalmış | normal | sakin | en-GB
+- vague-answer | B2 | deep | Sorumlu "We're short-staffed today" der ve saat vermez | normal | yorgun | en-US
+= Tur rehberine soru sormak | Turist | Şehir turu rehberi | Tarihi bir binayla ilgili soru sor ve buluşma saatini netleştir | soru sorma, netleştirme, ilgi gösterme
+- none | A2 | quick | Olay yok; rehber kısa bir hikâye anlatır | normal | coşkulu | en-GB
+- topic-drift | B1 | deep | Rehber sorunu cevaplamak yerine kendi esprilerine ve başka binalara geçer | normal | gösterişçi | en-GB
+- interruption | B2 | quick | Rehber cevap verirken grup dağılır ve buluşma saatini kimse duymamış olur | fast | telaşlı | en-AU
+= Kamp alanında yer ayırtmak | Kampçı | Kamp alanı yöneticisi | İki gece için çadır yeri ayırt ve kuralları öğren | rica, soru sorma, netleştirme
+- none | A2 | quick | Olay yok; yönetici fiyatı söyler | slow | rahat | en-AU
+- plan-breaks | B1 | quick | Göl kenarındaki yerler dolu; sadece yol kenarında yer kalmış | normal | yardımsever | en-AU
+- cultural-trap | B2 | deep | Yönetici ateş yakma yasağı ve "quiet hours" kuralını sert bir dille anlatır; geçen hafta Türk bir grupla sorun yaşadığını ima eder | normal | önyargılı | en-US
+= Rezervasyonu bulunamayan otel | Otel misafiri | Resepsiyon görevlisi | Rezervasyon onayını göster ve gece için oda garantile | açıklama, ısrar, çözüm isteme
+- misunderstanding | A2 | quick | Rezervasyon soyadın yerine adınla kayıtlı | normal | dikkatli | en-GB
+- vague-answer | B1 | deep | Görevli rezervasyonu sistemde göremediğini ama "something might open up later" dediğini söyler | normal | kaçamak | en-US
+- difficult-person | B2 | deep | Görevli rezervasyon sitesiyle otelin ayrı şirketler olduğunu ve sorumluluk almadığını söyler | fast | soğuk | en-US
+= Kayak merkezinde ekipman kiralamak | Turist | Kayak ekipmanı kiralama dükkânı çalışanı | Bedenine uygun kayak, bot ve kask kirala | açıklama, ölçü, soru sorma
+- misunderstanding | A2 | quick | Çalışan ayak numarasını farklı bir sistemle sorar | normal | neşeli | en-AU
+- unexpected-request | B1 | quick | Çalışan kilo ve seviyeni sorar; bağlamaların ayarı için dürüst olman gerekir | normal | profesyonel | en-AU
+- grey-area | B2 | deep | Çalışan hasar sigortasını "optional but recommended" diye sunar ve sigortasız kırılırsa tam ücret ödeneceğini söyler | normal | satıcı ağızlı | en-US
+= Plajda şezlong ve şemsiye kiralamak | Tatilci | Plaj görevlisi | İki şezlong ve bir şemsiye kirala, fiyatı netleştir | rica, pazarlık, ödeme
+- none | A2 | quick | Olay yok; görevli fiyatı söyler | slow | güler yüzlü | en-GB
+- cultural-trap | B1 | quick | Öndeki şezlonglar sadece restoranda harcama yapanlara ayrılmış | normal | rahat | en-GB
+- difficult-person | B2 | quick | Havlu koyarak yer tutan bir turist şezlongun kendisine ait olduğunu söyler | fast | kaba | en-GB
+= Gürültülü otel odasını değiştirmek | Otel misafiri | Gece müdürü | Asansörün yanındaki gürültülü odadan başka bir odaya geç | şikâyet, rica, pazarlık
+- none | A2 | quick | Olay yok; müdür başka oda verir | normal | kibar | en-US
+- saying-no | B1 | quick | Otel tamamen dolu; müdür kulak tıkacı önerir | normal | yorgun | en-GB
+- grey-area | B2 | deep | Müdür ücret farkı ödersen sessiz bir süite geçebileceğini söyler | normal | pazarlıkçı | en-AU
+= Tekne turunun iptali ve iade | Turist | Tur şirketi çalışanı | Hava yüzünden iptal edilen turun paranı geri al | şikâyet, ısrar, seçenek isteme
+- plan-breaks | A2 | quick | Çalışan yarın aynı turu önerir ama sen yarın dönüyorsun | normal | özür dileyen | en-GB
+- vague-answer | B1 | deep | Çalışan iadenin "processed in due course" olacağını söyler ama tarih vermez | normal | kaçamak | en-IN
+- saying-no | B2 | deep | Çalışan iade yerine sadece kredi verebileceklerini söyler ve sözleşmeyi gösterir | normal | kurallara bağlı | en-AU
+= Vize görüşmesi | Başvuru sahibi | Konsolosluk vize memuru | Seyahat amacını, işini ve geri döneceğini ikna edici şekilde açıkla | açıklama, ikna, soru cevaplama
+- misunderstanding | B1 | deep | Memur iş yerinin adını başka bir şirketle karıştırır ve sorularını buna göre sorar | normal | resmi | en-US
+- difficult-person | B2 | deep | Memur sorularını hızla ve arka arkaya sorar, cevaplarını yarıda keser | fast | şüpheci | en-US
+- vague-answer | C1 | deep | Memur başvurunun "administrative processing" aşamasına alındığını söyler; ne demek olduğunu ve ne yapman gerektiğini öğrenmen gerekir | normal | bürokratik | en-GB
+= Kaybolan pasaport için konsolosluk | Vatandaş | Konsolosluk görevlisi | Pasaportunun kaybolduğunu bildir ve geçici seyahat belgesi iste | açıklama, belge, aciliyet
+- unexpected-request | B1 | quick | Görevli önce yerel polisten kayıp tutanağı almanı ister | normal | bürokratik | en-GB
+- plan-breaks | B2 | deep | Uçağın yarın sabah ama belge en erken üç iş gününde hazır olabilir | normal | resmi | en-GB
+- emotion | C1 | deep | Görevli soğuk davranırken sen paniğe kapılmışsın; sakin kalıp acil durumunu ikna edici anlatman gerekir | fast | bıkkın | en-US
+= Kiralık ev sahibiyle depozito anlaşmazlığı | Kiracı turist | Kısa süreli kiralık ev sahibi | Depozitonun kesilmesine itiraz et | itiraz, kanıt sunma, pazarlık
+- misunderstanding | B1 | deep | Ev sahibi kırık bardağın senin kaldığın dönemden olduğunu düşünüyor; giriş fotoğrafların var | normal | şüpheci | en-GB
+- grey-area | B2 | deep | Ev sahibi temizlik ücretini ilanda yazmayan bir "deep clean" ile açıklar | normal | kibar ama kararlı | en-US
+- difficult-person | C1 | deep | Ev sahibi platforma kötü yorum yazarsan senin hakkında da yazacağını ima eder | fast | tehditkâr | en-AU
+= Fazla satılmış uçuşta gönüllü olmak | Yolcu | Kapı görevlisi | Bir sonraki uçağa geçmek karşılığında en iyi tazminatı al | pazarlık, soru sorma, netleştirme
+- unexpected-request | B1 | quick | Görevli gönüllü arar ve seni doğrudan sorar | normal | aceleci | en-US
+- grey-area | B2 | deep | Görevli 300 dolarlık kupon önerir ama son kullanma tarihini ve kısıtlarını söylemez | fast | satıcı ağızlı | en-US
+- plan-breaks | C1 | deep | Kabul ettikten sonra bir sonraki uçağın da dolu olduğu ortaya çıkar; otel ve yemek hakkını pazarlık etmen gerekir | fast | stresli | en-US
+= Grup turunda programı değiştirmek | Tur katılımcısı | Tur lideri | Grup adına bir müze ziyaretini başka bir aktiviteyle değiştirmeyi öner | öneri, ikna, uzlaşma
+- topic-drift | B1 | deep | Tur lideri öneriyi dinlemek yerine şirket politikasını uzun uzun anlatır | normal | bürokratik | en-GB
+- difficult-person | B2 | deep | Gruptan biri senin önerine sert şekilde karşı çıkar ve herkesi kendi tarafına çekmeye çalışır | fast | baskın | en-US
+- grey-area | C1 | deep | Lider değişikliğin mümkün olduğunu ama herkesin ek ücret ödemesi gerektiğini söyler; grubun yarısı buna karşı | normal | diplomatik | en-AU
+= Seyahat sigortasından tazminat istemek | Sigortalı | Seyahat sigortası temsilcisi | Hastane masraflarının geri ödenmesi için talep oluştur | açıklama, belge, ısrar
+- unexpected-request | B1 | deep | Temsilci tüm faturaların İngilizce çevirisini ister | normal | rutin | en-IN
+- vague-answer | B2 | deep | Temsilci "pre-existing condition" maddesinin geçerli olup olmadığına "it's under assessment" der | normal | kaçamak | en-IN
+- saying-no | C1 | deep | Temsilci tedavinin acil sayılmadığını ve kapsam dışı olduğunu söyler; poliçe maddelerine dayanarak itiraz etmen gerekir | normal | kurumsal | en-GB
+= Otelde gizli ücretler | Otel misafiri | Resepsiyon müdürü | Faturada gördüğün "resort fee" ve diğer ek ücretleri sorgula | itiraz, soru sorma, pazarlık
+- misunderstanding | B1 | quick | Müdür ücretlerin rezervasyon sitesinde yazılı olduğunu ve küçük harflerle göstermeye çalışır | normal | rutin | en-US
+- difficult-person | B2 | deep | Müdür ücreti kaldırmayı reddeder ve sesini yükseltmen halinde güvenliği çağıracağını ima eder | normal | sert | en-US
+- grey-area | C1 | deep | Müdür ücreti kaldırmak yerine aynı tutarda "hotel credit" önerir; bunun gerçek bir çözüm olmadığını ikna edici anlatman gerekir | normal | diplomatik | en-US
+= Sokakta bileklik dolandırıcılığı | Turist | Sokakta yaklaşan bir yabancı | Zorla takılan "bedava" bileklik için para isteyen kişiyi kararlı şekilde reddet | reddetme, kararlılık, güvenlik
+- cultural-trap | B1 | quick | Kişi önce samimi şekilde nereden geldiğini sorar, sonra hızla bilekliği takar | fast | sinsi | en-GB
+- difficult-person | B2 | quick | Kişi para vermezsen bağırıp etrafı toplayacağını ima eder | fast | saldırgan | en-GB
+- saying-no | C1 | quick | Kişinin arkadaşı da gelir ve ikisi birden seni ikna etmeye çalışır; güvenli bir şekilde uzaklaşman gerekir | fast | baskıcı | en-IN
+= Havayolundan gecikme tazminatı istemek | Yolcu | Havayolu müşteri ilişkileri temsilcisi | Beş saat gecikme için yasal tazminatını talep et | açıklama, haklarını savunma, ısrar
+- vague-answer | B2 | deep | Temsilci gecikmenin "extraordinary circumstances" yüzünden olduğunu söyler ama ne olduğunu açıklamaz | normal | kurumsal | en-GB
+- grey-area | C1 | deep | Temsilci nakit yerine iki katı değerinde kupon önerir; hangisinin işine yarayacağını tartışman gerekir | normal | ikna edici | en-GB
+- difficult-person | C1 | deep | Temsilci aynı cümleleri tekrarlar ve bir üst yöneticiye bağlamayı reddeder | fast | robotik | en-IN
+= Otelin seni başka otele yönlendirmesi | Otel misafiri | Gece resepsiyon müdürü | Fazla rezervasyon yüzünden başka otele gönderilirken haklarını koru | itiraz, pazarlık, netleştirme
+- plan-breaks | B2 | deep | Müdür yakın bir otelde yer ayırdığını ama oranın şehir merkezine 40 dakika olduğunu söyler | normal | özür dileyen | en-US
+- saying-no | C1 | deep | Müdür taksi ücretini karşılamayı reddeder; kibarca ama kararlı şekilde ısrar etmen gerekir | normal | bürokratik | en-GB
+- emotion | C1 | deep | Gecenin ikisinde, yorgun ve sinirlisin; müdür de üzgün ve çaresiz; ikiniz için de işe yarayacak bir çözüm bulman gerekir | slow | bitkin | en-AU
+= Bozulan balayı paketi için acenteyle görüşmek | Müşteri | Seyahat acentesi müdürü | Vaat edilen deniz manzaralı odanın verilmemesi için telafi iste | şikâyet, kanıt sunma, pazarlık
+- difficult-person | B2 | deep | Müdür broşürdeki fotoğrafların "for illustration purposes" olduğunu söyler | normal | savunmacı | en-GB
+- grey-area | C1 | deep | Müdür kısmi iade önerir ama karşılığında olumsuz yorum yazmamanı ister | normal | kurnaz | en-US
+- topic-drift | C1 | deep | Müdür sorumluluğu otele, otel de acenteye atıyor; görüşmeyi tek bir taahhüde bağlaman gerekir | fast | kaçamak | en-AU
