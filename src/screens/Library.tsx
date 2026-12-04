@@ -2,7 +2,7 @@ import { currentStep, logLevels, stepLabel } from '../lib/placement';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DOMAIN_TR, getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
-import { backupToCloud, enableReminders, restoreFromCloud, testReminder, testWorker } from '../lib/api';
+import { backupToCloud, enableReminders, listCloudBackups, restoreFromCloud, testReminder, testWorker, type CloudBackup } from '../lib/api';
 import { setSfxEnabled } from '../lib/sfx';
 import { setAsrEngine } from '../lib/asr';
 import { asrLog, setLivePreview } from '../lib/recorder';
@@ -222,6 +222,7 @@ function AsrLogView() {
 function SettingsPanel({ initial }: { initial: Settings }) {
   const [s, setS] = useState(initial);
   const [msg, setMsg] = useState('');
+  const [backups, setBackups] = useState<CloudBackup[] | null>(null);
   const [remMsg, setRemMsg] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
 
@@ -370,6 +371,11 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         <button onClick={() => fileRef.current?.click()}>Yedeği yükle</button>
         <input ref={fileRef} type="file" accept="application/json,.json" hidden onChange={(e) => e.target.files?.[0] && void upload(e.target.files[0])} />
       </div>
+      <p className="muted small">
+        Her ders ve etkinlik bitince veriler otomatik buluta (Worker) yedeklenir; son 40 günün her günü için ayrı kopya
+        tutulur. Uygulamayı ana ekrandan silersen telefondaki veriler ve Worker ayarları da gider: Worker adresini ve
+        gizli anahtarı güvenli bir yerde (ör. parola uygulaması) sakla; geri yüklemek için önce onları girmen gerekir.
+      </p>
 
       <h2>Worker</h2>
       <label className="field">
@@ -386,9 +392,7 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         <button
           onClick={async () => {
             try {
-              await importAll(await restoreFromCloud());
-              setMsg('Buluttan geri yüklendi. Yenileniyor…');
-              setTimeout(() => location.reload(), 800);
+              setBackups(await listCloudBackups());
             } catch (e) {
               setMsg((e as Error).message);
             }
@@ -398,6 +402,35 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         </button>
       </div>
       {msg && <p className="card">{msg}</p>}
+      {backups && (
+        <div className="card backup-list">
+          <p className="small">
+            Hangi yedeğe dönülsün? Şu anki verilerin <b>yerini alır</b> (önce "Yedeği indir" ile dosya almak iyi olur).
+          </p>
+          {backups.length === 0 && <p className="muted small">Bulutta yedek yok.</p>}
+          {backups.map((b) => (
+            <button
+              key={b.key}
+              className="chip"
+              onClick={async () => {
+                if (!confirm(`${backupLabel(b)} yedeğine dönülsün mü? Şu anki veriler silinir.`)) return;
+                try {
+                  await importAll(await restoreFromCloud(b.key));
+                  setMsg('Buluttan geri yüklendi. Yenileniyor…');
+                  setTimeout(() => location.reload(), 800);
+                } catch (e) {
+                  setMsg((e as Error).message);
+                }
+              }}
+            >
+              {backupLabel(b)}
+            </button>
+          ))}
+          <button className="link" onClick={() => setBackups(null)}>
+            Vazgeç
+          </button>
+        </div>
+      )}
 
       <h2>Ses tanıma kaydı</h2>
       <AsrLogView />
@@ -407,4 +440,11 @@ function SettingsPanel({ initial }: { initial: Settings }) {
       <p className="muted small">Sürüm {__BUILD__}</p>
     </div>
   );
+}
+
+function backupLabel(b: CloudBackup) {
+  const d = new Date(b.at);
+  const when = d.toLocaleString('tr-TR', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' });
+  const tag = b.key === 'backup' ? 'en son' : b.key === 'backup-prev' ? 'bir önceki' : b.key.startsWith('backup:keep:') ? 'küçülmeden önce saklanan' : 'günlük';
+  return `${when} · ${b.items} öğe · ${tag}`;
 }

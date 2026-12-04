@@ -2,6 +2,7 @@
 import { useEffect, useState } from 'react';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
+import { backupToCloud } from '../lib/api';
 import { getMeta, getSettings, type Settings } from '../lib/db';
 import { freeChat } from '../lib/scenario';
 import type { Cefr, Domain, ScenarioSkeleton } from '../lib/types';
@@ -78,7 +79,10 @@ export default function FreeTalk({ onExit }: { onExit: () => void }) {
           length="deep"
           preset={playing.preset}
           free={c.kind}
-          onDone={() => setPlaying(null)}
+          onDone={() => {
+            setPlaying(null);
+            void backupToCloud().catch(() => undefined);
+          }}
         />
       </main>
     );

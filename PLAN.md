@@ -385,3 +385,15 @@ Test: `tests/e2e-clips.cjs` (sahte YT oynatıcı + yapıştırılmış transkrip
   yardım (ve 3–4. kademede seslendirmesi) bitince yeniden dinler. Eller serbestte mikrofon dokun-başlat/bitir.
 - Test: `tests/e2e-free.cjs` (dokunmadan 3 tur, sessizlikte durma, dokununca yine sessizlikle bitme, yardımda
   duraklama, kapatma, düzeltme kartı, senaryo türü).
+
+## 24. Yedek güvenliği (04.12.2026, kullanıcı sorusu: "veriler silinirse?")
+
+- Otomatik bulut yedeği: her ders/etkinlik bitince (ders, dinleme, taklit, kulak, kesit, seviye testi, serbest
+  konuşma) tüm yerel veri Worker'a (KV) gönderilir.
+- Worker artık şunları tutar: `backup` (en son), `backup-prev` (bir önceki), `backup:YYYY-MM-DD` (her günün son
+  kopyası, 40 gün), `backup:keep:<zaman>` (yeni yedekte öğe sayısı yarıdan fazla düşerse eski kopya 120 gün).
+  Böylece veriler silinip fark edilmeden birkaç etkinlik yapılsa bile eski iyi kopya kaybolmaz.
+- Ayarlar → Buluttan geri yükle: yedek listesi (tarih, öğe sayısı, tür) → seç → onay → geri yükle.
+- Elle: Ayarlar → Yedeği indir / Yedeği yükle (JSON dosyası).
+- Uygulama ana ekrandan silinirse Worker adresi ve gizli anahtar da gider; kullanıcı bunları ayrıca saklamalı.
+- Testler: `tests/worker-backup.test.ts`, `tests/e2e-backup.cjs`.

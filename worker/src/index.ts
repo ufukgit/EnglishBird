@@ -3,7 +3,8 @@
 //  POST /api/transcribe    Ses → metin (Groq Whisper, iPhone B planı)
 //  POST /api/tts           Metin → insan sesi MP3 (Workers AI Deepgram Aura; günlük bütçe aşılınca MeloTTS), KV önbellekli
 //  POST /api/clip          YouTube kesiti → transkript + Türkçe sorular (Gemini videoyu doğrudan izler)
-//  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV)
+//  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV); her gün ayrı kopya (40 gün), küçülmede eskisi saklanır
+//  GET  /api/backups       Bulut yedeklerinin listesi (tarih, öğe sayısı); GET /api/backup?key=… biri
 //  GET  /api/push/key      VAPID genel anahtarı
 //  POST /api/push/subscribe Bildirim aboneliğini kaydeder
 //  POST /api/session-done  O günün oturumu bitti → kalan hatırlatmalar gönderilmez
@@ -71,16 +72,14 @@ export default {
         case 'POST /api/clip':
           return withCors(await clip(env, request), cors);
         case 'GET /api/backup': {
-          const data = await env.STORE.get('backup');
+          const key = url.searchParams.get('key');
+          const data = await env.STORE.get(key && /^backup(-prev|:[\w:.-]+)$/.test(key) ? key : 'backup');
           return new Response(data ?? 'null', { headers: { ...cors, 'content-type': 'application/json' } });
         }
-        case 'PUT /api/backup': {
-          const body = await request.text();
-          const prev = await env.STORE.get('backup');
-          if (prev) await env.STORE.put('backup-prev', prev);
-          await env.STORE.put('backup', body);
-          return json({ ok: true, bytes: body.length }, 200, cors);
-        }
+        case 'PUT /api/backup':
+          return json(await putBackup(env, await request.text()), 200, cors);
+        case 'GET /api/backups':
+          return json(await listBackups(env), 200, cors);
         case 'GET /api/push/key':
           return json({ key: (await getVapid(env)).publicKey }, 200, cors);
         case 'POST /api/push/test': {
@@ -122,6 +121,68 @@ export default {
     if (status === 404 || status === 410) await env.STORE.delete('push-sub');
   },
 } satisfies ExportedHandler<Env>;
+
+// ---------------------------------------------------------------------------
+// Yedek. Ana kopya ("backup") her seferinde yenilenir; ayrıca:
+//  - backup-prev: bir önceki kopya,
+//  - backup:YYYY-MM-DD: o günün son kopyası (40 gün saklanır) → silinme fark edilmezse bile eski günler durur,
+//  - backup:keep:<zaman>: yeni yedekte öğe sayısı yarıdan fazla düştüyse (veri silinmiş olabilir) eski ana
+//    kopya 120 gün ayrıca saklanır.
+
+interface BackupMeta {
+  at: string;
+  items: number;
+  sessions: number;
+  bytes: number;
+}
+
+function backupMeta(body: string): BackupMeta {
+  let items = 0;
+  let sessions = 0;
+  try {
+    const j = JSON.parse(body) as { items?: unknown[]; sessions?: unknown[] };
+    items = j.items?.length ?? 0;
+    sessions = j.sessions?.length ?? 0;
+  } catch {
+    /* sayılamadı */
+  }
+  return { at: new Date().toISOString(), items, sessions, bytes: body.length };
+}
+
+async function putBackup(env: Env, body: string) {
+  const meta = backupMeta(body);
+  const prev = await env.STORE.getWithMetadata<BackupMeta>('backup');
+  let kept = false;
+  if (prev.value) {
+    const old = prev.metadata ?? backupMeta(prev.value);
+    if (old.items >= 20 && meta.items < old.items / 2) {
+      await env.STORE.put(`backup:keep:${old.at}`, prev.value, { metadata: old, expirationTtl: 60 * 60 * 24 * 120 });
+      kept = true;
+    }
+    await env.STORE.put('backup-prev', prev.value, { metadata: old });
+  }
+  await env.STORE.put('backup', body, { metadata: meta });
+  await env.STORE.put(`backup:${meta.at.slice(0, 10)}`, body, { metadata: meta, expirationTtl: 60 * 60 * 24 * 40 });
+  return { ok: true, bytes: body.length, items: meta.items, kept };
+}
+
+async function listBackups(env: Env) {
+  const out: (BackupMeta & { key: string })[] = [];
+  for (const key of ['backup', 'backup-prev']) {
+    const r = await env.STORE.getWithMetadata<BackupMeta>(key, 'stream');
+    if (r.value) {
+      await r.value.cancel();
+      if (r.metadata) out.push({ key, ...r.metadata });
+    }
+  }
+  let cursor: string | undefined;
+  do {
+    const page = await env.STORE.list<BackupMeta>({ prefix: 'backup:', cursor });
+    for (const k of page.keys) if (k.metadata) out.push({ key: k.name, ...k.metadata });
+    cursor = page.list_complete ? undefined : page.cursor;
+  } while (cursor);
+  return out.sort((a, b) => b.at.localeCompare(a.at));
+}
 
 // ---------------------------------------------------------------------------
 // VAPID anahtarları: gizli değişken olarak verilmediyse ilk kullanımda üretilip KV'de saklanır.

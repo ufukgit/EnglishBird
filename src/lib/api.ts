@@ -31,9 +31,26 @@ export async function backupToCloud(): Promise<boolean> {
   return !!res?.ok;
 }
 
-export async function restoreFromCloud() {
-  const res = await call('/api/backup');
+/** key: listCloudBackups'tan bir kopya; yoksa en son yedek. */
+export async function restoreFromCloud(key?: string) {
+  const res = await call('/api/backup' + (key ? `?key=${encodeURIComponent(key)}` : ''));
   if (!res?.ok) throw new Error('Bulut yedeği alınamadı.');
+  const data = await res.json();
+  if (!data) throw new Error('Bulutta yedek yok.');
+  return data;
+}
+
+export interface CloudBackup {
+  key: string; // backup | backup-prev | backup:YYYY-MM-DD | backup:keep:<zaman>
+  at: string;
+  items: number;
+  sessions: number;
+  bytes: number;
+}
+
+export async function listCloudBackups(): Promise<CloudBackup[]> {
+  const res = await call('/api/backups');
+  if (!res?.ok) throw new Error(res ? `Yedek listesi alınamadı (${res.status}).` : 'Worker bağlı değil.');
   return res.json();
 }
 
