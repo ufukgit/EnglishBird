@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 6: health
+# Biçim için content/EXPANSION.md
+
+## health
+= Spor salonuna üye olmak | Yeni üye | Spor salonu resepsiyonisti | Aylık üyelik al ve çalışma saatlerini öğren | soru sorma, ödeme, netleştirme
+- none | A1 | quick | Olay yok; resepsiyonist fiyatları gösterir | slow | enerjik | en-US
+- grey-area | A2 | quick | Aylık üyelik 12 aylık sözleşme gerektiriyor; resepsiyonist bunu sonradan söyler | normal | satıcı ağızlı | en-US
+- saying-no | B1 | quick | Resepsiyonist kişisel antrenör paketini almanı ısrarla önerir | fast | ısrarcı | en-AU
+= Hastane resepsiyonunda kayıt | Hasta | Hastane kayıt görevlisi | Adını, doğum tarihini ve adresini vererek kayıt yaptır | kişisel bilgi, harf kodlama, netleştirme
+- none | A1 | quick | Olay yok; görevli bilgileri tek tek sorar | slow | sakin | en-GB
+- misunderstanding | A2 | quick | Görevli doğum tarihini gün/ay sırasını ters yazar | normal | aceleci | en-US
+- unexpected-request | B1 | quick | Görevli acil durumda aranacak kişinin bilgilerini ve sigorta numaranı ister | normal | bürokratik | en-GB
+= Diş hekiminde muayene | Hasta | Diş hekimi | Hangi dişin ağrıdığını ve ne zaman başladığını anlat | tarif etme, açıklama, soru sorma
+- none | A1 | quick | Olay yok; diş hekimi "Does it hurt here?" diye sorar | slow | nazik | en-AU
+- misunderstanding | A2 | quick | Diş hekimi "sensitive to cold" der; ne demek olduğunu sorman gerekir | normal | profesyonel | en-GB
+- unexpected-request | B1 | quick | Diş hekimi röntgen çekmek ister ve ücretin sigortaya dahil olmadığını söyler | normal | rutin | en-US
+= Spor salonunda eğitmenden yardım | Spor salonu üyesi | Spor salonu eğitmeni | Bir aletin nasıl kullanıldığını sor | soru sorma, anlamadığını söyleme, teşekkür
+- none | A1 | quick | Olay yok; eğitmen gösterir | slow | güler yüzlü | en-AU
+- topic-drift | A2 | quick | Eğitmen protein tozundan ve kendi programından bahsetmeye başlar | normal | geveze | en-US
+- your-mistake | B1 | quick | Eğitmen aleti yanlış ayarladığını ve bel ağrısının bundan olabileceğini söyler | normal | dikkatli | en-GB
+= Kan tahlili için laboratuvar | Hasta | Laboratuvar hemşiresi | Tahlil için aç gelip gelmediğini söyle ve sonuçların ne zaman çıkacağını öğren | soru cevaplama, soru sorma, netleştirme
+- none | A1 | quick | Olay yok; hemşire kolunu ister | slow | sakin | en-US
+- your-mistake | A2 | quick | Sabah kahve içtiğini söylemeyi unutmuşsun; hemşire tahlilin etkilenebileceğini söyler | normal | profesyonel | en-GB
+- emotion | B1 | quick | İğneden korkuyorsun; hemşireye bunu söyleyip sakinleşmek için rica etmen gerekir | slow | şefkatli | en-IN
+= İlk yoga dersine katılmak | Yeni katılımcı | Yoga eğitmeni | Daha önce yoga yapmadığını ve dizinde sorun olduğunu söyle | açıklama, rica, soru sorma
+- none | A1 | quick | Olay yok; eğitmen matı gösterir | slow | huzurlu | en-AU
+- misunderstanding | A2 | quick | Eğitmen "child's pose" der; ne yapacağını anlamaz ve sorman gerekir | normal | sakin | en-US
+- cultural-trap | B1 | quick | Eğitmen derste herkesin ayakkabısız olmasını ve telefonların kapalı olmasını bekler; senin telefonun çalar | normal | huzurlu | en-GB
+= Hastanede arkadaşı ziyaret etmek | Ziyaretçi | Servis hemşiresi | Arkadaşının odasını ve ziyaret saatlerini öğren | soru sorma, netleştirme, teşekkür
+- none | A1 | quick | Olay yok; hemşire oda numarasını söyler | slow | nazik | en-GB
+- saying-no | A2 | quick | Ziyaret saati bitmiş; hemşire yarın gelmeni söyler | normal | kurallara bağlı | en-GB
+- unexpected-request | B1 | quick | Hemşire çiçekleri servise sokamayacağını ve elini dezenfekte etmeni ister | normal | titiz | en-AU
+= Hasta olduğun için buluşmayı ertelemek | Arkadaş | Buluşacağın arkadaş | Hasta olduğunu söyle ve buluşmayı başka güne ertele | açıklama, özür, plan yapma
+- none | A1 | quick | Olay yok; arkadaş geçmiş olsun der | slow | anlayışlı | en-US
+- emotion | A2 | quick | Arkadaş bu buluşmayı çok beklediği için hayal kırıklığına uğrar | normal | üzgün | en-US
+- unexpected-request | B1 | quick | Arkadaş sana çorba getirmek ister ama sen dinlenmek istiyorsun | normal | ilgili | en-GB
+= Eczanede çocuk için ateş düşürücü | Ebeveyn | Eczacı | Üç yaşındaki çocuk için ateş düşürücü al ve dozunu öğren | soru sorma, açıklama, netleştirme
+- none | A1 | quick | Olay yok; eczacı şurup verir | slow | sakin | en-GB
+- misunderstanding | A2 | quick | Eczacı dozu "five mils" olarak söyler; ölçü birimini anlaman gerekir | normal | profesyonel | en-GB
+- grey-area | B1 | deep | Eczacı ateş üç günü geçtiyse doktora gitmeni söyler; bugün ikinci gün ve tereddüt ediyorsun | normal | ciddi | en-AU
+= Grip aşısı olmak | Hasta | Eczanedeki aşı yapan sağlık görevlisi | Grip aşısı için randevunu teyit et ve sorulara cevap ver | soru cevaplama, soru sorma, netleştirme
+- none | A1 | quick | Olay yok; görevli birkaç evet-hayır sorusu sorar | slow | güler yüzlü | en-US
+- unexpected-request | A2 | quick | Görevli yumurta alerjin olup olmadığını sorar | normal | rutin | en-US
+- vague-answer | B1 | quick | Yan etki sorduğunda görevli "Some people feel a bit off" der; ne demek olduğunu netleştirmen gerekir | normal | rahat | en-GB
+= Fizyoterapistle bel ağrısı | Hasta | Fizyoterapist | Ağrının ne zaman arttığını anlat ve egzersiz planını anla | tarif etme, soru sorma, netleştirme
+- none | A2 | quick | Olay yok; fizyoterapist üç egzersiz gösterir | normal | sakin | en-AU
+- misunderstanding | B1 | deep | Fizyoterapist "three sets of ten reps" der ama sen otuz ayrı egzersiz anlarsın | normal | sabırlı | en-AU
+- your-mistake | B2 | deep | Egzersizleri iki haftadır yapmadığını itiraf etmen ve neden olmadığını açıklaman gerekir | normal | hayal kırıklığına uğramış | en-GB
+= Göz doktorunda muayene | Hasta | Göz doktoru | Ekran başında gözlerinin yorulduğunu anlat ve testlere cevap ver | tarif etme, soru cevaplama, netleştirme
+- misunderstanding | A2 | quick | Doktor "Which is clearer, one or two?" diye sorar ve fark göremiyorsun | slow | sabırlı | en-US
+- unexpected-request | B1 | quick | Doktor gözlerini büyütmek için damla damlatmak ister; araba kullanamayacağını söyler | normal | profesyonel | en-GB
+- vague-answer | B2 | deep | Doktor "slight changes" olduğunu ama endişelenecek bir şey olmadığını söyler; ne demek olduğunu öğrenmek istersin | normal | aceleci | en-US
+= Diyetisyenle beslenme planı | Danışan | Diyetisyen | Günlük yeme alışkanlıklarını anlat ve gerçekçi bir plan iste | açıklama, öneri isteme, itiraz
+- none | A2 | quick | Olay yok; diyetisyen günlük öğünlerini sorar | normal | destekleyici | en-GB
+- cultural-trap | B1 | deep | Diyetisyen ekmeği tamamen bırakmanı ister; Türk mutfağında bunun neden zor olduğunu anlatman gerekir | normal | katı | en-US
+- difficult-person | B2 | deep | Diyetisyen pahalı takviyeler satmaya çalışır | normal | ikna edici | en-US
+= Online doktor görüşmesi | Hasta | Video görüşmedeki doktor | Boğaz ağrını anlat ve reçete iste | tarif etme, açıklama, rica
+- misunderstanding | A2 | quick | Görüntü donuyor ve doktor sorularını tekrar etmek zorunda kalıyor | normal | sabırlı | en-IN
+- saying-no | B1 | quick | Doktor antibiyotik yazmayı reddeder ve virüs olduğunu düşünür | normal | kararlı | en-GB
+- interruption | B2 | deep | Doktor görüşmenin ortasında başka bir hastadan acil çağrı alır ve hızlıca toparlamak ister | fast | koşuşturan | en-US
+= Spor sırasında burkulan bilek | Sakatlanan oyuncu | Takımdaki ilk yardım bilen arkadaş | Ağrıyı tarif et ve hastaneye gitmen gerekip gerekmediğine karar verin | tarif etme, karar verme, rica
+- none | A2 | quick | Olay yok; arkadaş buz koyar | normal | sakin | en-AU
+- topic-drift | B1 | quick | Arkadaş kendi sakatlık hikâyesini anlatmaya başlar | normal | geveze | en-AU
+- grey-area | B2 | deep | Bilek şişiyor ama hareket ettirebiliyorsun; arkadaş "Just walk it off" der | normal | rahat | en-US
+= Reçete yenileme için aile hekimi resepsiyonu | Hasta | Aile hekimi muayenehanesi resepsiyonisti | Biten ilacının reçetesini yeniletmek için ne yapman gerektiğini öğren | rica, açıklama, netleştirme
+- none | A2 | quick | Olay yok; resepsiyonist formu verir | normal | rutin | en-GB
+- vague-answer | B1 | quick | Resepsiyonist "It takes a couple of working days" der; hafta sonu ilaçsız kalıp kalmayacağını sorman gerekir | normal | ilgisiz | en-GB
+- saying-no | B2 | deep | Resepsiyonist kontrol randevusu olmadan reçete yenilenmeyeceğini, randevunun da üç hafta sonra olduğunu söyler | normal | bürokratik | en-GB
+= Randevuya geç kalmak | Hasta | Klinik resepsiyonisti | On beş dakika geç kaldığın randevuyu kurtarmaya çalış | özür, açıklama, pazarlık
+- none | A2 | quick | Olay yok; resepsiyonist doktorun bekleyebileceğini söyler | normal | anlayışlı | en-US
+- saying-no | B1 | quick | Randevun iptal edilmiş; yenisi gelecek hafta | normal | kurallara bağlı | en-US
+- grey-area | B2 | deep | Resepsiyonist geç kalma ücreti alınacağını söyler; trafikteki kaza nedeniyle istisna istemen gerekir | normal | katı | en-US
+= Alerji testi yaptırmak | Hasta | Alerji uzmanı | Bahar aylarındaki belirtilerini anlat ve test sürecini öğren | tarif etme, soru sorma, netleştirme
+- misunderstanding | A2 | quick | Uzman "hay fever" der; ateşle ilgili sandığın için açıklama istemen gerekir | normal | sabırlı | en-GB
+- unexpected-request | B1 | quick | Uzman testten bir hafta önce alerji ilacını bırakmanı ister | normal | profesyonel | en-GB
+- grey-area | B2 | deep | Test sonuçları kedi alerjisi gösteriyor ve sen kedini çok seviyorsun; uzmanla seçenekleri konuşman gerekir | slow | anlayışlı | en-AU
+= Hastanede dosya karışıklığı | Hasta | Hemşire | Sana başka birinin ilacının verilmek üzere olduğunu fark et ve durdur | itiraz, netleştirme, ısrar
+- misunderstanding | A2 | quick | Hemşire seni aynı soyadlı başka bir hastayla karıştırır | normal | aceleci | en-US
+- interruption | B1 | quick | Sen açıklarken başka bir hasta hemşireyi çağırır ve hemşire gitmek üzere | fast | koşuşturan | en-GB
+- difficult-person | B2 | deep | Hemşire sistemin doğru olduğunu söyleyip seni dinlemek istemez | fast | savunmacı | en-US
+= Sağlık sigortası kartının geçmemesi | Hasta | Klinik fatura görevlisi | Kartın sistemde görünmediği durumda muayeneyi ödemeden çöz | açıklama, sorun bildirme, ısrar
+- misunderstanding | A2 | quick | Görevli kart numarasını yanlış girmiş | normal | dikkatli | en-US
+- vague-answer | B1 | deep | Görevli sigorta şirketini araman gerektiğini söyler ama ne soracağını bilmiyorsun | normal | ilgisiz | en-US
+- plan-breaks | B2 | deep | Muayene ücretini şimdi ödemen ve sonra geri istemen gerekiyor; ücret beklediğinden çok yüksek | normal | bürokratik | en-US
+= Terapistle ilk seans | Danışan | Psikolojik danışman | Yurt dışına taşındıktan sonra yaşadığın yalnızlığı anlat | duygu ifade etme, açıklama, soru sorma
+- emotion | B1 | deep | Anlatırken ağlamaya başlarsın; terapist acele etmeden beklemeni söyler | slow | şefkatli | en-US
+- cultural-trap | B2 | deep | Terapist aile hakkında çok doğrudan sorular sorar; bazı konuları neden konuşmak istemediğini açıklaman gerekir | normal | meraklı | en-GB
+- vague-answer | C1 | deep | Terapist sorularına soru ile cevap verir; ondan somut yöntemler istemen gerekir | slow | sakin | en-AU
+= Ameliyat öncesi riskleri konuşmak | Hasta | Cerrah | Ameliyatın risklerini, iyileşme süresini ve alternatifleri sor | soru sorma, netleştirme, karar verme
+- misunderstanding | B1 | deep | Cerrah "minimally invasive" der; ne anlama geldiğini sorman gerekir | normal | profesyonel | en-GB
+- interruption | B2 | deep | Cerrahın çağrı cihazı çalar ve görüşmeyi aceleyle bitirmeye çalışır | fast | aceleci | en-US
+- grey-area | C1 | deep | Cerrah ameliyatı önerir ama fizik tedavinin de işe yarayabileceğini kabul eder; kararı vermek için doğru soruları sorman gerekir | normal | dengeli | en-GB
+= İkinci görüş istemek | Hasta | Yeni bir uzman doktor | Önceki doktorun teşhisini anlat ve bağımsız görüş iste | açıklama, soru sorma, şüphe dile getirme
+- your-mistake | B1 | deep | Önceki tahlil sonuçlarını yanında getirmeyi unutmuşsun | normal | sabırlı | en-AU
+- topic-drift | B2 | deep | Doktor önceki doktoru eleştirmeye başlar; sen sadece kendi durumunu öğrenmek istiyorsun | normal | fikirli | en-GB
+- difficult-person | C1 | deep | Doktor ikinci görüş istemene alınır ve "If you don't trust doctors..." diye başlar | fast | alıngan | en-US
+= Kronik hastalığı olan arkadaşa destek olmak | Arkadaş | Yeni teşhis almış arkadaş | Arkadaşını dinle ve ona nasıl yardım edebileceğini sor | empati, soru sorma, destek
+- emotion | B1 | deep | Arkadaş öfkelidir ve "Everyone keeps telling me to stay positive" der | normal | öfkeli | en-US
+- grey-area | B2 | deep | Arkadaş tedaviyi bırakıp alternatif yöntemlere geçmek istediğini söyler | slow | kararsız | en-GB
+- topic-drift | C1 | deep | Arkadaş hastalıktan hiç bahsetmek istemez ve sürekli konuyu değiştirir; onu zorlamadan desteğini hissettirmen gerekir | normal | kaçınan | en-AU
+= Sigortadan tedavi onayı almak | Sigortalı | Sağlık sigortası temsilcisi | MR çekimi için ön onay al | açıklama, belge, ısrar
+- vague-answer | B1 | deep | Temsilci onayın "pending review" olduğunu söyler ama ne kadar süreceğini bilmiyor | normal | ezberden konuşan | en-IN
+- saying-no | B2 | deep | Temsilci önce fizik tedavi denenmeden MR'ın onaylanmayacağını söyler | normal | kurumsal | en-US
+- difficult-person | C1 | deep | Temsilci doktorunun yazdığı formu eksik bulur ama neyin eksik olduğunu açıklamaz | fast | bürokratik | en-US
+= Uyku sorunu için doktora gitmek | Hasta | Aile hekimi | Uyku sorununu anlat; ilaç istemediğini ve başka çözüm aradığını söyle | tarif etme, tercih belirtme, soru sorma
+- misunderstanding | B1 | deep | Doktor senin ilaç istediğini sanıp reçete yazmaya başlar | normal | aceleci | en-GB
+- topic-drift | B2 | deep | Doktor kahve, alkol ve ekran süresi hakkında uzun bir ders vermeye başlar | normal | öğüt veren | en-GB
+- grey-area | C1 | deep | Doktor kısa süreli uyku ilacının riskini küçümser; kendi kararını gerekçeleriyle savunman gerekir | normal | kendinden emin | en-US
+= Tükenmişlik için doktordan rapor istemek | Çalışan hasta | Aile hekimi | İş stresinin sağlığını etkilediğini anlat ve birkaç günlük rapor iste | açıklama, duygu ifade etme, rica
+- emotion | B1 | deep | Anlatırken sesin titrer ve doktor nazikçe başka belirtileri sorar | slow | şefkatli | en-GB
+- vague-answer | B2 | deep | Doktor rapor yerine "a phased return" öneriyor ama ne demek olduğunu açıklamıyor | normal | kaçamak | en-GB
+- grey-area | C1 | deep | Doktor raporda "stress" yazmasının işverenle sorun yaratabileceğini söyler; ne yazılacağını birlikte karar vermeniz gerekir | normal | dürüst | en-AU
+= Yaşlı annenin durumunu doktora anlatmak | Hasta yakını | Annenin aile hekimi | Annenin unutkanlığının arttığını anlat ve test iste | açıklama, endişe ifade etme, ısrar
+- emotion | B1 | deep | Annen de odada ve senin söylediklerine kırılır | slow | gergin | en-GB
+- interruption | B2 | deep | Annen sürekli araya girip her şeyin yolunda olduğunu söyler | normal | inkâr eden | en-US
+- difficult-person | C1 | deep | Doktor belirtileri "normal ageing" diye geçiştirir; somut örneklerle ikna etmen gerekir | normal | küçümseyen | en-GB
+= Hastane faturasına itiraz | Hasta | Hastane fatura departmanı uzmanı | Faturadaki yapılmamış işlemleri ve yüksek kalemleri sorgula | itiraz, kanıt sunma, pazarlık
+- misunderstanding | B2 | deep | Faturada sana yapılmamış bir röntgen var; uzman kodun başka bir işlemi de kapsadığını söyler | normal | rutin | en-US
+- grey-area | C1 | deep | Uzman faturayı düşüremeyeceğini ama peşin ödersen %30 indirim yapabileceğini söyler | normal | pazarlıkçı | en-US
+- vague-answer | C1 | deep | Uzman kalem kalem döküm istemeni "That's a separate request" diyerek ertelemek ister | fast | bürokratik | en-US
+= Ciddi bir teşhisi anlamak | Hasta | Uzman doktor | Doktorun açıkladığı teşhisi, tedavi seçeneklerini ve sonraki adımları tam olarak anla | soru sorma, anlamadığını söyleme, özetleme
+- emotion | B2 | deep | Haberi duyduğunda konsantre olamıyorsun; doktordan yavaşlamasını ve yazılı bilgi vermesini istemen gerekir | slow | şefkatli | en-GB
+- misunderstanding | C1 | deep | Doktor tıbbi terimlerle konuşur; anladığını kendi kelimelerinle özetleyip kontrol ettirmen gerekir | normal | profesyonel | en-US
+- interruption | C1 | deep | Görüşmeye katılan akrabanın soruları doktoru sürekli başka konulara götürür; görüşmeyi senin önceliklerine çekmen gerekir | normal | sabırlı | en-AU
+= Tıbbi hata şüphesini bildirmek | Hasta | Hastane hasta hakları sorumlusu | Yanlış dozla verilen ilacı resmi olarak bildir ve ne yapılacağını öğren | şikâyet, açıklama, haklarını savunma
+- vague-answer | B2 | deep | Sorumlu "We take this very seriously" der ama somut bir süreç anlatmaz | normal | kurumsal | en-GB
+- difficult-person | C1 | deep | Sorumlu hatanın hemşireden değil senin yanlış bilgi vermenden kaynaklanmış olabileceğini ima eder | normal | savunmacı | en-US
+- emotion | C1 | deep | Hata yüzünden bir gece hastanede kaldın ve hâlâ öfkelisin; öfkeni yapıcı bir talebe dönüştürmen gerekir | fast | sakinleştirici | en-AU

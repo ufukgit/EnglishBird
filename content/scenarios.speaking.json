@@ -10888,5 +10888,2144 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-005-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonuna üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Spor salonu resepsiyonisti",
+  "goal": "Aylık üyelik al ve çalışma saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; resepsiyonist fiyatları gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "enerjik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-005-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonuna üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Spor salonu resepsiyonisti",
+  "goal": "Aylık üyelik al ve çalışma saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Aylık üyelik 12 aylık sözleşme gerektiriyor; resepsiyonist bunu sonradan söyler",
+  "twistType": "grey-area",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-005-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonuna üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Spor salonu resepsiyonisti",
+  "goal": "Aylık üyelik al ve çalışma saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Resepsiyonist kişisel antrenör paketini almanı ısrarla önerir",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-006-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane resepsiyonunda kayıt",
+  "userRole": "Hasta",
+  "aiRole": "Hastane kayıt görevlisi",
+  "goal": "Adını, doğum tarihini ve adresini vererek kayıt yaptır",
+  "functions": [
+   "kişisel bilgi",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli bilgileri tek tek sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-006-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane resepsiyonunda kayıt",
+  "userRole": "Hasta",
+  "aiRole": "Hastane kayıt görevlisi",
+  "goal": "Adını, doğum tarihini ve adresini vererek kayıt yaptır",
+  "functions": [
+   "kişisel bilgi",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Görevli doğum tarihini gün/ay sırasını ters yazar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-006-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane resepsiyonunda kayıt",
+  "userRole": "Hasta",
+  "aiRole": "Hastane kayıt görevlisi",
+  "goal": "Adını, doğum tarihini ve adresini vererek kayıt yaptır",
+  "functions": [
+   "kişisel bilgi",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Görevli acil durumda aranacak kişinin bilgilerini ve sigorta numaranı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-007-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diş hekiminde muayene",
+  "userRole": "Hasta",
+  "aiRole": "Diş hekimi",
+  "goal": "Hangi dişin ağrıdığını ve ne zaman başladığını anlat",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; diş hekimi \"Does it hurt here?\" diye sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-007-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diş hekiminde muayene",
+  "userRole": "Hasta",
+  "aiRole": "Diş hekimi",
+  "goal": "Hangi dişin ağrıdığını ve ne zaman başladığını anlat",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Diş hekimi \"sensitive to cold\" der; ne demek olduğunu sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-007-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diş hekiminde muayene",
+  "userRole": "Hasta",
+  "aiRole": "Diş hekimi",
+  "goal": "Hangi dişin ağrıdığını ve ne zaman başladığını anlat",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Diş hekimi röntgen çekmek ister ve ücretin sigortaya dahil olmadığını söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-008-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonunda eğitmenden yardım",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Spor salonu eğitmeni",
+  "goal": "Bir aletin nasıl kullanıldığını sor",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; eğitmen gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-008-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonunda eğitmenden yardım",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Spor salonu eğitmeni",
+  "goal": "Bir aletin nasıl kullanıldığını sor",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "teşekkür"
+  ],
+  "twist": "Eğitmen protein tozundan ve kendi programından bahsetmeye başlar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-008-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor salonunda eğitmenden yardım",
+  "userRole": "Spor salonu üyesi",
+  "aiRole": "Spor salonu eğitmeni",
+  "goal": "Bir aletin nasıl kullanıldığını sor",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "teşekkür"
+  ],
+  "twist": "Eğitmen aleti yanlış ayarladığını ve bel ağrısının bundan olabileceğini söyler",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-009-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kan tahlili için laboratuvar",
+  "userRole": "Hasta",
+  "aiRole": "Laboratuvar hemşiresi",
+  "goal": "Tahlil için aç gelip gelmediğini söyle ve sonuçların ne zaman çıkacağını öğren",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; hemşire kolunu ister",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-009-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kan tahlili için laboratuvar",
+  "userRole": "Hasta",
+  "aiRole": "Laboratuvar hemşiresi",
+  "goal": "Tahlil için aç gelip gelmediğini söyle ve sonuçların ne zaman çıkacağını öğren",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Sabah kahve içtiğini söylemeyi unutmuşsun; hemşire tahlilin etkilenebileceğini söyler",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-009-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kan tahlili için laboratuvar",
+  "userRole": "Hasta",
+  "aiRole": "Laboratuvar hemşiresi",
+  "goal": "Tahlil için aç gelip gelmediğini söyle ve sonuçların ne zaman çıkacağını öğren",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "İğneden korkuyorsun; hemşireye bunu söyleyip sakinleşmek için rica etmen gerekir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-010-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İlk yoga dersine katılmak",
+  "userRole": "Yeni katılımcı",
+  "aiRole": "Yoga eğitmeni",
+  "goal": "Daha önce yoga yapmadığını ve dizinde sorun olduğunu söyle",
+  "functions": [
+   "açıklama",
+   "rica",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; eğitmen matı gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "huzurlu",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-010-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İlk yoga dersine katılmak",
+  "userRole": "Yeni katılımcı",
+  "aiRole": "Yoga eğitmeni",
+  "goal": "Daha önce yoga yapmadığını ve dizinde sorun olduğunu söyle",
+  "functions": [
+   "açıklama",
+   "rica",
+   "soru sorma"
+  ],
+  "twist": "Eğitmen \"child's pose\" der; ne yapacağını anlamaz ve sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-010-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İlk yoga dersine katılmak",
+  "userRole": "Yeni katılımcı",
+  "aiRole": "Yoga eğitmeni",
+  "goal": "Daha önce yoga yapmadığını ve dizinde sorun olduğunu söyle",
+  "functions": [
+   "açıklama",
+   "rica",
+   "soru sorma"
+  ],
+  "twist": "Eğitmen derste herkesin ayakkabısız olmasını ve telefonların kapalı olmasını bekler; senin telefonun çalar",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "huzurlu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-011-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede arkadaşı ziyaret etmek",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Servis hemşiresi",
+  "goal": "Arkadaşının odasını ve ziyaret saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; hemşire oda numarasını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-011-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede arkadaşı ziyaret etmek",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Servis hemşiresi",
+  "goal": "Arkadaşının odasını ve ziyaret saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Ziyaret saati bitmiş; hemşire yarın gelmeni söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-011-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede arkadaşı ziyaret etmek",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Servis hemşiresi",
+  "goal": "Arkadaşının odasını ve ziyaret saatlerini öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "teşekkür"
+  ],
+  "twist": "Hemşire çiçekleri servise sokamayacağını ve elini dezenfekte etmeni ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-012-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hasta olduğun için buluşmayı ertelemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Buluşacağın arkadaş",
+  "goal": "Hasta olduğunu söyle ve buluşmayı başka güne ertele",
+  "functions": [
+   "açıklama",
+   "özür",
+   "plan yapma"
+  ],
+  "twist": "Olay yok; arkadaş geçmiş olsun der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-012-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hasta olduğun için buluşmayı ertelemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Buluşacağın arkadaş",
+  "goal": "Hasta olduğunu söyle ve buluşmayı başka güne ertele",
+  "functions": [
+   "açıklama",
+   "özür",
+   "plan yapma"
+  ],
+  "twist": "Arkadaş bu buluşmayı çok beklediği için hayal kırıklığına uğrar",
+  "twistType": "emotion",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "üzgün",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-012-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hasta olduğun için buluşmayı ertelemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Buluşacağın arkadaş",
+  "goal": "Hasta olduğunu söyle ve buluşmayı başka güne ertele",
+  "functions": [
+   "açıklama",
+   "özür",
+   "plan yapma"
+  ],
+  "twist": "Arkadaş sana çorba getirmek ister ama sen dinlenmek istiyorsun",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgili",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-013-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Eczanede çocuk için ateş düşürücü",
+  "userRole": "Ebeveyn",
+  "aiRole": "Eczacı",
+  "goal": "Üç yaşındaki çocuk için ateş düşürücü al ve dozunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; eczacı şurup verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-013-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Eczanede çocuk için ateş düşürücü",
+  "userRole": "Ebeveyn",
+  "aiRole": "Eczacı",
+  "goal": "Üç yaşındaki çocuk için ateş düşürücü al ve dozunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Eczacı dozu \"five mils\" olarak söyler; ölçü birimini anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-013-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Eczanede çocuk için ateş düşürücü",
+  "userRole": "Ebeveyn",
+  "aiRole": "Eczacı",
+  "goal": "Üç yaşındaki çocuk için ateş düşürücü al ve dozunu öğren",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Eczacı ateş üç günü geçtiyse doktora gitmeni söyler; bugün ikinci gün ve tereddüt ediyorsun",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ciddi",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-014-A1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Grip aşısı olmak",
+  "userRole": "Hasta",
+  "aiRole": "Eczanedeki aşı yapan sağlık görevlisi",
+  "goal": "Grip aşısı için randevunu teyit et ve sorulara cevap ver",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli birkaç evet-hayır sorusu sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-014-A2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Grip aşısı olmak",
+  "userRole": "Hasta",
+  "aiRole": "Eczanedeki aşı yapan sağlık görevlisi",
+  "goal": "Grip aşısı için randevunu teyit et ve sorulara cevap ver",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Görevli yumurta alerjin olup olmadığını sorar",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-014-B1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Grip aşısı olmak",
+  "userRole": "Hasta",
+  "aiRole": "Eczanedeki aşı yapan sağlık görevlisi",
+  "goal": "Grip aşısı için randevunu teyit et ve sorulara cevap ver",
+  "functions": [
+   "soru cevaplama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Yan etki sorduğunda görevli \"Some people feel a bit off\" der; ne demek olduğunu netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-015-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Fizyoterapistle bel ağrısı",
+  "userRole": "Hasta",
+  "aiRole": "Fizyoterapist",
+  "goal": "Ağrının ne zaman arttığını anlat ve egzersiz planını anla",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; fizyoterapist üç egzersiz gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-015-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Fizyoterapistle bel ağrısı",
+  "userRole": "Hasta",
+  "aiRole": "Fizyoterapist",
+  "goal": "Ağrının ne zaman arttığını anlat ve egzersiz planını anla",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Fizyoterapist \"three sets of ten reps\" der ama sen otuz ayrı egzersiz anlarsın",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-015-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Fizyoterapistle bel ağrısı",
+  "userRole": "Hasta",
+  "aiRole": "Fizyoterapist",
+  "goal": "Ağrının ne zaman arttığını anlat ve egzersiz planını anla",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Egzersizleri iki haftadır yapmadığını itiraf etmen ve neden olmadığını açıklaman gerekir",
+  "twistType": "your-mistake",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hayal kırıklığına uğramış",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-016-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Göz doktorunda muayene",
+  "userRole": "Hasta",
+  "aiRole": "Göz doktoru",
+  "goal": "Ekran başında gözlerinin yorulduğunu anlat ve testlere cevap ver",
+  "functions": [
+   "tarif etme",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Doktor \"Which is clearer, one or two?\" diye sorar ve fark göremiyorsun",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "sabırlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-016-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Göz doktorunda muayene",
+  "userRole": "Hasta",
+  "aiRole": "Göz doktoru",
+  "goal": "Ekran başında gözlerinin yorulduğunu anlat ve testlere cevap ver",
+  "functions": [
+   "tarif etme",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Doktor gözlerini büyütmek için damla damlatmak ister; araba kullanamayacağını söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-016-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Göz doktorunda muayene",
+  "userRole": "Hasta",
+  "aiRole": "Göz doktoru",
+  "goal": "Ekran başında gözlerinin yorulduğunu anlat ve testlere cevap ver",
+  "functions": [
+   "tarif etme",
+   "soru cevaplama",
+   "netleştirme"
+  ],
+  "twist": "Doktor \"slight changes\" olduğunu ama endişelenecek bir şey olmadığını söyler; ne demek olduğunu öğrenmek istersin",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-017-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diyetisyenle beslenme planı",
+  "userRole": "Danışan",
+  "aiRole": "Diyetisyen",
+  "goal": "Günlük yeme alışkanlıklarını anlat ve gerçekçi bir plan iste",
+  "functions": [
+   "açıklama",
+   "öneri isteme",
+   "itiraz"
+  ],
+  "twist": "Olay yok; diyetisyen günlük öğünlerini sorar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "destekleyici",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-017-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diyetisyenle beslenme planı",
+  "userRole": "Danışan",
+  "aiRole": "Diyetisyen",
+  "goal": "Günlük yeme alışkanlıklarını anlat ve gerçekçi bir plan iste",
+  "functions": [
+   "açıklama",
+   "öneri isteme",
+   "itiraz"
+  ],
+  "twist": "Diyetisyen ekmeği tamamen bırakmanı ister; Türk mutfağında bunun neden zor olduğunu anlatman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-017-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Diyetisyenle beslenme planı",
+  "userRole": "Danışan",
+  "aiRole": "Diyetisyen",
+  "goal": "Günlük yeme alışkanlıklarını anlat ve gerçekçi bir plan iste",
+  "functions": [
+   "açıklama",
+   "öneri isteme",
+   "itiraz"
+  ],
+  "twist": "Diyetisyen pahalı takviyeler satmaya çalışır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-018-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Online doktor görüşmesi",
+  "userRole": "Hasta",
+  "aiRole": "Video görüşmedeki doktor",
+  "goal": "Boğaz ağrını anlat ve reçete iste",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Görüntü donuyor ve doktor sorularını tekrar etmek zorunda kalıyor",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-018-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Online doktor görüşmesi",
+  "userRole": "Hasta",
+  "aiRole": "Video görüşmedeki doktor",
+  "goal": "Boğaz ağrını anlat ve reçete iste",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Doktor antibiyotik yazmayı reddeder ve virüs olduğunu düşünür",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-018-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Online doktor görüşmesi",
+  "userRole": "Hasta",
+  "aiRole": "Video görüşmedeki doktor",
+  "goal": "Boğaz ağrını anlat ve reçete iste",
+  "functions": [
+   "tarif etme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Doktor görüşmenin ortasında başka bir hastadan acil çağrı alır ve hızlıca toparlamak ister",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-019-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor sırasında burkulan bilek",
+  "userRole": "Sakatlanan oyuncu",
+  "aiRole": "Takımdaki ilk yardım bilen arkadaş",
+  "goal": "Ağrıyı tarif et ve hastaneye gitmen gerekip gerekmediğine karar verin",
+  "functions": [
+   "tarif etme",
+   "karar verme",
+   "rica"
+  ],
+  "twist": "Olay yok; arkadaş buz koyar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-019-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor sırasında burkulan bilek",
+  "userRole": "Sakatlanan oyuncu",
+  "aiRole": "Takımdaki ilk yardım bilen arkadaş",
+  "goal": "Ağrıyı tarif et ve hastaneye gitmen gerekip gerekmediğine karar verin",
+  "functions": [
+   "tarif etme",
+   "karar verme",
+   "rica"
+  ],
+  "twist": "Arkadaş kendi sakatlık hikâyesini anlatmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-019-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Spor sırasında burkulan bilek",
+  "userRole": "Sakatlanan oyuncu",
+  "aiRole": "Takımdaki ilk yardım bilen arkadaş",
+  "goal": "Ağrıyı tarif et ve hastaneye gitmen gerekip gerekmediğine karar verin",
+  "functions": [
+   "tarif etme",
+   "karar verme",
+   "rica"
+  ],
+  "twist": "Bilek şişiyor ama hareket ettirebiliyorsun; arkadaş \"Just walk it off\" der",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-020-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Reçete yenileme için aile hekimi resepsiyonu",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi muayenehanesi resepsiyonisti",
+  "goal": "Biten ilacının reçetesini yeniletmek için ne yapman gerektiğini öğren",
+  "functions": [
+   "rica",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; resepsiyonist formu verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-020-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Reçete yenileme için aile hekimi resepsiyonu",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi muayenehanesi resepsiyonisti",
+  "goal": "Biten ilacının reçetesini yeniletmek için ne yapman gerektiğini öğren",
+  "functions": [
+   "rica",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Resepsiyonist \"It takes a couple of working days\" der; hafta sonu ilaçsız kalıp kalmayacağını sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-020-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Reçete yenileme için aile hekimi resepsiyonu",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi muayenehanesi resepsiyonisti",
+  "goal": "Biten ilacının reçetesini yeniletmek için ne yapman gerektiğini öğren",
+  "functions": [
+   "rica",
+   "açıklama",
+   "netleştirme"
+  ],
+  "twist": "Resepsiyonist kontrol randevusu olmadan reçete yenilenmeyeceğini, randevunun da üç hafta sonra olduğunu söyler",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-021-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Randevuya geç kalmak",
+  "userRole": "Hasta",
+  "aiRole": "Klinik resepsiyonisti",
+  "goal": "On beş dakika geç kaldığın randevuyu kurtarmaya çalış",
+  "functions": [
+   "özür",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; resepsiyonist doktorun bekleyebileceğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-021-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Randevuya geç kalmak",
+  "userRole": "Hasta",
+  "aiRole": "Klinik resepsiyonisti",
+  "goal": "On beş dakika geç kaldığın randevuyu kurtarmaya çalış",
+  "functions": [
+   "özür",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Randevun iptal edilmiş; yenisi gelecek hafta",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-021-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Randevuya geç kalmak",
+  "userRole": "Hasta",
+  "aiRole": "Klinik resepsiyonisti",
+  "goal": "On beş dakika geç kaldığın randevuyu kurtarmaya çalış",
+  "functions": [
+   "özür",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Resepsiyonist geç kalma ücreti alınacağını söyler; trafikteki kaza nedeniyle istisna istemen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-022-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Alerji testi yaptırmak",
+  "userRole": "Hasta",
+  "aiRole": "Alerji uzmanı",
+  "goal": "Bahar aylarındaki belirtilerini anlat ve test sürecini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Uzman \"hay fever\" der; ateşle ilgili sandığın için açıklama istemen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-022-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Alerji testi yaptırmak",
+  "userRole": "Hasta",
+  "aiRole": "Alerji uzmanı",
+  "goal": "Bahar aylarındaki belirtilerini anlat ve test sürecini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Uzman testten bir hafta önce alerji ilacını bırakmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-022-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Alerji testi yaptırmak",
+  "userRole": "Hasta",
+  "aiRole": "Alerji uzmanı",
+  "goal": "Bahar aylarındaki belirtilerini anlat ve test sürecini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Test sonuçları kedi alerjisi gösteriyor ve sen kedini çok seviyorsun; uzmanla seçenekleri konuşman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "anlayışlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-023-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede dosya karışıklığı",
+  "userRole": "Hasta",
+  "aiRole": "Hemşire",
+  "goal": "Sana başka birinin ilacının verilmek üzere olduğunu fark et ve durdur",
+  "functions": [
+   "itiraz",
+   "netleştirme",
+   "ısrar"
+  ],
+  "twist": "Hemşire seni aynı soyadlı başka bir hastayla karıştırır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-023-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede dosya karışıklığı",
+  "userRole": "Hasta",
+  "aiRole": "Hemşire",
+  "goal": "Sana başka birinin ilacının verilmek üzere olduğunu fark et ve durdur",
+  "functions": [
+   "itiraz",
+   "netleştirme",
+   "ısrar"
+  ],
+  "twist": "Sen açıklarken başka bir hasta hemşireyi çağırır ve hemşire gitmek üzere",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-023-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastanede dosya karışıklığı",
+  "userRole": "Hasta",
+  "aiRole": "Hemşire",
+  "goal": "Sana başka birinin ilacının verilmek üzere olduğunu fark et ve durdur",
+  "functions": [
+   "itiraz",
+   "netleştirme",
+   "ısrar"
+  ],
+  "twist": "Hemşire sistemin doğru olduğunu söyleyip seni dinlemek istemez",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-024-A2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sağlık sigortası kartının geçmemesi",
+  "userRole": "Hasta",
+  "aiRole": "Klinik fatura görevlisi",
+  "goal": "Kartın sistemde görünmediği durumda muayeneyi ödemeden çöz",
+  "functions": [
+   "açıklama",
+   "sorun bildirme",
+   "ısrar"
+  ],
+  "twist": "Görevli kart numarasını yanlış girmiş",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-HLT-024-B1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sağlık sigortası kartının geçmemesi",
+  "userRole": "Hasta",
+  "aiRole": "Klinik fatura görevlisi",
+  "goal": "Kartın sistemde görünmediği durumda muayeneyi ödemeden çöz",
+  "functions": [
+   "açıklama",
+   "sorun bildirme",
+   "ısrar"
+  ],
+  "twist": "Görevli sigorta şirketini araman gerektiğini söyler ama ne soracağını bilmiyorsun",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-024-B2-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sağlık sigortası kartının geçmemesi",
+  "userRole": "Hasta",
+  "aiRole": "Klinik fatura görevlisi",
+  "goal": "Kartın sistemde görünmediği durumda muayeneyi ödemeden çöz",
+  "functions": [
+   "açıklama",
+   "sorun bildirme",
+   "ısrar"
+  ],
+  "twist": "Muayene ücretini şimdi ödemen ve sonra geri istemen gerekiyor; ücret beklediğinden çok yüksek",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-025-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Terapistle ilk seans",
+  "userRole": "Danışan",
+  "aiRole": "Psikolojik danışman",
+  "goal": "Yurt dışına taşındıktan sonra yaşadığın yalnızlığı anlat",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Anlatırken ağlamaya başlarsın; terapist acele etmeden beklemeni söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-025-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Terapistle ilk seans",
+  "userRole": "Danışan",
+  "aiRole": "Psikolojik danışman",
+  "goal": "Yurt dışına taşındıktan sonra yaşadığın yalnızlığı anlat",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Terapist aile hakkında çok doğrudan sorular sorar; bazı konuları neden konuşmak istemediğini açıklaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-025-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Terapistle ilk seans",
+  "userRole": "Danışan",
+  "aiRole": "Psikolojik danışman",
+  "goal": "Yurt dışına taşındıktan sonra yaşadığın yalnızlığı anlat",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "soru sorma"
+  ],
+  "twist": "Terapist sorularına soru ile cevap verir; ondan somut yöntemler istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-026-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ameliyat öncesi riskleri konuşmak",
+  "userRole": "Hasta",
+  "aiRole": "Cerrah",
+  "goal": "Ameliyatın risklerini, iyileşme süresini ve alternatifleri sor",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Cerrah \"minimally invasive\" der; ne anlama geldiğini sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-026-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ameliyat öncesi riskleri konuşmak",
+  "userRole": "Hasta",
+  "aiRole": "Cerrah",
+  "goal": "Ameliyatın risklerini, iyileşme süresini ve alternatifleri sor",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Cerrahın çağrı cihazı çalar ve görüşmeyi aceleyle bitirmeye çalışır",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-026-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ameliyat öncesi riskleri konuşmak",
+  "userRole": "Hasta",
+  "aiRole": "Cerrah",
+  "goal": "Ameliyatın risklerini, iyileşme süresini ve alternatifleri sor",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Cerrah ameliyatı önerir ama fizik tedavinin de işe yarayabileceğini kabul eder; kararı vermek için doğru soruları sorman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dengeli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-027-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İkinci görüş istemek",
+  "userRole": "Hasta",
+  "aiRole": "Yeni bir uzman doktor",
+  "goal": "Önceki doktorun teşhisini anlat ve bağımsız görüş iste",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "şüphe dile getirme"
+  ],
+  "twist": "Önceki tahlil sonuçlarını yanında getirmeyi unutmuşsun",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-027-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İkinci görüş istemek",
+  "userRole": "Hasta",
+  "aiRole": "Yeni bir uzman doktor",
+  "goal": "Önceki doktorun teşhisini anlat ve bağımsız görüş iste",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "şüphe dile getirme"
+  ],
+  "twist": "Doktor önceki doktoru eleştirmeye başlar; sen sadece kendi durumunu öğrenmek istiyorsun",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-027-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "İkinci görüş istemek",
+  "userRole": "Hasta",
+  "aiRole": "Yeni bir uzman doktor",
+  "goal": "Önceki doktorun teşhisini anlat ve bağımsız görüş iste",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "şüphe dile getirme"
+  ],
+  "twist": "Doktor ikinci görüş istemene alınır ve \"If you don't trust doctors...\" diye başlar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "alıngan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-028-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kronik hastalığı olan arkadaşa destek olmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni teşhis almış arkadaş",
+  "goal": "Arkadaşını dinle ve ona nasıl yardım edebileceğini sor",
+  "functions": [
+   "empati",
+   "soru sorma",
+   "destek"
+  ],
+  "twist": "Arkadaş öfkelidir ve \"Everyone keeps telling me to stay positive\" der",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-028-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kronik hastalığı olan arkadaşa destek olmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni teşhis almış arkadaş",
+  "goal": "Arkadaşını dinle ve ona nasıl yardım edebileceğini sor",
+  "functions": [
+   "empati",
+   "soru sorma",
+   "destek"
+  ],
+  "twist": "Arkadaş tedaviyi bırakıp alternatif yöntemlere geçmek istediğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-028-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Kronik hastalığı olan arkadaşa destek olmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni teşhis almış arkadaş",
+  "goal": "Arkadaşını dinle ve ona nasıl yardım edebileceğini sor",
+  "functions": [
+   "empati",
+   "soru sorma",
+   "destek"
+  ],
+  "twist": "Arkadaş hastalıktan hiç bahsetmek istemez ve sürekli konuyu değiştirir; onu zorlamadan desteğini hissettirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçınan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-029-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sigortadan tedavi onayı almak",
+  "userRole": "Sigortalı",
+  "aiRole": "Sağlık sigortası temsilcisi",
+  "goal": "MR çekimi için ön onay al",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci onayın \"pending review\" olduğunu söyler ama ne kadar süreceğini bilmiyor",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-029-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sigortadan tedavi onayı almak",
+  "userRole": "Sigortalı",
+  "aiRole": "Sağlık sigortası temsilcisi",
+  "goal": "MR çekimi için ön onay al",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci önce fizik tedavi denenmeden MR'ın onaylanmayacağını söyler",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-029-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Sigortadan tedavi onayı almak",
+  "userRole": "Sigortalı",
+  "aiRole": "Sağlık sigortası temsilcisi",
+  "goal": "MR çekimi için ön onay al",
+  "functions": [
+   "açıklama",
+   "belge",
+   "ısrar"
+  ],
+  "twist": "Temsilci doktorunun yazdığı formu eksik bulur ama neyin eksik olduğunu açıklamaz",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-030-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Uyku sorunu için doktora gitmek",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "Uyku sorununu anlat; ilaç istemediğini ve başka çözüm aradığını söyle",
+  "functions": [
+   "tarif etme",
+   "tercih belirtme",
+   "soru sorma"
+  ],
+  "twist": "Doktor senin ilaç istediğini sanıp reçete yazmaya başlar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-030-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Uyku sorunu için doktora gitmek",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "Uyku sorununu anlat; ilaç istemediğini ve başka çözüm aradığını söyle",
+  "functions": [
+   "tarif etme",
+   "tercih belirtme",
+   "soru sorma"
+  ],
+  "twist": "Doktor kahve, alkol ve ekran süresi hakkında uzun bir ders vermeye başlar",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "öğüt veren",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-030-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Uyku sorunu için doktora gitmek",
+  "userRole": "Hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "Uyku sorununu anlat; ilaç istemediğini ve başka çözüm aradığını söyle",
+  "functions": [
+   "tarif etme",
+   "tercih belirtme",
+   "soru sorma"
+  ],
+  "twist": "Doktor kısa süreli uyku ilacının riskini küçümser; kendi kararını gerekçeleriyle savunman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-031-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tükenmişlik için doktordan rapor istemek",
+  "userRole": "Çalışan hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "İş stresinin sağlığını etkilediğini anlat ve birkaç günlük rapor iste",
+  "functions": [
+   "açıklama",
+   "duygu ifade etme",
+   "rica"
+  ],
+  "twist": "Anlatırken sesin titrer ve doktor nazikçe başka belirtileri sorar",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-031-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tükenmişlik için doktordan rapor istemek",
+  "userRole": "Çalışan hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "İş stresinin sağlığını etkilediğini anlat ve birkaç günlük rapor iste",
+  "functions": [
+   "açıklama",
+   "duygu ifade etme",
+   "rica"
+  ],
+  "twist": "Doktor rapor yerine \"a phased return\" öneriyor ama ne demek olduğunu açıklamıyor",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-031-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tükenmişlik için doktordan rapor istemek",
+  "userRole": "Çalışan hasta",
+  "aiRole": "Aile hekimi",
+  "goal": "İş stresinin sağlığını etkilediğini anlat ve birkaç günlük rapor iste",
+  "functions": [
+   "açıklama",
+   "duygu ifade etme",
+   "rica"
+  ],
+  "twist": "Doktor raporda \"stress\" yazmasının işverenle sorun yaratabileceğini söyler; ne yazılacağını birlikte karar vermeniz gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-032-B1-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Yaşlı annenin durumunu doktora anlatmak",
+  "userRole": "Hasta yakını",
+  "aiRole": "Annenin aile hekimi",
+  "goal": "Annenin unutkanlığının arttığını anlat ve test iste",
+  "functions": [
+   "açıklama",
+   "endişe ifade etme",
+   "ısrar"
+  ],
+  "twist": "Annen de odada ve senin söylediklerine kırılır",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "gergin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-032-B2-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Yaşlı annenin durumunu doktora anlatmak",
+  "userRole": "Hasta yakını",
+  "aiRole": "Annenin aile hekimi",
+  "goal": "Annenin unutkanlığının arttığını anlat ve test iste",
+  "functions": [
+   "açıklama",
+   "endişe ifade etme",
+   "ısrar"
+  ],
+  "twist": "Annen sürekli araya girip her şeyin yolunda olduğunu söyler",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "inkâr eden",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-032-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Yaşlı annenin durumunu doktora anlatmak",
+  "userRole": "Hasta yakını",
+  "aiRole": "Annenin aile hekimi",
+  "goal": "Annenin unutkanlığının arttığını anlat ve test iste",
+  "functions": [
+   "açıklama",
+   "endişe ifade etme",
+   "ısrar"
+  ],
+  "twist": "Doktor belirtileri \"normal ageing\" diye geçiştirir; somut örneklerle ikna etmen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "küçümseyen",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-033-B2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane faturasına itiraz",
+  "userRole": "Hasta",
+  "aiRole": "Hastane fatura departmanı uzmanı",
+  "goal": "Faturadaki yapılmamış işlemleri ve yüksek kalemleri sorgula",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Faturada sana yapılmamış bir röntgen var; uzman kodun başka bir işlemi de kapsadığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-033-C1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane faturasına itiraz",
+  "userRole": "Hasta",
+  "aiRole": "Hastane fatura departmanı uzmanı",
+  "goal": "Faturadaki yapılmamış işlemleri ve yüksek kalemleri sorgula",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Uzman faturayı düşüremeyeceğini ama peşin ödersen %30 indirim yapabileceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-033-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Hastane faturasına itiraz",
+  "userRole": "Hasta",
+  "aiRole": "Hastane fatura departmanı uzmanı",
+  "goal": "Faturadaki yapılmamış işlemleri ve yüksek kalemleri sorgula",
+  "functions": [
+   "itiraz",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Uzman kalem kalem döküm istemeni \"That's a separate request\" diyerek ertelemek ister",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-034-B2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ciddi bir teşhisi anlamak",
+  "userRole": "Hasta",
+  "aiRole": "Uzman doktor",
+  "goal": "Doktorun açıkladığı teşhisi, tedavi seçeneklerini ve sonraki adımları tam olarak anla",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "özetleme"
+  ],
+  "twist": "Haberi duyduğunda konsantre olamıyorsun; doktordan yavaşlamasını ve yazılı bilgi vermesini istemen gerekir",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-034-C1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ciddi bir teşhisi anlamak",
+  "userRole": "Hasta",
+  "aiRole": "Uzman doktor",
+  "goal": "Doktorun açıkladığı teşhisi, tedavi seçeneklerini ve sonraki adımları tam olarak anla",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "özetleme"
+  ],
+  "twist": "Doktor tıbbi terimlerle konuşur; anladığını kendi kelimelerinle özetleyip kontrol ettirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-034-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Ciddi bir teşhisi anlamak",
+  "userRole": "Hasta",
+  "aiRole": "Uzman doktor",
+  "goal": "Doktorun açıkladığı teşhisi, tedavi seçeneklerini ve sonraki adımları tam olarak anla",
+  "functions": [
+   "soru sorma",
+   "anlamadığını söyleme",
+   "özetleme"
+  ],
+  "twist": "Görüşmeye katılan akrabanın soruları doktoru sürekli başka konulara götürür; görüşmeyi senin önceliklerine çekmen gerekir",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-035-B2-a",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tıbbi hata şüphesini bildirmek",
+  "userRole": "Hasta",
+  "aiRole": "Hastane hasta hakları sorumlusu",
+  "goal": "Yanlış dozla verilen ilacı resmi olarak bildir ve ne yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "haklarını savunma"
+  ],
+  "twist": "Sorumlu \"We take this very seriously\" der ama somut bir süreç anlatmaz",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-035-C1-b",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tıbbi hata şüphesini bildirmek",
+  "userRole": "Hasta",
+  "aiRole": "Hastane hasta hakları sorumlusu",
+  "goal": "Yanlış dozla verilen ilacı resmi olarak bildir ve ne yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "haklarını savunma"
+  ],
+  "twist": "Sorumlu hatanın hemşireden değil senin yanlış bilgi vermenden kaynaklanmış olabileceğini ima eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-HLT-035-C1-c",
+  "modality": "speaking",
+  "domain": "health",
+  "situation": "Tıbbi hata şüphesini bildirmek",
+  "userRole": "Hasta",
+  "aiRole": "Hastane hasta hakları sorumlusu",
+  "goal": "Yanlış dozla verilen ilacı resmi olarak bildir ve ne yapılacağını öğren",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "haklarını savunma"
+  ],
+  "twist": "Hata yüzünden bir gece hastanede kaldın ve hâlâ öfkelisin; öfkeni yapıcı bir talebe dönüştürmen gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "sakinleştirici",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]
