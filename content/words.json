@@ -12678,5 +12678,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-flatmate",
+  "text": "flatmate",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ev arkadaşı",
+  "examples": [
+   "My flatmate is really tidy.",
+   "I'm looking for a flatmate."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni ev arkadaşı aradığını söyle.",
+    "en": "I'm looking for a new flatmate."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-housemate",
+  "text": "housemate",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ev arkadaşı (büyük ev)",
+  "examples": [
+   "I live with four housemates.",
+   "One of my housemates cooks every night."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına üç ev arkadaşıyla yaşadığını söyle.",
+    "en": "I live with three housemates."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-chores",
+  "text": "chores",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ev işleri",
+  "examples": [
+   "Let's split the chores.",
+   "I hate doing chores."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına ev işlerini paylaşmayı öner.",
+    "en": "Shall we split the chores?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-vacuum",
+  "text": "vacuum",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "süpürmek (elektrik süpürgesi)",
+  "examples": [
+   "I need to vacuum the living room.",
+   "Can you vacuum the stairs?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşından salonu süpürmesini rica et.",
+    "en": "Could you vacuum the living room?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-mop",
+  "text": "mop",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "paspaslamak",
+  "examples": [
+   "I've just mopped the floor.",
+   "Careful, I've just mopped."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına yerin ıslak olduğunu, yeni paspasladığını söyle.",
+    "en": "Careful, I've just mopped the floor."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dust",
+  "text": "dust",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "toz almak",
+  "examples": [
+   "I need to dust the shelves.",
+   "When did you last dust?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına rafların tozunu alacağını söyle.",
+    "en": "I'll dust the shelves."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hang-out-the-washing",
+  "text": "hang out the washing",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "çamaşır asmak",
+  "examples": [
+   "Can you hang out the washing?",
+   "It's sunny, let's hang out the washing."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına güneşli olduğu için çamaşırları dışarı asmayı öner.",
+    "en": "It's sunny. Let's hang out the washing."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-iron",
+  "text": "iron",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ütülemek",
+  "examples": [
+   "I need to iron my shirt.",
+   "Have you got an iron?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Otel resepsiyonuna ütü isteyip isteyemeyeceğini sor.",
+    "en": "Could I borrow an iron, please?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-fold",
+  "text": "fold",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "katlamak",
+  "examples": [
+   "Can you fold the towels?",
+   "I hate folding clothes."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşından havluları katlamasını rica et.",
+    "en": "Could you fold the towels?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-make-the-bed",
+  "text": "make the bed",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "yatağı toplamak",
+  "examples": [
+   "I never make my bed.",
+   "Make your bed before you go."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çocuğuna yatağını toplamasını söyle.",
+    "en": "Make your bed, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-put-away",
+  "text": "put away",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "yerine kaldırmak",
+  "examples": [
+   "Put your toys away.",
+   "I'll put the shopping away."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına alışverişi yerleştireceğini söyle.",
+    "en": "I'll put the shopping away."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-clear-the-table",
+  "text": "clear the table",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "sofrayı toplamak",
+  "examples": [
+   "Can you clear the table?",
+   "I'll clear the table."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çocuğuna sofrayı toplamasını söyle.",
+    "en": "Can you clear the table, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-load-the-dishwasher",
+  "text": "load the dishwasher",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "bulaşık makinesini doldurmak",
+  "examples": [
+   "I'll load the dishwasher.",
+   "Who loaded the dishwasher like this?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına bulaşık makinesini senin dolduracağını söyle.",
+    "en": "I'll load the dishwasher."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-recycling",
+  "text": "recycling",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "geri dönüşüm",
+  "examples": [
+   "The recycling goes out on Monday.",
+   "Put the bottles in the recycling."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına şişeleri geri dönüşüme atmasını söyle.",
+    "en": "The bottles go in the recycling."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-split-the-bills",
+  "text": "split the bills",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "faturaları bölüşmek",
+  "examples": [
+   "We split the bills equally.",
+   "How do you split the bills?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına faturaları eşit bölüşmeyi öner.",
+    "en": "Let's split the bills equally."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-furnished",
+  "text": "furnished",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "eşyalı",
+  "examples": [
+   "Is the flat furnished?",
+   "It comes fully furnished."
+  ],
+  "sayIt": [
+   {
+    "tr": "Emlakçıya dairenin eşyalı olup olmadığını sor.",
+    "en": "Is the flat furnished?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-studio-flat",
+  "text": "studio flat",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "stüdyo daire",
+  "examples": [
+   "I live in a studio flat.",
+   "Studio flats are cheaper."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tek odalı stüdyo dairede yaşadığını söyle.",
+    "en": "I live in a small studio flat."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-spare-room",
+  "text": "spare room",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "boş oda, misafir odası",
+  "examples": [
+   "You can stay in the spare room.",
+   "We turned the spare room into an office."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına misafir odasında kalabileceğini söyle.",
+    "en": "You can stay in our spare room."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cosy",
+  "text": "cosy",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "sıcacık, rahat",
+  "examples": [
+   "Your flat is so cosy.",
+   "It's small but cosy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evinin çok sıcak ve rahat olduğunu söyle.",
+    "en": "Your place is so cosy!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-damp",
+  "text": "damp",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "rutubetli",
+  "examples": [
+   "The bedroom is damp.",
+   "There's a damp patch on the wall."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine yatak odasının rutubetli olduğunu söyle.",
+    "en": "The bedroom's really damp."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-mould",
+  "text": "mould",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "küf",
+  "examples": [
+   "There's mould in the bathroom.",
+   "Mould is bad for your health."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine banyoda küf olduğunu söyle.",
+    "en": "There's mould in the bathroom."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-freezing",
+  "text": "freezing",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "buz gibi",
+  "examples": [
+   "It's freezing in here.",
+   "My hands are freezing."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına içerinin buz gibi olduğunu söyle.",
+    "en": "It's freezing in here!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-radiator",
+  "text": "radiator",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "kalorifer peteği",
+  "examples": [
+   "The radiator isn't working.",
+   "Put your gloves on the radiator."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine peteğin ısınmadığını söyle.",
+    "en": "The radiator in my room isn't heating up."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-boiler",
+  "text": "boiler",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "kombi",
+  "examples": [
+   "The boiler has broken down.",
+   "Can you check the boiler?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine kombinin bozulduğunu söyle.",
+    "en": "The boiler's broken. There's no hot water."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-power-cut",
+  "text": "power cut",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "elektrik kesintisi",
+  "examples": [
+   "There was a power cut last night.",
+   "Is it a power cut?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşuna elektriğin onlarda da kesik olup olmadığını sor.",
+    "en": "Is it a power cut, or just us?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-light-bulb",
+  "text": "light bulb",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "ampul",
+  "examples": [
+   "The light bulb's gone.",
+   "Can you change the light bulb?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına mutfak ampulünün yandığını söyle.",
+    "en": "The kitchen light bulb's gone."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-socket",
+  "text": "socket",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "priz",
+  "examples": [
+   "Is there a socket near the bed?",
+   "The socket isn't working."
+  ],
+  "sayIt": [
+   {
+    "tr": "Otelciye yatağın yanında priz olup olmadığını sor.",
+    "en": "Is there a socket near the bed?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-blocked-sink",
+  "text": "blocked sink",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "tıkalı lavabo",
+  "examples": [
+   "The sink's blocked.",
+   "I unblocked the sink."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine mutfak lavabosunun tıkalı olduğunu söyle.",
+    "en": "The kitchen sink's blocked."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dripping-tap",
+  "text": "dripping tap",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "damlatan musluk",
+  "examples": [
+   "The tap keeps dripping.",
+   "A dripping tap wastes water."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine banyodaki musluğun damlattığını söyle.",
+    "en": "The bathroom tap keeps dripping."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-handyman",
+  "text": "handyman",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "tamirci (ev)",
+  "examples": [
+   "We need a handyman.",
+   "Do you know a good handyman?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşuna iyi bir tamirci tanıyıp tanımadığını sor.",
+    "en": "Do you know a good handyman?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-diy",
+  "text": "DIY",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "kendin yap (tamir, tadilat)",
+  "examples": [
+   "I'm hopeless at DIY.",
+   "We did all the DIY ourselves."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tamir işlerinde berbat olduğunu söyle.",
+    "en": "I'm useless at DIY."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-put-up",
+  "text": "put up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "(duvara) asmak, takmak",
+  "examples": [
+   "Can you help me put up these shelves?",
+   "We put up some pictures."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından raf takmana yardım etmesini iste.",
+    "en": "Could you help me put up some shelves?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-flat-pack-furniture",
+  "text": "flat-pack furniture",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "kurulum gerektiren mobilya",
+  "examples": [
+   "I spent all day building flat-pack furniture.",
+   "Flat-pack furniture is cheap."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kurulumlu mobilya kurmanın saatler sürdüğünü söyle.",
+    "en": "Building flat-pack furniture took me hours."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-redecorate",
+  "text": "redecorate",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "evi yeniden boyamak, düzenlemek",
+  "examples": [
+   "We're redecorating the kitchen.",
+   "I'd love to redecorate."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mutfağı yeniden düzenlediğinizi söyle.",
+    "en": "We're redecorating the kitchen."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-doorbell",
+  "text": "doorbell",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "kapı zili",
+  "examples": [
+   "The doorbell doesn't work.",
+   "Did the doorbell just ring?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kuryeye zilin çalışmadığını, kapıyı çalmasını söyle.",
+    "en": "The doorbell doesn't work, so just knock."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-intercom",
+  "text": "intercom",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "diyafon",
+  "examples": [
+   "Press the intercom.",
+   "I can't hear you on the intercom."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kuryeye diyafona basmasını söyle.",
+    "en": "Just press the intercom for flat 4."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-buzz-in",
+  "text": "buzz in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "(diyafonla) kapıyı açmak",
+  "examples": [
+   "I'll buzz you in.",
+   "Can you buzz me in?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına diyafondan kapıyı açacağını söyle.",
+    "en": "I'll buzz you in."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-housewarming",
+  "text": "housewarming",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "eve taşınma partisi",
+  "examples": [
+   "We're having a housewarming party.",
+   "I brought a housewarming gift."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşını cumartesi eve taşınma partisine davet et.",
+    "en": "We're having a housewarming on Saturday. Can you come?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-make-yourself-at-home",
+  "text": "make yourself at home",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "evinde gibi hisset",
+  "examples": [
+   "Come in, make yourself at home.",
+   "Please, make yourselves at home."
+  ],
+  "sayIt": [
+   {
+    "tr": "Misafirine içeri buyurmasını ve rahat etmesini söyle.",
+    "en": "Come in! Make yourself at home."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-feel-free",
+  "text": "feel free",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "çekinme",
+  "examples": [
+   "Feel free to use the kitchen.",
+   "Feel free to call me."
+  ],
+  "sayIt": [
+   {
+    "tr": "Misafirine mutfağı rahatça kullanabileceğini söyle.",
+    "en": "Feel free to use anything in the kitchen."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-your-shoes-off",
+  "text": "take your shoes off",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "ayakkabını çıkar",
+  "examples": [
+   "Do I need to take my shoes off?",
+   "Please take your shoes off."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine ayakkabını çıkarman gerekip gerekmediğini sor.",
+    "en": "Should I take my shoes off?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cupboard",
+  "text": "cupboard",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "dolap (mutfak)",
+  "examples": [
+   "The cups are in the cupboard.",
+   "This cupboard is full."
+  ],
+  "sayIt": [
+   {
+    "tr": "Misafirine bardakların dolapta olduğunu söyle.",
+    "en": "The glasses are in the cupboard above the sink."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-drawer",
+  "text": "drawer",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "çekmece",
+  "examples": [
+   "It's in the top drawer.",
+   "This drawer is stuck."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına makasın üst çekmecede olduğunu söyle.",
+    "en": "The scissors are in the top drawer."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-shelf",
+  "text": "shelf",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "home"
+  ],
+  "tr": "raf",
+  "examples": [
+   "Put it on the top shelf.",
+   "The shelf is falling down."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına kitabı rafa koymasını söyle.",
+    "en": "Can you put it back on the shelf?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-balcony",
+  "text": "balcony",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "balkon",
+  "examples": [
+   "We have breakfast on the balcony.",
+   "Does the flat have a balcony?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Emlakçıya dairenin balkonu olup olmadığını sor.",
+    "en": "Does the flat have a balcony?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-water-the-plants",
+  "text": "water the plants",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "çiçekleri sulamak",
+  "examples": [
+   "Can you water the plants while I'm away?",
+   "I forgot to water the plants."
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşundan sen yokken çiçekleri sulamasını rica et.",
+    "en": "Could you water my plants while I'm away?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pet",
+  "text": "pet",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "home"
+  ],
+  "tr": "evcil hayvan",
+  "examples": [
+   "Are pets allowed?",
+   "Do you have any pets?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine evcil hayvana izin olup olmadığını sor.",
+    "en": "Are pets allowed in the flat?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-feed-the-cat",
+  "text": "feed the cat",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "kediyi beslemek",
+  "examples": [
+   "Can you feed the cat?",
+   "Did you feed the cat?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşundan hafta sonu kediyi beslemesini rica et.",
+    "en": "Could you feed the cat this weekend?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-thin-walls",
+  "text": "thin walls",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ince duvarlar",
+  "examples": [
+   "The walls are really thin.",
+   "You can hear everything; the walls are thin."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına duvarların ince olduğunu, her şeyin duyulduğunu söyle.",
+    "en": "The walls are so thin, you can hear everything."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-smoke-alarm",
+  "text": "smoke alarm",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "duman alarmı",
+  "examples": [
+   "The smoke alarm keeps going off.",
+   "Test the smoke alarm."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine duman alarmının sürekli öttüğünü söyle.",
+    "en": "The smoke alarm keeps going off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bin-day",
+  "text": "bin day",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "çöp toplama günü",
+  "examples": [
+   "It's bin day tomorrow.",
+   "I forgot it was bin day."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına yarın çöp günü olduğunu hatırlat.",
+    "en": "Don't forget, it's bin day tomorrow."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-neighbourhood",
+  "text": "neighbourhood",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "mahalle",
+  "examples": [
+   "It's a quiet neighbourhood.",
+   "How's the neighbourhood?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Emlakçıya mahallenin nasıl olduğunu sor.",
+    "en": "What's the neighbourhood like?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-house-rules",
+  "text": "house rules",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "ev kuralları",
+  "examples": [
+   "What are the house rules?",
+   "No shoes inside; that's a house rule."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni ev arkadaşına ev kurallarını sor.",
+    "en": "Are there any house rules I should know about?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-turns",
+  "text": "take turns",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "home"
+  ],
+  "tr": "sırayla yapmak",
+  "examples": [
+   "Let's take turns cooking.",
+   "We take turns cleaning the bathroom."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına yemeği sırayla yapmayı öner.",
+    "en": "Let's take turns cooking."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fridge",
+  "text": "fridge",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "home"
+  ],
+  "tr": "buzdolabı",
+  "examples": [
+   "Put it in the fridge.",
+   "The fridge is empty."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına sütü buzdolabına koymasını söyle.",
+    "en": "Can you put the milk back in the fridge?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-defrost",
+  "text": "defrost",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "buzunu çözmek",
+  "examples": [
+   "Take the chicken out to defrost.",
+   "The freezer needs defrosting."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına tavuğu buzdan çıkarmasını hatırlat.",
+    "en": "Can you take the chicken out to defrost?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-air-the-room",
+  "text": "air the room",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "odayı havalandırmak",
+  "examples": [
+   "Open the window to air the room.",
+   "I air the bedroom every morning."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına odayı havalandırmak için camı açmasını söyle.",
+    "en": "Open the window and air the room."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-settle-in",
+  "text": "settle in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "home"
+  ],
+  "tr": "alışmak (yeni yere)",
+  "examples": [
+   "Have you settled in yet?",
+   "It took me a while to settle in."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni taşınan komşuna alışıp alışmadığını sor.",
+    "en": "Have you settled in okay?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

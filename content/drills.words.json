@@ -2549,6 +2549,1978 @@
    }
   ]
  },
+ "w-flatmate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ev arkadaşının bulaşıkları hiç yıkamadığını söyle.",
+    "en": "My flatmate never does the washing-up."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's my flatmate.",
+    "bad": "She's my house friend.",
+    "whyTr": "Ev arkadaşı = flatmate (AmE roommate)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My ___ is moving out.",
+    "options": [
+     "flatmate",
+     "housefriend",
+     "roommater"
+    ],
+    "answer": "flatmate",
+    "whyTr": "Flatmate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My home friend is messy.",
+    "right": "My flatmate is messy.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-housemate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ev arkadaşlarınla haftada bir birlikte yemek yaptığınızı söyle.",
+    "en": "My housemates and I cook together once a week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I get on well with my housemates.",
+    "bad": "I get well with my housemates.",
+    "whyTr": "Get on with."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I share a house with four ___.",
+    "options": [
+     "housemates",
+     "homemates",
+     "housefriends"
+    ],
+    "answer": "housemates",
+    "whyTr": "Housemates."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My house friends are nice.",
+    "right": "My housemates are nice.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-chores": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına bu hafta ev işlerinin sende olduğunu söyle.",
+    "en": "I'll do the chores this week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll do the chores.",
+    "bad": "I'll make the chores.",
+    "whyTr": "Do the chores."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We share the household ___.",
+    "options": [
+     "chores",
+     "works",
+     "jobs house"
+    ],
+    "answer": "chores",
+    "whyTr": "Chores."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I make house works on Sunday.",
+    "right": "I do the chores on Sundays.",
+    "whyTr": "Do."
+   }
+  ]
+ },
+ "w-vacuum": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına süpürgenin bozulduğunu söyle.",
+    "en": "The vacuum cleaner's broken."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll vacuum later.",
+    "bad": "I'll sweep with electric later.",
+    "whyTr": "Süpürmek = vacuum (BrE hoover)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ the carpet?",
+    "options": [
+     "vacuum",
+     "sweep electric",
+     "clean up"
+    ],
+    "answer": "vacuum",
+    "whyTr": "Vacuum."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will broom the carpet.",
+    "right": "I'll vacuum the carpet.",
+    "whyTr": "Halı: vacuum."
+   }
+  ]
+ },
+ "w-mop": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına mutfağı paspaslamasını rica et.",
+    "en": "Could you mop the kitchen floor?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The floor's just been mopped.",
+    "bad": "The floor's just been wiped wet.",
+    "whyTr": "Paspas = mop."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't walk there, I've just ___ it.",
+    "options": [
+     "mopped",
+     "moped",
+     "wiped up"
+    ],
+    "answer": "mopped",
+    "whyTr": "Mopped."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I cleaned the floor with paspas.",
+    "right": "I mopped the floor.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-dust": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına televizyonun tozunu almasını söyle.",
+    "en": "Could you dust the TV?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need to dust.",
+    "bad": "I need to take the dust.",
+    "whyTr": "Toz almak = dust."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "When did you last ___ in here?",
+    "options": [
+     "dust",
+     "clean dust",
+     "wipe dust"
+    ],
+    "answer": "dust",
+    "whyTr": "Dust (fiil)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took the dust of the shelves.",
+    "right": "I dusted the shelves.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-hang-out-the-washing": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına yağmur başlamadan çamaşırları içeri almasını söyle.",
+    "en": "Can you bring the washing in before it rains?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll hang the washing out.",
+    "bad": "I'll hang the washing up outside.",
+    "whyTr": "Hang out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you hang ___ the washing?",
+    "options": [
+     "out",
+     "up",
+     "on"
+    ],
+    "answer": "out",
+    "whyTr": "Hang out the washing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll hang the clothes to outside.",
+    "right": "I'll hang the washing out.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-iron": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına gömleğinin ütülenmesi gerektiğini söyle.",
+    "en": "My shirt needs ironing."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need to iron this.",
+    "bad": "I need to make iron this.",
+    "whyTr": "Ütülemek = iron."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "This shirt needs ___.",
+    "options": [
+     "ironing",
+     "ironed",
+     "iron"
+    ],
+    "answer": "ironing",
+    "whyTr": "Need + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll make ütü.",
+    "right": "I'll do the ironing.",
+    "whyTr": "Do the ironing."
+   }
+  ]
+ },
+ "w-fold": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına kurumuş çamaşırları katladığını söyle.",
+    "en": "I've folded the clean laundry."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Fold it in half.",
+    "bad": "Fold it to two.",
+    "whyTr": "Katlamak = fold."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ the towels and put them away.",
+    "options": [
+     "Fold",
+     "Bend",
+     "Close"
+    ],
+    "answer": "Fold",
+    "whyTr": "Fold."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bended the shirts.",
+    "right": "I folded the shirts.",
+    "whyTr": "Fold."
+   }
+  ]
+ },
+ "w-make-the-bed": {
+  "sayIt": [
+   {
+    "tr": "Çocuğuna kahvaltıdan önce yatağını toplamasını söyle.",
+    "en": "Make your bed before breakfast."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've made the bed.",
+    "bad": "I've collected the bed.",
+    "whyTr": "Yatak toplamak = make the bed."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please ___ your bed.",
+    "options": [
+     "make",
+     "do",
+     "collect"
+    ],
+    "answer": "make",
+    "whyTr": "Make the bed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I collect my bed every morning.",
+    "right": "I make my bed every morning.",
+    "whyTr": "Make."
+   }
+  ]
+ },
+ "w-put-away": {
+  "sayIt": [
+   {
+    "tr": "Çocuğuna oyuncaklarını yerine kaldırmasını söyle.",
+    "en": "Put your toys away, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll put it away.",
+    "bad": "I'll put it its place.",
+    "whyTr": "Kaldırmak = put away."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put your clothes ___.",
+    "options": [
+     "away",
+     "out",
+     "off"
+    ],
+    "answer": "away",
+    "whyTr": "Put away."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put it to its place.",
+    "right": "Put it away.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-clear-the-table": {
+  "sayIt": [
+   {
+    "tr": "Misafirine sofrayı toplamasına gerek olmadığını söyle.",
+    "en": "Don't worry about clearing the table."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll clear the table.",
+    "bad": "I'll collect the table.",
+    "whyTr": "Sofra toplamak = clear the table."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can someone ___ the table?",
+    "options": [
+     "clear",
+     "collect",
+     "clean out"
+    ],
+    "answer": "clear",
+    "whyTr": "Clear the table."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll collect the table.",
+    "right": "I'll clear the table.",
+    "whyTr": "Clear."
+   }
+  ]
+ },
+ "w-load-the-dishwasher": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına bulaşık makinesini boşaltmasını rica et.",
+    "en": "Could you empty the dishwasher?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll load the dishwasher.",
+    "bad": "I'll fill the dish machine.",
+    "whyTr": "Doldurmak = load; boşaltmak = empty/unload."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ the dishwasher?",
+    "options": [
+     "load",
+     "fill up in",
+     "put"
+    ],
+    "answer": "load",
+    "whyTr": "Load."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll put dishes to the machine.",
+    "right": "I'll load the dishwasher.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-recycling": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına plastikleri geri dönüşüme ayırmasını hatırlat.",
+    "en": "Remember to put the plastic in the recycling."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That goes in the recycling.",
+    "bad": "That goes in the recycle.",
+    "whyTr": "Recycling (isim)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Glass goes in the ___.",
+    "options": [
+     "recycling",
+     "recycle",
+     "recycled"
+    ],
+    "answer": "recycling",
+    "whyTr": "Recycling."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put it to the recycle.",
+    "right": "Put it in the recycling.",
+    "whyTr": "İsim: recycling."
+   }
+  ]
+ },
+ "w-split-the-bills": {
+  "sayIt": [
+   {
+    "tr": "Yeni ev arkadaşına faturaları nasıl bölüştüğünüzü açıkla.",
+    "en": "We split the bills three ways."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We split everything fifty-fifty.",
+    "bad": "We divide everything half-half.",
+    "whyTr": "Yarı yarıya = fifty-fifty."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We split the bills ___.",
+    "options": [
+     "equally",
+     "equal",
+     "same"
+    ],
+    "answer": "equally",
+    "whyTr": "Zarf."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We share the bills same.",
+    "right": "We split the bills equally.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-furnished": {
+  "sayIt": [
+   {
+    "tr": "Emlakçıya eşyasız daire aradığını söyle.",
+    "en": "I'm looking for an unfurnished flat."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's fully furnished.",
+    "bad": "It's full with furniture.",
+    "whyTr": "Eşyalı = furnished."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The flat comes ___.",
+    "options": [
+     "furnished",
+     "furniture",
+     "furnishing"
+    ],
+    "answer": "furnished",
+    "whyTr": "Furnished."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is the flat with furnitures?",
+    "right": "Is the flat furnished?",
+    "whyTr": "Furniture sayılamaz."
+   }
+  ]
+ },
+ "w-studio-flat": {
+  "sayIt": [
+   {
+    "tr": "Emlakçıya stüdyo dairenin kirasını sor.",
+    "en": "How much is the rent on the studio flat?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a studio flat.",
+    "bad": "It's a one-room studio apartment flat.",
+    "whyTr": "Stüdyo = studio flat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm renting a small ___ flat.",
+    "options": [
+     "studio",
+     "one-room",
+     "single"
+    ],
+    "answer": "studio",
+    "whyTr": "Studio flat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I live in 1+0.",
+    "right": "I live in a studio flat.",
+    "whyTr": "Türk kısaltması anlaşılmaz."
+   }
+  ]
+ },
+ "w-spare-room": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına boş odayı çalışma odası yaptığını söyle.",
+    "en": "I've turned the spare room into an office."
+   }
+  ],
+  "natural": [
+   {
+    "good": "You can have the spare room.",
+    "bad": "You can have the empty room.",
+    "whyTr": "Misafir odası = spare room."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We've got a ___ room for guests.",
+    "options": [
+     "spare",
+     "free",
+     "empty"
+    ],
+    "answer": "spare",
+    "whyTr": "Spare room."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Stay in the guest room empty.",
+    "right": "You can stay in the spare room.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cosy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kafenin küçük ama sıcacık olduğunu söyle.",
+    "en": "It's tiny but really cosy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's really cosy.",
+    "bad": "It's really warm-comfortable.",
+    "whyTr": "Sıcacık = cosy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What a ___ little flat!",
+    "options": [
+     "cosy",
+     "cozily",
+     "cosiness"
+    ],
+    "answer": "cosy",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The house is very warm feeling.",
+    "right": "The house is really cosy.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-damp": {
+  "sayIt": [
+   {
+    "tr": "Emlakçıya duvardaki lekenin rutubet olup olmadığını sor.",
+    "en": "Is that patch on the wall damp?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It smells damp.",
+    "bad": "It smells wet.",
+    "whyTr": "Rutubetli = damp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The basement is cold and ___.",
+    "options": [
+     "damp",
+     "wet",
+     "humid"
+    ],
+    "answer": "damp",
+    "whyTr": "Damp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The house has humidity problem.",
+    "right": "The house is damp.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-mould": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine küfün tekrar çıktığını söyle.",
+    "en": "The mould has come back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's mould on the ceiling.",
+    "bad": "There's mushroom on the ceiling.",
+    "whyTr": "Küf = mould (AmE mold)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's black ___ in the shower.",
+    "options": [
+     "mould",
+     "mud",
+     "mole"
+    ],
+    "answer": "mould",
+    "whyTr": "Mould."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The bread has küf.",
+    "right": "The bread's gone mouldy.",
+    "whyTr": "Mouldy (sıfat)."
+   }
+  ]
+ },
+ "w-freezing": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına kaloriferi açmayı öner, buz gibi.",
+    "en": "It's freezing. Can we put the heating on?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's freezing!",
+    "bad": "It's very freezing!",
+    "whyTr": "Freezing güçlü sıfat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My feet are ___.",
+    "options": [
+     "freezing",
+     "freeze",
+     "frozen up"
+    ],
+    "answer": "freezing",
+    "whyTr": "Freezing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm very cold like ice.",
+    "right": "I'm freezing.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-radiator": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine peteğin havasının alınması gerektiğini söyle.",
+    "en": "I think the radiator needs bleeding."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The radiator's cold.",
+    "bad": "The kalorifer is cold.",
+    "whyTr": "Petek = radiator."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put your wet socks on the ___.",
+    "options": [
+     "radiator",
+     "heater pipe",
+     "boiler"
+    ],
+    "answer": "radiator",
+    "whyTr": "Radiator."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The kalorifer doesn't heat.",
+    "right": "The radiator isn't heating up.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-boiler": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine kombi tamircisinin ne zaman geleceğini sor.",
+    "en": "When is someone coming to fix the boiler?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The boiler's playing up.",
+    "bad": "The kombi is making problem.",
+    "whyTr": "Kombi = boiler."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's no hot water. It must be the ___.",
+    "options": [
+     "boiler",
+     "kettle",
+     "heater pot"
+    ],
+    "answer": "boiler",
+    "whyTr": "Boiler."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The kombi is broken.",
+    "right": "The boiler's broken.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-power-cut": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına elektrik kesintisi yüzünden mesajlarına bakamadığını söyle.",
+    "en": "Sorry, there was a power cut, so I missed your messages."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We had a power cut.",
+    "bad": "We had an electric cut.",
+    "whyTr": "Elektrik kesintisi = power cut."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The power ___ lasted two hours.",
+    "options": [
+     "cut",
+     "break",
+     "gone"
+    ],
+    "answer": "cut",
+    "whyTr": "Power cut."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The electricity is gone off.",
+    "right": "There's a power cut. / The power's gone off.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-light-bulb": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine yeni ampul alacağını söyle.",
+    "en": "I'll buy a new light bulb."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The bulb's gone.",
+    "bad": "The lamp is burned.",
+    "whyTr": "Ampul yandı = the bulb's gone."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you change the light ___?",
+    "options": [
+     "bulb",
+     "ball",
+     "lamp"
+    ],
+    "answer": "bulb",
+    "whyTr": "Light bulb."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The ampul is burned.",
+    "right": "The light bulb's gone.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-socket": {
+  "sayIt": [
+   {
+    "tr": "Kafedekine telefonunu şarj edebileceğin bir priz olup olmadığını sor.",
+    "en": "Is there a socket I could use to charge my phone?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Plug it into the socket.",
+    "bad": "Plug it into the hole.",
+    "whyTr": "Priz = socket (AmE outlet)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is there a ___ near the desk?",
+    "options": [
+     "socket",
+     "plug",
+     "pocket"
+    ],
+    "answer": "socket",
+    "whyTr": "Socket (priz) vs plug (fiş)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is there a plug in the wall?",
+    "right": "Is there a socket?",
+    "whyTr": "Plug = fiş."
+   }
+  ]
+ },
+ "w-blocked-sink": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine lavabonun suyu gitmediğini söyle.",
+    "en": "The sink's blocked. The water won't go down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The sink's blocked again.",
+    "bad": "The sink's closed again.",
+    "whyTr": "Tıkalı = blocked."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The bathroom sink is ___.",
+    "options": [
+     "blocked",
+     "closed",
+     "stopped up"
+    ],
+    "answer": "blocked",
+    "whyTr": "Blocked."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The sink is plugged closed.",
+    "right": "The sink's blocked.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dripping-tap": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına musluğun damlama sesinden uyuyamadığını söyle.",
+    "en": "I couldn't sleep because of the dripping tap."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The tap's dripping.",
+    "bad": "The tap's dropping.",
+    "whyTr": "Damlamak = drip."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The kitchen tap keeps ___.",
+    "options": [
+     "dripping",
+     "dropping",
+     "leaking out"
+    ],
+    "answer": "dripping",
+    "whyTr": "Drip."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The tap is dropping water.",
+    "right": "The tap's dripping.",
+    "whyTr": "Drip."
+   }
+  ]
+ },
+ "w-handyman": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine tamirciyi senin bulup bulamayacağını sor.",
+    "en": "Can I find a handyman myself?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We got a handyman in.",
+    "bad": "We brought a fix man.",
+    "whyTr": "Tamirci (ev) = handyman."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I called a ___ to fix the door.",
+    "options": [
+     "handyman",
+     "fixer",
+     "repairer man"
+    ],
+    "answer": "handyman",
+    "whyTr": "Handyman."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I need a repair master.",
+    "right": "I need a handyman.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-diy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hafta sonu tamir işleriyle uğraşacağını söyle.",
+    "en": "I'm doing some DIY this weekend."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I enjoy DIY.",
+    "bad": "I enjoy do-it-self.",
+    "whyTr": "Kendin yap = DIY."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm hopeless ___ DIY.",
+    "options": [
+     "at",
+     "in",
+     "with"
+    ],
+    "answer": "at",
+    "whyTr": "Hopeless at."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm bad in DIY.",
+    "right": "I'm bad at DIY.",
+    "whyTr": "At."
+   }
+  ]
+ },
+ "w-put-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına duvara bir resim asmak istediğini söyle.",
+    "en": "I want to put up a picture on that wall."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We put up the shelves.",
+    "bad": "We hung up the shelves on.",
+    "whyTr": "Takmak (raf) = put up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you help me ___ up this mirror?",
+    "options": [
+     "put",
+     "hang",
+     "set"
+    ],
+    "answer": "put",
+    "whyTr": "Put up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I attached the shelf to wall.",
+    "right": "I put up the shelf.",
+    "whyTr": "Phrasal verb."
+   }
+  ]
+ },
+ "w-flat-pack-furniture": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kurulumlu dolabın talimatlarının anlaşılmaz olduğunu söyle.",
+    "en": "The instructions for this flat-pack wardrobe make no sense."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's flat-pack.",
+    "bad": "It's self-build furniture.",
+    "whyTr": "Flat-pack."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I spent hours putting together ___ furniture.",
+    "options": [
+     "flat-pack",
+     "pack-flat",
+     "box"
+    ],
+    "answer": "flat-pack",
+    "whyTr": "Flat-pack."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made the furniture from the box.",
+    "right": "I put together some flat-pack furniture.",
+    "whyTr": "Put together."
+   }
+  ]
+ },
+ "w-redecorate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yatak odasını yeniden boyayıp düzenlemeyi düşündüğünü söyle.",
+    "en": "I'm thinking of redecorating the bedroom."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're redecorating.",
+    "bad": "We're renewing the house.",
+    "whyTr": "Redecorate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ the living room last year.",
+    "options": [
+     "redecorated",
+     "redecorate",
+     "renovated in"
+    ],
+    "answer": "redecorated",
+    "whyTr": "Geçmiş."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made renovation to kitchen.",
+    "right": "We redecorated the kitchen.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-doorbell": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına zilin çaldığını ve kapıya bakmasını söyle.",
+    "en": "That was the doorbell. Can you get it?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Someone rang the doorbell.",
+    "bad": "Someone hit the doorbell.",
+    "whyTr": "Ring the bell."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I didn't hear the ___.",
+    "options": [
+     "doorbell",
+     "door ring",
+     "bell door"
+    ],
+    "answer": "doorbell",
+    "whyTr": "Doorbell."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Someone is ringing the door.",
+    "right": "Someone's at the door.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-intercom": {
+  "sayIt": [
+   {
+    "tr": "Kuryeye diyafonun çalışmadığını, aşağı ineceğini söyle.",
+    "en": "The intercom's broken. I'll come down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Buzz the intercom.",
+    "bad": "Push the speaker door.",
+    "whyTr": "Diyafon = intercom."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Press 5 on the ___.",
+    "options": [
+     "intercom",
+     "interphone",
+     "door phone"
+    ],
+    "answer": "intercom",
+    "whyTr": "Intercom."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Ring the diyafon.",
+    "right": "Press the intercom.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-buzz-in": {
+  "sayIt": [
+   {
+    "tr": "Diyafonda arkadaşına kapıyı açtığını söyle.",
+    "en": "I've buzzed you in. Come up to the third floor."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can you buzz me in?",
+    "bad": "Can you open me the door from up?",
+    "whyTr": "Buzz in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll buzz you ___.",
+    "options": [
+     "in",
+     "up",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "Buzz in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Open the door with button for me.",
+    "right": "Can you buzz me in?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-housewarming": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eve taşınma hediyesi olarak ne götürmen gerektiğini sor.",
+    "en": "What should I bring as a housewarming present?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a housewarming party.",
+    "bad": "It's a new house party warming.",
+    "whyTr": "Housewarming."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They're having a ___ on Friday.",
+    "options": [
+     "housewarming",
+     "house party new",
+     "homewarm"
+    ],
+    "answer": "housewarming",
+    "whyTr": "Housewarming."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We'll make a new house party.",
+    "right": "We're having a housewarming.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-make-yourself-at-home": {
+  "sayIt": [
+   {
+    "tr": "Misafirlerine rahat etmelerini, evlerindeymiş gibi davranmalarını söyle.",
+    "en": "Please, make yourselves at home."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Make yourself at home.",
+    "bad": "Feel your home.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Make yourself at ___.",
+    "options": [
+     "home",
+     "house",
+     "comfort"
+    ],
+    "answer": "home",
+    "whyTr": "Make yourself at home."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Feel like at your home.",
+    "right": "Make yourself at home.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-feel-free": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına sorusu olursa çekinmeden sormasını söyle.",
+    "en": "Feel free to ask if you have any questions."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Feel free to call.",
+    "bad": "Feel free for calling.",
+    "whyTr": "Feel free to + fiil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Feel free ___ help yourself.",
+    "options": [
+     "to",
+     "for",
+     "and"
+    ],
+    "answer": "to",
+    "whyTr": "To + fiil."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't hesitate, be free to ask.",
+    "right": "Feel free to ask.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-take-your-shoes-off": {
+  "sayIt": [
+   {
+    "tr": "Misafirine ayakkabılarını çıkarmasına gerek olmadığını söyle.",
+    "en": "You don't need to take your shoes off."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take your shoes off.",
+    "bad": "Remove your shoes out.",
+    "whyTr": "Çıkarmak = take off."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please take your shoes ___.",
+    "options": [
+     "off",
+     "out",
+     "away"
+    ],
+    "answer": "off",
+    "whyTr": "Take off."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Please take out your shoes.",
+    "right": "Please take your shoes off.",
+    "whyTr": "Off."
+   }
+  ]
+ },
+ "w-cupboard": {
+  "sayIt": [
+   {
+    "tr": "Misafirine çayın üst dolapta olduğunu söyle.",
+    "en": "The tea's in the top cupboard."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's in the cupboard.",
+    "bad": "It's in the closet kitchen.",
+    "whyTr": "Mutfak dolabı = cupboard."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The plates are in the ___ by the window.",
+    "options": [
+     "cupboard",
+     "wardrobe",
+     "box"
+    ],
+    "answer": "cupboard",
+    "whyTr": "Cupboard; elbise dolabı = wardrobe."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put the cups in the wardrobe.",
+    "right": "Put the cups in the cupboard.",
+    "whyTr": "Wardrobe = gardırop."
+   }
+  ]
+ },
+ "w-drawer": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına anahtarların komodinin çekmecesinde olduğunu söyle.",
+    "en": "The keys are in the bedside drawer."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Check the drawer.",
+    "bad": "Check the pull box.",
+    "whyTr": "Çekmece = drawer."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The knives are in the top ___.",
+    "options": [
+     "drawer",
+     "draw",
+     "shelf"
+    ],
+    "answer": "drawer",
+    "whyTr": "Drawer."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Look in the draw.",
+    "right": "Look in the drawer.",
+    "whyTr": "Yazım."
+   }
+  ]
+ },
+ "w-shelf": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına rafların dolu olduğunu, yer olmadığını söyle.",
+    "en": "The shelves are full. There's no room."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's on the top shelf.",
+    "bad": "It's on the up shelf.",
+    "whyTr": "Üst raf = top shelf."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put the books on the ___.",
+    "options": [
+     "shelves",
+     "shelfs",
+     "shelve"
+    ],
+    "answer": "shelves",
+    "whyTr": "Çoğul: shelves."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The shelfs are full.",
+    "right": "The shelves are full.",
+    "whyTr": "Çoğul."
+   }
+  ]
+ },
+ "w-balcony": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına balkonda kahve içmeyi öner.",
+    "en": "Shall we have coffee on the balcony?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's sit on the balcony.",
+    "bad": "Let's sit in the balcony.",
+    "whyTr": "On the balcony."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We had dinner ___ the balcony.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm in the balcony.",
+    "right": "I'm on the balcony.",
+    "whyTr": "On."
+   }
+  ]
+ },
+ "w-water-the-plants": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çiçekleri haftada iki kez sulamasını söyle.",
+    "en": "Water the plants twice a week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I watered the plants.",
+    "bad": "I gave water to the plants.",
+    "whyTr": "Sulamak = water."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't forget to ___ the plants.",
+    "options": [
+     "water",
+     "give water",
+     "wet"
+    ],
+    "answer": "water",
+    "whyTr": "Water (fiil)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Give water to flowers.",
+    "right": "Water the plants.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-pet": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evcil hayvanının olup olmadığını sor.",
+    "en": "Have you got any pets?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "No pets allowed.",
+    "bad": "No pet animals allowed.",
+    "whyTr": "Pet."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are ___ allowed in the flat?",
+    "options": [
+     "pets",
+     "pet animals",
+     "animals pet"
+    ],
+    "answer": "pets",
+    "whyTr": "Pets."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have a home animal?",
+    "right": "Have you got any pets?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-feed-the-cat": {
+  "sayIt": [
+   {
+    "tr": "Komşuna kedinin günde iki kez mama yediğini söyle.",
+    "en": "The cat eats twice a day."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Did you feed the cat?",
+    "bad": "Did you give food the cat?",
+    "whyTr": "Beslemek = feed."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ the dog tonight?",
+    "options": [
+     "feed",
+     "food",
+     "eat"
+    ],
+    "answer": "feed",
+    "whyTr": "Feed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Give food to the cat.",
+    "right": "Feed the cat.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-thin-walls": {
+  "sayIt": [
+   {
+    "tr": "Komşuna duvarlar ince olduğu için müziği kısmasını rica et.",
+    "en": "The walls are really thin. Could you turn the music down?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The walls are paper-thin.",
+    "bad": "The walls are like paper thin.",
+    "whyTr": "Kalıp: paper-thin."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I can hear them talking; the walls are so ___.",
+    "options": [
+     "thin",
+     "narrow",
+     "light"
+    ],
+    "answer": "thin",
+    "whyTr": "Thin."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The walls are very weak, I hear everything.",
+    "right": "The walls are so thin, I can hear everything.",
+    "whyTr": "Thin."
+   }
+  ]
+ },
+ "w-smoke-alarm": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına duman alarmının pilinin bittiğini söyle.",
+    "en": "The smoke alarm battery's dead."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The smoke alarm went off.",
+    "bad": "The smoke alarm rang off.",
+    "whyTr": "Ötmek = go off."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The smoke alarm ___ off when I made toast.",
+    "options": [
+     "went",
+     "rang",
+     "made"
+    ],
+    "answer": "went",
+    "whyTr": "Go off."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The fire alarm is singing.",
+    "right": "The smoke alarm is going off.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-bin-day": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına çöp gününü kaçırdığınızı söyle.",
+    "en": "We missed bin day."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is it bin day?",
+    "bad": "Is it garbage day of bin?",
+    "whyTr": "Çöp günü = bin day."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put the bins out; it's ___ day.",
+    "options": [
+     "bin",
+     "trash",
+     "waste"
+    ],
+    "answer": "bin",
+    "whyTr": "Bin day."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Tomorrow is the garbage day.",
+    "right": "Tomorrow's bin day.",
+    "whyTr": "BrE."
+   }
+  ]
+ },
+ "w-neighbourhood": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mahallende iyi restoranlar olduğunu söyle.",
+    "en": "There are some great restaurants in my neighbourhood."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a nice neighbourhood.",
+    "bad": "It's a nice mahalle.",
+    "whyTr": "Mahalle = neighbourhood."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is it a safe ___?",
+    "options": [
+     "neighbourhood",
+     "neighbour",
+     "near"
+    ],
+    "answer": "neighbourhood",
+    "whyTr": "Neighbourhood."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My neighbour place is quiet.",
+    "right": "My neighbourhood is quiet.",
+    "whyTr": "Neighbour = komşu."
+   }
+  ]
+ },
+ "w-house-rules": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına evde sigara içilmemesinin ev kuralı olduğunu söyle.",
+    "en": "No smoking inside. That's a house rule."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Those are the house rules.",
+    "bad": "Those are the home laws.",
+    "whyTr": "Ev kuralları = house rules."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Shoes off. It's a house ___.",
+    "options": [
+     "rule",
+     "law",
+     "order"
+    ],
+    "answer": "rule",
+    "whyTr": "House rule."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The home laws are strict.",
+    "right": "The house rules are strict.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-take-turns": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına bulaşığı sırayla yıkamayı öner.",
+    "en": "Why don't we take turns doing the dishes?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's take turns.",
+    "bad": "Let's make turns.",
+    "whyTr": "Sırayla = take turns."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We take ___ driving.",
+    "options": [
+     "turns",
+     "turn",
+     "rounds"
+    ],
+    "answer": "turns",
+    "whyTr": "Take turns."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's do it with order.",
+    "right": "Let's take turns.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-fridge": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına buzdolabındaki bozulmuş yiyecekleri atacağını söyle.",
+    "en": "I'm going to throw out the old stuff in the fridge."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's in the fridge.",
+    "bad": "It's in the ice box.",
+    "whyTr": "Buzdolabı = fridge."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put the milk back in the ___.",
+    "options": [
+     "fridge",
+     "freezer",
+     "fridger"
+    ],
+    "answer": "fridge",
+    "whyTr": "Fridge; dondurucu = freezer."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put it in the ice cabinet.",
+    "right": "Put it in the fridge.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-defrost": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına eti dün akşam çözdürmeyi unuttuğunu söyle.",
+    "en": "I forgot to defrost the meat last night."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let it defrost overnight.",
+    "bad": "Let it melt the ice overnight.",
+    "whyTr": "Buz çözmek = defrost."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The chicken needs to ___ first.",
+    "options": [
+     "defrost",
+     "melt",
+     "unfreeze up"
+    ],
+    "answer": "defrost",
+    "whyTr": "Defrost."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll take the meat out to melt.",
+    "right": "I'll take the meat out to defrost.",
+    "whyTr": "Defrost."
+   }
+  ]
+ },
+ "w-air-the-room": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına yemekten sonra mutfağı havalandırmasını söyle.",
+    "en": "Can you air the kitchen after cooking?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's air the room.",
+    "bad": "Let's give air the room.",
+    "whyTr": "Havalandırmak = air (out)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Open the window to ___ the room.",
+    "options": [
+     "air",
+     "wind",
+     "breathe"
+    ],
+    "answer": "air",
+    "whyTr": "Air (fiil)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's take air to the room.",
+    "right": "Let's air the room.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-settle-in": {
+  "sayIt": [
+   {
+    "tr": "Yeni iş arkadaşına ofise alışıp alışmadığını sor.",
+    "en": "Are you settling in okay?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm settling in.",
+    "bad": "I'm getting used to the house in.",
+    "whyTr": "Alışmak = settle in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It took a few weeks to settle ___.",
+    "options": [
+     "in",
+     "down to",
+     "at"
+    ],
+    "answer": "in",
+    "whyTr": "Settle in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I got used to new house fastly.",
+    "right": "I settled in quickly.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {
