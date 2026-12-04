@@ -6,6 +6,7 @@
 // mikrofon veriyor (arada uygulama ses çaldıysa). Bu yüzden mikrofon oturum boyunca açık tutulur,
 // kayıt başına yalnızca yeni bir MediaRecorder açılır; mikrofon susmuş/bitmişse yeniden alınır.
 import { getSettings } from './db';
+import { logDiag } from './diag';
 import { stopSpeaking, type HeardResult, type TimedWord } from './voice';
 
 // Whisper'ın sessizlikte uydurduğu tipik cümleler
@@ -109,7 +110,10 @@ async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; statu
     headers: { authorization: `Bearer ${s.secret}` },
     body: form,
   });
-  if (!res.ok) return { ok: false, status: res.status, text: '', noSpeech: 1, words: [] };
+  if (!res.ok) {
+    logDiag('ses-tanima', `Whisper cevap vermedi (${res.status})`, await res.text().catch(() => ''));
+    return { ok: false, status: res.status, text: '', noSpeech: 1, words: [] };
+  }
   const j = (await res.json()) as { text?: string; noSpeech?: number; words?: TimedWord[] };
   return { ok: true, status: res.status, text: (j.text ?? '').trim(), noSpeech: j.noSpeech ?? 0, words: Array.isArray(j.words) ? j.words : [] };
 }

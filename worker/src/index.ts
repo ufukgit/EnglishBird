@@ -6,6 +6,7 @@
 //                          YouTube altyazısı döner, sorular uygulamada metinden üretilir)
 //  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV); her gün ayrı kopya (40 gün), küçülmede eskisi saklanır
 //  GET  /api/backups       Bulut yedeklerinin listesi (tarih, öğe sayısı); GET /api/backup?key=… biri
+//  GET  /api/health        Teşhis: hangi anahtarlar kurulu (değerleri değil), bugünkü seslendirme kullanımı
 //  GET  /api/push/key      VAPID genel anahtarı
 //  POST /api/push/subscribe Bildirim aboneliğini kaydeder
 //  POST /api/session-done  O günün oturumu bitti → kalan hatırlatmalar gönderilmez
@@ -81,6 +82,8 @@ export default {
           return json(await putBackup(env, await request.text()), 200, cors);
         case 'GET /api/backups':
           return json(await listBackups(env), 200, cors);
+        case 'GET /api/health':
+          return json(await health(env), 200, cors);
         case 'GET /api/push/key':
           return json({ key: (await getVapid(env)).publicKey }, 200, cors);
         case 'POST /api/push/test': {
@@ -122,6 +125,21 @@ export default {
     if (status === 404 || status === 410) await env.STORE.delete('push-sub');
   },
 } satisfies ExportedHandler<Env>;
+
+// ---------------------------------------------------------------------------
+// Teşhis: anahtarların yalnızca var/yok bilgisi; değerler asla dönmez.
+
+async function health(env: Env) {
+  const day = new Date().toISOString().slice(0, 10);
+  return {
+    ok: true,
+    keys: { groq: !!env.GROQ_API_KEY, gemini: !!env.GEMINI_API_KEY, openrouter: !!env.OPENROUTER_API_KEY },
+    models: { chat: env.GROQ_MODEL, gemini: env.GEMINI_MODEL, whisper: env.WHISPER_MODEL, tts: env.TTS_MODEL || '@cf/deepgram/aura-1' },
+    tts: { usedToday: Number((await env.STORE.get(`tts-chars:${day}`)) ?? 0), budget: Number(env.TTS_DAILY_CHARS ?? 5000) },
+    push: !!(await env.STORE.get('push-sub')),
+    origin: env.APP_ORIGIN,
+  };
+}
 
 // ---------------------------------------------------------------------------
 // Yedek. Ana kopya ("backup") her seferinde yenilenir; ayrıca:

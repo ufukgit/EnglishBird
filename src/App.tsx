@@ -12,6 +12,7 @@ import Shadow from './screens/Shadow';
 import Micro from './screens/Micro';
 import Clips from './screens/Clips';
 import FreeTalk from './screens/FreeTalk';
+import Diag from './screens/Diag';
 import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
@@ -62,6 +63,7 @@ export default function App() {
   if (hash === '#/micro') return <Micro key={hash} onExit={() => go('#/')} />;
   if (hash === '#/clips') return <Clips key={hash} onExit={() => go('#/')} />;
   if (hash === '#/talk') return <FreeTalk key={hash} onExit={() => go('#/')} />;
+  if (hash === '#/diag') return <Diag key={hash} onExit={() => go('#/library')} />;
   if (hash === '#/level') return <LevelTest key={hash} onExit={() => go('#/')} />;
   const weekMatch = /^#\/week(?:\/(-?\d+))?$/.exec(hash);
   if (weekMatch) return <Weekly key={hash} offset={weekMatch[1] ? Math.min(0, +weekMatch[1]) : 0} onExit={() => go('#/report')} />;

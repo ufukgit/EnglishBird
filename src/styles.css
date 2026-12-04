@@ -669,3 +669,15 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .clip-mark { gap: 8px; margin-top: 8px; flex-wrap: wrap; }
 .clip-mark .chip { flex: 1; justify-content: center; }
 .clip-err details { margin-top: 4px; word-break: break-word; }
+/* Teşhis */
+.diag h2 { margin: 16px 0 6px; font-size: 17px; }
+.diag-info { margin: 0; display: grid; gap: 4px; }
+.diag-info div { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px solid var(--line); padding: 4px 0; }
+.diag-info dt { color: var(--muted); }
+.diag-info dd { margin: 0; text-align: right; word-break: break-all; }
+.diag-checks, .diag-log { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 6px; }
+.diag-checks li { padding: 8px 10px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); }
+.diag-checks li.ok b { color: var(--ok); }
+.diag-checks li.bad b { color: var(--coral-dark); }
+.diag-log li { display: grid; gap: 2px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+.diag-log small { word-break: break-word; }

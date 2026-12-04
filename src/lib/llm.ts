@@ -1,6 +1,7 @@
 // Worker üzerinden LLM çağrıları. Akış (SSE) desteklenir; JSON cevabın "reply" alanı
 // gelirken parça parça okunur, böylece ilk cümle hemen seslendirilebilir.
 import { getSettings } from './db';
+import { logDiag } from './diag';
 
 export interface ChatMessage {
   role: 'system' | 'user' | 'assistant';
@@ -12,14 +13,21 @@ export type Purpose = 'turn' | 'analysis' | 'content';
 async function post(body: unknown, signal?: AbortSignal): Promise<Response> {
   const s = await getSettings();
   if (!s.workerUrl || !s.secret) throw new Error('Worker bağlı değil. Ayarlar → Worker.');
-  const res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/chat', {
-    method: 'POST',
-    headers: { authorization: `Bearer ${s.secret}`, 'content-type': 'application/json' },
-    body: JSON.stringify(body),
-    signal,
-  });
+  let res: Response;
+  try {
+    res = await fetch(s.workerUrl.replace(/\/$/, '') + '/api/chat', {
+      method: 'POST',
+      headers: { authorization: `Bearer ${s.secret}`, 'content-type': 'application/json' },
+      body: JSON.stringify(body),
+      signal,
+    });
+  } catch (e) {
+    if (!signal?.aborted) logDiag('yapay-zeka', 'Sunucuya ulaşılamadı', String(e));
+    throw e;
+  }
   if (!res.ok) {
     const t = await res.text().catch(() => '');
+    logDiag('yapay-zeka', `Yapay zekâ cevap vermedi (${res.status})`, t);
     throw new Error(res.status === 401 ? 'Worker anahtarı yanlış.' : `Yapay zekâ cevap vermedi (${res.status}). ${t.slice(0, 120)}`);
   }
   return res;

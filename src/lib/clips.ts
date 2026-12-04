@@ -2,6 +2,7 @@
 import { getMeta, getSettings, setMeta } from './db';
 import { sessionDay } from './day';
 import { chatJson } from './llm';
+import { logDiag } from './diag';
 import type { ListeningItem } from './listening';
 import type { Cefr, Domain } from './types';
 
@@ -270,7 +271,11 @@ export async function prepareFromVideo(videoId: string, start: number, end: numb
     const p = await prepareFromLines(captionLines);
     return { ...p, source: p.source === 'transcript-ai' ? 'captions' : p.source };
   }
-  if (!parts.length) return { error: [...new Set(reasons)].join(' ') || 'Video izlenemedi.', details: details.join(' | ').slice(0, 600) || undefined };
+  if (!parts.length) {
+    const error = [...new Set(reasons)].join(' ') || 'Video izlenemedi.';
+    logDiag('kesit', `${videoId}: ${error}`, details.join(' | '));
+    return { error, details: details.join(' | ').slice(0, 600) || undefined };
+  }
   if (parts.length === 1 && !captionLines.length) return parts[0];
   return mergeParts(parts, captionLines);
 }

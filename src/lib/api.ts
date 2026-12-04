@@ -1,5 +1,11 @@
 // Worker istemcisi. Worker adresi ve gizli anahtar Ayarlar'dan girilir; yoksa sessizce atlanır.
 import { exportAll, getSettings } from './db';
+import { logDiag } from './diag';
+
+/** Worker isteği (adres/anahtar yoksa null). */
+export async function workerFetch(path: string, init: RequestInit = {}): Promise<Response | null> {
+  return call(path, init);
+}
 
 async function call(path: string, init: RequestInit = {}): Promise<Response | null> {
   const s = await getSettings();
@@ -27,8 +33,14 @@ export async function notifySessionDone(day: string) {
 }
 
 export async function backupToCloud(): Promise<boolean> {
-  const res = await call('/api/backup', { method: 'PUT', body: JSON.stringify(await exportAll()) });
-  return !!res?.ok;
+  try {
+    const res = await call('/api/backup', { method: 'PUT', body: JSON.stringify(await exportAll()) });
+    if (res && !res.ok) logDiag('yedek', `Buluta yedeklenemedi (${res.status})`, await res.text().catch(() => ''));
+    return !!res?.ok;
+  } catch (e) {
+    logDiag('yedek', 'Buluta yedeklenemedi: sunucuya ulaşılamadı', String(e));
+    return false;
+  }
 }
 
 /** key: listCloudBackups'tan bir kopya; yoksa en son yedek. */
@@ -123,10 +135,16 @@ export async function fetchSpeech(body: { text: string; voice: string; lite: boo
   const timer = setTimeout(() => ctl.abort(), 8000);
   try {
     const res = await call('/api/tts', { method: 'POST', body: JSON.stringify(body), signal: ctl.signal });
-    if (!res?.ok || !(res.headers.get('content-type') ?? '').startsWith('audio/')) return null;
+    if (!res) return null;
+    if (!res.ok || !(res.headers.get('content-type') ?? '').startsWith('audio/')) {
+      const t = await res.text().catch(() => '');
+      logDiag('ses', `İnsan sesi alınamadı (${res.status}); iPhone sesine geçildi`, t);
+      return null;
+    }
     const blob = await res.blob();
     return blob.size > 100 ? { blob, source: res.headers.get('x-tts-source') ?? 'aura' } : null;
-  } catch {
+  } catch (e) {
+    logDiag('ses', ctl.signal.aborted ? 'İnsan sesi 8 sn içinde gelmedi; iPhone sesine geçildi' : 'İnsan sesi: sunucuya ulaşılamadı', String(e));
     return null;
   } finally {
     clearTimeout(timer);

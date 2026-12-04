@@ -412,3 +412,9 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
   bu metinden üretilir. Hata sebebi Türkçe (kota, video kapalı, anahtar…) ve "Ayrıntı" ile gösterilir; elle
   transkripte zorlanmaz, düğme "Tekrar dene" olur.
 - Testler: `tests/worker-clip.test.ts`, `tests/e2e-clipprep.cjs`, `tests/clips.test.ts` (zaman biçimi, birleştirme).
+
+## 26. Teşhis sayfası (Ayarlar → Diğer → 🩺 Teşhis, `#/diag`)
+- **Cihaz:** sürüm, ana ekrandan açık mı, kalıcı depolama, yerel veri boyutu, Worker adresi, ses tanıma motoru, seslendirme modu, cihazda saklı insan sesi sayısı.
+- **Testler:** Worker `GET /api/health` (anahtarların varlığı — değerleri asla dönmez —, model adları, bugünkü insan sesi kullanımı/bütçe) → kısa yapay zekâ isteği (süre + sağlayıcı) → "Test." insan sesi → bulut yedeği listesi.
+- **Son hatalar:** `src/lib/diag.ts` (localStorage `eb-diag`, son 60). Yapay zekâ, insan sesi, Whisper, yedek ve kesit hazırlama hataları buraya düşer; ses tanıma kaydındaki gerçek hatalar da eklenir. "Hepsini kopyala" ile metin olarak paylaşılır.
+- Test: `tests/e2e-diag.cjs`.

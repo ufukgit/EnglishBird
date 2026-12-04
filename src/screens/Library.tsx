@@ -436,7 +436,11 @@ function SettingsPanel({ initial }: { initial: Settings }) {
       <AsrLogView />
 
       <h2>Diğer</h2>
-      <button onClick={() => (location.hash = '#/test')}>iPhone ses testi</button>
+      <div className="row">
+        <button onClick={() => (location.hash = '#/diag')}>🩺 Teşhis</button>
+        <button onClick={() => (location.hash = '#/test')}>iPhone ses testi</button>
+      </div>
+      <p className="muted small">Bir şey çalışmazsa Teşhis'te "Testleri çalıştır"a bas ve ekran görüntüsünü at.</p>
       <p className="muted small">Sürüm {__BUILD__}</p>
     </div>
   );
