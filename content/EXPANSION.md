@@ -24,7 +24,7 @@ Zamanlanmış görev bu dosyayı izler. Kullanıcıya soru sorulmaz; her çalı�
 | `src/scenarios.speaking.10.txt` | social | ✅ |
 | `src/scenarios.speaking.11.txt` | phone | ✅ |
 | `src/scenarios.speaking.12.txt` | conflict | ✅ |
-| `src/scenarios.speaking.13.txt` | opinion | ⏳ |
+| `src/scenarios.speaking.13.txt` | opinion | ✅ |
 
 Bir dosya bitince bu tabloda ✅ yapılır. İlerleme: `node content/build.mjs` çıktısındaki "konuşma senaryosu: N".
 

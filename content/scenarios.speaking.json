@@ -25723,5 +25723,2075 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-005-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kedi mi köpek mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangi evcil hayvanı tercih ettiğini ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; arkadaş köpekleri sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-005-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kedi mi köpek mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangi evcil hayvanı tercih ettiğini ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Arkadaş çocukluğundaki köpeğini uzun uzun anlatır",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nostaljik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-005-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kedi mi köpek mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangi evcil hayvanı tercih ettiğini ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Arkadaş kedi sevenlerin \"cold people\" olduğunu söyler; şakayla karışık itiraz etmen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-006-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehirde mi köyde mi yaşamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Nerede yaşamayı tercih ettiğini ve nedenlerini anlat",
+  "functions": [
+   "tercih belirtme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Olay yok; arkadaş şehri sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-006-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehirde mi köyde mi yaşamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Nerede yaşamayı tercih ettiğini ve nedenlerini anlat",
+  "functions": [
+   "tercih belirtme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş \"Both are fine\" der; onun gerçek fikrini öğrenmek için soru sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-006-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehirde mi köyde mi yaşamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Nerede yaşamayı tercih ettiğini ve nedenlerini anlat",
+  "functions": [
+   "tercih belirtme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş köyde yaşamak istediğini ama işi yüzünden yapamadığını söyler; seçeneklerini konuşursunuz",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "düşünceli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-007-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yaz mı kış mı",
+  "userRole": "Yeni tanıdık",
+  "aiRole": "Yeni tanıdık",
+  "goal": "En sevdiğin mevsimi ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "tarif etme",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; kişi yazı sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-007-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yaz mı kış mı",
+  "userRole": "Yeni tanıdık",
+  "aiRole": "Yeni tanıdık",
+  "goal": "En sevdiğin mevsimi ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "tarif etme",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi buradaki yazın 22 derece olduğunu söyler; Türkiye'deki yazı anlatıp karşılaştırman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-007-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yaz mı kış mı",
+  "userRole": "Yeni tanıdık",
+  "aiRole": "Yeni tanıdık",
+  "goal": "En sevdiğin mevsimi ve nedenini söyle",
+  "functions": [
+   "tercih belirtme",
+   "tarif etme",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi iklim değişikliğine geçer ve fikrini sorar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ciddi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-008-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kitap mı film mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitap kulübünden arkadaş",
+  "goal": "Bir romanın filmini kitabıyla karşılaştır ve hangisini beğendiğini söyle",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Olay yok; arkadaş filmi daha çok sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-008-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kitap mı film mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitap kulübünden arkadaş",
+  "goal": "Bir romanın filmini kitabıyla karşılaştır ve hangisini beğendiğini söyle",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Filmin sonunu arkadaş henüz görmemişken anlatırsın",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-008-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Kitap mı film mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Kitap kulübünden arkadaş",
+  "goal": "Bir romanın filmini kitabıyla karşılaştır ve hangisini beğendiğini söyle",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş filmi izleyip kitabı okumayanları küçümser",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ukala",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-009-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi sporu yapmalı",
+  "userRole": "Arkadaş",
+  "aiRole": "Spora başlamak isteyen arkadaş",
+  "goal": "Arkadaşına uygun bir spor öner ve fikrini gerekçelendir",
+  "functions": [
+   "öneri",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; arkadaş yüzmeyi düşündüğünü söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hevesli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-009-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi sporu yapmalı",
+  "userRole": "Arkadaş",
+  "aiRole": "Spora başlamak isteyen arkadaş",
+  "goal": "Arkadaşına uygun bir spor öner ve fikrini gerekçelendir",
+  "functions": [
+   "öneri",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Arkadaş neyi sevdiğini bilmiyor; sorularla anlaman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-009-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi sporu yapmalı",
+  "userRole": "Arkadaş",
+  "aiRole": "Spora başlamak isteyen arkadaş",
+  "goal": "Arkadaşına uygun bir spor öner ve fikrini gerekçelendir",
+  "functions": [
+   "öneri",
+   "gerekçe",
+   "soru sorma"
+  ],
+  "twist": "Arkadaş her önerini bir bahaneyle reddeder",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "tembel",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-010-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi kafe daha iyi",
+  "userRole": "Arkadaş",
+  "aiRole": "İş arkadaşı",
+  "goal": "İki kafeyi karşılaştır ve buluşma için birini seç",
+  "functions": [
+   "karşılaştırma",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; iş arkadaşı senin seçimini kabul eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-010-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi kafe daha iyi",
+  "userRole": "Arkadaş",
+  "aiRole": "İş arkadaşı",
+  "goal": "İki kafeyi karşılaştır ve buluşma için birini seç",
+  "functions": [
+   "karşılaştırma",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşı iki kafeyi birbirine karıştırır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-010-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hangi kafe daha iyi",
+  "userRole": "Arkadaş",
+  "aiRole": "İş arkadaşı",
+  "goal": "İki kafeyi karşılaştır ve buluşma için birini seç",
+  "functions": [
+   "karşılaştırma",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "İş arkadaşının önerdiği kafe pahalı ama sessiz; seninki ucuz ama gürültülü",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-011-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Erken kalkmak mı geç yatmak mı",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Sabahçı mı gececi mi olduğunuzu ve neden olduğunu konuşun",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "Olay yok; ev arkadaşı sabahçı olduğunu söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-011-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Erken kalkmak mı geç yatmak mı",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Sabahçı mı gececi mi olduğunuzu ve neden olduğunu konuşun",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "Ev arkadaşı senin gece geç saatlerde yaptığın gürültüden bahsetmeye başlar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "imalı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-011-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Erken kalkmak mı geç yatmak mı",
+  "userRole": "Ev arkadaşı",
+  "aiRole": "Ev arkadaşı",
+  "goal": "Sabahçı mı gececi mi olduğunuzu ve neden olduğunu konuşun",
+  "functions": [
+   "tercih belirtme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "Ev arkadaşı erken kalkanların daha başarılı olduğunu iddia eder ve bir kitaptan alıntı yapar",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ukala",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-012-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Toplu taşıma mı araba mı",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "İşe gidip gelmek için hangisinin daha mantıklı olduğunu tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Olay yok; iş arkadaşı metroyu sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-012-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Toplu taşıma mı araba mı",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "İşe gidip gelmek için hangisinin daha mantıklı olduğunu tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "İş arkadaşı \"It depends\" der; neye bağlı olduğunu sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-012-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Toplu taşıma mı araba mı",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "İşe gidip gelmek için hangisinin daha mantıklı olduğunu tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "İş arkadaşı arabanın daha pahalı ama daha konforlu olduğunu, çevre için kötü olsa da başka seçeneği olmadığını söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "düşünceli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-013-A1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Arkadaşa hediye fikri",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınıza ne hediye alacağınıza birlikte karar verin",
+  "functions": [
+   "öneri",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "Olay yok; arkadaş senin fikrini sever",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-013-A2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Arkadaşa hediye fikri",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınıza ne hediye alacağınıza birlikte karar verin",
+  "functions": [
+   "öneri",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "Senin önerdiğin şeyi başka biri zaten almış",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-013-B1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Arkadaşa hediye fikri",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınıza ne hediye alacağınıza birlikte karar verin",
+  "functions": [
+   "öneri",
+   "tercih belirtme",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş her önerini \"too boring\" diye reddeder ama kendisi bir şey önermez",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "eleştirel",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-014-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Online alışveriş mi mağaza mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangisini tercih ettiğini ve nedenlerini tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Olay yok; arkadaş online alışverişi sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-014-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Online alışveriş mi mağaza mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangisini tercih ettiğini ve nedenlerini tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş küçük esnafın kapanmasından ve büyük şirketlerden şikâyet etmeye başlar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-014-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Online alışveriş mi mağaza mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Hangisini tercih ettiğini ve nedenlerini tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş senin online alışveriş alışkanlığını çevreye zarar vermekle eleştirir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ahlak dersi veren",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-015-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Çocuklara harçlık verilmeli mi",
+  "userRole": "Ebeveyn",
+  "aiRole": "Başka bir ebeveyn",
+  "goal": "Çocuklara harçlık vermenin artısını ve eksisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; ebeveyn harçlık verdiğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-015-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Çocuklara harçlık verilmeli mi",
+  "userRole": "Ebeveyn",
+  "aiRole": "Başka bir ebeveyn",
+  "goal": "Çocuklara harçlık vermenin artısını ve eksisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Ebeveyn çocukların harçlık için ev işi yapması gerektiğini söyler; Türkiye'deki alışkanlıkla karşılaştırırsın",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-015-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Çocuklara harçlık verilmeli mi",
+  "userRole": "Ebeveyn",
+  "aiRole": "Başka bir ebeveyn",
+  "goal": "Çocuklara harçlık vermenin artısını ve eksisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Ebeveyn çocuklarına not karşılığı para verdiğini söyler; bunun doğru olup olmadığını tartışırsınız",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tartışmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-016-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ev kiralamak mı satın almak mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Ev almayı düşünen arkadaş",
+  "goal": "Ev almanın ve kiralamanın avantajlarını tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "tavsiye"
+  ],
+  "twist": "Olay yok; arkadaş fikrini sorar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "düşünceli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-016-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ev kiralamak mı satın almak mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Ev almayı düşünen arkadaş",
+  "goal": "Ev almanın ve kiralamanın avantajlarını tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "tavsiye"
+  ],
+  "twist": "Arkadaş faiz oranlarını sorduğunda emin olmadığını söyler; varsayımlarla konuşmanız gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-016-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ev kiralamak mı satın almak mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Ev almayı düşünen arkadaş",
+  "goal": "Ev almanın ve kiralamanın avantajlarını tartış",
+  "functions": [
+   "karşılaştırma",
+   "fikir bildirme",
+   "tavsiye"
+  ],
+  "twist": "Arkadaş kira ödemenin \"throwing money away\" olduğunu ısrarla söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-017-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Vejetaryenlik üzerine",
+  "userRole": "Arkadaş",
+  "aiRole": "Vejetaryen arkadaş",
+  "goal": "Vejetaryenlik hakkında görüşlerini saygılı bir şekilde paylaş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "saygı"
+  ],
+  "twist": "Olay yok; arkadaş nedenlerini anlatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-017-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Vejetaryenlik üzerine",
+  "userRole": "Arkadaş",
+  "aiRole": "Vejetaryen arkadaş",
+  "goal": "Vejetaryenlik hakkında görüşlerini saygılı bir şekilde paylaş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "saygı"
+  ],
+  "twist": "Arkadaş Türk mutfağında et olmayan yemekleri sorar ve sen şaşırtıcı derecede çok örnek bulursun",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-017-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Vejetaryenlik üzerine",
+  "userRole": "Arkadaş",
+  "aiRole": "Vejetaryen arkadaş",
+  "goal": "Vejetaryenlik hakkında görüşlerini saygılı bir şekilde paylaş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "saygı"
+  ],
+  "twist": "Arkadaş et yemenin etik olmadığını söyler ve seni yargılar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ahlak dersi veren",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-018-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Okul üniformaları gerekli mi",
+  "userRole": "Veli",
+  "aiRole": "Okul meclisindeki başka bir veli",
+  "goal": "Okul üniformalarının gerekliliği hakkında görüşünü söyle",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; veli üniformayı desteklediğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-018-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Okul üniformaları gerekli mi",
+  "userRole": "Veli",
+  "aiRole": "Okul meclisindeki başka bir veli",
+  "goal": "Okul üniformalarının gerekliliği hakkında görüşünü söyle",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Veli üniformaların eşitlik sağladığını ama çok pahalı olduğunu söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-018-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Okul üniformaları gerekli mi",
+  "userRole": "Veli",
+  "aiRole": "Okul meclisindeki başka bir veli",
+  "goal": "Okul üniformalarının gerekliliği hakkında görüşünü söyle",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Toplantıda başka bir veli sürekli araya girip kendi fikrini dayatır",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-019-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Turizmin şehre etkisi",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir kafe sahibi",
+  "goal": "Turizmin şehre faydalarını ve zararlarını konuş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "empati"
+  ],
+  "twist": "Olay yok; kafe sahibi turistleri sevdiğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-019-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Turizmin şehre etkisi",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir kafe sahibi",
+  "goal": "Turizmin şehre faydalarını ve zararlarını konuş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "empati"
+  ],
+  "twist": "Kafe sahibi kiraların arttığını ve yerel halkın şehirden ayrılmak zorunda kaldığını üzgün bir şekilde anlatır",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hüzünlü",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-019-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Turizmin şehre etkisi",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir kafe sahibi",
+  "goal": "Turizmin şehre faydalarını ve zararlarını konuş",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "empati"
+  ],
+  "twist": "Kafe sahibi turistlere daha fazla vergi konulması gerektiğini söyler ve senin fikrini sorar",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-020-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ünlüler rol model olmalı mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Ünlülerin gençler üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; arkadaş bir ünlüyü örnek verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-020-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ünlüler rol model olmalı mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Ünlülerin gençler üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş sürekli ünlü dedikodularına kayar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "geveze",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-020-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Ünlüler rol model olmalı mı",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Ünlülerin gençler üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş senin örneğini \"That's so outdated\" diye küçümser",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "alaycı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-021-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hayvanat bahçeleri",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Hayvanat bahçesi gönüllüsü",
+  "goal": "Hayvanat bahçelerinin gerekliliğini gönüllüyle tartış",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; gönüllü koruma programlarını anlatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hevesli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-021-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hayvanat bahçeleri",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Hayvanat bahçesi gönüllüsü",
+  "goal": "Hayvanat bahçelerinin gerekliliğini gönüllüyle tartış",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "karşı görüş"
+  ],
+  "twist": "Gönüllü hayvanların koşulları hakkındaki sorunu geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-021-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Hayvanat bahçeleri",
+  "userRole": "Ziyaretçi",
+  "aiRole": "Hayvanat bahçesi gönüllüsü",
+  "goal": "Hayvanat bahçelerinin gerekliliğini gönüllüyle tartış",
+  "functions": [
+   "fikir bildirme",
+   "soru sorma",
+   "karşı görüş"
+  ],
+  "twist": "Gönüllü nesli tükenmekte olan türler için hayvanat bahçelerinin şart olduğunu söyler; sen hayvan hakları açısından itiraz edersin",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tutkulu",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-022-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekâyla ödev yapmak",
+  "userRole": "Öğrenci",
+  "aiRole": "Sınıf arkadaşı",
+  "goal": "Ödevlerde yapay zekâ kullanımının doğru olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; sınıf arkadaşı sadece fikir almak için kullandığını söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-022-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekâyla ödev yapmak",
+  "userRole": "Öğrenci",
+  "aiRole": "Sınıf arkadaşı",
+  "goal": "Ödevlerde yapay zekâ kullanımının doğru olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Sınıf arkadaşı bütün ödevini yapay zekâya yazdırdığını ve herkesin yaptığını söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-022-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekâyla ödev yapmak",
+  "userRole": "Öğrenci",
+  "aiRole": "Sınıf arkadaşı",
+  "goal": "Ödevlerde yapay zekâ kullanımının doğru olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Sınıf arkadaşı yapay zekâ kullanmayanların \"behind the times\" olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "kendinden emin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-023-A2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Dört günlük çalışma haftası",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Dört günlük çalışma haftasının artılarını ve eksilerini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "Olay yok; iş arkadaşı fikri desteklediğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-023-B1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Dört günlük çalışma haftası",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Dört günlük çalışma haftasının artılarını ve eksilerini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "İş arkadaşı verimlilik artışının \"proven\" olduğunu söyler ama kaynak gösteremez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-023-B2-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Dört günlük çalışma haftası",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Dört günlük çalışma haftasının artılarını ve eksilerini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşılaştırma"
+  ],
+  "twist": "İş arkadaşı dört gün çalışmanın günlük saatleri uzatacağını ve ailesi için zor olacağını söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaygılı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-024-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Göç ve kültürel uyum",
+  "userRole": "Göçmen",
+  "aiRole": "Yerel bir tanıdık",
+  "goal": "Göçmenlerin kültürel uyumu hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kişisel deneyim",
+   "karşı görüş"
+  ],
+  "twist": "Tanıdık kendi atalarının göç hikâyesine geçer",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "nostaljik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-024-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Göç ve kültürel uyum",
+  "userRole": "Göçmen",
+  "aiRole": "Yerel bir tanıdık",
+  "goal": "Göçmenlerin kültürel uyumu hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kişisel deneyim",
+   "karşı görüş"
+  ],
+  "twist": "Tanıdık göçmenlerin \"should just adapt\" olması gerektiğini söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kalıplaşmış düşünceli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-024-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Göç ve kültürel uyum",
+  "userRole": "Göçmen",
+  "aiRole": "Yerel bir tanıdık",
+  "goal": "Göçmenlerin kültürel uyumu hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kişisel deneyim",
+   "karşı görüş"
+  ],
+  "twist": "Kendi deneyimini anlatırken duygusallaşırsın; karşındaki kişi de ilk kez bu açıdan düşündüğünü söyler",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "düşünceli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-025-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "İklim değişikliğinde bireysel sorumluluk",
+  "userRole": "Arkadaş",
+  "aiRole": "Çevre aktivisti arkadaş",
+  "goal": "İklim değişikliğinde bireylerin mi şirketlerin mi daha sorumlu olduğunu tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş senin sık uçmanı eleştirir ama kendisi de yılda iki kez uçuyor",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ahlak dersi veren",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-025-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "İklim değişikliğinde bireysel sorumluluk",
+  "userRole": "Arkadaş",
+  "aiRole": "Çevre aktivisti arkadaş",
+  "goal": "İklim değişikliğinde bireylerin mi şirketlerin mi daha sorumlu olduğunu tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş \"the system\" diye genel konuşuyor; somut öneriler istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tutkulu",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-025-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "İklim değişikliğinde bireysel sorumluluk",
+  "userRole": "Arkadaş",
+  "aiRole": "Çevre aktivisti arkadaş",
+  "goal": "İklim değişikliğinde bireylerin mi şirketlerin mi daha sorumlu olduğunu tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş bireysel çabaların anlamsız olduğunu ve sadece protestonun işe yaradığını savunur",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "radikal",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-026-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekânın işlere etkisi",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "Yapay zekânın gelecekte meslekleri nasıl etkileyeceğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "tahmin",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; iş arkadaşı iyimser",
+  "twistType": "none",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-026-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekânın işlere etkisi",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "Yapay zekânın gelecekte meslekleri nasıl etkileyeceğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "tahmin",
+   "karşı görüş"
+  ],
+  "twist": "İş arkadaşı işini kaybetmekten korktuğunu itiraf eder",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "kaygılı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-026-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Yapay zekânın işlere etkisi",
+  "userRole": "İş arkadaşı",
+  "aiRole": "İş arkadaşı",
+  "goal": "Yapay zekânın gelecekte meslekleri nasıl etkileyeceğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "tahmin",
+   "karşı görüş"
+  ],
+  "twist": "İş arkadaşı yapay zekânın yaratacağı yeni işlerin kaybolanlardan fazla olacağını savunur; tarihsel örneklerle tartışırsınız",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "analitik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-027-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Üniversite eğitimi gerekli mi",
+  "userRole": "Öğrenci",
+  "aiRole": "Üniversiteyi bırakmış girişimci arkadaş",
+  "goal": "Üniversite eğitiminin gerekliliğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş diplomaların \"just a piece of paper\" olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-027-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Üniversite eğitimi gerekli mi",
+  "userRole": "Öğrenci",
+  "aiRole": "Üniversiteyi bırakmış girişimci arkadaş",
+  "goal": "Üniversite eğitiminin gerekliliğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş bazı meslekler için gerekli olduğunu kabul eder ama genel olarak zaman kaybı olduğunu düşünür",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "düşünceli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-027-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Üniversite eğitimi gerekli mi",
+  "userRole": "Öğrenci",
+  "aiRole": "Üniversiteyi bırakmış girişimci arkadaş",
+  "goal": "Üniversite eğitiminin gerekliliğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş öğrenci borçları ve eğitim sisteminin sorunlarına odaklanır; asıl soruya geri dönmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "tutkulu",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-028-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Para mutluluk getirir mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Paranın mutluluk üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Olay yok; arkadaş paranın önemli olduğunu ama her şey olmadığını söyler",
+  "twistType": "none",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-028-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Para mutluluk getirir mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Paranın mutluluk üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş bir araştırmadan bahsederek belli bir gelirden sonra mutluluğun artmadığını söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "analitik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-028-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Para mutluluk getirir mi",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Paranın mutluluk üzerindeki etkisini tartış",
+  "functions": [
+   "fikir bildirme",
+   "örnek verme",
+   "karşı görüş"
+  ],
+  "twist": "Arkadaş maddi sıkıntılar yüzünden ailesinin dağıldığını anlatır; konunun soyut olmadığını hissedersin",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hüzünlü",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-029-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Bahşiş kültürü",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir arkadaş",
+  "goal": "Bahşiş kültürünün adil olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş bahşişsiz restoranlara gitmenin kaba olduğunu söyler",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-029-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Bahşiş kültürü",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir arkadaş",
+  "goal": "Bahşiş kültürünün adil olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş garsonların maaşlarının çok düşük olduğunu ve bahşişin zorunlu olduğunu savunur",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "tutkulu",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-029-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Bahşiş kültürü",
+  "userRole": "Turist",
+  "aiRole": "Yerel bir arkadaş",
+  "goal": "Bahşiş kültürünün adil olup olmadığını tartış",
+  "functions": [
+   "fikir bildirme",
+   "karşılaştırma",
+   "gerekçe"
+  ],
+  "twist": "Arkadaş senin ülkendeki sistemin \"less fair\" olduğunu iddia eder; karşılaştırmalı ve sakin bir argüman kurman gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-030-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Evlilik ve birlikte yaşama",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Evlenmeden birlikte yaşamak hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kültürel karşılaştırma",
+   "saygı"
+  ],
+  "twist": "Arkadaş bunun burada çok normal olduğunu söyler ve Türkiye'deki durumu sorar",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-030-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Evlilik ve birlikte yaşama",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Evlenmeden birlikte yaşamak hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kültürel karşılaştırma",
+   "saygı"
+  ],
+  "twist": "Arkadaş evliliğin \"outdated\" olduğunu düşünür; sen farklı düşünüyorsun",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-030-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Evlilik ve birlikte yaşama",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Evlenmeden birlikte yaşamak hakkındaki görüşlerini paylaş",
+  "functions": [
+   "fikir bildirme",
+   "kültürel karşılaştırma",
+   "saygı"
+  ],
+  "twist": "Arkadaş ailesinin bu konuda onu dışladığını anlatır",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-031-B1-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehir merkezinde araba yasağı",
+  "userRole": "Şehir sakini",
+  "aiRole": "Belediye meclisi üyesi",
+  "goal": "Şehir merkezinin araçlara kapatılması önerisine görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "öneri"
+  ],
+  "twist": "Olay yok; meclis üyesi planı anlatır",
+  "twistType": "none",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-OPN-031-B2-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehir merkezinde araba yasağı",
+  "userRole": "Şehir sakini",
+  "aiRole": "Belediye meclisi üyesi",
+  "goal": "Şehir merkezinin araçlara kapatılması önerisine görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "öneri"
+  ],
+  "twist": "Meclis üyesi engelliler ve esnaf için ne yapılacağını sorduğunda net cevap vermez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "politik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-031-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Şehir merkezinde araba yasağı",
+  "userRole": "Şehir sakini",
+  "aiRole": "Belediye meclisi üyesi",
+  "goal": "Şehir merkezinin araçlara kapatılması önerisine görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "öneri"
+  ],
+  "twist": "Meclis üyesi itirazlarını \"resistance to change\" diye küçümser",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kibirli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-032-B2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Sanatın devlet tarafından finanse edilmesi",
+  "userRole": "Katılımcı",
+  "aiRole": "Panel tartışmasındaki ekonomist",
+  "goal": "Devletin sanata para ayırması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Ekonomist sanatın önemli olduğunu ama sağlık ve eğitimin öncelikli olması gerektiğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "analitik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-032-C1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Sanatın devlet tarafından finanse edilmesi",
+  "userRole": "Katılımcı",
+  "aiRole": "Panel tartışmasındaki ekonomist",
+  "goal": "Devletin sanata para ayırması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Ekonomist sanatçıların \"should compete in the market like everyone else\" diyerek fikrini küçümser",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-032-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Sanatın devlet tarafından finanse edilmesi",
+  "userRole": "Katılımcı",
+  "aiRole": "Panel tartışmasındaki ekonomist",
+  "goal": "Devletin sanata para ayırması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Moderatör süreyi hatırlatarak seni sürekli keser; argümanını kısa ve etkili toparlaman gerekir",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-033-B2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Güvenlik kameraları ve mahremiyet",
+  "userRole": "Mahalle sakini",
+  "aiRole": "Mahalle derneği başkanı",
+  "goal": "Sokaklara kamera konulması önerisi hakkında görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Başkan kayıtların kimin elinde olacağını sorduğunda geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-033-C1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Güvenlik kameraları ve mahremiyet",
+  "userRole": "Mahalle sakini",
+  "aiRole": "Mahalle derneği başkanı",
+  "goal": "Sokaklara kamera konulması önerisi hakkında görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Başkan son hırsızlıklardan sonra güvenliğin mahremiyetten önemli olduğunu savunur",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-033-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Güvenlik kameraları ve mahremiyet",
+  "userRole": "Mahalle sakini",
+  "aiRole": "Mahalle derneği başkanı",
+  "goal": "Sokaklara kamera konulması önerisi hakkında görüşünü bildir",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "karşı görüş"
+  ],
+  "twist": "Toplantıdaki bir sakin evine hırsız girdiğini anlatıp ağlar; mahremiyet argümanını duyarsız görünmeden savunman gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "duygulu",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-034-B2-a",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Zenginlere daha fazla vergi",
+  "userRole": "Arkadaş",
+  "aiRole": "Ekonomi okuyan arkadaş",
+  "goal": "Yüksek gelirlilere daha fazla vergi uygulanması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "veri kullanma"
+  ],
+  "twist": "Arkadaş yüksek vergilerin yatırımcıları kaçıracağını söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "analitik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-034-C1-b",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Zenginlere daha fazla vergi",
+  "userRole": "Arkadaş",
+  "aiRole": "Ekonomi okuyan arkadaş",
+  "goal": "Yüksek gelirlilere daha fazla vergi uygulanması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "veri kullanma"
+  ],
+  "twist": "Arkadaş farklı ülkelerin vergi sistemlerini uzun uzun anlatır; tartışmayı asıl soruya getirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bilgiç",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-OPN-034-C1-c",
+  "modality": "speaking",
+  "domain": "opinion",
+  "situation": "Zenginlere daha fazla vergi",
+  "userRole": "Arkadaş",
+  "aiRole": "Ekonomi okuyan arkadaş",
+  "goal": "Yüksek gelirlilere daha fazla vergi uygulanması gerekip gerekmediğini tartış",
+  "functions": [
+   "fikir bildirme",
+   "gerekçe",
+   "veri kullanma"
+  ],
+  "twist": "Arkadaş senin argümanlarını \"naive\" olarak niteler ve sesini yükseltir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "kendini beğenmiş",
+   "accent": "en-US"
+  },
+  "length": "deep"
  }
 ]

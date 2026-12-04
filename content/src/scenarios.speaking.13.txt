@@ -1,0 +1,124 @@
+# Konuşma senaryoları — genişletme 13: opinion
+# Biçim için content/EXPANSION.md
+
+## opinion
+= Kedi mi köpek mi | Arkadaş | Arkadaş | Hangi evcil hayvanı tercih ettiğini ve nedenini söyle | tercih belirtme, gerekçe, soru sorma
+- none | A1 | quick | Olay yok; arkadaş köpekleri sevdiğini söyler | slow | neşeli | en-US
+- topic-drift | A2 | quick | Arkadaş çocukluğundaki köpeğini uzun uzun anlatır | normal | nostaljik | en-US
+- difficult-person | B1 | quick | Arkadaş kedi sevenlerin "cold people" olduğunu söyler; şakayla karışık itiraz etmen gerekir | normal | şakacı | en-AU
+= Şehirde mi köyde mi yaşamak | Arkadaş | Arkadaş | Nerede yaşamayı tercih ettiğini ve nedenlerini anlat | tercih belirtme, karşılaştırma, gerekçe
+- none | A1 | quick | Olay yok; arkadaş şehri sevdiğini söyler | slow | rahat | en-GB
+- vague-answer | A2 | quick | Arkadaş "Both are fine" der; onun gerçek fikrini öğrenmek için soru sorman gerekir | normal | kararsız | en-GB
+- grey-area | B1 | deep | Arkadaş köyde yaşamak istediğini ama işi yüzünden yapamadığını söyler; seçeneklerini konuşursunuz | normal | düşünceli | en-AU
+= Yaz mı kış mı | Yeni tanıdık | Yeni tanıdık | En sevdiğin mevsimi ve nedenini söyle | tercih belirtme, tarif etme, küçük sohbet
+- none | A1 | quick | Olay yok; kişi yazı sevdiğini söyler | slow | güler yüzlü | en-AU
+- cultural-trap | A2 | quick | Kişi buradaki yazın 22 derece olduğunu söyler; Türkiye'deki yazı anlatıp karşılaştırman gerekir | normal | şakacı | en-GB
+- topic-drift | B1 | quick | Kişi iklim değişikliğine geçer ve fikrini sorar | normal | ciddi | en-GB
+= Kitap mı film mi | Arkadaş | Kitap kulübünden arkadaş | Bir romanın filmini kitabıyla karşılaştır ve hangisini beğendiğini söyle | karşılaştırma, fikir bildirme, gerekçe
+- none | A1 | quick | Olay yok; arkadaş filmi daha çok sevdiğini söyler | slow | neşeli | en-US
+- your-mistake | A2 | quick | Filmin sonunu arkadaş henüz görmemişken anlatırsın | normal | şaşkın | en-US
+- difficult-person | B1 | deep | Arkadaş filmi izleyip kitabı okumayanları küçümser | normal | ukala | en-GB
+= Hangi sporu yapmalı | Arkadaş | Spora başlamak isteyen arkadaş | Arkadaşına uygun bir spor öner ve fikrini gerekçelendir | öneri, gerekçe, soru sorma
+- none | A1 | quick | Olay yok; arkadaş yüzmeyi düşündüğünü söyler | slow | hevesli | en-AU
+- vague-answer | A2 | quick | Arkadaş neyi sevdiğini bilmiyor; sorularla anlaman gerekir | normal | kararsız | en-AU
+- saying-no | B1 | quick | Arkadaş her önerini bir bahaneyle reddeder | normal | tembel | en-US
+= Hangi kafe daha iyi | Arkadaş | İş arkadaşı | İki kafeyi karşılaştır ve buluşma için birini seç | karşılaştırma, tercih belirtme, uzlaşma
+- none | A1 | quick | Olay yok; iş arkadaşı senin seçimini kabul eder | slow | rahat | en-GB
+- misunderstanding | A2 | quick | İş arkadaşı iki kafeyi birbirine karıştırır | normal | dalgın | en-GB
+- grey-area | B1 | quick | İş arkadaşının önerdiği kafe pahalı ama sessiz; seninki ucuz ama gürültülü | normal | kararsız | en-US
+= Erken kalkmak mı geç yatmak mı | Ev arkadaşı | Ev arkadaşı | Sabahçı mı gececi mi olduğunuzu ve neden olduğunu konuşun | tercih belirtme, gerekçe, karşılaştırma
+- none | A1 | quick | Olay yok; ev arkadaşı sabahçı olduğunu söyler | slow | neşeli | en-AU
+- topic-drift | A2 | quick | Ev arkadaşı senin gece geç saatlerde yaptığın gürültüden bahsetmeye başlar | normal | imalı | en-AU
+- difficult-person | B1 | deep | Ev arkadaşı erken kalkanların daha başarılı olduğunu iddia eder ve bir kitaptan alıntı yapar | normal | ukala | en-US
+= Toplu taşıma mı araba mı | İş arkadaşı | İş arkadaşı | İşe gidip gelmek için hangisinin daha mantıklı olduğunu tartış | karşılaştırma, fikir bildirme, gerekçe
+- none | A1 | quick | Olay yok; iş arkadaşı metroyu sevdiğini söyler | slow | rahat | en-GB
+- vague-answer | A2 | quick | İş arkadaşı "It depends" der; neye bağlı olduğunu sorman gerekir | normal | belirsiz | en-GB
+- grey-area | B1 | deep | İş arkadaşı arabanın daha pahalı ama daha konforlu olduğunu, çevre için kötü olsa da başka seçeneği olmadığını söyler | normal | düşünceli | en-US
+= Arkadaşa hediye fikri | Arkadaş | Ortak arkadaş | Ortak arkadaşınıza ne hediye alacağınıza birlikte karar verin | öneri, tercih belirtme, uzlaşma
+- none | A1 | quick | Olay yok; arkadaş senin fikrini sever | slow | neşeli | en-US
+- plan-breaks | A2 | quick | Senin önerdiğin şeyi başka biri zaten almış | normal | şaşkın | en-US
+- difficult-person | B1 | quick | Arkadaş her önerini "too boring" diye reddeder ama kendisi bir şey önermez | normal | eleştirel | en-AU
+= Online alışveriş mi mağaza mı | Arkadaş | Arkadaş | Hangisini tercih ettiğini ve nedenlerini tartış | karşılaştırma, fikir bildirme, gerekçe
+- none | A2 | quick | Olay yok; arkadaş online alışverişi sevdiğini söyler | normal | rahat | en-GB
+- topic-drift | B1 | deep | Arkadaş küçük esnafın kapanmasından ve büyük şirketlerden şikâyet etmeye başlar | normal | fikirli | en-GB
+- difficult-person | B2 | deep | Arkadaş senin online alışveriş alışkanlığını çevreye zarar vermekle eleştirir | normal | ahlak dersi veren | en-AU
+= Çocuklara harçlık verilmeli mi | Ebeveyn | Başka bir ebeveyn | Çocuklara harçlık vermenin artısını ve eksisini tartış | fikir bildirme, gerekçe, karşı görüş
+- none | A2 | quick | Olay yok; ebeveyn harçlık verdiğini söyler | normal | samimi | en-US
+- cultural-trap | B1 | deep | Ebeveyn çocukların harçlık için ev işi yapması gerektiğini söyler; Türkiye'deki alışkanlıkla karşılaştırırsın | normal | kararlı | en-US
+- grey-area | B2 | deep | Ebeveyn çocuklarına not karşılığı para verdiğini söyler; bunun doğru olup olmadığını tartışırsınız | normal | tartışmacı | en-GB
+= Ev kiralamak mı satın almak mı | Arkadaş | Ev almayı düşünen arkadaş | Ev almanın ve kiralamanın avantajlarını tartış | karşılaştırma, fikir bildirme, tavsiye
+- none | A2 | quick | Olay yok; arkadaş fikrini sorar | normal | düşünceli | en-AU
+- vague-answer | B1 | deep | Arkadaş faiz oranlarını sorduğunda emin olmadığını söyler; varsayımlarla konuşmanız gerekir | normal | kararsız | en-AU
+- difficult-person | B2 | deep | Arkadaş kira ödemenin "throwing money away" olduğunu ısrarla söyler | fast | kendinden emin | en-US
+= Vejetaryenlik üzerine | Arkadaş | Vejetaryen arkadaş | Vejetaryenlik hakkında görüşlerini saygılı bir şekilde paylaş | fikir bildirme, soru sorma, saygı
+- none | A2 | quick | Olay yok; arkadaş nedenlerini anlatır | normal | sakin | en-GB
+- cultural-trap | B1 | deep | Arkadaş Türk mutfağında et olmayan yemekleri sorar ve sen şaşırtıcı derecede çok örnek bulursun | normal | meraklı | en-GB
+- difficult-person | B2 | deep | Arkadaş et yemenin etik olmadığını söyler ve seni yargılar | normal | ahlak dersi veren | en-US
+= Okul üniformaları gerekli mi | Veli | Okul meclisindeki başka bir veli | Okul üniformalarının gerekliliği hakkında görüşünü söyle | fikir bildirme, gerekçe, karşı görüş
+- none | A2 | quick | Olay yok; veli üniformayı desteklediğini söyler | normal | resmi | en-GB
+- grey-area | B1 | deep | Veli üniformaların eşitlik sağladığını ama çok pahalı olduğunu söyler | normal | kararsız | en-GB
+- interruption | B2 | deep | Toplantıda başka bir veli sürekli araya girip kendi fikrini dayatır | fast | baskın | en-AU
+= Turizmin şehre etkisi | Turist | Yerel bir kafe sahibi | Turizmin şehre faydalarını ve zararlarını konuş | fikir bildirme, soru sorma, empati
+- none | A2 | quick | Olay yok; kafe sahibi turistleri sevdiğini söyler | normal | samimi | en-GB
+- emotion | B1 | deep | Kafe sahibi kiraların arttığını ve yerel halkın şehirden ayrılmak zorunda kaldığını üzgün bir şekilde anlatır | slow | hüzünlü | en-GB
+- grey-area | B2 | deep | Kafe sahibi turistlere daha fazla vergi konulması gerektiğini söyler ve senin fikrini sorar | normal | fikirli | en-AU
+= Ünlüler rol model olmalı mı | Arkadaş | Arkadaş | Ünlülerin gençler üzerindeki etkisini tartış | fikir bildirme, örnek verme, karşı görüş
+- none | A2 | quick | Olay yok; arkadaş bir ünlüyü örnek verir | normal | rahat | en-US
+- topic-drift | B1 | deep | Arkadaş sürekli ünlü dedikodularına kayar | normal | geveze | en-US
+- difficult-person | B2 | deep | Arkadaş senin örneğini "That's so outdated" diye küçümser | fast | alaycı | en-GB
+= Hayvanat bahçeleri | Ziyaretçi | Hayvanat bahçesi gönüllüsü | Hayvanat bahçelerinin gerekliliğini gönüllüyle tartış | fikir bildirme, soru sorma, karşı görüş
+- none | A2 | quick | Olay yok; gönüllü koruma programlarını anlatır | normal | hevesli | en-AU
+- vague-answer | B1 | deep | Gönüllü hayvanların koşulları hakkındaki sorunu geçiştirir | normal | kaçamak | en-AU
+- grey-area | B2 | deep | Gönüllü nesli tükenmekte olan türler için hayvanat bahçelerinin şart olduğunu söyler; sen hayvan hakları açısından itiraz edersin | normal | tutkulu | en-US
+= Yapay zekâyla ödev yapmak | Öğrenci | Sınıf arkadaşı | Ödevlerde yapay zekâ kullanımının doğru olup olmadığını tartış | fikir bildirme, gerekçe, karşı görüş
+- none | A2 | quick | Olay yok; sınıf arkadaşı sadece fikir almak için kullandığını söyler | normal | rahat | en-US
+- grey-area | B1 | deep | Sınıf arkadaşı bütün ödevini yapay zekâya yazdırdığını ve herkesin yaptığını söyler | normal | umursamaz | en-US
+- difficult-person | B2 | deep | Sınıf arkadaşı yapay zekâ kullanmayanların "behind the times" olduğunu söyler | fast | kendinden emin | en-GB
+= Dört günlük çalışma haftası | Çalışan | İş arkadaşı | Dört günlük çalışma haftasının artılarını ve eksilerini tartış | fikir bildirme, gerekçe, karşılaştırma
+- none | A2 | quick | Olay yok; iş arkadaşı fikri desteklediğini söyler | normal | heyecanlı | en-GB
+- vague-answer | B1 | deep | İş arkadaşı verimlilik artışının "proven" olduğunu söyler ama kaynak gösteremez | normal | kendinden emin | en-GB
+- grey-area | B2 | deep | İş arkadaşı dört gün çalışmanın günlük saatleri uzatacağını ve ailesi için zor olacağını söyler | normal | kaygılı | en-AU
+= Göç ve kültürel uyum | Göçmen | Yerel bir tanıdık | Göçmenlerin kültürel uyumu hakkındaki görüşlerini paylaş | fikir bildirme, kişisel deneyim, karşı görüş
+- topic-drift | B1 | deep | Tanıdık kendi atalarının göç hikâyesine geçer | normal | nostaljik | en-US
+- difficult-person | B2 | deep | Tanıdık göçmenlerin "should just adapt" olması gerektiğini söyler | normal | kalıplaşmış düşünceli | en-GB
+- emotion | C1 | deep | Kendi deneyimini anlatırken duygusallaşırsın; karşındaki kişi de ilk kez bu açıdan düşündüğünü söyler | slow | düşünceli | en-AU
+= İklim değişikliğinde bireysel sorumluluk | Arkadaş | Çevre aktivisti arkadaş | İklim değişikliğinde bireylerin mi şirketlerin mi daha sorumlu olduğunu tartış | fikir bildirme, gerekçe, karşı görüş
+- grey-area | B1 | deep | Arkadaş senin sık uçmanı eleştirir ama kendisi de yılda iki kez uçuyor | normal | ahlak dersi veren | en-GB
+- vague-answer | B2 | deep | Arkadaş "the system" diye genel konuşuyor; somut öneriler istemen gerekir | normal | tutkulu | en-US
+- difficult-person | C1 | deep | Arkadaş bireysel çabaların anlamsız olduğunu ve sadece protestonun işe yaradığını savunur | fast | radikal | en-AU
+= Yapay zekânın işlere etkisi | İş arkadaşı | İş arkadaşı | Yapay zekânın gelecekte meslekleri nasıl etkileyeceğini tartış | fikir bildirme, tahmin, karşı görüş
+- none | B1 | quick | Olay yok; iş arkadaşı iyimser | normal | meraklı | en-US
+- emotion | B2 | deep | İş arkadaşı işini kaybetmekten korktuğunu itiraf eder | slow | kaygılı | en-GB
+- grey-area | C1 | deep | İş arkadaşı yapay zekânın yaratacağı yeni işlerin kaybolanlardan fazla olacağını savunur; tarihsel örneklerle tartışırsınız | normal | analitik | en-US
+= Üniversite eğitimi gerekli mi | Öğrenci | Üniversiteyi bırakmış girişimci arkadaş | Üniversite eğitiminin gerekliliğini tartış | fikir bildirme, gerekçe, karşı görüş
+- difficult-person | B1 | deep | Arkadaş diplomaların "just a piece of paper" olduğunu söyler | normal | kendinden emin | en-US
+- grey-area | B2 | deep | Arkadaş bazı meslekler için gerekli olduğunu kabul eder ama genel olarak zaman kaybı olduğunu düşünür | normal | düşünceli | en-AU
+- topic-drift | C1 | deep | Arkadaş öğrenci borçları ve eğitim sisteminin sorunlarına odaklanır; asıl soruya geri dönmen gerekir | fast | tutkulu | en-US
+= Para mutluluk getirir mi | Arkadaş | Arkadaş | Paranın mutluluk üzerindeki etkisini tartış | fikir bildirme, örnek verme, karşı görüş
+- none | B1 | quick | Olay yok; arkadaş paranın önemli olduğunu ama her şey olmadığını söyler | normal | rahat | en-GB
+- grey-area | B2 | deep | Arkadaş bir araştırmadan bahsederek belli bir gelirden sonra mutluluğun artmadığını söyler | normal | analitik | en-GB
+- emotion | C1 | deep | Arkadaş maddi sıkıntılar yüzünden ailesinin dağıldığını anlatır; konunun soyut olmadığını hissedersin | slow | hüzünlü | en-AU
+= Bahşiş kültürü | Turist | Yerel bir arkadaş | Bahşiş kültürünün adil olup olmadığını tartış | fikir bildirme, karşılaştırma, gerekçe
+- cultural-trap | B1 | deep | Arkadaş bahşişsiz restoranlara gitmenin kaba olduğunu söyler | normal | kararlı | en-US
+- grey-area | B2 | deep | Arkadaş garsonların maaşlarının çok düşük olduğunu ve bahşişin zorunlu olduğunu savunur | normal | tutkulu | en-US
+- difficult-person | C1 | deep | Arkadaş senin ülkendeki sistemin "less fair" olduğunu iddia eder; karşılaştırmalı ve sakin bir argüman kurman gerekir | fast | kendinden emin | en-US
+= Evlilik ve birlikte yaşama | Arkadaş | Arkadaş | Evlenmeden birlikte yaşamak hakkındaki görüşlerini paylaş | fikir bildirme, kültürel karşılaştırma, saygı
+- cultural-trap | B1 | deep | Arkadaş bunun burada çok normal olduğunu söyler ve Türkiye'deki durumu sorar | normal | meraklı | en-GB
+- grey-area | B2 | deep | Arkadaş evliliğin "outdated" olduğunu düşünür; sen farklı düşünüyorsun | normal | rahat | en-AU
+- emotion | C1 | deep | Arkadaş ailesinin bu konuda onu dışladığını anlatır | slow | kırgın | en-US
+= Şehir merkezinde araba yasağı | Şehir sakini | Belediye meclisi üyesi | Şehir merkezinin araçlara kapatılması önerisine görüşünü bildir | fikir bildirme, gerekçe, öneri
+- none | B1 | quick | Olay yok; meclis üyesi planı anlatır | normal | profesyonel | en-GB
+- vague-answer | B2 | deep | Meclis üyesi engelliler ve esnaf için ne yapılacağını sorduğunda net cevap vermez | normal | politik | en-GB
+- difficult-person | C1 | deep | Meclis üyesi itirazlarını "resistance to change" diye küçümser | fast | kibirli | en-US
+= Sanatın devlet tarafından finanse edilmesi | Katılımcı | Panel tartışmasındaki ekonomist | Devletin sanata para ayırması gerekip gerekmediğini tartış | fikir bildirme, gerekçe, karşı görüş
+- grey-area | B2 | deep | Ekonomist sanatın önemli olduğunu ama sağlık ve eğitimin öncelikli olması gerektiğini söyler | normal | analitik | en-GB
+- difficult-person | C1 | deep | Ekonomist sanatçıların "should compete in the market like everyone else" diyerek fikrini küçümser | fast | soğuk | en-US
+- interruption | C1 | deep | Moderatör süreyi hatırlatarak seni sürekli keser; argümanını kısa ve etkili toparlaman gerekir | fast | aceleci | en-AU
+= Güvenlik kameraları ve mahremiyet | Mahalle sakini | Mahalle derneği başkanı | Sokaklara kamera konulması önerisi hakkında görüşünü bildir | fikir bildirme, gerekçe, karşı görüş
+- vague-answer | B2 | deep | Başkan kayıtların kimin elinde olacağını sorduğunda geçiştirir | normal | kaçamak | en-GB
+- grey-area | C1 | deep | Başkan son hırsızlıklardan sonra güvenliğin mahremiyetten önemli olduğunu savunur | normal | kararlı | en-US
+- emotion | C1 | deep | Toplantıdaki bir sakin evine hırsız girdiğini anlatıp ağlar; mahremiyet argümanını duyarsız görünmeden savunman gerekir | slow | duygulu | en-AU
+= Zenginlere daha fazla vergi | Arkadaş | Ekonomi okuyan arkadaş | Yüksek gelirlilere daha fazla vergi uygulanması gerekip gerekmediğini tartış | fikir bildirme, gerekçe, veri kullanma
+- grey-area | B2 | deep | Arkadaş yüksek vergilerin yatırımcıları kaçıracağını söyler | normal | analitik | en-US
+- topic-drift | C1 | deep | Arkadaş farklı ülkelerin vergi sistemlerini uzun uzun anlatır; tartışmayı asıl soruya getirmen gerekir | normal | bilgiç | en-GB
+- difficult-person | C1 | deep | Arkadaş senin argümanlarını "naive" olarak niteler ve sesini yükseltir | fast | kendini beğenmiş | en-US
