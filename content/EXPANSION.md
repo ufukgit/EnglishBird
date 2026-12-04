@@ -59,3 +59,10 @@ Bir dosya bitince bu tabloda ✅ yapılır. İlerleme: `node content/build.mjs` 
 ## Bitince
 
 - Toplam ≥ 1.200 ise: `PLAN.md` Aşama 3 tablosuna not düş, zamanlanmış görevi ("EnglishBird senaryo genişletme") kapat, sohbete kısa bir özet yaz.
+
+## Sonuç (04.12.2026)
+
+- Toplam **1.209** konuşma senaryosu; her alanda 97–105 senaryo.
+- CEFR: A1 119 (%10), A2 258 (%21), B1 376 (%31), B2 287 (%24), C1 169 (%14).
+- `none` (olaysız) 219 (%18): ilk dosyadaki ve A1 ağırlıklı varyasyonlardan dolayı hedefin (%10) biraz üstünde.
+- Zamanlanmış görev kapatıldı.

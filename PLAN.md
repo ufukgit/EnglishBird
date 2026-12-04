@@ -113,7 +113,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 | **0 · Temel ve içerik iskeleti** | Proje iskeleti, **iPhone ses testi sayfası**, Worker iskeleti; 300 kelime + 60 kalıp (CEFR etiketli), 100 senaryo iskeleti, beklenmedik olay listesi, sistem talimatları | iPhone ses testi sonucu → ses tanıma kararı |
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
 | **2 · Dinleme ve seviye** | Dinleme modülü, seviye testi, ayrı seviyeler, zayıf yön motoru, haftalık rapor | Rapordaki zayıf yönler gözlemle örtüşüyor |
-| **3 · Derinleşme** | Shadowing, perde eğrisi, mikro beceriler, katalog 1.200+ / 1.200+ | — |
+| **3 · Derinleşme** | Shadowing, perde eğrisi, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
 | **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
 
 ### Aşama 0 durumu
