@@ -4471,5 +4471,2144 @@
    "accent": "en-IN"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-005-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kıyafet denemek ve beden sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza çalışanı",
+  "goal": "Bir pantolonu dene ve bir beden büyüğünü iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "karşılaştırma"
+  ],
+  "twist": "Olay yok; çalışan deneme kabinini gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "güler yüzlü",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-005-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kıyafet denemek ve beden sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza çalışanı",
+  "goal": "Bir pantolonu dene ve bir beden büyüğünü iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "karşılaştırma"
+  ],
+  "twist": "Bir büyük beden kalmamış; çalışan başka bir renk önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-005-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kıyafet denemek ve beden sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza çalışanı",
+  "goal": "Bir pantolonu dene ve bir beden büyüğünü iste",
+  "functions": [
+   "soru sorma",
+   "rica",
+   "karşılaştırma"
+  ],
+  "twist": "Çalışan Avrupa bedenini İngiliz bedeniyle karıştırır ve iki beden küçüğünü getirir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-006-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kasada poşet ve ödeme",
+  "userRole": "Müşteri",
+  "aiRole": "Süpermarket kasiyeri",
+  "goal": "Ödemeni yap, poşet iste ve fişi al",
+  "functions": [
+   "rica",
+   "ödeme",
+   "sayı"
+  ],
+  "twist": "Olay yok; kasiyer \"Do you need a bag?\" diye sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-006-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kasada poşet ve ödeme",
+  "userRole": "Müşteri",
+  "aiRole": "Süpermarket kasiyeri",
+  "goal": "Ödemeni yap, poşet iste ve fişi al",
+  "functions": [
+   "rica",
+   "ödeme",
+   "sayı"
+  ],
+  "twist": "Kasaya geldiğinde cüzdanını arabada unuttuğunu fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-006-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kasada poşet ve ödeme",
+  "userRole": "Müşteri",
+  "aiRole": "Süpermarket kasiyeri",
+  "goal": "Ödemeni yap, poşet iste ve fişi al",
+  "functions": [
+   "rica",
+   "ödeme",
+   "sayı"
+  ],
+  "twist": "Poşet ücretli; kasiyer \"Bags are ten pence\" der ve kendi çantanı getirmediğine şaşırır",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "nötr",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-007-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hediye paketi ve fatura istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya dükkânı çalışanı",
+  "goal": "Aldığın vazoyu hediye paketi yaptır ve şirket adına fatura iste",
+  "functions": [
+   "rica",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; çalışan paket kâğıdı rengini sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-007-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hediye paketi ve fatura istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya dükkânı çalışanı",
+  "goal": "Aldığın vazoyu hediye paketi yaptır ve şirket adına fatura iste",
+  "functions": [
+   "rica",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Çalışan şirket adını yanlış yazar; harf harf düzeltmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dikkatli",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-007-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hediye paketi ve fatura istemek",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya dükkânı çalışanı",
+  "goal": "Aldığın vazoyu hediye paketi yaptır ve şirket adına fatura iste",
+  "functions": [
+   "rica",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Dükkân fatura kesemiyor, sadece fiş verebiliyor; ne yapacağına karar vermen gerekir",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-008-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kitapçıda kitap aramak",
+  "userRole": "Müşteri",
+  "aiRole": "Kitapçı çalışanı",
+  "goal": "Adını tam hatırlamadığın bir romanı bul",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Çalışan kitabın kapağının rengini sorar",
+  "twistType": "unexpected-request",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "meraklı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-008-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kitapçıda kitap aramak",
+  "userRole": "Müşteri",
+  "aiRole": "Kitapçı çalışanı",
+  "goal": "Adını tam hatırlamadığın bir romanı bul",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Çalışan \"It might be in the back\" der; bakıp bakamayacağını sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-008-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kitapçıda kitap aramak",
+  "userRole": "Müşteri",
+  "aiRole": "Kitapçı çalışanı",
+  "goal": "Adını tam hatırlamadığın bir romanı bul",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Kitap stokta yok; sipariş vermek için iki hafta beklemen gerekiyor",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-009-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Çiçekçide buket yaptırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Çiçekçi",
+  "goal": "Hastanedeki bir arkadaş için orta boy bir buket yaptır",
+  "functions": [
+   "sipariş",
+   "tarif etme",
+   "fiyat sorma"
+  ],
+  "twist": "Olay yok; çiçekçi renk tercihini sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-009-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Çiçekçide buket yaptırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Çiçekçi",
+  "goal": "Hastanedeki bir arkadaş için orta boy bir buket yaptır",
+  "functions": [
+   "sipariş",
+   "tarif etme",
+   "fiyat sorma"
+  ],
+  "twist": "Çiçekçi bazı hastanelerin çiçek kabul etmediğini söyler",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bilgili",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-009-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Çiçekçide buket yaptırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Çiçekçi",
+  "goal": "Hastanedeki bir arkadaş için orta boy bir buket yaptır",
+  "functions": [
+   "sipariş",
+   "tarif etme",
+   "fiyat sorma"
+  ],
+  "twist": "Çiçekçi karta yazılacak mesajı İngilizce olarak söylemeni ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-010-A1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Etiketi olmayan ürünün fiyatını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya satıcısı",
+  "goal": "Fiyatı yazmayan bir atkının fiyatını öğren ve satın al",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Satıcı \"fifteen\" der ama sen \"fifty\" anlarsın",
+  "twistType": "misunderstanding",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-010-A2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Etiketi olmayan ürünün fiyatını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya satıcısı",
+  "goal": "Fiyatı yazmayan bir atkının fiyatını öğren ve satın al",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Satıcı fiyatı sana bakıp söylüyormuş gibi gelir; yerel birine daha düşük söylediğini duyarsın",
+  "twistType": "grey-area",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-010-B1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Etiketi olmayan ürünün fiyatını sormak",
+  "userRole": "Müşteri",
+  "aiRole": "Hediyelik eşya satıcısı",
+  "goal": "Fiyatı yazmayan bir atkının fiyatını öğren ve satın al",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "ödeme"
+  ],
+  "twist": "Satıcı atkıyı katlayıp poşete koymuş bile; almadan önce düşünmek istediğini söylemen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-011-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kozmetik mağazasında cilt ürünü önerisi",
+  "userRole": "Müşteri",
+  "aiRole": "Kozmetik danışmanı",
+  "goal": "Hassas ciltine uygun nemlendirici bul",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Olay yok; danışman iki ürün gösterir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "nazik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-011-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kozmetik mağazasında cilt ürünü önerisi",
+  "userRole": "Müşteri",
+  "aiRole": "Kozmetik danışmanı",
+  "goal": "Hassas ciltine uygun nemlendirici bul",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Danışman bütün bir cilt bakım setini satmaya çalışır",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-011-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kozmetik mağazasında cilt ürünü önerisi",
+  "userRole": "Müşteri",
+  "aiRole": "Kozmetik danışmanı",
+  "goal": "Hassas ciltine uygun nemlendirici bul",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "reddetme"
+  ],
+  "twist": "Danışman ücretsiz numune verir ama karşılığında e-posta ve doğum tarihini ister",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-012-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaş için hediye seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Butik mağaza sahibi",
+  "goal": "40 sterlin bütçeyle, kitap seven bir arkadaşa hediye bul",
+  "functions": [
+   "tarif etme",
+   "bütçe",
+   "karar verme"
+  ],
+  "twist": "Beğendiğin defterin son tanesi vitrinde ve hasarlı",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-012-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaş için hediye seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Butik mağaza sahibi",
+  "goal": "40 sterlin bütçeyle, kitap seven bir arkadaşa hediye bul",
+  "functions": [
+   "tarif etme",
+   "bütçe",
+   "karar verme"
+  ],
+  "twist": "Mağaza sahibi her ürünün hikâyesini anlatıp sohbeti uzatır",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "geveze",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-012-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaş için hediye seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Butik mağaza sahibi",
+  "goal": "40 sterlin bütçeyle, kitap seven bir arkadaşa hediye bul",
+  "functions": [
+   "tarif etme",
+   "bütçe",
+   "karar verme"
+  ],
+  "twist": "Sahip değişim yapılıp yapılamayacağını sorduğunda \"Usually that's fine\" der; şartları netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-013-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İndirimli ürünün kasada farklı fiyat çıkması",
+  "userRole": "Müşteri",
+  "aiRole": "Kasiyer",
+  "goal": "Rafta %30 indirimli görünen ürünün kasada indirimsiz çıkmasını düzelt",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Kasiyer indirimin başka bir renk için geçerli olduğunu söyler",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-013-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İndirimli ürünün kasada farklı fiyat çıkması",
+  "userRole": "Müşteri",
+  "aiRole": "Kasiyer",
+  "goal": "Rafta %30 indirimli görünen ürünün kasada indirimsiz çıkmasını düzelt",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Kasiyer \"The system says what it says\" der; müdür çağırmasını istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-013-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İndirimli ürünün kasada farklı fiyat çıkması",
+  "userRole": "Müşteri",
+  "aiRole": "Kasiyer",
+  "goal": "Rafta %30 indirimli görünen ürünün kasada indirimsiz çıkmasını düzelt",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Arkadaki müşteriler söylenmeye başlar; kasiyer de seni sırayı tutmakla suçlar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sinirli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-014-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya teslimatı ve kurulum",
+  "userRole": "Müşteri",
+  "aiRole": "Mobilya mağazası satış temsilcisi",
+  "goal": "Gardırobun teslimat gününü ve kurulum ücretini netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; temsilci iki teslimat günü önerir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-014-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya teslimatı ve kurulum",
+  "userRole": "Müşteri",
+  "aiRole": "Mobilya mağazası satış temsilcisi",
+  "goal": "Gardırobun teslimat gününü ve kurulum ücretini netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Teslimat sadece hafta içi 8-18 arası ve sen o saatlerde çalışıyorsun",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-014-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya teslimatı ve kurulum",
+  "userRole": "Müşteri",
+  "aiRole": "Mobilya mağazası satış temsilcisi",
+  "goal": "Gardırobun teslimat gününü ve kurulum ücretini netleştir",
+  "functions": [
+   "planlama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Temsilci kurulumu ücretsiz gösterir ama sözleşmede \"basic assembly only\" yazar; ne kapsadığını sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-015-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Terzide paça kısalttırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Terzi",
+  "goal": "Pantolonun paçasını kısalttır ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "rica",
+   "ölçü",
+   "tarih"
+  ],
+  "twist": "Terzi \"two inches\" der; santimetreye çevirip doğru olup olmadığını kontrol etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "yaşlı ve titiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-015-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Terzide paça kısalttırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Terzi",
+  "goal": "Pantolonun paçasını kısalttır ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "rica",
+   "ölçü",
+   "tarih"
+  ],
+  "twist": "Pantolon cumaya lazım ama terzi en erken pazartesi diyor",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yoğun",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-015-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Terzide paça kısalttırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Terzi",
+  "goal": "Pantolonun paçasını kısalttır ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "rica",
+   "ölçü",
+   "tarih"
+  ],
+  "twist": "Teslim aldığında fazla kısa olduğunu görürsün ama ölçüyü kendin yanlış verdiğini hatırlarsın",
+  "twistType": "your-mistake",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-016-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Gözlükçüde çerçeve seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Gözlükçü",
+  "goal": "Reçetene uygun hafif bir çerçeve seç ve camların süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Olay yok; gözlükçü üç çerçeve önerir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-016-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Gözlükçüde çerçeve seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Gözlükçü",
+  "goal": "Reçetene uygun hafif bir çerçeve seç ve camların süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Gözlükçü reçetenin eski olduğunu söyleyip önce göz testi yapmayı önerir",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-016-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Gözlükçüde çerçeve seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Gözlükçü",
+  "goal": "Reçetene uygun hafif bir çerçeve seç ve camların süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "karar verme"
+  ],
+  "twist": "Gözlükçü ucuz çerçeveyi \"cheap-looking\" diye küçümser ve markalı olanı övmeye devam eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "züppe",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-017-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kendi kendine ödeme makinesi sorunu",
+  "userRole": "Müşteri",
+  "aiRole": "Self-servis kasa görevlisi",
+  "goal": "Makinenin takıldığı ürünü okuttur ve ödemeyi tamamla",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "açıklama"
+  ],
+  "twist": "Görevli \"unexpected item in the bagging area\" hatasının ne anlama geldiğini açıklar ama sen anlamazsın",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-017-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kendi kendine ödeme makinesi sorunu",
+  "userRole": "Müşteri",
+  "aiRole": "Self-servis kasa görevlisi",
+  "goal": "Makinenin takıldığı ürünü okuttur ve ödemeyi tamamla",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "açıklama"
+  ],
+  "twist": "Görevli tam yardım ederken başka bir makineye çağrılır ve seni bekletir",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-017-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kendi kendine ödeme makinesi sorunu",
+  "userRole": "Müşteri",
+  "aiRole": "Self-servis kasa görevlisi",
+  "goal": "Makinenin takıldığı ürünü okuttur ve ödemeyi tamamla",
+  "functions": [
+   "sorun bildirme",
+   "rica",
+   "açıklama"
+  ],
+  "twist": "Makine bir ürünü iki kez okutmuş; görevli farkı nakit iade etmek yerine kupon vermek ister",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-018-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sadakat kartı ısrarı",
+  "userRole": "Müşteri",
+  "aiRole": "Giyim mağazası kasiyeri",
+  "goal": "Sadakat kartı açmadan alışverişini bitir",
+  "functions": [
+   "reddetme",
+   "nezaket",
+   "ödeme"
+  ],
+  "twist": "Olay yok; kasiyer bir kez sorar ve kabul eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-018-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sadakat kartı ısrarı",
+  "userRole": "Müşteri",
+  "aiRole": "Giyim mağazası kasiyeri",
+  "goal": "Sadakat kartı açmadan alışverişini bitir",
+  "functions": [
+   "reddetme",
+   "nezaket",
+   "ödeme"
+  ],
+  "twist": "Kasiyer bugün kart açarsan %15 indirim olacağını üç kez tekrarlar",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-018-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sadakat kartı ısrarı",
+  "userRole": "Müşteri",
+  "aiRole": "Giyim mağazası kasiyeri",
+  "goal": "Sadakat kartı açmadan alışverişini bitir",
+  "functions": [
+   "reddetme",
+   "nezaket",
+   "ödeme"
+  ],
+  "twist": "Kart aslında bir kredi kartı başvurusu; kasiyer bunu söylemeden kimlik bilgilerini istiyor",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-019-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Spor mağazasında koşu ayakkabısı",
+  "userRole": "Müşteri",
+  "aiRole": "Spor mağazası uzmanı",
+  "goal": "Haftada üç gün koşan biri olarak doğru ayakkabıyı seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Uzman koşu bandında yürümeni ve adımlarını izlemeyi önerir",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "enerjik",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-019-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Spor mağazasında koşu ayakkabısı",
+  "userRole": "Müşteri",
+  "aiRole": "Spor mağazası uzmanı",
+  "goal": "Haftada üç gün koşan biri olarak doğru ayakkabıyı seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Uzman ayakkabıdan maraton hikâyelerine geçer; konuya dönmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "coşkulu",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-019-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Spor mağazasında koşu ayakkabısı",
+  "userRole": "Müşteri",
+  "aiRole": "Spor mağazası uzmanı",
+  "goal": "Haftada üç gün koşan biri olarak doğru ayakkabıyı seç",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "karşılaştırma"
+  ],
+  "twist": "Uzmana iki modelin farkını sorduğunda \"They're both great\" der; somut fark istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-020-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Ön sipariş ve stok bekleme listesi",
+  "userRole": "Müşteri",
+  "aiRole": "Oyun mağazası çalışanı",
+  "goal": "Yeni çıkacak oyun konsolu için ön sipariş ver ve kapora şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Olay yok; çalışan formu doldurur",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-020-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Ön sipariş ve stok bekleme listesi",
+  "userRole": "Müşteri",
+  "aiRole": "Oyun mağazası çalışanı",
+  "goal": "Yeni çıkacak oyun konsolu için ön sipariş ver ve kapora şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Çalışan ne zaman geleceğini bilmediğini, \"maybe next month\" dediğini söyler",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-020-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Ön sipariş ve stok bekleme listesi",
+  "userRole": "Müşteri",
+  "aiRole": "Oyun mağazası çalışanı",
+  "goal": "Yeni çıkacak oyun konsolu için ön sipariş ver ve kapora şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Kapora iade edilmiyor; çalışan bunu küçük harflerle yazılı olduğunu söyleyerek geçiştirir",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-021-A2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hasarlı kutuyla gelen ürünü teslim almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın teslimat görevlisi",
+  "goal": "Kutuyu açıp kontrol etmeden imza atmamak ve hasarı kayda geçirmek",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "rica"
+  ],
+  "twist": "Görevli sadece kutunun hasarlı olduğunu, ürünün sağlam olduğunu söyler",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-021-B1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hasarlı kutuyla gelen ürünü teslim almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın teslimat görevlisi",
+  "goal": "Kutuyu açıp kontrol etmeden imza atmamak ve hasarı kayda geçirmek",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "rica"
+  ],
+  "twist": "Görevli acelesi olduğunu söyleyip hemen imza atmanı ister",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "sabırsız",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-021-B2-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Hasarlı kutuyla gelen ürünü teslim almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın teslimat görevlisi",
+  "goal": "Kutuyu açıp kontrol etmeden imza atmamak ve hasarı kayda geçirmek",
+  "functions": [
+   "açıklama",
+   "ısrar",
+   "rica"
+  ],
+  "twist": "Ürün çalışıyor ama bir köşesi çizik; görevli \"That's within tolerance\" der",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-022-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online siparişin yanlış renkte gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın şube müdürü",
+  "goal": "İnternetten alınan ürünü mağazada değiştir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Mağaza online siparişleri değiştirmiyor; kargoyla geri göndermen gerekiyor",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-022-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online siparişin yanlış renkte gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın şube müdürü",
+  "goal": "İnternetten alınan ürünü mağazada değiştir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Müdür değişim yapabileceğini ama aynı rengin sadece daha pahalı yeni sezonda olduğunu söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-022-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online siparişin yanlış renkte gelmesi",
+  "userRole": "Müşteri",
+  "aiRole": "Mağazanın şube müdürü",
+  "goal": "İnternetten alınan ürünü mağazada değiştir",
+  "functions": [
+   "şikâyet",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Müdür ekran görüntündeki rengin \"monitor settings\" yüzünden farklı göründüğünü öne sürer ve hatayı kabul etmez",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-023-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İkinci el telefon satın almak",
+  "userRole": "Alıcı",
+  "aiRole": "İnternet ilanındaki satıcı",
+  "goal": "Buluştuğunuz kafede telefonu kontrol et ve fiyatı netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "kontrol"
+  ],
+  "twist": "Satıcı pilin durumu sorulduğunda \"It's fine, I barely used it\" der",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-023-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İkinci el telefon satın almak",
+  "userRole": "Alıcı",
+  "aiRole": "İnternet ilanındaki satıcı",
+  "goal": "Buluştuğunuz kafede telefonu kontrol et ve fiyatı netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "kontrol"
+  ],
+  "twist": "Satıcı sadece nakit kabul ettiğini ve telefonu kutusuz vereceğini son anda söyler",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-023-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İkinci el telefon satın almak",
+  "userRole": "Alıcı",
+  "aiRole": "İnternet ilanındaki satıcı",
+  "goal": "Buluştuğunuz kafede telefonu kontrol et ve fiyatı netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "kontrol"
+  ],
+  "twist": "Telefonun iCloud kilidinin tam açılmadığını fark edersin; satıcı evden halledeceğine söz verir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheli derecede kibar",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-024-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sahte ürün şüphesi",
+  "userRole": "Müşteri",
+  "aiRole": "Pazar tezgâhında satıcı",
+  "goal": "\"Orijinal\" denen bir çantanın gerçekliğini sorgula",
+  "functions": [
+   "soru sorma",
+   "şüphe dile getirme",
+   "reddetme"
+  ],
+  "twist": "Satıcı \"original\" kelimesini \"original design\", yani kendi tasarımı anlamında kullandığını söyler",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-024-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sahte ürün şüphesi",
+  "userRole": "Müşteri",
+  "aiRole": "Pazar tezgâhında satıcı",
+  "goal": "\"Orijinal\" denen bir çantanın gerçekliğini sorgula",
+  "functions": [
+   "soru sorma",
+   "şüphe dile getirme",
+   "reddetme"
+  ],
+  "twist": "Satıcı sorgulamandan alınır ve sesini yükseltip etraftakileri dahil eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "alıngan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-024-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Sahte ürün şüphesi",
+  "userRole": "Müşteri",
+  "aiRole": "Pazar tezgâhında satıcı",
+  "goal": "\"Orijinal\" denen bir çantanın gerçekliğini sorgula",
+  "functions": [
+   "soru sorma",
+   "şüphe dile getirme",
+   "reddetme"
+  ],
+  "twist": "Satıcı bunun \"replica\" olduğunu ve herkesin aldığını söyler; gümrükte sorun yaşayabileceğini bilerek karar vermen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-025-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Havalimanında duty free alışverişi",
+  "userRole": "Yolcu",
+  "aiRole": "Duty free kasiyeri",
+  "goal": "Parfüm al ve transfer uçuşunda sıvı kuralına takılıp takılmayacağını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ödeme"
+  ],
+  "twist": "Kasiyer biniş kartını ister; neden gerektiğini anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-025-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Havalimanında duty free alışverişi",
+  "userRole": "Yolcu",
+  "aiRole": "Duty free kasiyeri",
+  "goal": "Parfüm al ve transfer uçuşunda sıvı kuralına takılıp takılmayacağını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ödeme"
+  ],
+  "twist": "Kasiyer mühürlü torbanın aktarmada geçerli olup olmadığını \"should be okay\" diye geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-025-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Havalimanında duty free alışverişi",
+  "userRole": "Yolcu",
+  "aiRole": "Duty free kasiyeri",
+  "goal": "Parfüm al ve transfer uçuşunda sıvı kuralına takılıp takılmayacağını öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "ödeme"
+  ],
+  "twist": "Ödeme yaparken uçuşunun anons edildiğini duyarsın; kasiyerle hızlıca iade ve alternatif konuşman gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "telaşlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-026-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Bisiklet dükkânında şehir bisikleti seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Bisiklet dükkânı sahibi",
+  "goal": "İşe gidip gelmek için uygun bisiklet ve kilit seç",
+  "functions": [
+   "açıklama",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Sahibi şehirdeki bisiklet yollarının kötülüğüne dair uzun bir şikâyete başlar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "söylenen",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-026-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Bisiklet dükkânında şehir bisikleti seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Bisiklet dükkânı sahibi",
+  "goal": "İşe gidip gelmek için uygun bisiklet ve kilit seç",
+  "functions": [
+   "açıklama",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Sahibi eski bisikletini takasa vermeyi önerir ama görmeden fiyat söylemez",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-026-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Bisiklet dükkânında şehir bisikleti seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Bisiklet dükkânı sahibi",
+  "goal": "İşe gidip gelmek için uygun bisiklet ve kilit seç",
+  "functions": [
+   "açıklama",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Sahibi elektrikli modelin bataryasının garantisinin sadece altı ay olduğunu söyler ve \"but they never break\" diye ekler",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ikna edici",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-027-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online mağazayla gecikmiş teslimat yazışması",
+  "userRole": "Müşteri",
+  "aiRole": "Canlı destek temsilcisi",
+  "goal": "İki hafta gecikmiş siparişin ya hemen gönderilmesini ya da iptalini sağla",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Temsilci her soruya \"Your order is being processed\" diye cevap verir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "robotik",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-027-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online mağazayla gecikmiş teslimat yazışması",
+  "userRole": "Müşteri",
+  "aiRole": "Canlı destek temsilcisi",
+  "goal": "İki hafta gecikmiş siparişin ya hemen gönderilmesini ya da iptalini sağla",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Temsilci ürünün aslında stokta olmadığını ve aylar sonra gelebileceğini itiraf eder",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-027-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Online mağazayla gecikmiş teslimat yazışması",
+  "userRole": "Müşteri",
+  "aiRole": "Canlı destek temsilcisi",
+  "goal": "İki hafta gecikmiş siparişin ya hemen gönderilmesini ya da iptalini sağla",
+  "functions": [
+   "şikâyet",
+   "ısrar",
+   "seçenek isteme"
+  ],
+  "twist": "Temsilci iptal edersen kargo ücretini iade etmeyeceklerini söyler ve kuralları senden saklar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-028-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaşa dürüst kıyafet fikri vermek",
+  "userRole": "Alışverişteki arkadaş",
+  "aiRole": "Pahalı bir ceketi denemiş arkadaş",
+  "goal": "Arkadaşını kırmadan ceketin ona yakışmadığını söyle",
+  "functions": [
+   "fikir bildirme",
+   "iltifat",
+   "öneri"
+  ],
+  "twist": "Arkadaş ceketi sevgilisinden ayrıldıktan sonra kendini iyi hissetmek için almak istediğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hassas",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-028-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaşa dürüst kıyafet fikri vermek",
+  "userRole": "Alışverişteki arkadaş",
+  "aiRole": "Pahalı bir ceketi denemiş arkadaş",
+  "goal": "Arkadaşını kırmadan ceketin ona yakışmadığını söyle",
+  "functions": [
+   "fikir bildirme",
+   "iltifat",
+   "öneri"
+  ],
+  "twist": "Satış görevlisi yanınızda durup sürekli övüyor; arkadaşın sana bakıp onay bekliyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-028-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Arkadaşa dürüst kıyafet fikri vermek",
+  "userRole": "Alışverişteki arkadaş",
+  "aiRole": "Pahalı bir ceketi denemiş arkadaş",
+  "goal": "Arkadaşını kırmadan ceketin ona yakışmadığını söyle",
+  "functions": [
+   "fikir bildirme",
+   "iltifat",
+   "öneri"
+  ],
+  "twist": "Arkadaş eleştirini kıskançlık olarak yorumlar ve alınır",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "alıngan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-029-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İki dizüstü bilgisayarı karşılaştırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Teknoloji mağazası uzmanı",
+  "goal": "Video düzenleme için hangisinin daha iyi olduğunu öğren ve karar ver",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "teknik netleştirme"
+  ],
+  "twist": "Uzman RAM ile depolamayı karıştırarak anlatır; doğru bilgiyi kibarca netleştirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-029-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İki dizüstü bilgisayarı karşılaştırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Teknoloji mağazası uzmanı",
+  "goal": "Video düzenleme için hangisinin daha iyi olduğunu öğren ve karar ver",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "teknik netleştirme"
+  ],
+  "twist": "Uzman \"It depends on your workflow\" der ve somut bir öneri vermez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-029-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "İki dizüstü bilgisayarı karşılaştırmak",
+  "userRole": "Müşteri",
+  "aiRole": "Teknoloji mağazası uzmanı",
+  "goal": "Video düzenleme için hangisinin daha iyi olduğunu öğren ve karar ver",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "teknik netleştirme"
+  ],
+  "twist": "Uzman geri dönüşüm programıyla eski bilgisayarını bugün teslim edersen indirim olacağını ama verilerin silineceğini söyler",
+  "twistType": "unexpected-request",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-030-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Tax free formu doldurtmak",
+  "userRole": "Turist müşteri",
+  "aiRole": "Lüks mağaza kasiyeri",
+  "goal": "Satın aldığın çanta için vergi iadesi formu iste",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "belge"
+  ],
+  "twist": "Kasiyer formun sadece 100 euro üstü alışverişlerde verildiğini söyler; sen 95 euro harcadın",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-030-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Tax free formu doldurtmak",
+  "userRole": "Turist müşteri",
+  "aiRole": "Lüks mağaza kasiyeri",
+  "goal": "Satın aldığın çanta için vergi iadesi formu iste",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "belge"
+  ],
+  "twist": "Kasiyer pasaportunun aslını ister; sende sadece fotoğrafı var",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-030-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Tax free formu doldurtmak",
+  "userRole": "Turist müşteri",
+  "aiRole": "Lüks mağaza kasiyeri",
+  "goal": "Satın aldığın çanta için vergi iadesi formu iste",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "belge"
+  ],
+  "twist": "Kasiyer iadeyi havalimanında mı şehirde mi alabileceğini bilmiyor ve seni birkaç kez farklı yere yönlendiriyor",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "dalgın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-031-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mağazada güvenlik alarmının çalması",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza güvenlik görevlisi",
+  "goal": "Çıkışta alarm çaldığında sakin kal ve durumu açıkla",
+  "functions": [
+   "açıklama",
+   "sakinlik",
+   "rica"
+  ],
+  "twist": "Kasiyer bir ürünün etiketini sökmeyi unutmuş; görevli seni çantanı açmaya çağırır",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ciddi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-031-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mağazada güvenlik alarmının çalması",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza güvenlik görevlisi",
+  "goal": "Çıkışta alarm çaldığında sakin kal ve durumu açıkla",
+  "functions": [
+   "açıklama",
+   "sakinlik",
+   "rica"
+  ],
+  "twist": "Herkes sana bakıyor ve utanıyorsun; görevli sert bir tonla konuşuyor",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sert",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-031-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mağazada güvenlik alarmının çalması",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza güvenlik görevlisi",
+  "goal": "Çıkışta alarm çaldığında sakin kal ve durumu açıkla",
+  "functions": [
+   "açıklama",
+   "sakinlik",
+   "rica"
+  ],
+  "twist": "Görevli başka bir mağazadan aldığın ürünün fişini ister; göstermek zorunda olup olmadığını kibarca sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-032-B1-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kiralık takım elbise almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kostüm kiralama dükkânı çalışanı",
+  "goal": "Düğün için takım elbise kirala, depozito ve iade şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Senin bedenin hafta sonu için başkasına kiralanmış",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SHP-032-B2-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kiralık takım elbise almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kostüm kiralama dükkânı çalışanı",
+  "goal": "Düğün için takım elbise kirala, depozito ve iade şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Sözleşmede \"any stains\" için tam depozito kesileceği yazıyor; çalışan bunun nadiren uygulandığını söylüyor",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-032-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Kiralık takım elbise almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kostüm kiralama dükkânı çalışanı",
+  "goal": "Düğün için takım elbise kirala, depozito ve iade şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "İade ederken cebinde unuttuğun kalemin ceketi lekelediğini görürsün; dürüstçe söyleyip kesintiyi pazarlık etmen gerekir",
+  "twistType": "your-mistake",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-033-B2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Galeride ikinci el araba almak",
+  "userRole": "Alıcı",
+  "aiRole": "Araba galerisi satıcısı",
+  "goal": "Bütçene uygun bir araba seç, geçmişini sorgula ve fiyatı pazarlık et",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "itiraz"
+  ],
+  "twist": "Satıcı \"Another buyer is coming at five\" diyerek seni acele ettirir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-033-C1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Galeride ikinci el araba almak",
+  "userRole": "Alıcı",
+  "aiRole": "Araba galerisi satıcısı",
+  "goal": "Bütçene uygun bir araba seç, geçmişini sorgula ve fiyatı pazarlık et",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "itiraz"
+  ],
+  "twist": "Servis kayıtlarında iki yıllık boşluk var; satıcı bunun önemsiz olduğunu söyler",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaygan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-033-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Galeride ikinci el araba almak",
+  "userRole": "Alıcı",
+  "aiRole": "Araba galerisi satıcısı",
+  "goal": "Bütçene uygun bir araba seç, geçmişini sorgula ve fiyatı pazarlık et",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "itiraz"
+  ],
+  "twist": "Satıcı uzatılmış garanti ve kaplama paketini fiyata dahil etmeye çalışır; kalem kalem reddetmen gerekir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-034-B2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Antikacıda pazarlık",
+  "userRole": "Müşteri",
+  "aiRole": "Antikacı",
+  "goal": "Eski bir saati makul fiyata al ve gerçekliğini sorgula",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "karşı teklif"
+  ],
+  "twist": "Antikacı ilk teklifine güler ve \"This isn't a market stall\" der; burada pazarlığın nasıl yapıldığını anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-034-C1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Antikacıda pazarlık",
+  "userRole": "Müşteri",
+  "aiRole": "Antikacı",
+  "goal": "Eski bir saati makul fiyata al ve gerçekliğini sorgula",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "karşı teklif"
+  ],
+  "twist": "Antikacı saatin bir aristokrata ait olduğuna dair uzun bir hikâye anlatır; hikâyeyi fiyattan ayırman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "anlatıcı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-034-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Antikacıda pazarlık",
+  "userRole": "Müşteri",
+  "aiRole": "Antikacı",
+  "goal": "Eski bir saati makul fiyata al ve gerçekliğini sorgula",
+  "functions": [
+   "pazarlık",
+   "soru sorma",
+   "karşı teklif"
+  ],
+  "twist": "Belge sorduğunda antikacı \"Its provenance is well known\" der ama kâğıt göstermez",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-035-B2-a",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya için taksitli ödeme planı",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza finansman sorumlusu",
+  "goal": "Kanepe için faizsiz taksit seçeneğini ve gizli maliyetleri öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Sorumlu faiz oranını sorduğunda \"very competitive\" der ama rakam vermez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-035-C1-b",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya için taksitli ödeme planı",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza finansman sorumlusu",
+  "goal": "Kanepe için faizsiz taksit seçeneğini ve gizli maliyetleri öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Plan 12 ay faizsiz ama bir taksit gecikirse tüm tutara geriye dönük faiz işliyor",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SHP-035-C1-c",
+  "modality": "speaking",
+  "domain": "shopping",
+  "situation": "Mobilya için taksitli ödeme planı",
+  "userRole": "Müşteri",
+  "aiRole": "Mağaza finansman sorumlusu",
+  "goal": "Kanepe için faizsiz taksit seçeneğini ve gizli maliyetleri öğren",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "karar verme"
+  ],
+  "twist": "Sorumlu açıklarken sürekli telefonu çalar ve her dönüşünde farklı rakamlar söyler",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]

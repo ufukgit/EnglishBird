@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 3: shopping
+# Biçim için content/EXPANSION.md
+
+## shopping
+= Kıyafet denemek ve beden sormak | Müşteri | Mağaza çalışanı | Bir pantolonu dene ve bir beden büyüğünü iste | soru sorma, rica, karşılaştırma
+- none | A1 | quick | Olay yok; çalışan deneme kabinini gösterir | slow | güler yüzlü | en-US
+- plan-breaks | A2 | quick | Bir büyük beden kalmamış; çalışan başka bir renk önerir | normal | özür dileyen | en-GB
+- misunderstanding | B1 | quick | Çalışan Avrupa bedenini İngiliz bedeniyle karıştırır ve iki beden küçüğünü getirir | normal | aceleci | en-GB
+= Kasada poşet ve ödeme | Müşteri | Süpermarket kasiyeri | Ödemeni yap, poşet iste ve fişi al | rica, ödeme, sayı
+- none | A1 | quick | Olay yok; kasiyer "Do you need a bag?" diye sorar | slow | nazik | en-AU
+- your-mistake | A2 | quick | Kasaya geldiğinde cüzdanını arabada unuttuğunu fark edersin | normal | sabırlı | en-AU
+- cultural-trap | B1 | quick | Poşet ücretli; kasiyer "Bags are ten pence" der ve kendi çantanı getirmediğine şaşırır | normal | nötr | en-GB
+= Hediye paketi ve fatura istemek | Müşteri | Hediyelik eşya dükkânı çalışanı | Aldığın vazoyu hediye paketi yaptır ve şirket adına fatura iste | rica, harf kodlama, netleştirme
+- none | A1 | quick | Olay yok; çalışan paket kâğıdı rengini sorar | slow | neşeli | en-GB
+- misunderstanding | A2 | quick | Çalışan şirket adını yanlış yazar; harf harf düzeltmen gerekir | normal | dikkatli | en-IN
+- saying-no | B1 | quick | Dükkân fatura kesemiyor, sadece fiş verebiliyor; ne yapacağına karar vermen gerekir | normal | kurallara bağlı | en-US
+= Kitapçıda kitap aramak | Müşteri | Kitapçı çalışanı | Adını tam hatırlamadığın bir romanı bul | tarif etme, soru sorma, netleştirme
+- unexpected-request | A1 | quick | Çalışan kitabın kapağının rengini sorar | slow | meraklı | en-GB
+- vague-answer | A2 | quick | Çalışan "It might be in the back" der; bakıp bakamayacağını sorman gerekir | normal | dalgın | en-GB
+- plan-breaks | B1 | quick | Kitap stokta yok; sipariş vermek için iki hafta beklemen gerekiyor | normal | yardımsever | en-US
+= Çiçekçide buket yaptırmak | Müşteri | Çiçekçi | Hastanedeki bir arkadaş için orta boy bir buket yaptır | sipariş, tarif etme, fiyat sorma
+- none | A1 | quick | Olay yok; çiçekçi renk tercihini sorar | slow | sıcak | en-AU
+- cultural-trap | A2 | quick | Çiçekçi bazı hastanelerin çiçek kabul etmediğini söyler | normal | bilgili | en-GB
+- unexpected-request | B1 | quick | Çiçekçi karta yazılacak mesajı İngilizce olarak söylemeni ister | normal | neşeli | en-US
+= Etiketi olmayan ürünün fiyatını sormak | Müşteri | Hediyelik eşya satıcısı | Fiyatı yazmayan bir atkının fiyatını öğren ve satın al | soru sorma, pazarlık, ödeme
+- misunderstanding | A1 | quick | Satıcı "fifteen" der ama sen "fifty" anlarsın | slow | sakin | en-IN
+- grey-area | A2 | quick | Satıcı fiyatı sana bakıp söylüyormuş gibi gelir; yerel birine daha düşük söylediğini duyarsın | normal | kurnaz | en-IN
+- difficult-person | B1 | quick | Satıcı atkıyı katlayıp poşete koymuş bile; almadan önce düşünmek istediğini söylemen gerekir | fast | ısrarcı | en-IN
+= Kozmetik mağazasında cilt ürünü önerisi | Müşteri | Kozmetik danışmanı | Hassas ciltine uygun nemlendirici bul | açıklama, soru sorma, reddetme
+- none | A2 | quick | Olay yok; danışman iki ürün gösterir | normal | nazik | en-US
+- difficult-person | B1 | deep | Danışman bütün bir cilt bakım setini satmaya çalışır | fast | ısrarcı | en-US
+- grey-area | B2 | deep | Danışman ücretsiz numune verir ama karşılığında e-posta ve doğum tarihini ister | normal | samimi | en-GB
+= Arkadaş için hediye seçmek | Müşteri | Butik mağaza sahibi | 40 sterlin bütçeyle, kitap seven bir arkadaşa hediye bul | tarif etme, bütçe, karar verme
+- plan-breaks | A2 | quick | Beğendiğin defterin son tanesi vitrinde ve hasarlı | normal | özür dileyen | en-GB
+- topic-drift | B1 | deep | Mağaza sahibi her ürünün hikâyesini anlatıp sohbeti uzatır | slow | geveze | en-GB
+- vague-answer | B2 | quick | Sahip değişim yapılıp yapılamayacağını sorduğunda "Usually that's fine" der; şartları netleştirmen gerekir | normal | rahat | en-AU
+= İndirimli ürünün kasada farklı fiyat çıkması | Müşteri | Kasiyer | Rafta %30 indirimli görünen ürünün kasada indirimsiz çıkmasını düzelt | şikâyet, açıklama, ısrar
+- misunderstanding | A2 | quick | Kasiyer indirimin başka bir renk için geçerli olduğunu söyler | normal | sakin | en-US
+- vague-answer | B1 | quick | Kasiyer "The system says what it says" der; müdür çağırmasını istemen gerekir | normal | sıkılmış | en-US
+- difficult-person | B2 | quick | Arkadaki müşteriler söylenmeye başlar; kasiyer de seni sırayı tutmakla suçlar | fast | sinirli | en-GB
+= Mobilya teslimatı ve kurulum | Müşteri | Mobilya mağazası satış temsilcisi | Gardırobun teslimat gününü ve kurulum ücretini netleştir | planlama, soru sorma, pazarlık
+- none | A2 | quick | Olay yok; temsilci iki teslimat günü önerir | normal | profesyonel | en-AU
+- plan-breaks | B1 | deep | Teslimat sadece hafta içi 8-18 arası ve sen o saatlerde çalışıyorsun | normal | kurallara bağlı | en-GB
+- grey-area | B2 | deep | Temsilci kurulumu ücretsiz gösterir ama sözleşmede "basic assembly only" yazar; ne kapsadığını sorgulaman gerekir | normal | satıcı ağızlı | en-US
+= Terzide paça kısalttırmak | Müşteri | Terzi | Pantolonun paçasını kısalttır ve ne zaman hazır olacağını öğren | rica, ölçü, tarih
+- misunderstanding | A2 | quick | Terzi "two inches" der; santimetreye çevirip doğru olup olmadığını kontrol etmen gerekir | slow | yaşlı ve titiz | en-GB
+- plan-breaks | B1 | quick | Pantolon cumaya lazım ama terzi en erken pazartesi diyor | normal | yoğun | en-IN
+- your-mistake | B2 | deep | Teslim aldığında fazla kısa olduğunu görürsün ama ölçüyü kendin yanlış verdiğini hatırlarsın | normal | sabırlı | en-GB
+= Gözlükçüde çerçeve seçmek | Müşteri | Gözlükçü | Reçetene uygun hafif bir çerçeve seç ve camların süresini öğren | soru sorma, karşılaştırma, karar verme
+- none | A2 | quick | Olay yok; gözlükçü üç çerçeve önerir | normal | sakin | en-US
+- unexpected-request | B1 | quick | Gözlükçü reçetenin eski olduğunu söyleyip önce göz testi yapmayı önerir | normal | profesyonel | en-GB
+- difficult-person | B2 | deep | Gözlükçü ucuz çerçeveyi "cheap-looking" diye küçümser ve markalı olanı övmeye devam eder | fast | züppe | en-GB
+= Kendi kendine ödeme makinesi sorunu | Müşteri | Self-servis kasa görevlisi | Makinenin takıldığı ürünü okuttur ve ödemeyi tamamla | sorun bildirme, rica, açıklama
+- misunderstanding | A2 | quick | Görevli "unexpected item in the bagging area" hatasının ne anlama geldiğini açıklar ama sen anlamazsın | normal | yorgun | en-GB
+- interruption | B1 | quick | Görevli tam yardım ederken başka bir makineye çağrılır ve seni bekletir | fast | koşuşturan | en-GB
+- grey-area | B2 | quick | Makine bir ürünü iki kez okutmuş; görevli farkı nakit iade etmek yerine kupon vermek ister | normal | kurallara bağlı | en-AU
+= Sadakat kartı ısrarı | Müşteri | Giyim mağazası kasiyeri | Sadakat kartı açmadan alışverişini bitir | reddetme, nezaket, ödeme
+- none | A2 | quick | Olay yok; kasiyer bir kez sorar ve kabul eder | normal | neşeli | en-US
+- saying-no | B1 | quick | Kasiyer bugün kart açarsan %15 indirim olacağını üç kez tekrarlar | fast | ısrarcı | en-US
+- cultural-trap | B2 | quick | Kart aslında bir kredi kartı başvurusu; kasiyer bunu söylemeden kimlik bilgilerini istiyor | normal | samimi | en-US
+= Spor mağazasında koşu ayakkabısı | Müşteri | Spor mağazası uzmanı | Haftada üç gün koşan biri olarak doğru ayakkabıyı seç | açıklama, soru sorma, karşılaştırma
+- unexpected-request | A2 | quick | Uzman koşu bandında yürümeni ve adımlarını izlemeyi önerir | normal | enerjik | en-AU
+- topic-drift | B1 | deep | Uzman ayakkabıdan maraton hikâyelerine geçer; konuya dönmen gerekir | normal | coşkulu | en-AU
+- vague-answer | B2 | quick | Uzmana iki modelin farkını sorduğunda "They're both great" der; somut fark istemen gerekir | normal | kaçamak | en-US
+= Ön sipariş ve stok bekleme listesi | Müşteri | Oyun mağazası çalışanı | Yeni çıkacak oyun konsolu için ön sipariş ver ve kapora şartlarını öğren | soru sorma, netleştirme, karar verme
+- none | A2 | quick | Olay yok; çalışan formu doldurur | normal | heyecanlı | en-US
+- vague-answer | B1 | quick | Çalışan ne zaman geleceğini bilmediğini, "maybe next month" dediğini söyler | normal | belirsiz | en-GB
+- saying-no | B2 | deep | Kapora iade edilmiyor; çalışan bunu küçük harflerle yazılı olduğunu söyleyerek geçiştirir | normal | ilgisiz | en-US
+= Hasarlı kutuyla gelen ürünü teslim almak | Müşteri | Mağazanın teslimat görevlisi | Kutuyu açıp kontrol etmeden imza atmamak ve hasarı kayda geçirmek | açıklama, ısrar, rica
+- misunderstanding | A2 | quick | Görevli sadece kutunun hasarlı olduğunu, ürünün sağlam olduğunu söyler | normal | aceleci | en-IN
+- difficult-person | B1 | quick | Görevli acelesi olduğunu söyleyip hemen imza atmanı ister | fast | sabırsız | en-GB
+- grey-area | B2 | deep | Ürün çalışıyor ama bir köşesi çizik; görevli "That's within tolerance" der | normal | kurumsal | en-US
+= Online siparişin yanlış renkte gelmesi | Müşteri | Mağazanın şube müdürü | İnternetten alınan ürünü mağazada değiştir | şikâyet, açıklama, pazarlık
+- saying-no | B1 | quick | Mağaza online siparişleri değiştirmiyor; kargoyla geri göndermen gerekiyor | normal | kurallara bağlı | en-GB
+- grey-area | B2 | deep | Müdür değişim yapabileceğini ama aynı rengin sadece daha pahalı yeni sezonda olduğunu söyler | normal | pazarlıkçı | en-US
+- difficult-person | C1 | deep | Müdür ekran görüntündeki rengin "monitor settings" yüzünden farklı göründüğünü öne sürer ve hatayı kabul etmez | fast | savunmacı | en-US
+= İkinci el telefon satın almak | Alıcı | İnternet ilanındaki satıcı | Buluştuğunuz kafede telefonu kontrol et ve fiyatı netleştir | soru sorma, pazarlık, kontrol
+- vague-answer | B1 | deep | Satıcı pilin durumu sorulduğunda "It's fine, I barely used it" der | normal | rahat | en-GB
+- unexpected-request | B2 | deep | Satıcı sadece nakit kabul ettiğini ve telefonu kutusuz vereceğini son anda söyler | fast | aceleci | en-AU
+- grey-area | C1 | deep | Telefonun iCloud kilidinin tam açılmadığını fark edersin; satıcı evden halledeceğine söz verir | normal | şüpheli derecede kibar | en-US
+= Sahte ürün şüphesi | Müşteri | Pazar tezgâhında satıcı | "Orijinal" denen bir çantanın gerçekliğini sorgula | soru sorma, şüphe dile getirme, reddetme
+- misunderstanding | B1 | quick | Satıcı "original" kelimesini "original design", yani kendi tasarımı anlamında kullandığını söyler | normal | kurnaz | en-IN
+- difficult-person | B2 | deep | Satıcı sorgulamandan alınır ve sesini yükseltip etraftakileri dahil eder | fast | alıngan | en-IN
+- cultural-trap | C1 | deep | Satıcı bunun "replica" olduğunu ve herkesin aldığını söyler; gümrükte sorun yaşayabileceğini bilerek karar vermen gerekir | normal | samimi | en-GB
+= Havalimanında duty free alışverişi | Yolcu | Duty free kasiyeri | Parfüm al ve transfer uçuşunda sıvı kuralına takılıp takılmayacağını öğren | soru sorma, netleştirme, ödeme
+- misunderstanding | B1 | quick | Kasiyer biniş kartını ister; neden gerektiğini anlaman gerekir | normal | rutin | en-GB
+- vague-answer | B2 | quick | Kasiyer mühürlü torbanın aktarmada geçerli olup olmadığını "should be okay" diye geçiştirir | fast | aceleci | en-GB
+- plan-breaks | C1 | deep | Ödeme yaparken uçuşunun anons edildiğini duyarsın; kasiyerle hızlıca iade ve alternatif konuşman gerekir | fast | telaşlı | en-AU
+= Bisiklet dükkânında şehir bisikleti seçmek | Müşteri | Bisiklet dükkânı sahibi | İşe gidip gelmek için uygun bisiklet ve kilit seç | açıklama, karşılaştırma, pazarlık
+- topic-drift | B1 | deep | Sahibi şehirdeki bisiklet yollarının kötülüğüne dair uzun bir şikâyete başlar | normal | söylenen | en-GB
+- unexpected-request | B2 | deep | Sahibi eski bisikletini takasa vermeyi önerir ama görmeden fiyat söylemez | normal | pazarlıkçı | en-AU
+- grey-area | C1 | deep | Sahibi elektrikli modelin bataryasının garantisinin sadece altı ay olduğunu söyler ve "but they never break" diye ekler | fast | ikna edici | en-GB
+= Online mağazayla gecikmiş teslimat yazışması | Müşteri | Canlı destek temsilcisi | İki hafta gecikmiş siparişin ya hemen gönderilmesini ya da iptalini sağla | şikâyet, ısrar, seçenek isteme
+- vague-answer | B1 | deep | Temsilci her soruya "Your order is being processed" diye cevap verir | normal | robotik | en-IN
+- plan-breaks | B2 | deep | Temsilci ürünün aslında stokta olmadığını ve aylar sonra gelebileceğini itiraf eder | normal | özür dileyen | en-IN
+- difficult-person | C1 | deep | Temsilci iptal edersen kargo ücretini iade etmeyeceklerini söyler ve kuralları senden saklar | fast | soğuk | en-US
+= Arkadaşa dürüst kıyafet fikri vermek | Alışverişteki arkadaş | Pahalı bir ceketi denemiş arkadaş | Arkadaşını kırmadan ceketin ona yakışmadığını söyle | fikir bildirme, iltifat, öneri
+- emotion | B1 | deep | Arkadaş ceketi sevgilisinden ayrıldıktan sonra kendini iyi hissetmek için almak istediğini söyler | slow | hassas | en-US
+- grey-area | B2 | deep | Satış görevlisi yanınızda durup sürekli övüyor; arkadaşın sana bakıp onay bekliyor | normal | kararsız | en-GB
+- difficult-person | C1 | deep | Arkadaş eleştirini kıskançlık olarak yorumlar ve alınır | fast | alıngan | en-AU
+= İki dizüstü bilgisayarı karşılaştırmak | Müşteri | Teknoloji mağazası uzmanı | Video düzenleme için hangisinin daha iyi olduğunu öğren ve karar ver | soru sorma, karşılaştırma, teknik netleştirme
+- misunderstanding | B1 | deep | Uzman RAM ile depolamayı karıştırarak anlatır; doğru bilgiyi kibarca netleştirmen gerekir | normal | kendinden emin | en-US
+- vague-answer | B2 | deep | Uzman "It depends on your workflow" der ve somut bir öneri vermez | normal | kaçamak | en-GB
+- unexpected-request | C1 | deep | Uzman geri dönüşüm programıyla eski bilgisayarını bugün teslim edersen indirim olacağını ama verilerin silineceğini söyler | fast | aceleci | en-US
+= Tax free formu doldurtmak | Turist müşteri | Lüks mağaza kasiyeri | Satın aldığın çanta için vergi iadesi formu iste | rica, soru sorma, belge
+- saying-no | B1 | quick | Kasiyer formun sadece 100 euro üstü alışverişlerde verildiğini söyler; sen 95 euro harcadın | normal | kurallara bağlı | en-GB
+- unexpected-request | B2 | quick | Kasiyer pasaportunun aslını ister; sende sadece fotoğrafı var | normal | resmi | en-GB
+- vague-answer | C1 | deep | Kasiyer iadeyi havalimanında mı şehirde mi alabileceğini bilmiyor ve seni birkaç kez farklı yere yönlendiriyor | fast | dalgın | en-AU
+= Mağazada güvenlik alarmının çalması | Müşteri | Mağaza güvenlik görevlisi | Çıkışta alarm çaldığında sakin kal ve durumu açıkla | açıklama, sakinlik, rica
+- misunderstanding | B1 | quick | Kasiyer bir ürünün etiketini sökmeyi unutmuş; görevli seni çantanı açmaya çağırır | normal | ciddi | en-US
+- emotion | B2 | deep | Herkes sana bakıyor ve utanıyorsun; görevli sert bir tonla konuşuyor | fast | sert | en-GB
+- grey-area | C1 | deep | Görevli başka bir mağazadan aldığın ürünün fişini ister; göstermek zorunda olup olmadığını kibarca sorgulaman gerekir | normal | şüpheci | en-US
+= Kiralık takım elbise almak | Müşteri | Kostüm kiralama dükkânı çalışanı | Düğün için takım elbise kirala, depozito ve iade şartlarını öğren | soru sorma, pazarlık, netleştirme
+- plan-breaks | B1 | quick | Senin bedenin hafta sonu için başkasına kiralanmış | normal | özür dileyen | en-GB
+- grey-area | B2 | deep | Sözleşmede "any stains" için tam depozito kesileceği yazıyor; çalışan bunun nadiren uygulandığını söylüyor | normal | rahat | en-AU
+- your-mistake | C1 | deep | İade ederken cebinde unuttuğun kalemin ceketi lekelediğini görürsün; dürüstçe söyleyip kesintiyi pazarlık etmen gerekir | normal | resmi | en-GB
+= Galeride ikinci el araba almak | Alıcı | Araba galerisi satıcısı | Bütçene uygun bir araba seç, geçmişini sorgula ve fiyatı pazarlık et | soru sorma, pazarlık, itiraz
+- difficult-person | B2 | deep | Satıcı "Another buyer is coming at five" diyerek seni acele ettirir | fast | baskıcı | en-US
+- grey-area | C1 | deep | Servis kayıtlarında iki yıllık boşluk var; satıcı bunun önemsiz olduğunu söyler | normal | kaygan | en-GB
+- saying-no | C1 | deep | Satıcı uzatılmış garanti ve kaplama paketini fiyata dahil etmeye çalışır; kalem kalem reddetmen gerekir | fast | ısrarcı | en-AU
+= Antikacıda pazarlık | Müşteri | Antikacı | Eski bir saati makul fiyata al ve gerçekliğini sorgula | pazarlık, soru sorma, karşı teklif
+- cultural-trap | B2 | deep | Antikacı ilk teklifine güler ve "This isn't a market stall" der; burada pazarlığın nasıl yapıldığını anlaman gerekir | normal | kibirli | en-GB
+- topic-drift | C1 | deep | Antikacı saatin bir aristokrata ait olduğuna dair uzun bir hikâye anlatır; hikâyeyi fiyattan ayırman gerekir | slow | anlatıcı | en-GB
+- vague-answer | C1 | deep | Belge sorduğunda antikacı "Its provenance is well known" der ama kâğıt göstermez | normal | kaçamak | en-US
+= Mobilya için taksitli ödeme planı | Müşteri | Mağaza finansman sorumlusu | Kanepe için faizsiz taksit seçeneğini ve gizli maliyetleri öğren | soru sorma, netleştirme, karar verme
+- vague-answer | B2 | deep | Sorumlu faiz oranını sorduğunda "very competitive" der ama rakam vermez | normal | satıcı ağızlı | en-US
+- grey-area | C1 | deep | Plan 12 ay faizsiz ama bir taksit gecikirse tüm tutara geriye dönük faiz işliyor | normal | profesyonel | en-GB
+- interruption | C1 | deep | Sorumlu açıklarken sürekli telefonu çalar ve her dönüşünde farklı rakamlar söyler | fast | dağınık | en-AU
