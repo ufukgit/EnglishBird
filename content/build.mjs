@@ -331,6 +331,7 @@ function listeningVocab(lines) {
 function buildListening(files) {
   const out = [];
   const lisTitles = new Set();
+  let longDict = 0;
   const count = {};
   for (const file of files) {
     let domain = null;
@@ -350,6 +351,17 @@ function buildListening(files) {
         cur.dictation = best;
       }
       if (!cur.lines[cur.dictation]) errors.push(`${where}: dikte satırı yok`);
+      else if (cur.lines[cur.dictation].text.split(/\s+/).length > 16) {
+        // İşaretli satır dikte için fazla uzun: 6–14 kelimelik en yakın satıra kay (yoksa olduğu gibi kalır).
+        const words = (i) => cur.lines[i].text.split(/\s+/).length;
+        let best = -1;
+        cur.lines.forEach((_, i) => {
+          if (words(i) < 6 || words(i) > 14) return;
+          if (best === -1 || Math.abs(i - cur.dictation) < Math.abs(best - cur.dictation)) best = i;
+        });
+        if (best !== -1) cur.dictation = best;
+        else longDict++;
+      }
       cur.vocab = listeningVocab(cur.lines);
       out.push(cur);
       cur = null;
@@ -400,6 +412,7 @@ function buildListening(files) {
       });
     finish();
   }
+  if (longDict) console.log(`dinleme: ${longDict} metinde dikteye uygun kısa satır yok (uzun satır kaldı)`);
   return out;
 }
 const listeningFiles = readdirSync(join(here, 'src')).filter((f) => /^listening\.\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.split('.')[1]) - parseInt(b.split('.')[1])).map((f) => 'src/' + f);

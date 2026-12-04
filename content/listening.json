@@ -419,7 +419,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "fuss": "B1",
    "practically": "B2",
@@ -479,7 +479,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "kneading": "?",
    "otherwise": "B1",
@@ -842,7 +842,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {}
  },
  {
@@ -963,7 +963,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "crack": "B2",
    "damage": "B1",
@@ -1084,7 +1084,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "afford": "B1",
    "decent": "B2",
@@ -1370,7 +1370,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {}
  },
  {
@@ -1486,7 +1486,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "off-peak": "B2",
    "times": "B2",
@@ -1608,7 +1608,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "honestly": "B1",
    "congestion": "?",
@@ -1902,7 +1902,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "connection": "B1",
    "landing": "B2",
@@ -2016,7 +2016,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "cancelled": "B1",
    "technical": "B2",
@@ -2077,7 +2077,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "fountain": "B1"
   }
@@ -2132,7 +2132,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "stunning": "B1",
    "drained": "B2",
@@ -2421,7 +2421,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "iron": "B1",
    "reception": "B1"
@@ -2472,7 +2472,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "lift": "B1",
    "lower": "B2"
@@ -2538,7 +2538,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "pain": "B1",
    "serious": "B1",
@@ -2603,7 +2603,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "shattered": "B2",
    "lying": "?",
@@ -2661,7 +2661,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "wellness": "?",
    "participation": "B2",
@@ -3009,7 +3009,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "residents": "B1",
    "essential": "B1",
@@ -3071,7 +3071,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "loud": "B1",
    "totally": "B1"
@@ -3122,7 +3122,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "tenancy": "?",
    "renewal": "?",
@@ -3188,7 +3188,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "deposit": "B1",
    "alternative": "B1",
@@ -3491,7 +3491,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "otherwise": "B1"
   }
@@ -3541,7 +3541,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "delivery": "B1",
    "scheduled": "B2",
@@ -3608,7 +3608,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "cancel": "B1",
    "gym": "B1",
@@ -3670,7 +3670,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "normally": "B1",
    "submitted": "B2",
@@ -4065,7 +4065,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "urgent": "B1"
   }
@@ -4171,7 +4171,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "overall": "B2",
    "solid": "B1",
@@ -4231,7 +4231,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "productive": "B1",
    "output": "B2",
@@ -4568,7 +4568,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "gardening": "B1",
    "awkward": "B1"
@@ -4690,7 +4690,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "bridesmaid": "?",
    "graduation": "B1",
@@ -5078,7 +5078,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "booking": "B1",
    "tenth": "?",
@@ -5147,7 +5147,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "fraud": "B2",
    "department": "B1",
@@ -5216,7 +5216,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "recap": "?",
    "priya": "?",
@@ -5283,7 +5283,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "times": "B2",
    "escalated": "?",
@@ -5565,7 +5565,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "stuck": "B1",
    "signal": "B1",
@@ -5623,7 +5623,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "zipper": "?",
    "swap": "C1",
@@ -6142,7 +6142,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "chores": "?"
   }
@@ -6262,7 +6262,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "tourism": "B1",
    "afford": "B1",
@@ -6327,7 +6327,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 4,
   "vocab": {
    "historically": "B1",
    "pace": "B1",
@@ -7638,7 +7638,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "booking": "B1"
   }
@@ -8221,7 +8221,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "supplier": "B2",
    "salmon": "B1",
@@ -8285,7 +8285,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "trying": "C1",
    "wow": "?",
@@ -8347,7 +8347,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "pale": "B1",
    "prawns": "B2",
@@ -8534,7 +8534,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "descale": "?",
    "tablet": "B1",
@@ -8591,7 +8591,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "yeast": "?",
    "knead": "?",
@@ -8772,7 +8772,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "pounds": "B1",
    "flask": "C1",
@@ -9131,7 +9131,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "lamb": "B1",
    "embarrassed": "B1",
@@ -9253,7 +9253,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "charged": "B1",
    "confusing": "B1",
@@ -9315,7 +9315,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "lamb": "B1",
    "bass": "?",
@@ -9387,7 +9387,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "catering": "B2",
    "quote": "B2",
@@ -9452,7 +9452,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "fuss": "B1",
    "expected": "B2"
@@ -9650,7 +9650,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "scrambled": "B2",
    "spoonful": "?",
@@ -9717,7 +9717,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "recalling": "B1",
    "pies": "B1",
@@ -9910,7 +9910,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "charged": "B1",
    "tiramisu": "?",
@@ -10167,7 +10167,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "caf": "?",
    "wages": "B2",
@@ -10230,7 +10230,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "mashed": "B1",
    "accessible": "B1",
@@ -10306,7 +10306,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "bakery": "B1",
    "brutal": "?",
@@ -10378,7 +10378,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 3,
   "vocab": {
    "labelling": "B2",
    "misleading": "B2",
@@ -10449,7 +10449,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "flavors": "B1",
    "bold": "B1",
@@ -10587,7 +10587,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "recipes": "B2",
    "spices": "B1",
@@ -10665,7 +10665,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "delivery": "B1",
    "apps": "?",
@@ -10903,7 +10903,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "subscription": "?",
    "surplus": "?",
@@ -11098,7 +11098,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "services": "B1",
    "delivery": "B1",
@@ -11158,7 +11158,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "press": "B1",
    "heaped": "B2",
@@ -11334,7 +11334,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "cancel": "B1",
    "subscription": "?",
@@ -11645,7 +11645,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "caf": "?",
    "deliveries": "B1"
@@ -11771,7 +11771,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "banning": "B2",
    "adverts": "B1",
@@ -11852,7 +11852,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "payment": "B2",
    "percent": "B1",
@@ -11920,7 +11920,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "cart": "?",
    "persuade": "B1",
@@ -11991,7 +11991,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "quote": "B2",
    "cookbook": "?",
@@ -13258,7 +13258,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {}
  },
  {
@@ -13887,7 +13887,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "data": "B2",
    "unlimited": "B2",
@@ -14290,7 +14290,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "detective": "B1",
    "series": "B1",
@@ -14402,7 +14402,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "percent": "B1",
    "purchase": "B2",
@@ -14631,7 +14631,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "delivery": "B1",
    "arrange": "B1",
@@ -14693,7 +14693,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "scan": "B1",
    "press": "B1",
@@ -14750,7 +14750,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "delivered": "B1",
    "scratch": "B1",
@@ -14925,7 +14925,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "charged": "B1",
    "scanned": "B1",
@@ -15032,7 +15032,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "stylist": "B2",
    "whichever": "B1"
@@ -15093,7 +15093,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {}
  },
  {
@@ -15210,7 +15210,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "laptop": "B2",
    "charger": "B1",
@@ -15274,7 +15274,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "boots": "B1",
    "unworn": "?",
@@ -15409,7 +15409,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "automated": "C2",
    "fraud": "B2",
@@ -15473,7 +15473,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "refuse": "B1",
    "discounts": "B1",
@@ -15531,7 +15531,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "quote": "B2",
    "worktop": "?",
@@ -15602,7 +15602,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "data": "B2",
    "margins": "B2",
@@ -15665,7 +15665,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "contract": "B2",
    "network": "B1",
@@ -15848,7 +15848,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "opening": "B1",
    "caf": "?",
@@ -15910,7 +15910,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "trying": "C1",
    "balance": "B1",
@@ -15975,7 +15975,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "loyal": "B1",
    "moving": "B2",
@@ -16042,7 +16042,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "riding": "B1",
    "worrying": "B2"
@@ -16103,7 +16103,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "delivered": "B1",
    "arrange": "B1",
@@ -16163,7 +16163,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "honestly": "B1",
    "beat": "B1",
@@ -16221,7 +16221,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "motor": "B1",
    "honesty": "B1"
@@ -16282,7 +16282,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "parcels": "B1",
    "deleting": "B1",
@@ -16475,7 +16475,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "clothing": "B2",
    "apps": "?",
@@ -16560,7 +16560,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 5,
   "vocab": {
    "volume": "B1",
    "discount": "B1",
@@ -16702,7 +16702,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "caf": "?",
    "oddly": "B2",
@@ -16772,7 +16772,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "aware": "B1",
    "particular": "B2",
@@ -16831,7 +16831,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "seller": "B2",
    "haggling": "C1",
@@ -16890,7 +16890,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "invoiced": "C1",
    "warehouse": "?",
@@ -16963,7 +16963,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "audit": "B2",
    "subscriptions": "?",
@@ -17032,7 +17032,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "specialist": "B1",
    "confirm": "B1",
@@ -17096,7 +17096,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 0,
   "vocab": {
    "disputing": "B2",
    "enthusiastic": "B1"
@@ -17334,7 +17334,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "upside": "?",
    "surface": "B1",
@@ -19034,7 +19034,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {}
  },
  {
@@ -19092,7 +19092,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "cancelled": "B1",
    "options": "B1",
@@ -19151,7 +19151,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "pads": "B2",
    "urgent": "B1",
@@ -19214,7 +19214,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "anytime": "?",
    "pounds": "B1",
@@ -19341,7 +19341,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {}
  },
  {
@@ -19620,7 +19620,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "cancelled": "B1",
    "compensation": "B2"
@@ -19866,7 +19866,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "insurance": "B1",
    "pounds": "B1",
@@ -19980,7 +19980,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "app": "?",
    "activate": "?",
@@ -20148,7 +20148,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "parking": "B1",
    "appeal": "B1"
@@ -20204,7 +20204,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "pounds": "B1",
    "sweaty": "?",
@@ -20256,7 +20256,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "gentlemen": "?",
    "turbulence": "B1",
@@ -20490,7 +20490,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "transit": "C1",
    "registered": "B1",
@@ -20548,7 +20548,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "completely": "B1",
    "platform": "B1",
@@ -20742,7 +20742,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "security": "B1",
    "equipment": "B1",
@@ -20877,7 +20877,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "app": "?",
    "estimated": "B2",
@@ -20934,7 +20934,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "relations": "B1",
    "regarding": "B1",
@@ -20998,7 +20998,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "convert": "B2",
    "practical": "B1",
@@ -21068,7 +21068,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "vehicles": "B1",
    "charging": "B1",
@@ -21137,7 +21137,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "completely": "B1",
    "torn": "?",
@@ -21195,7 +21195,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "swapping": "C1",
    "hmm": "?"
@@ -21376,7 +21376,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "connecting": "B1",
    "transit": "C1",
@@ -21435,7 +21435,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "drove": "?",
    "onto": "B1",
@@ -21493,7 +21493,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "available": "B1",
    "absolutely": "B1",
@@ -21552,7 +21552,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "violation": "B2",
    "press": "B1",
@@ -21614,7 +21614,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "cycle": "B1",
    "removing": "B1",
@@ -21684,7 +21684,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "neighbourhoods": "B1",
    "intentions": "B1",
@@ -21768,7 +21768,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "economic": "B1",
    "runway": "B1",
@@ -21855,7 +21855,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "airline": "B1",
    "extraordinary": "B1",
@@ -22091,7 +22091,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "dashcam": "?",
    "footage": "?",
@@ -22159,7 +22159,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "transportation": "B1",
    "department": "B1",
@@ -22438,7 +22438,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "sail": "B2",
    "required": "B1",
@@ -22499,7 +22499,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "honestly": "B1",
    "whether": "B1",
@@ -22755,7 +22755,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "campervan": "?",
    "unsealed": "?",
@@ -22815,7 +22815,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "council": "B1",
    "suspended": "B2",
@@ -23506,7 +23506,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "reception": "B1",
    "working": "B1"
@@ -24559,7 +24559,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "reservation": "B1",
    "booking": "B1",
@@ -24674,7 +24674,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "reception": "B1",
    "lobby": "B2",
@@ -24732,7 +24732,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "stolen": "?",
    "cancel": "B1",
@@ -24956,7 +24956,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "sheets": "B1",
    "wardrobe": "B1",
@@ -25023,7 +25023,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "decorated": "B2",
    "parade": "B2",
@@ -25262,7 +25262,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "honeymoon": "B1",
    "available": "B1",
@@ -25319,7 +25319,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {}
  },
  {
@@ -25432,7 +25432,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "reservations": "B1",
    "press": "B1",
@@ -25556,7 +25556,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "amazing": "B1",
    "spare": "B2"
@@ -25617,7 +25617,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 4,
   "vocab": {
    "warning": "B1",
    "main": "B1",
@@ -25916,7 +25916,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "nearby": "B1",
    "clinic": "B1",
@@ -25973,7 +25973,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "caves": "B1"
   }
@@ -26167,7 +26167,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "flexible": "B2",
    "sometime": "B1"
@@ -26223,7 +26223,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "cathedral": "B2",
    "slots": "B1",
@@ -26354,7 +26354,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "connection": "B1",
    "airline": "B1",
@@ -26495,7 +26495,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "security": "B1",
    "complimentary": "C1"
@@ -26617,7 +26617,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "stuck": "B1",
    "furious": "B2",
@@ -26734,7 +26734,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "extreme": "B1",
    "trails": "B1",
@@ -26796,7 +26796,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "offended": "B2",
    "lightly": "B1"
@@ -26915,7 +26915,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "honestly": "B1",
    "skip": "B2",
@@ -27182,7 +27182,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "times": "B2",
    "genuinely": "B2",
@@ -27328,7 +27328,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "data": "B2",
    "per": "B1",
@@ -27401,7 +27401,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "delicate": "B1",
    "encounter": "B1",
@@ -27468,7 +27468,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "consular": "?",
    "passport": "B1",
@@ -27542,7 +27542,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "hidden": "B1",
    "gems": "C1",
@@ -27606,7 +27606,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "obviously": "B1",
    "commission": "B2",
@@ -27678,7 +27678,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "digital": "B1",
    "nomads": "B2",
@@ -27739,7 +27739,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "skin": "B1",
    "carvings": "?",
@@ -27801,7 +27801,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "honestly": "B1",
    "honest": "B1"
@@ -28003,7 +28003,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "horsepower": "?",
    "bigger": "?",
@@ -28070,7 +28070,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "update": "B1",
    "authorities": "B1",
@@ -28136,7 +28136,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "apps": "?",
    "caf": "?",
@@ -29985,7 +29985,7 @@
     ]
    }
   ],
-  "dictation": 5,
+  "dictation": 2,
   "vocab": {
    "cough": "B1",
    "particular": "B2"
@@ -30041,7 +30041,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "physiotherapy": "?",
    "clinic": "B1",
@@ -30660,7 +30660,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "itch": "B2",
    "chickenpox": "?",
@@ -30720,7 +30720,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "fizzy": "?",
    "energy": "B2",
@@ -30840,7 +30840,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 3,
   "vocab": {
    "migraines": "?",
    "triggers": "B1",
@@ -30898,7 +30898,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "surgery": "B1",
    "operation": "B1"
@@ -30964,7 +30964,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "times": "B2",
    "willpower": "?",
@@ -31022,7 +31022,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "twisted": "B2",
    "swollen": "B1",
@@ -31079,7 +31079,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "breathing": "B1",
    "sometimes": "B1",
@@ -31138,7 +31138,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "diarrhoea": "B2",
    "fluids": "B2",
@@ -31193,7 +31193,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "parking": "B1",
    "multi-storey": "?",
@@ -31258,7 +31258,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 4,
   "vocab": {
    "cholesterol": "?",
    "tablets": "B1",
@@ -31315,7 +31315,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "earplugs": "?"
   }
@@ -31486,7 +31486,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "register": "B1",
    "proof": "B1",
@@ -31550,7 +31550,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "surgery": "B1",
    "completely": "B1",
@@ -31610,7 +31610,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "fitness": "B1",
    "exhausted": "B1",
@@ -31668,7 +31668,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "fertility": "?",
    "clinic": "B1",
@@ -31731,7 +31731,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "exaggeration": "B2",
    "definitely": "B1",
@@ -32051,7 +32051,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 3,
   "vocab": {
    "canal": "B1",
    "pounds": "B1",
@@ -32183,7 +32183,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "antibiotics": "?",
    "presentation": "B1",
@@ -32427,7 +32427,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "growing": "B2",
    "heartbeat": "?",
@@ -32548,7 +32548,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "confidential": "?",
    "immediate": "B1",
@@ -32610,7 +32610,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "indigestion": "?",
    "pain": "B1",
@@ -32675,7 +32675,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 1,
   "vocab": {
    "cavities": "C1",
    "energy": "B2",
@@ -33037,7 +33037,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "treatment": "B1",
    "previously": "B2",
@@ -33187,7 +33187,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "vaccine": "B2",
    "reasonable": "B1",
@@ -33267,7 +33267,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "obsess": "B2",
    "expectancy": "?",
@@ -33558,7 +33558,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 1,
   "vocab": {
    "clinical": "C1",
    "interrupted": "B1",
@@ -33688,7 +33688,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "shifts": "B1",
    "blackout": "?",
@@ -33818,7 +33818,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "insurance": "B1",
    "operations": "B1",
@@ -35141,7 +35141,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "delivery": "B1",
    "parcel": "B1"
@@ -35588,7 +35588,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "landlord": "B1",
    "pounds": "B1",
@@ -35763,7 +35763,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {}
  },
  {
@@ -36099,7 +36099,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "collar": "B1",
    "vet": "B1"
@@ -36386,7 +36386,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "caretaker": "?",
    "pest": "?",
@@ -36497,7 +36497,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {}
  },
  {
@@ -36555,7 +36555,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 0,
   "vocab": {
    "radiators": "C1",
    "valve": "?",
@@ -36780,7 +36780,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "press": "B1",
    "outages": "?",
@@ -37016,7 +37016,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "pounds": "B1",
    "deposit": "B1",
@@ -37076,7 +37076,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "ceiling": "B2"
   }
@@ -37198,7 +37198,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "grown": "?",
    "trimmed": "B1",
@@ -37497,7 +37497,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "lens": "?",
    "spacious": "C1",
@@ -37670,7 +37670,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "politely": "B1",
    "rug": "B2"
@@ -37739,7 +37739,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "income": "B1",
    "times": "B2",
@@ -37938,7 +37938,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "bins": "B1",
    "passive-aggressive": "B1"
@@ -38121,7 +38121,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "inspections": "B1",
    "leaflet": "B2"
@@ -38240,7 +38240,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "regeneration": "?",
    "scheme": "B2",
@@ -38319,7 +38319,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "inspection": "B1",
    "foundations": "B1",
@@ -38533,7 +38533,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "short-term": "B1",
    "furious": "B2",
@@ -38618,7 +38618,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "none": "B1",
    "afford": "B1",
@@ -38679,7 +38679,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "council": "B1",
    "heritage": "B2",
@@ -38755,7 +38755,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "became": "?",
    "spare": "B2",
@@ -38825,7 +38825,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "landlord": "B1",
    "renovate": "?",
@@ -38898,7 +38898,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "pump": "B1",
    "retrofit": "?",
@@ -38963,7 +38963,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "percent": "B1",
    "vendor": "?",
@@ -39035,7 +39035,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "loss": "B1",
    "illness": "B1",
@@ -39160,7 +39160,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "working": "B1",
    "jumper": "B1",
@@ -40274,7 +40274,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {}
  },
  {
@@ -41009,7 +41009,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "damage": "B1",
    "quote": "B2",
@@ -41356,7 +41356,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "vaccinations": "?",
    "owe": "B1",
@@ -41413,7 +41413,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "council": "B1",
    "bin": "B1",
@@ -41474,7 +41474,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "payment": "B2",
    "recognize": "B1",
@@ -41949,7 +41949,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "cancel": "B1",
    "cancellations": "?",
@@ -42178,7 +42178,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "charge": "B1"
   }
@@ -42233,7 +42233,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "insert": "?",
    "deposit": "B1",
@@ -42413,7 +42413,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "charged": "B1",
    "twenty-five-pound": "B1",
@@ -42743,7 +42743,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 3,
   "vocab": {
    "cancel": "B1",
    "gym": "B1",
@@ -42805,7 +42805,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "builder": "B1",
    "deposit": "B1",
@@ -42867,7 +42867,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "parcels": "B1",
    "payments": "B2"
@@ -42923,7 +42923,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "scam": "?",
    "fraud": "B2",
@@ -42982,7 +42982,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "gearbox": "?",
    "symptoms": "B1",
@@ -43102,7 +43102,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "services": "B1",
    "available": "B1",
@@ -43278,7 +43278,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "replacements": "B2"
   }
@@ -43341,7 +43341,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "quoted": "B2",
    "pounds": "B1",
@@ -43455,7 +43455,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "digit": "?",
    "payment": "B2",
@@ -43642,7 +43642,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "moving": "B2",
    "council": "B1",
@@ -43712,7 +43712,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "actual": "B2",
    "replacement": "B2",
@@ -43784,7 +43784,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "footfall": "?",
    "regional": "B1",
@@ -43853,7 +43853,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "delivered": "B1",
    "route": "B2",
@@ -43912,7 +43912,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "chatbot": "?",
    "delivery": "B1",
@@ -44053,7 +44053,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "clause": "B2",
    "discretion": "?",
@@ -44122,7 +44122,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "frankly": "B2",
    "narrowly": "B2",
@@ -44184,7 +44184,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "loan": "B2",
    "declined": "B1",
@@ -44257,7 +44257,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "percent": "B1",
    "measuring": "B1",
@@ -44314,7 +44314,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "client": "B2",
    "draft": "B2",
@@ -46273,7 +46273,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 0,
   "vocab": {
    "sustainable": "C1",
    "biggest": "?",
@@ -46735,7 +46735,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "logo": "B1",
    "charge": "B1",
@@ -46861,7 +46861,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "stuck": "B1",
    "link": "B1"
@@ -46977,7 +46977,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "overall": "B2",
    "clients": "B2",
@@ -47037,7 +47037,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "content": "B1",
    "salary": "B2",
@@ -47097,7 +47097,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "launch": "B1",
    "finance": "B1"
@@ -47330,7 +47330,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "supplier": "B2",
    "delivery": "B1"
@@ -47723,7 +47723,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "hoping": "B1",
    "salary": "B2",
@@ -47971,7 +47971,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "client": "B2"
   }
@@ -48086,7 +48086,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "cost-saving": "B2",
    "calmly": "B2"
@@ -48329,7 +48329,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "supposed": "B1",
    "actual": "B2",
@@ -48441,7 +48441,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "exhausted": "B1",
    "working": "B1"
@@ -48614,7 +48614,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "technical": "B2",
    "panel": "B2",
@@ -48672,7 +48672,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "clients": "B2",
    "directly": "B1",
@@ -48732,7 +48732,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "deadline": "B1"
   }
@@ -48910,7 +48910,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "disconnect": "B2",
    "expectations": "B2"
@@ -48966,7 +48966,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "technological": "B1",
    "lifting": "B1",
@@ -49103,7 +49103,7 @@
     ]
    }
   ],
-  "dictation": 4,
+  "dictation": 3,
   "vocab": {
    "client": "B2",
    "afterwards": "B1",
@@ -49168,7 +49168,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "employee": "B2",
    "salary": "B2",
@@ -49374,7 +49374,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "session": "B1",
    "gently": "B2"
@@ -49443,7 +49443,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "hiring": "B1",
    "panels": "B2",
@@ -49516,7 +49516,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "hustle": "?",
    "freelancing": "?",
@@ -49580,7 +49580,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "demanding": "B2",
    "confidence": "B1",
@@ -51291,7 +51291,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "recipe": "B2"
   }
@@ -51626,7 +51626,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "sporty": "?"
   }
@@ -51676,7 +51676,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "planning": "B2",
    "fortieth": "?",
@@ -52015,7 +52015,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "loud": "B1",
    "advance": "B1"
@@ -52123,7 +52123,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {}
  },
  {
@@ -52741,7 +52741,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "treat": "B1"
   }
@@ -52902,7 +52902,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "horribly": "?",
    "spare": "B2"
@@ -53016,7 +53016,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "weird": "B1",
    "ridiculous": "B1",
@@ -53187,7 +53187,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 1,
   "vocab": {
    "phase": "B2"
   }
@@ -53300,7 +53300,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "friendly": "B2",
    "desperate": "B1",
@@ -53419,7 +53419,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "candle": "B1",
    "suppose": "B1",
@@ -53595,7 +53595,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "constantly": "B1",
    "jealous": "B1",
@@ -53652,7 +53652,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "invitation": "B1",
    "nicely": "B2",
@@ -53770,7 +53770,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "caterer": "?",
    "friendly": "B2",
@@ -53880,7 +53880,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "guarantor": "?",
    "formality": "C1",
@@ -53995,7 +53995,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {}
  },
  {
@@ -54048,7 +54048,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "contract": "B2"
   }
@@ -54170,7 +54170,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "bins": "B1"
   }
@@ -54238,7 +54238,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "spare": "B2",
    "deliberate": "B2",
@@ -54433,7 +54433,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "grieving": "B2",
    "clumsy": "B2",
@@ -54556,7 +54556,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "desperately": "B2",
    "tiny": "B1",
@@ -54688,7 +54688,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "tom": "?",
    "actual": "B2",
@@ -54944,7 +54944,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 2,
   "vocab": {
    "mediocre": "B2",
    "dcor": "?",

@@ -68,7 +68,7 @@ B(en-IN): farklı aksanlı replik
 
 ## Bitince
 
-- Dikte satırı kontrolü: 16 kelimeyi aşan dikte satırlarını (`! n`) daha kısa bir satıra kaydır ya da satırı böl; hedef 6–14 kelime.
+- Dikte: derleyici 16 kelimeyi aşan işaretli satırı 6–14 kelimelik en yakın satıra kaydırır. Kalan (derleme çıktısındaki "dikteye uygun kısa satır yok") metinlere 6–14 kelimelik bir satır eklemeyi düşün.
 
 - Toplam ≥ 1.200 ise: `PLAN.md` Aşama 3 satırında "katalog 1.200+" için dinleme kataloğunu ✅ yap, aşağıya "Sonuç" bölümü ekle (toplam, CEFR,
   biçim, aksan dağılımı), zamanlanmış görevi ("EnglishBird dinleme genişletme") kapat, sohbete kısa bir Türkçe özet yaz.
