@@ -15097,5 +15097,2144 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-005-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Postaneden mektup göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Postane memuru",
+  "goal": "Türkiye'ye bir mektup gönder ve ne zaman varacağını öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; memur pulu verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-005-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Postaneden mektup göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Postane memuru",
+  "goal": "Türkiye'ye bir mektup gönder ve ne zaman varacağını öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Memur \"first class\" ile \"airmail\" farkını sorar; ne demek olduğunu anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-005-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Postaneden mektup göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Postane memuru",
+  "goal": "Türkiye'ye bir mektup gönder ve ne zaman varacağını öğren",
+  "functions": [
+   "soru sorma",
+   "ödeme",
+   "netleştirme"
+  ],
+  "twist": "Memur zarfın içinde nakit veya değerli bir şey olup olmadığını sorar ve gümrük formu ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "titiz",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-006-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuaförde saç kestirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför",
+  "goal": "Saçını nasıl kestirmek istediğini anlat",
+  "functions": [
+   "tarif etme",
+   "rica",
+   "onaylama"
+  ],
+  "twist": "Olay yok; kuaför \"Just a trim?\" diye sorar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-006-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuaförde saç kestirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför",
+  "goal": "Saçını nasıl kestirmek istediğini anlat",
+  "functions": [
+   "tarif etme",
+   "rica",
+   "onaylama"
+  ],
+  "twist": "Kuaför \"a little off the top\" der ama sen yanlardan kısaltılmasını istiyordun",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "konuşkan",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-006-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuaförde saç kestirmek",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför",
+  "goal": "Saçını nasıl kestirmek istediğini anlat",
+  "functions": [
+   "tarif etme",
+   "rica",
+   "onaylama"
+  ],
+  "twist": "Telefondaki fotoğrafı gösterirken yanlış fotoğrafı açtığını fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-007-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuru temizlemeciye ceket bırakmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuru temizleme çalışanı",
+  "goal": "Lekeli ceketi bırak ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "açıklama",
+   "tarih",
+   "ödeme"
+  ],
+  "twist": "Olay yok; çalışan fiş verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-007-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuru temizlemeciye ceket bırakmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuru temizleme çalışanı",
+  "goal": "Lekeli ceketi bırak ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "açıklama",
+   "tarih",
+   "ödeme"
+  ],
+  "twist": "Çalışan lekenin çıkıp çıkmayacağını \"We'll do our best\" diye geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-007-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kuru temizlemeciye ceket bırakmak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuru temizleme çalışanı",
+  "goal": "Lekeli ceketi bırak ve ne zaman hazır olacağını öğren",
+  "functions": [
+   "açıklama",
+   "tarih",
+   "ödeme"
+  ],
+  "twist": "Çalışan ceket hasar görürse sorumluluk kabul etmediklerine dair bir form imzalatmak ister",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-008-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bankamatiğin kartı yutması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube görevlisi",
+  "goal": "ATM'nin yuttuğu kartı geri al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Olay yok; görevli kimlik ister ve kartı getirir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-008-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bankamatiğin kartı yutması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube görevlisi",
+  "goal": "ATM'nin yuttuğu kartı geri al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Görevli kartın güvenlik nedeniyle imha edildiğini ve yenisinin postayla geleceğini söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-008-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bankamatiğin kartı yutması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube görevlisi",
+  "goal": "ATM'nin yuttuğu kartı geri al",
+  "functions": [
+   "sorun bildirme",
+   "açıklama",
+   "rica"
+  ],
+  "twist": "Yeni kart bir hafta sürecek; yarın seyahate çıkıyorsun ve nakde ihtiyacın var",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-009-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kütüphaneye üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kütüphane görevlisi",
+  "goal": "Üyelik kartı çıkar ve kaç kitap alabileceğini öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli formu verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-009-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kütüphaneye üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kütüphane görevlisi",
+  "goal": "Üyelik kartı çıkar ve kaç kitap alabileceğini öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Görevli adresini gösteren bir fatura ister; sende sadece kira sözleşmesi var",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-009-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kütüphaneye üye olmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kütüphane görevlisi",
+  "goal": "Üyelik kartı çıkar ve kaç kitap alabileceğini öğren",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "netleştirme"
+  ],
+  "twist": "Kütüphanede yüksek sesle konuşursun; görevli fısıldayarak seni uyarır",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sessiz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-010-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon hattı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mobil operatör mağazası çalışanı",
+  "goal": "Ön ödemeli bir hat al ve paketleri karşılaştır",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "ödeme"
+  ],
+  "twist": "Olay yok; çalışan üç paket gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-010-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon hattı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mobil operatör mağazası çalışanı",
+  "goal": "Ön ödemeli bir hat al ve paketleri karşılaştır",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "ödeme"
+  ],
+  "twist": "Çalışan \"unlimited\" der ama sadece ülke içi aramalar için geçerli",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-010-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon hattı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Mobil operatör mağazası çalışanı",
+  "goal": "Ön ödemeli bir hat al ve paketleri karşılaştır",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "ödeme"
+  ],
+  "twist": "Çalışan hattı açmak için pasaportunu ve yerel bir adres ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-011-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Baskı merkezinde çıktı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Fotokopi dükkânı çalışanı",
+  "goal": "Telefonundaki belgeyi renkli ve iki taraflı yazdır",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "ödeme"
+  ],
+  "twist": "Olay yok; çalışan e-posta adresini verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-011-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Baskı merkezinde çıktı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Fotokopi dükkânı çalışanı",
+  "goal": "Telefonundaki belgeyi renkli ve iki taraflı yazdır",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "ödeme"
+  ],
+  "twist": "Çalışan her sayfayı ayrı ayrı basar; iki taraflı istediğini tekrar söylemen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-011-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Baskı merkezinde çıktı almak",
+  "userRole": "Müşteri",
+  "aiRole": "Fotokopi dükkânı çalışanı",
+  "goal": "Telefonundaki belgeyi renkli ve iki taraflı yazdır",
+  "functions": [
+   "rica",
+   "talimat verme",
+   "ödeme"
+  ],
+  "twist": "Renkli yazıcı bozuk; çalışan siyah-beyaz ya da yarın öneriyor ve belgen bugün lazım",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-012-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Anahtar kopyalatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Anahtarcı",
+  "goal": "Ev anahtarının iki kopyasını yaptır",
+  "functions": [
+   "rica",
+   "sayı",
+   "fiyat sorma"
+  ],
+  "twist": "Olay yok; anahtarcı on dakika der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-012-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Anahtar kopyalatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Anahtarcı",
+  "goal": "Ev anahtarının iki kopyasını yaptır",
+  "functions": [
+   "rica",
+   "sayı",
+   "fiyat sorma"
+  ],
+  "twist": "Anahtar \"do not copy\" damgalı; anahtarcı ev sahibinin izni olmadan kopyalamaz",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-012-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Anahtar kopyalatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Anahtarcı",
+  "goal": "Ev anahtarının iki kopyasını yaptır",
+  "functions": [
+   "rica",
+   "sayı",
+   "fiyat sorma"
+  ],
+  "twist": "Anahtarcı kopyanın \"should work\" olduğunu söyler; denemeden ödemek istemezsin",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "umursamaz",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-013-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ayakkabı tamircisi",
+  "userRole": "Müşteri",
+  "aiRole": "Ayakkabı tamircisi",
+  "goal": "Topuğu kırılan ayakkabıyı tamir ettir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "tarih"
+  ],
+  "twist": "Olay yok; tamirci yarın der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yaşlı ve nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-013-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ayakkabı tamircisi",
+  "userRole": "Müşteri",
+  "aiRole": "Ayakkabı tamircisi",
+  "goal": "Topuğu kırılan ayakkabıyı tamir ettir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "tarih"
+  ],
+  "twist": "Tamirci eski ayakkabıların ne kadar kaliteli olduğunu anlatmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "nostaljik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-013-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ayakkabı tamircisi",
+  "userRole": "Müşteri",
+  "aiRole": "Ayakkabı tamircisi",
+  "goal": "Topuğu kırılan ayakkabıyı tamir ettir",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "tarih"
+  ],
+  "twist": "Tamirci tamirin yeni ayakkabıdan pahalıya geleceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-014-A1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oto yıkamada hizmet seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Oto yıkama çalışanı",
+  "goal": "Sadece dış yıkama yaptır ve süresini öğren",
+  "functions": [
+   "sipariş",
+   "karşılaştırma",
+   "reddetme"
+  ],
+  "twist": "Olay yok; çalışan fiyatı söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-014-A2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oto yıkamada hizmet seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Oto yıkama çalışanı",
+  "goal": "Sadece dış yıkama yaptır ve süresini öğren",
+  "functions": [
+   "sipariş",
+   "karşılaştırma",
+   "reddetme"
+  ],
+  "twist": "Çalışan cilalı premium paketi ısrarla önerir",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-014-B1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oto yıkamada hizmet seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Oto yıkama çalışanı",
+  "goal": "Sadece dış yıkama yaptır ve süresini öğren",
+  "functions": [
+   "sipariş",
+   "karşılaştırma",
+   "reddetme"
+  ],
+  "twist": "Yıkamadan sonra arabanın içinde camı açık bıraktığını ve içinin ıslandığını fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-015-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon tamircisinde ekran değişimi",
+  "userRole": "Müşteri",
+  "aiRole": "Telefon tamircisi",
+  "goal": "Kırık ekranın değişim fiyatını ve süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; tamirci bir saat der",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-015-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon tamircisinde ekran değişimi",
+  "userRole": "Müşteri",
+  "aiRole": "Telefon tamircisi",
+  "goal": "Kırık ekranın değişim fiyatını ve süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci orijinal parça ile \"compatible\" parça arasında büyük fiyat farkı söyler; farkı anlaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-015-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Telefon tamircisinde ekran değişimi",
+  "userRole": "Müşteri",
+  "aiRole": "Telefon tamircisi",
+  "goal": "Kırık ekranın değişim fiyatını ve süresini öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci telefonun şifresini ve tüm verilere erişimi ister",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheli derecede rahat",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-016-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Belediyede ikamet kaydı",
+  "userRole": "Yeni gelen yabancı",
+  "aiRole": "Belediye memuru",
+  "goal": "Adres kaydını yaptır ve gereken belgeleri öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Memur ev sahibinden imzalı bir form ister",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-016-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Belediyede ikamet kaydı",
+  "userRole": "Yeni gelen yabancı",
+  "aiRole": "Belediye memuru",
+  "goal": "Adres kaydını yaptır ve gereken belgeleri öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Memur belgenin \"a few weeks\" içinde postayla geleceğini söyler; bu sürede banka hesabı açıp açamayacağını öğrenmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-016-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Belediyede ikamet kaydı",
+  "userRole": "Yeni gelen yabancı",
+  "aiRole": "Belediye memuru",
+  "goal": "Adres kaydını yaptır ve gereken belgeleri öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Memur öğle arası saatinin geldiğini söyleyip seni yarına bırakmak ister",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sabırsız",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-017-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına para göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka gişe görevlisi",
+  "goal": "Türkiye'deki ailene para gönder ve masrafları öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "belge"
+  ],
+  "twist": "Görevli IBAN yerine SWIFT kodunu ister; farkı anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-017-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına para göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka gişe görevlisi",
+  "goal": "Türkiye'deki ailene para gönder ve masrafları öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "belge"
+  ],
+  "twist": "Görevli kur farkını sorduğunda \"It's the daily rate\" der ama rakam vermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-017-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına para göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka gişe görevlisi",
+  "goal": "Türkiye'deki ailene para gönder ve masrafları öğren",
+  "functions": [
+   "soru sorma",
+   "karşılaştırma",
+   "belge"
+  ],
+  "twist": "Görevli gönderimin amacını ve paranın kaynağını sorar; neden sorduğunu anlamak istersin",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-018-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Çamaşırhanede eksik eşya",
+  "userRole": "Müşteri",
+  "aiRole": "Çamaşır yıkama servisi çalışanı",
+  "goal": "Teslim aldığın çantadan bir gömleğin eksik olduğunu bildir",
+  "functions": [
+   "şikâyet",
+   "tarif etme",
+   "ısrar"
+  ],
+  "twist": "Olay yok; çalışan gömleği arka rafta bulur",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-018-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Çamaşırhanede eksik eşya",
+  "userRole": "Müşteri",
+  "aiRole": "Çamaşır yıkama servisi çalışanı",
+  "goal": "Teslim aldığın çantadan bir gömleğin eksik olduğunu bildir",
+  "functions": [
+   "şikâyet",
+   "tarif etme",
+   "ısrar"
+  ],
+  "twist": "Çalışan senin çantanı başka bir müşterinin çantasıyla karıştırmış",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dağınık",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-018-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Çamaşırhanede eksik eşya",
+  "userRole": "Müşteri",
+  "aiRole": "Çamaşır yıkama servisi çalışanı",
+  "goal": "Teslim aldığın çantadan bir gömleğin eksik olduğunu bildir",
+  "functions": [
+   "şikâyet",
+   "tarif etme",
+   "ısrar"
+  ],
+  "twist": "Çalışan \"We count everything twice\" diyerek gömleği hiç getirmediğini ima eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-019-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Veterinerde kediyi muayene ettirmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Veteriner",
+  "goal": "Kedinin yemek yememesini anlat ve tedavi seçeneklerini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Olay yok; veteriner kediyi muayene eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-019-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Veterinerde kediyi muayene ettirmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Veteriner",
+  "goal": "Kedinin yemek yememesini anlat ve tedavi seçeneklerini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Veteriner birkaç test önerir ama her birinin ne işe yaradığını açıklamaz",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-019-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Veterinerde kediyi muayene ettirmek",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Veteriner",
+  "goal": "Kedinin yemek yememesini anlat ve tedavi seçeneklerini öğren",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Veteriner ameliyat gerekebileceğini ve maliyetin yüksek olduğunu söyler; duygularını ve bütçeni birlikte konuşman gerekir",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "dürüst",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-020-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Güzellik salonunda randevu değişikliği",
+  "userRole": "Müşteri",
+  "aiRole": "Salon resepsiyonisti",
+  "goal": "Yarınki randevunu başka güne taşı",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "özür"
+  ],
+  "twist": "Olay yok; resepsiyonist yeni saat verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-020-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Güzellik salonunda randevu değişikliği",
+  "userRole": "Müşteri",
+  "aiRole": "Salon resepsiyonisti",
+  "goal": "Yarınki randevunu başka güne taşı",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "özür"
+  ],
+  "twist": "24 saatten az kaldığı için iptal ücreti alınacak",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-020-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Güzellik salonunda randevu değişikliği",
+  "userRole": "Müşteri",
+  "aiRole": "Salon resepsiyonisti",
+  "goal": "Yarınki randevunu başka güne taşı",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "özür"
+  ],
+  "twist": "Resepsiyonist ücreti almamak için seni daha pahalı bir hizmete yönlendirmeye çalışır",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-021-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına koli göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Kargo şirketi gişe görevlisi",
+  "goal": "Türkiye'ye hediye kolisi gönder ve gümrük formunu doldur",
+  "functions": [
+   "belge",
+   "soru cevaplama",
+   "ödeme"
+  ],
+  "twist": "Görevli \"contents and value\" sorar; neyi nasıl yazacağını anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-021-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına koli göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Kargo şirketi gişe görevlisi",
+  "goal": "Türkiye'ye hediye kolisi gönder ve gümrük formunu doldur",
+  "functions": [
+   "belge",
+   "soru cevaplama",
+   "ödeme"
+  ],
+  "twist": "Kolideki parfüm uçakla gönderilemiyor; çıkarman gerekiyor",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-021-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Yurt dışına koli göndermek",
+  "userRole": "Müşteri",
+  "aiRole": "Kargo şirketi gişe görevlisi",
+  "goal": "Türkiye'ye hediye kolisi gönder ve gümrük formunu doldur",
+  "functions": [
+   "belge",
+   "soru cevaplama",
+   "ödeme"
+  ],
+  "twist": "Görevli değeri düşük yazarsan gümrük vergisinin azalacağını ima eder",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-022-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Elektrik şirketine sayaç okuma bildirmek",
+  "userRole": "Abone",
+  "aiRole": "Elektrik şirketi müşteri temsilcisi",
+  "goal": "Tahmini faturanın yüksek geldiğini söyle ve gerçek sayaç değerini bildir",
+  "functions": [
+   "açıklama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Temsilci sayaçtaki kırmızı rakamları da okumanı ister; hangisi olduğunu anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-022-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Elektrik şirketine sayaç okuma bildirmek",
+  "userRole": "Abone",
+  "aiRole": "Elektrik şirketi müşteri temsilcisi",
+  "goal": "Tahmini faturanın yüksek geldiğini söyle ve gerçek sayaç değerini bildir",
+  "functions": [
+   "açıklama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Temsilci düzeltilmiş faturanın \"next billing cycle\" içinde geleceğini söyler; şimdiki faturayı ödemen gerekip gerekmediğini netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-022-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Elektrik şirketine sayaç okuma bildirmek",
+  "userRole": "Abone",
+  "aiRole": "Elektrik şirketi müşteri temsilcisi",
+  "goal": "Tahmini faturanın yüksek geldiğini söyle ve gerçek sayaç değerini bildir",
+  "functions": [
+   "açıklama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Temsilci akıllı sayaç takılmasını önerir ve bunun için evde bir gün boyunca kalmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-023-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Noterde belge onaylatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Noter",
+  "goal": "Diplomanın onaylı suretini çıkart ve ücreti öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Noter orijinal belgeyi ve kimliğini birlikte görmek ister",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-023-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Noterde belge onaylatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Noter",
+  "goal": "Diplomanın onaylı suretini çıkart ve ücreti öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Noter \"apostille\" ile noter onayını farklı şeyler olarak açıklar; hangisine ihtiyacın olduğunu bulman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-023-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Noterde belge onaylatmak",
+  "userRole": "Müşteri",
+  "aiRole": "Noter",
+  "goal": "Diplomanın onaylı suretini çıkart ve ücreti öğren",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Noter belgenin yurt dışında kabul edilip edilmeyeceğini garanti edemeyeceğini söyler",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "temkinli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-024-A2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bilgisayar tamircisinde veri kurtarma",
+  "userRole": "Müşteri",
+  "aiRole": "Bilgisayar tamircisi",
+  "goal": "Bozulan diskteki fotoğrafları kurtarmanın mümkün olup olmadığını öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; tamirci bir gün içinde bakacağını söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "teknik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-024-B1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bilgisayar tamircisinde veri kurtarma",
+  "userRole": "Müşteri",
+  "aiRole": "Bilgisayar tamircisi",
+  "goal": "Bozulan diskteki fotoğrafları kurtarmanın mümkün olup olmadığını öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Tamirci başarı ihtimalini \"fifty-fifty\" diye söyler ve kurtaramazsa da ücret alacağını belirtir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-024-B2-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Bilgisayar tamircisinde veri kurtarma",
+  "userRole": "Müşteri",
+  "aiRole": "Bilgisayar tamircisi",
+  "goal": "Bozulan diskteki fotoğrafları kurtarmanın mümkün olup olmadığını öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "pazarlık"
+  ],
+  "twist": "Diskteki fotoğraflar rahmetli babana ait; tamirci bunu önemsemiyor gibi görünüyor",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "soğuk",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-025-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka kartında şüpheli işlem",
+  "userRole": "Müşteri",
+  "aiRole": "Bankanın dolandırıcılık hattı görevlisi",
+  "goal": "Tanımadığın harcamaları bildir ve kartı bloke ettir",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "ısrar"
+  ],
+  "twist": "Görevli kimliğini doğrulamak için birçok güvenlik sorusu sorar",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SRV-025-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka kartında şüpheli işlem",
+  "userRole": "Müşteri",
+  "aiRole": "Bankanın dolandırıcılık hattı görevlisi",
+  "goal": "Tanımadığın harcamaları bildir ve kartı bloke ettir",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "ısrar"
+  ],
+  "twist": "Görevli paranın iade edilip edilmeyeceğinin \"investigation\" sonucuna bağlı olduğunu söyler",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-025-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka kartında şüpheli işlem",
+  "userRole": "Müşteri",
+  "aiRole": "Bankanın dolandırıcılık hattı görevlisi",
+  "goal": "Tanımadığın harcamaları bildir ve kartı bloke ettir",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "ısrar"
+  ],
+  "twist": "Görevli harcamaların bir kısmının senin kayıtlı cihazından yapıldığını söyler ve sorumluluğu sana yüklemeye çalışır",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-026-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kredi başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Banka kredi uzmanı",
+  "goal": "Araba kredisi için şartları öğren ve başvurunu güçlendir",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Uzman \"APR\" ile faiz oranını farklı anlatır; ikisinin farkını anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-026-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kredi başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Banka kredi uzmanı",
+  "goal": "Araba kredisi için şartları öğren ve başvurunu güçlendir",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Uzman bu ülkedeki kredi geçmişin kısa olduğu için başvuruyu reddeder",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-026-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kredi başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Banka kredi uzmanı",
+  "goal": "Araba kredisi için şartları öğren ve başvurunu güçlendir",
+  "functions": [
+   "soru sorma",
+   "açıklama",
+   "pazarlık"
+  ],
+  "twist": "Uzman krediyi onaylar ama zorunlu bir hayat sigortası paketi ekler; gerçekten zorunlu olup olmadığını sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-027-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oturma izni başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Göçmenlik ofisi memuru",
+  "goal": "Oturma izni başvurunun eksiklerini öğren ve süreci hızlandırmaya çalış",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Memur son altı ayın banka dökümünü onaylı olarak ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-027-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oturma izni başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Göçmenlik ofisi memuru",
+  "goal": "Oturma izni başvurunun eksiklerini öğren ve süreci hızlandırmaya çalış",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Memur başvurunun \"in the queue\" olduğunu söyler ama ne kadar süreceğini bilmiyor",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-027-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Oturma izni başvurusu",
+  "userRole": "Başvuru sahibi",
+  "aiRole": "Göçmenlik ofisi memuru",
+  "goal": "Oturma izni başvurunun eksiklerini öğren ve süreci hızlandırmaya çalış",
+  "functions": [
+   "belge",
+   "soru sorma",
+   "ısrar"
+  ],
+  "twist": "Memur aynı belgeyi üçüncü kez farklı formatta ister; kibarca ama kararlı bir şekilde netlik talep etmen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-028-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Vergi danışmanıyla beyan",
+  "userRole": "Mükellef",
+  "aiRole": "Vergi danışmanı",
+  "goal": "İki ülkede gelirin olduğu durumda nasıl beyan vereceğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Danışman \"tax residency\" ile vatandaşlığı karıştırdığını düşünür ve açıklar",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-028-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Vergi danışmanıyla beyan",
+  "userRole": "Mükellef",
+  "aiRole": "Vergi danışmanı",
+  "goal": "İki ülkede gelirin olduğu durumda nasıl beyan vereceğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Danışman kendi ücret paketlerini anlatmaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-028-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Vergi danışmanıyla beyan",
+  "userRole": "Mükellef",
+  "aiRole": "Vergi danışmanı",
+  "goal": "İki ülkede gelirin olduğu durumda nasıl beyan vereceğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "netleştirme"
+  ],
+  "twist": "Danışman bazı gelirleri beyan etmemenin \"common practice\" olduğunu ima eder; yasal riskleri sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-029-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Avukattan ilk danışma",
+  "userRole": "Müvekkil adayı",
+  "aiRole": "Avukat",
+  "goal": "İş sözleşmenle ilgili sorununu anlat ve hukuki seçeneklerini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ücret sorma"
+  ],
+  "twist": "Avukat \"It depends\" deyip net bir yol göstermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "temkinli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-029-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Avukattan ilk danışma",
+  "userRole": "Müvekkil adayı",
+  "aiRole": "Avukat",
+  "goal": "İş sözleşmenle ilgili sorununu anlat ve hukuki seçeneklerini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ücret sorma"
+  ],
+  "twist": "Avukat sık sık saatine bakar ve ücretsiz sürenin bitmek üzere olduğunu hatırlatır",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-029-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Avukattan ilk danışma",
+  "userRole": "Müvekkil adayı",
+  "aiRole": "Avukat",
+  "goal": "İş sözleşmenle ilgili sorununu anlat ve hukuki seçeneklerini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "ücret sorma"
+  ],
+  "twist": "Avukat davayı kazanma ihtimalinin düşük olduğunu ama yine de açabileceğinizi söyler; maliyet ve riski tartman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dürüst",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-030-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ev sigortası seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Sigorta acentesi",
+  "goal": "İki poliçeyi karşılaştır ve neyin kapsandığını öğren",
+  "functions": [
+   "karşılaştırma",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Acente \"excess\" kelimesini kullanır; fazla ödeme sanırsın ama muafiyet tutarıdır",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-030-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ev sigortası seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Sigorta acentesi",
+  "goal": "İki poliçeyi karşılaştır ve neyin kapsandığını öğren",
+  "functions": [
+   "karşılaştırma",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Acente su hasarının kapsamda olup olmadığını sorduğunda \"In most cases\" der",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-030-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Ev sigortası seçmek",
+  "userRole": "Müşteri",
+  "aiRole": "Sigorta acentesi",
+  "goal": "İki poliçeyi karşılaştır ve neyin kapsandığını öğren",
+  "functions": [
+   "karşılaştırma",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Acente pahalı poliçeyi almazsan \"you'd be taking a serious risk\" diyerek korku satar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-031-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Operatörle sözleşme yenileme pazarlığı",
+  "userRole": "Abone",
+  "aiRole": "Mobil operatörün müşteri tutma departmanı",
+  "goal": "Sözleşmeni daha ucuz fiyata yenile, yoksa ayrılacağını söyle",
+  "functions": [
+   "pazarlık",
+   "ikna",
+   "karşılaştırma"
+  ],
+  "twist": "Temsilci indirim olmadığını söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-031-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Operatörle sözleşme yenileme pazarlığı",
+  "userRole": "Abone",
+  "aiRole": "Mobil operatörün müşteri tutma departmanı",
+  "goal": "Sözleşmeni daha ucuz fiyata yenile, yoksa ayrılacağını söyle",
+  "functions": [
+   "pazarlık",
+   "ikna",
+   "karşılaştırma"
+  ],
+  "twist": "Temsilci indirim verir ama sözleşmeyi 24 aya uzatmak şartıyla",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-031-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Operatörle sözleşme yenileme pazarlığı",
+  "userRole": "Abone",
+  "aiRole": "Mobil operatörün müşteri tutma departmanı",
+  "goal": "Sözleşmeni daha ucuz fiyata yenile, yoksa ayrılacağını söyle",
+  "functions": [
+   "pazarlık",
+   "ikna",
+   "karşılaştırma"
+  ],
+  "twist": "Temsilci seni internet ve TV paketine yönlendirip konuyu dağıtır; asıl hedefine odaklanman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-032-B1-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Düğün fotoğrafçısıyla sözleşme",
+  "userRole": "Müşteri",
+  "aiRole": "Düğün fotoğrafçısı",
+  "goal": "Paket içeriğini, teslim süresini ve iptal koşullarını netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Fotoğrafçı yemek ve yol masrafının da karşılanmasını ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-032-B2-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Düğün fotoğrafçısıyla sözleşme",
+  "userRole": "Müşteri",
+  "aiRole": "Düğün fotoğrafçısı",
+  "goal": "Paket içeriğini, teslim süresini ve iptal koşullarını netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Fotoğrafçı kaç fotoğraf teslim edeceğini \"plenty\" diye geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sanatçı ruhlu",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-032-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Düğün fotoğrafçısıyla sözleşme",
+  "userRole": "Müşteri",
+  "aiRole": "Düğün fotoğrafçısı",
+  "goal": "Paket içeriğini, teslim süresini ve iptal koşullarını netleştir",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Sözleşmede fotoğrafçının fotoğraflarını reklamda kullanma hakkı var; bunu çıkarmayı pazarlık etmen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-033-B2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka hesabının dondurulması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube müdürü",
+  "goal": "Hesabın neden dondurulduğunu öğren ve açılması için ne gerektiğini netleştir",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "haklarını savunma"
+  ],
+  "twist": "Müdür \"compliance reasons\" der ve daha fazla bilgi veremeyeceğini söyler",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-033-C1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka hesabının dondurulması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube müdürü",
+  "goal": "Hesabın neden dondurulduğunu öğren ve açılması için ne gerektiğini netleştir",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "haklarını savunma"
+  ],
+  "twist": "Hesap ailenden gelen bir havale nedeniyle dondurulmuş; paranın kaynağını belgelemen istenir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-033-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Banka hesabının dondurulması",
+  "userRole": "Müşteri",
+  "aiRole": "Banka şube müdürü",
+  "goal": "Hesabın neden dondurulduğunu öğren ve açılması için ne gerektiğini netleştir",
+  "functions": [
+   "soru sorma",
+   "belge",
+   "haklarını savunma"
+  ],
+  "twist": "Kira ödemen yarın ve hesaba erişemiyorsun; stresini yönetip acil bir çözüm talep etmen gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-034-B2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kimlik hırsızlığını bildirmek",
+  "userRole": "Mağdur",
+  "aiRole": "Polis memuru",
+  "goal": "Adına açılmış kredi kartlarını bildir ve resmi kayıt oluştur",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Memur bunun bankanın sorunu olduğunu düşünür ve seni bankaya yönlendirir",
+  "twistType": "misunderstanding",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-034-C1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kimlik hırsızlığını bildirmek",
+  "userRole": "Mağdur",
+  "aiRole": "Polis memuru",
+  "goal": "Adına açılmış kredi kartlarını bildir ve resmi kayıt oluştur",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Memur dosya numarası verir ama soruşturmanın nasıl ilerleyeceği hakkında bilgi vermez",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-034-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Kimlik hırsızlığını bildirmek",
+  "userRole": "Mağdur",
+  "aiRole": "Polis memuru",
+  "goal": "Adına açılmış kredi kartlarını bildir ve resmi kayıt oluştur",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Memur sürekli telsizle çağrılıyor; ifadeni eksiksiz kaydettirmek için ısrarcı olman gerekir",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-035-B2-a",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Tadilatta gecikme yaşayan müteahhit",
+  "userRole": "Ev sahibi",
+  "aiRole": "Müteahhit",
+  "goal": "Söz verilen tarihte bitmeyen mutfak tadilatı için yeni bir takvim ve telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "kararlılık"
+  ],
+  "twist": "Müteahhit malzemenin gecikmesi yüzünden iki hafta daha gerektiğini söyler",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-035-C1-b",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Tadilatta gecikme yaşayan müteahhit",
+  "userRole": "Ev sahibi",
+  "aiRole": "Müteahhit",
+  "goal": "Söz verilen tarihte bitmeyen mutfak tadilatı için yeni bir takvim ve telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "kararlılık"
+  ],
+  "twist": "Müteahhit ek ödeme yapmazsan işi bırakacağını ima eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SRV-035-C1-c",
+  "modality": "speaking",
+  "domain": "services",
+  "situation": "Tadilatta gecikme yaşayan müteahhit",
+  "userRole": "Ev sahibi",
+  "aiRole": "Müteahhit",
+  "goal": "Söz verilen tarihte bitmeyen mutfak tadilatı için yeni bir takvim ve telafi iste",
+  "functions": [
+   "şikâyet",
+   "pazarlık",
+   "kararlılık"
+  ],
+  "twist": "Sözleşmede gecikme cezası maddesi yok; müteahhit \"Everyone knows these things take time\" der",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "deep"
  }
 ]

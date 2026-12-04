@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 8: services
+# Biçim için content/EXPANSION.md
+
+## services
+= Postaneden mektup göndermek | Müşteri | Postane memuru | Türkiye'ye bir mektup gönder ve ne zaman varacağını öğren | soru sorma, ödeme, netleştirme
+- none | A1 | quick | Olay yok; memur pulu verir | slow | sakin | en-GB
+- misunderstanding | A2 | quick | Memur "first class" ile "airmail" farkını sorar; ne demek olduğunu anlaman gerekir | normal | rutin | en-GB
+- unexpected-request | B1 | quick | Memur zarfın içinde nakit veya değerli bir şey olup olmadığını sorar ve gümrük formu ister | normal | titiz | en-AU
+= Kuaförde saç kestirmek | Müşteri | Kuaför | Saçını nasıl kestirmek istediğini anlat | tarif etme, rica, onaylama
+- none | A1 | quick | Olay yok; kuaför "Just a trim?" diye sorar | slow | neşeli | en-US
+- misunderstanding | A2 | quick | Kuaför "a little off the top" der ama sen yanlardan kısaltılmasını istiyordun | normal | konuşkan | en-GB
+- your-mistake | B1 | quick | Telefondaki fotoğrafı gösterirken yanlış fotoğrafı açtığını fark edersin | normal | şakacı | en-AU
+= Kuru temizlemeciye ceket bırakmak | Müşteri | Kuru temizleme çalışanı | Lekeli ceketi bırak ve ne zaman hazır olacağını öğren | açıklama, tarih, ödeme
+- none | A1 | quick | Olay yok; çalışan fiş verir | slow | rutin | en-US
+- vague-answer | A2 | quick | Çalışan lekenin çıkıp çıkmayacağını "We'll do our best" diye geçiştirir | normal | ilgisiz | en-US
+- grey-area | B1 | quick | Çalışan ceket hasar görürse sorumluluk kabul etmediklerine dair bir form imzalatmak ister | normal | kurallara bağlı | en-GB
+= Bankamatiğin kartı yutması | Müşteri | Banka şube görevlisi | ATM'nin yuttuğu kartı geri al | sorun bildirme, açıklama, rica
+- none | A1 | quick | Olay yok; görevli kimlik ister ve kartı getirir | slow | yardımsever | en-GB
+- saying-no | A2 | quick | Görevli kartın güvenlik nedeniyle imha edildiğini ve yenisinin postayla geleceğini söyler | normal | kurallara bağlı | en-GB
+- plan-breaks | B1 | deep | Yeni kart bir hafta sürecek; yarın seyahate çıkıyorsun ve nakde ihtiyacın var | normal | anlayışlı | en-US
+= Kütüphaneye üye olmak | Yeni üye | Kütüphane görevlisi | Üyelik kartı çıkar ve kaç kitap alabileceğini öğren | soru sorma, belge, netleştirme
+- none | A1 | quick | Olay yok; görevli formu verir | slow | nazik | en-GB
+- unexpected-request | A2 | quick | Görevli adresini gösteren bir fatura ister; sende sadece kira sözleşmesi var | normal | bürokratik | en-GB
+- cultural-trap | B1 | quick | Kütüphanede yüksek sesle konuşursun; görevli fısıldayarak seni uyarır | slow | sessiz | en-US
+= Telefon hattı almak | Müşteri | Mobil operatör mağazası çalışanı | Ön ödemeli bir hat al ve paketleri karşılaştır | soru sorma, karşılaştırma, ödeme
+- none | A1 | quick | Olay yok; çalışan üç paket gösterir | slow | neşeli | en-US
+- misunderstanding | A2 | quick | Çalışan "unlimited" der ama sadece ülke içi aramalar için geçerli | normal | satıcı ağızlı | en-US
+- unexpected-request | B1 | quick | Çalışan hattı açmak için pasaportunu ve yerel bir adres ister | normal | bürokratik | en-IN
+= Baskı merkezinde çıktı almak | Müşteri | Fotokopi dükkânı çalışanı | Telefonundaki belgeyi renkli ve iki taraflı yazdır | rica, talimat verme, ödeme
+- none | A1 | quick | Olay yok; çalışan e-posta adresini verir | slow | rahat | en-GB
+- misunderstanding | A2 | quick | Çalışan her sayfayı ayrı ayrı basar; iki taraflı istediğini tekrar söylemen gerekir | normal | dalgın | en-AU
+- plan-breaks | B1 | quick | Renkli yazıcı bozuk; çalışan siyah-beyaz ya da yarın öneriyor ve belgen bugün lazım | normal | özür dileyen | en-GB
+= Anahtar kopyalatmak | Müşteri | Anahtarcı | Ev anahtarının iki kopyasını yaptır | rica, sayı, fiyat sorma
+- none | A1 | quick | Olay yok; anahtarcı on dakika der | slow | sakin | en-GB
+- saying-no | A2 | quick | Anahtar "do not copy" damgalı; anahtarcı ev sahibinin izni olmadan kopyalamaz | normal | kurallara bağlı | en-GB
+- vague-answer | B1 | quick | Anahtarcı kopyanın "should work" olduğunu söyler; denemeden ödemek istemezsin | normal | umursamaz | en-AU
+= Ayakkabı tamircisi | Müşteri | Ayakkabı tamircisi | Topuğu kırılan ayakkabıyı tamir ettir | açıklama, soru sorma, tarih
+- none | A1 | quick | Olay yok; tamirci yarın der | slow | yaşlı ve nazik | en-GB
+- topic-drift | A2 | quick | Tamirci eski ayakkabıların ne kadar kaliteli olduğunu anlatmaya başlar | slow | nostaljik | en-GB
+- grey-area | B1 | quick | Tamirci tamirin yeni ayakkabıdan pahalıya geleceğini söyler | normal | dürüst | en-IN
+= Oto yıkamada hizmet seçmek | Müşteri | Oto yıkama çalışanı | Sadece dış yıkama yaptır ve süresini öğren | sipariş, karşılaştırma, reddetme
+- none | A1 | quick | Olay yok; çalışan fiyatı söyler | slow | rutin | en-US
+- saying-no | A2 | quick | Çalışan cilalı premium paketi ısrarla önerir | normal | ısrarcı | en-US
+- your-mistake | B1 | quick | Yıkamadan sonra arabanın içinde camı açık bıraktığını ve içinin ıslandığını fark edersin | normal | şakacı | en-AU
+= Telefon tamircisinde ekran değişimi | Müşteri | Telefon tamircisi | Kırık ekranın değişim fiyatını ve süresini öğren | soru sorma, karşılaştırma, pazarlık
+- none | A2 | quick | Olay yok; tamirci bir saat der | normal | rahat | en-IN
+- grey-area | B1 | deep | Tamirci orijinal parça ile "compatible" parça arasında büyük fiyat farkı söyler; farkı anlaman gerekir | normal | satıcı ağızlı | en-IN
+- unexpected-request | B2 | deep | Tamirci telefonun şifresini ve tüm verilere erişimi ister | normal | şüpheli derecede rahat | en-GB
+= Belediyede ikamet kaydı | Yeni gelen yabancı | Belediye memuru | Adres kaydını yaptır ve gereken belgeleri öğren | belge, soru sorma, netleştirme
+- unexpected-request | A2 | quick | Memur ev sahibinden imzalı bir form ister | normal | bürokratik | en-GB
+- vague-answer | B1 | deep | Memur belgenin "a few weeks" içinde postayla geleceğini söyler; bu sürede banka hesabı açıp açamayacağını öğrenmen gerekir | normal | ilgisiz | en-GB
+- interruption | B2 | deep | Memur öğle arası saatinin geldiğini söyleyip seni yarına bırakmak ister | fast | sabırsız | en-US
+= Yurt dışına para göndermek | Müşteri | Banka gişe görevlisi | Türkiye'deki ailene para gönder ve masrafları öğren | soru sorma, karşılaştırma, belge
+- misunderstanding | A2 | quick | Görevli IBAN yerine SWIFT kodunu ister; farkı anlaman gerekir | normal | sabırlı | en-GB
+- vague-answer | B1 | deep | Görevli kur farkını sorduğunda "It's the daily rate" der ama rakam vermez | normal | kaçamak | en-GB
+- grey-area | B2 | deep | Görevli gönderimin amacını ve paranın kaynağını sorar; neden sorduğunu anlamak istersin | normal | resmi | en-US
+= Çamaşırhanede eksik eşya | Müşteri | Çamaşır yıkama servisi çalışanı | Teslim aldığın çantadan bir gömleğin eksik olduğunu bildir | şikâyet, tarif etme, ısrar
+- none | A2 | quick | Olay yok; çalışan gömleği arka rafta bulur | normal | özür dileyen | en-US
+- misunderstanding | B1 | quick | Çalışan senin çantanı başka bir müşterinin çantasıyla karıştırmış | normal | dağınık | en-US
+- difficult-person | B2 | deep | Çalışan "We count everything twice" diyerek gömleği hiç getirmediğini ima eder | normal | savunmacı | en-AU
+= Veterinerde kediyi muayene ettirmek | Kedi sahibi | Veteriner | Kedinin yemek yememesini anlat ve tedavi seçeneklerini öğren | tarif etme, soru sorma, karar verme
+- none | A2 | quick | Olay yok; veteriner kediyi muayene eder | slow | şefkatli | en-GB
+- vague-answer | B1 | deep | Veteriner birkaç test önerir ama her birinin ne işe yaradığını açıklamaz | normal | aceleci | en-US
+- emotion | B2 | deep | Veteriner ameliyat gerekebileceğini ve maliyetin yüksek olduğunu söyler; duygularını ve bütçeni birlikte konuşman gerekir | slow | dürüst | en-AU
+= Güzellik salonunda randevu değişikliği | Müşteri | Salon resepsiyonisti | Yarınki randevunu başka güne taşı | rica, tarih ve saat, özür
+- none | A2 | quick | Olay yok; resepsiyonist yeni saat verir | normal | neşeli | en-AU
+- saying-no | B1 | quick | 24 saatten az kaldığı için iptal ücreti alınacak | normal | kurallara bağlı | en-GB
+- grey-area | B2 | quick | Resepsiyonist ücreti almamak için seni daha pahalı bir hizmete yönlendirmeye çalışır | normal | satıcı ağızlı | en-US
+= Yurt dışına koli göndermek | Müşteri | Kargo şirketi gişe görevlisi | Türkiye'ye hediye kolisi gönder ve gümrük formunu doldur | belge, soru cevaplama, ödeme
+- misunderstanding | A2 | quick | Görevli "contents and value" sorar; neyi nasıl yazacağını anlaman gerekir | normal | rutin | en-GB
+- saying-no | B1 | quick | Kolideki parfüm uçakla gönderilemiyor; çıkarman gerekiyor | normal | kurallara bağlı | en-GB
+- grey-area | B2 | deep | Görevli değeri düşük yazarsan gümrük vergisinin azalacağını ima eder | normal | samimi | en-IN
+= Elektrik şirketine sayaç okuma bildirmek | Abone | Elektrik şirketi müşteri temsilcisi | Tahmini faturanın yüksek geldiğini söyle ve gerçek sayaç değerini bildir | açıklama, sayı, netleştirme
+- misunderstanding | A2 | quick | Temsilci sayaçtaki kırmızı rakamları da okumanı ister; hangisi olduğunu anlaman gerekir | normal | sabırlı | en-GB
+- vague-answer | B1 | deep | Temsilci düzeltilmiş faturanın "next billing cycle" içinde geleceğini söyler; şimdiki faturayı ödemen gerekip gerekmediğini netleştirmen gerekir | normal | ezberden konuşan | en-GB
+- unexpected-request | B2 | deep | Temsilci akıllı sayaç takılmasını önerir ve bunun için evde bir gün boyunca kalmanı ister | normal | satıcı ağızlı | en-US
+= Noterde belge onaylatmak | Müşteri | Noter | Diplomanın onaylı suretini çıkart ve ücreti öğren | belge, soru sorma, netleştirme
+- unexpected-request | A2 | quick | Noter orijinal belgeyi ve kimliğini birlikte görmek ister | normal | resmi | en-US
+- misunderstanding | B1 | quick | Noter "apostille" ile noter onayını farklı şeyler olarak açıklar; hangisine ihtiyacın olduğunu bulman gerekir | normal | sabırlı | en-GB
+- vague-answer | B2 | deep | Noter belgenin yurt dışında kabul edilip edilmeyeceğini garanti edemeyeceğini söyler | normal | temkinli | en-GB
+= Bilgisayar tamircisinde veri kurtarma | Müşteri | Bilgisayar tamircisi | Bozulan diskteki fotoğrafları kurtarmanın mümkün olup olmadığını öğren | açıklama, soru sorma, pazarlık
+- none | A2 | quick | Olay yok; tamirci bir gün içinde bakacağını söyler | normal | teknik | en-US
+- vague-answer | B1 | deep | Tamirci başarı ihtimalini "fifty-fifty" diye söyler ve kurtaramazsa da ücret alacağını belirtir | normal | dürüst | en-US
+- emotion | B2 | deep | Diskteki fotoğraflar rahmetli babana ait; tamirci bunu önemsemiyor gibi görünüyor | normal | soğuk | en-GB
+= Banka kartında şüpheli işlem | Müşteri | Bankanın dolandırıcılık hattı görevlisi | Tanımadığın harcamaları bildir ve kartı bloke ettir | açıklama, soru cevaplama, ısrar
+- unexpected-request | B1 | quick | Görevli kimliğini doğrulamak için birçok güvenlik sorusu sorar | normal | resmi | en-GB
+- vague-answer | B2 | deep | Görevli paranın iade edilip edilmeyeceğinin "investigation" sonucuna bağlı olduğunu söyler | normal | kurumsal | en-GB
+- grey-area | C1 | deep | Görevli harcamaların bir kısmının senin kayıtlı cihazından yapıldığını söyler ve sorumluluğu sana yüklemeye çalışır | normal | şüpheci | en-US
+= Kredi başvurusu | Başvuru sahibi | Banka kredi uzmanı | Araba kredisi için şartları öğren ve başvurunu güçlendir | soru sorma, açıklama, pazarlık
+- misunderstanding | B1 | deep | Uzman "APR" ile faiz oranını farklı anlatır; ikisinin farkını anlaman gerekir | normal | profesyonel | en-US
+- saying-no | B2 | deep | Uzman bu ülkedeki kredi geçmişin kısa olduğu için başvuruyu reddeder | normal | resmi | en-US
+- grey-area | C1 | deep | Uzman krediyi onaylar ama zorunlu bir hayat sigortası paketi ekler; gerçekten zorunlu olup olmadığını sorgulaman gerekir | normal | satıcı ağızlı | en-GB
+= Oturma izni başvurusu | Başvuru sahibi | Göçmenlik ofisi memuru | Oturma izni başvurunun eksiklerini öğren ve süreci hızlandırmaya çalış | belge, soru sorma, ısrar
+- unexpected-request | B1 | deep | Memur son altı ayın banka dökümünü onaylı olarak ister | normal | bürokratik | en-GB
+- vague-answer | B2 | deep | Memur başvurunun "in the queue" olduğunu söyler ama ne kadar süreceğini bilmiyor | normal | yorgun | en-GB
+- difficult-person | C1 | deep | Memur aynı belgeyi üçüncü kez farklı formatta ister; kibarca ama kararlı bir şekilde netlik talep etmen gerekir | fast | soğuk | en-US
+= Vergi danışmanıyla beyan | Mükellef | Vergi danışmanı | İki ülkede gelirin olduğu durumda nasıl beyan vereceğini öğren | açıklama, soru sorma, netleştirme
+- misunderstanding | B1 | deep | Danışman "tax residency" ile vatandaşlığı karıştırdığını düşünür ve açıklar | normal | sabırlı | en-GB
+- topic-drift | B2 | deep | Danışman kendi ücret paketlerini anlatmaya başlar | normal | satıcı ağızlı | en-US
+- grey-area | C1 | deep | Danışman bazı gelirleri beyan etmemenin "common practice" olduğunu ima eder; yasal riskleri sorgulaman gerekir | normal | kurnaz | en-AU
+= Avukattan ilk danışma | Müvekkil adayı | Avukat | İş sözleşmenle ilgili sorununu anlat ve hukuki seçeneklerini öğren | açıklama, soru sorma, ücret sorma
+- vague-answer | B1 | deep | Avukat "It depends" deyip net bir yol göstermez | normal | temkinli | en-US
+- interruption | B2 | deep | Avukat sık sık saatine bakar ve ücretsiz sürenin bitmek üzere olduğunu hatırlatır | fast | aceleci | en-GB
+- grey-area | C1 | deep | Avukat davayı kazanma ihtimalinin düşük olduğunu ama yine de açabileceğinizi söyler; maliyet ve riski tartman gerekir | normal | dürüst | en-GB
+= Ev sigortası seçmek | Müşteri | Sigorta acentesi | İki poliçeyi karşılaştır ve neyin kapsandığını öğren | karşılaştırma, soru sorma, karar verme
+- misunderstanding | B1 | deep | Acente "excess" kelimesini kullanır; fazla ödeme sanırsın ama muafiyet tutarıdır | normal | profesyonel | en-GB
+- vague-answer | B2 | deep | Acente su hasarının kapsamda olup olmadığını sorduğunda "In most cases" der | normal | kaçamak | en-AU
+- difficult-person | C1 | deep | Acente pahalı poliçeyi almazsan "you'd be taking a serious risk" diyerek korku satar | fast | ısrarcı | en-US
+= Operatörle sözleşme yenileme pazarlığı | Abone | Mobil operatörün müşteri tutma departmanı | Sözleşmeni daha ucuz fiyata yenile, yoksa ayrılacağını söyle | pazarlık, ikna, karşılaştırma
+- saying-no | B1 | deep | Temsilci indirim olmadığını söyler | normal | ezberden konuşan | en-GB
+- grey-area | B2 | deep | Temsilci indirim verir ama sözleşmeyi 24 aya uzatmak şartıyla | normal | pazarlıkçı | en-GB
+- topic-drift | C1 | deep | Temsilci seni internet ve TV paketine yönlendirip konuyu dağıtır; asıl hedefine odaklanman gerekir | fast | satıcı ağızlı | en-US
+= Düğün fotoğrafçısıyla sözleşme | Müşteri | Düğün fotoğrafçısı | Paket içeriğini, teslim süresini ve iptal koşullarını netleştir | soru sorma, pazarlık, netleştirme
+- unexpected-request | B1 | deep | Fotoğrafçı yemek ve yol masrafının da karşılanmasını ister | normal | rahat | en-AU
+- vague-answer | B2 | deep | Fotoğrafçı kaç fotoğraf teslim edeceğini "plenty" diye geçiştirir | normal | sanatçı ruhlu | en-GB
+- grey-area | C1 | deep | Sözleşmede fotoğrafçının fotoğraflarını reklamda kullanma hakkı var; bunu çıkarmayı pazarlık etmen gerekir | normal | kararlı | en-US
+= Banka hesabının dondurulması | Müşteri | Banka şube müdürü | Hesabın neden dondurulduğunu öğren ve açılması için ne gerektiğini netleştir | soru sorma, belge, haklarını savunma
+- vague-answer | B2 | deep | Müdür "compliance reasons" der ve daha fazla bilgi veremeyeceğini söyler | normal | kurumsal | en-GB
+- grey-area | C1 | deep | Hesap ailenden gelen bir havale nedeniyle dondurulmuş; paranın kaynağını belgelemen istenir | normal | resmi | en-GB
+- emotion | C1 | deep | Kira ödemen yarın ve hesaba erişemiyorsun; stresini yönetip acil bir çözüm talep etmen gerekir | fast | soğuk | en-US
+= Kimlik hırsızlığını bildirmek | Mağdur | Polis memuru | Adına açılmış kredi kartlarını bildir ve resmi kayıt oluştur | açıklama, kanıt sunma, ısrar
+- misunderstanding | B2 | deep | Memur bunun bankanın sorunu olduğunu düşünür ve seni bankaya yönlendirir | normal | ilgisiz | en-GB
+- vague-answer | C1 | deep | Memur dosya numarası verir ama soruşturmanın nasıl ilerleyeceği hakkında bilgi vermez | normal | bürokratik | en-US
+- interruption | C1 | deep | Memur sürekli telsizle çağrılıyor; ifadeni eksiksiz kaydettirmek için ısrarcı olman gerekir | fast | koşuşturan | en-AU
+= Tadilatta gecikme yaşayan müteahhit | Ev sahibi | Müteahhit | Söz verilen tarihte bitmeyen mutfak tadilatı için yeni bir takvim ve telafi iste | şikâyet, pazarlık, kararlılık
+- plan-breaks | B2 | deep | Müteahhit malzemenin gecikmesi yüzünden iki hafta daha gerektiğini söyler | normal | özür dileyen | en-GB
+- difficult-person | C1 | deep | Müteahhit ek ödeme yapmazsan işi bırakacağını ima eder | fast | baskıcı | en-AU
+- grey-area | C1 | deep | Sözleşmede gecikme cezası maddesi yok; müteahhit "Everyone knows these things take time" der | normal | rahat | en-US

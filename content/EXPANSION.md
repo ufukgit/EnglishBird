@@ -19,7 +19,7 @@ Zamanlanmış görev bu dosyayı izler. Kullanıcıya soru sorulmaz; her çalı�
 | `src/scenarios.speaking.5.txt` | travel | ✅ |
 | `src/scenarios.speaking.6.txt` | health | ✅ |
 | `src/scenarios.speaking.7.txt` | home | ✅ |
-| `src/scenarios.speaking.8.txt` | services | ⏳ |
+| `src/scenarios.speaking.8.txt` | services | ✅ |
 | `src/scenarios.speaking.9.txt` | work | ⏳ |
 | `src/scenarios.speaking.10.txt` | social | ⏳ |
 | `src/scenarios.speaking.11.txt` | phone | ⏳ |
