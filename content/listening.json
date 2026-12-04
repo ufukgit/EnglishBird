@@ -49798,5 +49798,5160 @@
    "alternative": "B1",
    "silent": "B1"
   }
+ },
+ {
+  "id": "LIS-SOC-010",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Partide tanışma",
+  "task": "Nereli?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, I'm Jake. Are you a friend of Lisa's?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, we work together. I'm Deniz."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Nice to meet you. Where are you from?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm from Turkey, from Izmir."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Deniz Lisa'yı nereden tanıyor?",
+    "options": [
+     "İş yerinden",
+     "Okuldan",
+     "Komşu"
+    ]
+   },
+   {
+    "q": "Deniz nereli?",
+    "options": [
+     "İzmir",
+     "İstanbul",
+     "Ankara"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-011",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kahve daveti",
+  "task": "Ne zaman?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Would you like to have a coffee on Saturday?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, I'd love to. What time?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "About eleven? At the café near the station."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Great. See you there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi gün?",
+    "options": [
+     "Cumartesi",
+     "Pazar",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "11",
+     "10",
+     "12"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "caf": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-012",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Akşam yemeği daveti",
+  "task": "Ne zaman, saat kaç?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Emma. We're having a barbecue at our place on Sunday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Come at four o'clock. Bring your sister!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Call me back on oh-four-one-two, three-three-five, six-seven-eight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi gün?",
+    "options": [
+     "Pazar",
+     "Cumartesi",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "4",
+     "5",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "oh-four-one-two": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-013",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Telefon numarası",
+  "task": "Numara ne?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can I have your phone number?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Sure. It's oh-seven-seven-one, four-five-two, nine-eight-three."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Four-five-two?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, that's right."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Numaranın ortası?",
+    "options": [
+     "452",
+     "425",
+     "542"
+    ]
+   },
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Telefon numarası",
+     "E-posta",
+     "Adres"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "oh-seven-seven-one": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-014",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hafta sonu",
+  "task": "Ne yaptı?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How was your weekend?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Good, thanks. I went to the beach with my friends."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Was the weather nice?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, it was very hot."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gitti?",
+    "options": [
+     "Sahile",
+     "Parka",
+     "Sinemaya"
+    ]
+   },
+   {
+    "q": "Hava nasıldı?",
+    "options": [
+     "Çok sıcak",
+     "Yağmurlu",
+     "Soğuk"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-015",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Yeni komşu",
+  "task": "Komşu nerede oturuyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello! Are you new here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, I live at number twelve. I'm Ravi."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm Margaret, from number fourteen. Welcome!"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Thank you very much."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ravi kaç numarada?",
+    "options": [
+     "12",
+     "14",
+     "20"
+    ]
+   },
+   {
+    "q": "Margaret kaç numarada?",
+    "options": [
+     "14",
+     "12",
+     "40"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-016",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Doğum günü",
+  "task": "Kaç yaşında?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Happy birthday, Tom! How old are you today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm thirty!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Wow! Are you having a party?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, tonight at my house. Come at eight!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tom kaç yaşında?",
+    "options": [
+     "30",
+     "13",
+     "33"
+    ]
+   },
+   {
+    "q": "Parti saat kaçta?",
+    "options": [
+     "8",
+     "7",
+     "9"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "wow": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-017",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hobi",
+  "task": "Ne seviyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What do you like doing in your free time?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I like playing football and watching films."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Me too! What's your favourite film?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I love old films."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yapmayı seviyor?",
+    "options": [
+     "Futbol ve film",
+     "Kitap okumak",
+     "Yemek yapmak"
+    ]
+   },
+   {
+    "q": "Hangi filmleri sever?",
+    "options": [
+     "Eski filmleri",
+     "Yeni filmleri",
+     "Korku filmlerini"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-018",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Buluşma yeri",
+  "task": "Nerede buluşacaklar?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, it's Ben. Let's meet outside the cinema at seven, not inside."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The film starts at seven fifteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "See you later!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede buluşacaklar?",
+    "options": [
+     "Sinemanın dışında",
+     "Sinemanın içinde",
+     "Kafede"
+    ]
+   },
+   {
+    "q": "Film saat kaçta?",
+    "options": [
+     "7.15",
+     "7.00",
+     "7.50"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-019",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Aile fotoğrafı",
+  "task": "Fotoğrafta kim var?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Who's this in the photo?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's my brother. He's a doctor in London."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And this little girl?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's his daughter. She's five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Abi/kardeşin mesleği?",
+    "options": [
+     "Doktor",
+     "Öğretmen",
+     "Mühendis"
+    ]
+   },
+   {
+    "q": "Kız kaç yaşında?",
+    "options": [
+     "5",
+     "15",
+     "9"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-020",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hasta arkadaş",
+  "task": "Arkadaş nasıl?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Sarah, are you okay? You weren't at school today."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I've got a cold. I'm in bed."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh no! Do you need anything?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, thanks. My mum is here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sarah'nın nesi var?",
+    "options": [
+     "Soğuk algınlığı",
+     "Bacağı kırık",
+     "Baş ağrısı"
+    ]
+   },
+   {
+    "q": "Yanında kim var?",
+    "options": [
+     "Annesi",
+     "Arkadaşı",
+     "Babası"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-021",
+  "domain": "social",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Teşekkür",
+  "task": "Neden teşekkür ediyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you for the flowers! They're beautiful."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You're welcome. Happy new job!"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks. I start on Monday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Good luck!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne hediye edilmiş?",
+    "options": [
+     "Çiçek",
+     "Kitap",
+     "Çikolata"
+    ]
+   },
+   {
+    "q": "Yeni işe ne zaman başlıyor?",
+    "options": [
+     "Pazartesi",
+     "Salı",
+     "Bugün"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-022",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Düğün daveti",
+  "task": "Düğün ne zaman, nerede?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Guess what? Tom and I are getting married!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Congratulations! When's the wedding?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The twenty-third of June, in a little church near Oxford."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I wouldn't miss it for the world."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Düğün tarihi?",
+    "options": [
+     "23 Haziran",
+     "13 Haziran",
+     "23 Temmuz"
+    ]
+   },
+   {
+    "q": "Nerede?",
+    "options": [
+     "Oxford yakınında küçük bir kilise",
+     "Londra'da",
+     "Bir otelde"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "congratulations": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-023",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ev partisi hazırlığı",
+  "task": "Ne getiriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there anything I can bring tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Could you bring some drinks? We've got lots of food."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sure. Juice or something stronger?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Both, maybe. And some ice, if you can."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne getirecek?",
+    "options": [
+     "İçecek ve buz",
+     "Yemek",
+     "Tatlı"
+    ]
+   },
+   {
+    "q": "Ev sahibinde ne çok var?",
+    "options": [
+     "Yemek",
+     "İçecek",
+     "Sandalye"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-024",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Plan iptali",
+  "task": "Neden iptal?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Kim, it's Josh. I'm really sorry, but I can't come to the beach tomorrow."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My car's broken down, and the garage can't fix it until Monday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Maybe we can go next weekend instead? Let me know."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden gelemiyor?",
+    "options": [
+     "Arabası bozuldu",
+     "Hasta",
+     "Çalışıyor"
+    ]
+   },
+   {
+    "q": "Araba ne zaman tamir olacak?",
+    "options": [
+     "Pazartesi",
+     "Yarın",
+     "Cuma"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-025",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tatil anısı",
+  "task": "Tatil nasıldı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How was your holiday in Greece?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Amazing! The food was great, and the sea was so clear."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Did you visit Athens?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Only for one day. We spent most of the time on an island."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gitmiş?",
+    "options": [
+     "Yunanistan",
+     "İtalya",
+     "İspanya"
+    ]
+   },
+   {
+    "q": "Atina'da kaç gün?",
+    "options": [
+     "Bir",
+     "İki",
+     "Hiç"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "amazing": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-026",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yeni sevgili",
+  "task": "Nerede tanışmışlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So, tell me about your new boyfriend!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "His name's Mark. We met at a cooking class."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How long have you been together?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "About two months. He's really funny."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede tanışmışlar?",
+    "options": [
+     "Yemek kursunda",
+     "İşte",
+     "İnternette"
+    ]
+   },
+   {
+    "q": "Ne zamandır birlikteler?",
+    "options": [
+     "İki ay",
+     "İki hafta",
+     "İki yıl"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-027",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Spor salonu arkadaşı",
+  "task": "Ne zaman gidiyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you want to go to the gym together?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. I usually go on Tuesdays and Thursdays after work."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What time?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Around six. It's quieter then."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi günler?",
+    "options": [
+     "Salı ve perşembe",
+     "Pazartesi ve çarşamba",
+     "Hafta sonu"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "6 civarı",
+     "5 civarı",
+     "7 civarı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "gym": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-028",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Hediye fikri",
+  "task": "Ne alınacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hey, it's Mia. About Dad's birthday present."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I don't think he needs another sweater. What about tickets to the football?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They're about sixty dollars each. We could share the cost."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne öneriyor?",
+    "options": [
+     "Futbol bileti",
+     "Kazak",
+     "Kitap"
+    ]
+   },
+   {
+    "q": "Bilet başı fiyat?",
+    "options": [
+     "60 dolar",
+     "16 dolar",
+     "66 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-029",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bebek haberi",
+  "task": "Bebek ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We have some news. We're having a baby!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, that's wonderful! When is it due?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In March. We don't know if it's a boy or a girl yet."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm so happy for you both."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bebek ne zaman?",
+    "options": [
+     "Mart",
+     "Mayıs",
+     "Ekim"
+    ]
+   },
+   {
+    "q": "Cinsiyeti biliyorlar mı?",
+    "options": [
+     "Hayır",
+     "Evet, kız",
+     "Evet, erkek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-030",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kitap kulübü",
+  "task": "Kulüp ne zaman?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've joined a book club. Do you want to come?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Maybe. When do you meet?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The first Wednesday of every month, at the library."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What are you reading now?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "A detective story. It's really good."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman toplanıyorlar?",
+    "options": [
+     "Her ayın ilk çarşambası",
+     "Her çarşamba",
+     "Ayın son günü"
+    ]
+   },
+   {
+    "q": "Nerede?",
+    "options": [
+     "Kütüphanede",
+     "Kafede",
+     "Evde"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "detective": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-031",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Eski arkadaşa rastlamak",
+  "task": "En son ne zaman görüşmüşler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Lucy? Is that you? I haven't seen you since school!"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh my goodness, Sam! That's over ten years ago!"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You look great. Do you still live in Boston?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, I moved to Chicago. I'm just visiting my parents."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En son ne zaman görüşmüşler?",
+    "options": [
+     "Okulda, 10 yıldan fazla önce",
+     "Geçen yıl",
+     "2 yıl önce"
+    ]
+   },
+   {
+    "q": "Lucy nerede yaşıyor?",
+    "options": [
+     "Chicago",
+     "Boston",
+     "New York"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lucy": "?",
+   "goodness": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-032",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Taşınma yardımı",
+  "task": "Ne zaman yardım istiyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm moving flat on Saturday. Could you help me carry some boxes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. What time?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Nine in the morning. I'll buy pizza for lunch!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Deal. Is there a lift?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No, I'm on the third floor. Sorry!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "Sabah 9",
+     "Öğlen",
+     "Sabah 10"
+    ]
+   },
+   {
+    "q": "Kaçıncı kat?",
+    "options": [
+     "3",
+     "2",
+     "4"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "moving": "B2",
+   "lift": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-033",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Kayıp anahtar",
+  "task": "Ne istiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi Anna, it's Paul from next door. I've locked myself out again!"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you still got my spare key? I'm waiting outside."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Call me as soon as you get this. Thanks!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kapıda kalmış",
+     "Anahtarı kırılmış",
+     "Evi su basmış"
+    ]
+   },
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Yedek anahtar",
+     "Çilingir numarası",
+     "Kahve"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "spare": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-034",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Konser",
+  "task": "Konser nasıldı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How was the concert last night?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Brilliant! But it was so crowded. We stood at the back."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Could you see anything?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Not much, but the music was amazing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Konser nasıldı?",
+    "options": [
+     "Harika ama kalabalık",
+     "Sıkıcı",
+     "İptal oldu"
+    ]
+   },
+   {
+    "q": "Nerede durmuşlar?",
+    "options": [
+     "Arkada",
+     "Önde",
+     "Ortada"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "amazing": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-035",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Evcil hayvan",
+  "task": "Köpek kaç yaşında?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What a cute dog! What's his name?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Max. He's only six months old."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is he friendly?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Very. A bit too friendly sometimes!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Köpeğin adı?",
+    "options": [
+     "Max",
+     "Mike",
+     "Rex"
+    ]
+   },
+   {
+    "q": "Kaç aylık?",
+    "options": [
+     "6",
+     "16",
+     "9"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "friendly": "B2",
+   "sometimes": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-036",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Mezuniyet",
+  "task": "Ne kutlanıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Congratulations on finishing university! What are you going to do now?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thanks! I'm going to travel for three months first."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Where to?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "South America. Then I'll look for a job."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar seyahat edecek?",
+    "options": [
+     "3 ay",
+     "3 hafta",
+     "1 yıl"
+    ]
+   },
+   {
+    "q": "Nereye?",
+    "options": [
+     "Güney Amerika",
+     "Asya",
+     "Avrupa"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "congratulations": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-037",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Yemek tarifi",
+  "task": "Ne istiyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Grace, it's Liz. Your lemon cake at the party was delicious!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Could you send me the recipe? I'd love to make it for my mum's birthday next week."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Thanks a million!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Limonlu kek tarifi",
+     "Kek",
+     "Parti bilgisi"
+    ]
+   },
+   {
+    "q": "Kimin için yapacak?",
+    "options": [
+     "Annesi",
+     "Kız kardeşi",
+     "Arkadaşı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "recipe": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-038",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Film önerisi",
+  "task": "Film nasıl?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Have you seen the new Spider film?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, last week. Don't bother. It's really long and boring."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Really? Everyone says it's great."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Well, I fell asleep after an hour!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin fikri?",
+    "options": [
+     "Uzun ve sıkıcı",
+     "Harika",
+     "Komik"
+    ]
+   },
+   {
+    "q": "Ne zaman uyumuş?",
+    "options": [
+     "Bir saat sonra",
+     "Başında",
+     "Sonunda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-039",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yeni hobi",
+  "task": "Ne öğreniyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What are you doing this evening?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I've started salsa lessons! Every Monday at seven."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is it difficult?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Very! But the teacher is really patient."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne öğreniyor?",
+    "options": [
+     "Salsa",
+     "Gitar",
+     "Yemek"
+    ]
+   },
+   {
+    "q": "Ders ne zaman?",
+    "options": [
+     "Pazartesi 7'de",
+     "Salı 7'de",
+     "Pazartesi 8'de"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "salsa": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-040",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Piknik planı",
+  "task": "Ne getirecekler?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Shall we have a picnic in the park tomorrow?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Good idea! I'll make some sandwiches."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'll bring fruit and a blanket."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What if it rains?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then we'll have the picnic at my place!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne getirecek?",
+    "options": [
+     "Sandviç",
+     "Meyve",
+     "Battaniye"
+    ]
+   },
+   {
+    "q": "Yağmur yağarsa?",
+    "options": [
+     "A'nın evinde piknik",
+     "İptal",
+     "Kafeye gidecekler"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-041",
+  "domain": "social",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Geç kalan arkadaş",
+  "task": "Neden geç kaldı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Sorry I'm late! The bus didn't come."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Don't worry. I've only been here ten minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Have you ordered?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Just a coffee. Let's look at the menu."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç kaldı?",
+    "options": [
+     "Otobüs gelmedi",
+     "Uyuyakaldı",
+     "Kayboldu"
+    ]
+   },
+   {
+    "q": "B ne kadardır bekliyor?",
+    "options": [
+     "10 dakika",
+     "20 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-042",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ev arkadaşı sorunu",
+  "task": "Neden şikâyet ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can I talk to you about something? It's about the kitchen."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Oh, is it the dishes again?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Well, yes. I've washed everything this week, and it's getting a bit much."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You're right, sorry. I've been working late. Shall we make a rota?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That'd be great."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Bulaşıkları hep A yıkıyor",
+     "Gürültü",
+     "Kira"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "Nöbet çizelgesi",
+     "Bulaşık makinesi",
+     "Temizlikçi"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "working": "B1",
+   "rota": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-043",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yabancı ülkede arkadaş edinmek",
+  "task": "Öneriler neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've been here six months and I still don't really have friends."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It's hard as an adult. Have you tried joining a club or a team?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm not very sporty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It doesn't have to be sport. There's a language exchange every Thursday at the library. People go there to meet people."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır orada?",
+    "options": [
+     "Altı ay",
+     "Altı hafta",
+     "Bir yıl"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Perşembe dil değişimi",
+     "Spor takımı",
+     "Uygulama"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "sporty": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-044",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Sürpriz parti",
+  "task": "Ne isteniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Olivia. We're planning a surprise party for Jack's fortieth on the fifteenth."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please don't say anything to him! Get to the restaurant by seven, he's arriving at half past."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And if you can, put twenty dollars towards a present. Text me if you're coming."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Jack kaç yaşına giriyor?",
+    "options": [
+     "40",
+     "14",
+     "50"
+    ]
+   },
+   {
+    "q": "Misafirler ne zaman orada olmalı?",
+    "options": [
+     "7",
+     "7.30",
+     "8"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "planning": "B2",
+   "fortieth": "?",
+   "fifteenth": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-045",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Çocuk bakıcılığı ricası",
+  "task": "Ne rica ediyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Could I ask you a big favour? Could you look after the kids on Friday evening?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sure. What's the occasion?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It's our tenth anniversary. We're going out for dinner."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Lovely! What time should I come?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Around half six. They'll be in bed by eight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden?",
+    "options": [
+     "10. evlilik yıl dönümü",
+     "İş yemeği",
+     "Düğün"
+    ]
+   },
+   {
+    "q": "Çocuklar ne zaman yatar?",
+    "options": [
+     "8",
+     "6.30",
+     "9"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "occasion": "B1",
+   "tenth": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-046",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Arkadaşa borç",
+  "task": "Neden konuşuyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hey, this is a bit awkward, but do you remember the hundred dollars I lent you in May?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh no, I completely forgot! I'm so sorry."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's fine, it's just that my rent's due next week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'll transfer it tonight. Thanks for reminding me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar borç?",
+    "options": [
+     "100 dolar",
+     "50 dolar",
+     "1000 dolar"
+    ]
+   },
+   {
+    "q": "Ne zaman ödeyecek?",
+    "options": [
+     "Bu akşam",
+     "Haftaya",
+     "Ay sonu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "awkward": "B1",
+   "completely": "B1",
+   "transfer": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-047",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Kayıp çanta",
+  "task": "Nasıl sonuçlandı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Last summer, I left my bag on a train in Italy. Passport, money, everything."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I was panicking at the station when an old man came running up the platform."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "He'd seen me leave it and got off at the next stop to bring it back."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "He wouldn't even let me buy him a coffee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çantayı nerede unuttu?",
+    "options": [
+     "İtalya'da trende",
+     "Otelde",
+     "Restoranda"
+    ]
+   },
+   {
+    "q": "Yaşlı adam ne yaptı?",
+    "options": [
+     "Çantayı geri getirdi",
+     "Polisi aradı",
+     "Çantayı çaldı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "panicking": "?",
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-048",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Davet edilmemek",
+  "task": "Neden üzgün?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Did you go to Chloe's party on Saturday?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I didn't know she had a party."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh. Sorry, I thought everyone was invited."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Apparently not. Never mind, I'm sure she had her reasons."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden şaşırdı?",
+    "options": [
+     "Partiden haberi yoktu",
+     "Parti iptal olmuş",
+     "Geç kalmış"
+    ]
+   },
+   {
+    "q": "B'nin tepkisi?",
+    "options": [
+     "Kırgın ama sakin",
+     "Çok kızgın",
+     "Umursamaz"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-049",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Online tanışma",
+  "task": "Buluşma nasıldı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So, how was the date?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Honestly? He looked nothing like his photos. They must be ten years old."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh no! Was he nice, at least?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Actually, yes. He was really funny. We're meeting again on Friday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Fotoğraflarına benzemiyordu",
+     "Geç kaldı",
+     "Kabaydı"
+    ]
+   },
+   {
+    "q": "Sonuç?",
+    "options": [
+     "Cuma tekrar buluşacaklar",
+     "Bir daha görüşmeyecekler",
+     "Belli değil"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "honestly": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-050",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Komşu şikâyeti",
+  "task": "Nasıl çözülüyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, sorry to bother you. Your music was quite loud last night, until about two."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh, I'm really sorry. It was my birthday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Happy birthday! It's just that I start work at six."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course. Next time I'll let you know in advance, and we'll keep it down after eleven."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müzik ne zamana kadar sürdü?",
+    "options": [
+     "Saat 2",
+     "Saat 12",
+     "Saat 11"
+    ]
+   },
+   {
+    "q": "Söz ne?",
+    "options": [
+     "Önceden haber vermek, 11'den sonra kısmak",
+     "Parti yapmamak",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "loud": "B1",
+   "advance": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-051",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Hediyeyi beğenmemek",
+  "task": "Ne yapıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My aunt gave me a jumper for my birthday. It's bright orange with a cat on it."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh dear. Are you going to wear it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'll have to when she visits. She'll be upset otherwise."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's kind of you. I'd probably give it to charity."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hediye ne?",
+    "options": [
+     "Turuncu, kedili kazak",
+     "Atkı",
+     "Çanta"
+    ]
+   },
+   {
+    "q": "A ne yapacak?",
+    "options": [
+     "Teyzesi gelince giyecek",
+     "Bağışlayacak",
+     "Geri verecek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "jumper": "B1",
+   "otherwise": "B1",
+   "charity": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-052",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Taziye",
+  "task": "Mesajın amacı ne?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi Laura, it's Mike. I just heard about your grandmother. I'm so sorry."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I know how close you two were."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You don't need to call back. I just wanted you to know I'm thinking of you. If you need anything at all, I'm here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Laura'nın büyükannesi ölmüş",
+     "Laura hasta",
+     "Laura taşınmış"
+    ]
+   },
+   {
+    "q": "Mike geri arama istiyor mu?",
+    "options": [
+     "Hayır",
+     "Evet, bugün",
+     "Evet, yarın"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-053",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Grup tatili planı",
+  "task": "Neye karar veriyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So, where are we going this summer? Spain or Portugal?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Portugal's cheaper. And the beaches are less crowded."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But half the group has already been to Lisbon."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "We don't have to go to Lisbon. What about the Algarve, in the south?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Good idea. I'll check flights tonight."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden Portekiz?",
+    "options": [
+     "Daha ucuz, plajlar sakin",
+     "Daha sıcak",
+     "Arkadaşları var"
+    ]
+   },
+   {
+    "q": "Nereye karar veriyorlar?",
+    "options": [
+     "Algarve",
+     "Lizbon",
+     "İspanya"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "portugal": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-054",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İyi haber",
+  "task": "Haber ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You look happy. What's going on?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I passed my driving test! On the fourth try."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Brilliant! Congratulations! What went wrong the first three times?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Nerves, mostly. This time I just pretended the examiner wasn't there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaçıncı denemede geçti?",
+    "options": [
+     "Dördüncü",
+     "Üçüncü",
+     "İlk"
+    ]
+   },
+   {
+    "q": "Önceki sorun?",
+    "options": [
+     "Heyecan",
+     "Park etmek",
+     "Hız"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "fourth": "?",
+   "times": "B2",
+   "nerves": "B2",
+   "examiner": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-055",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Bayram daveti",
+  "task": "Kimi davet ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's Eid next week. Would you like to come to my family's place for lunch?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'd love to! But I don't really know the customs. What should I bring?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Nothing, honestly. Maybe some sweets if you want. My mum will cook enough for twenty people."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Should I dress up?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Smart casual is fine. Just come hungry."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne getirebilir?",
+    "options": [
+     "Tatlı",
+     "Şarap",
+     "Çiçek"
+    ]
+   },
+   {
+    "q": "Kıyafet?",
+    "options": [
+     "Şık ama rahat",
+     "Takım elbise",
+     "Fark etmez"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "customs": "B1",
+   "honestly": "B1",
+   "casual": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-056",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Arkadaşın arabası",
+  "task": "Ne oldu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've got some bad news. I scratched your car when I was parking."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh no. How bad is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Not huge, but you can see it. It's on the back door."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Well, thanks for being honest. Let's get a quote and sort it out."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Of course. I'll pay for everything."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hasar nerede?",
+    "options": [
+     "Arka kapıda",
+     "Ön tamponda",
+     "Camda"
+    ]
+   },
+   {
+    "q": "Kim ödeyecek?",
+    "options": [
+     "A",
+     "B",
+     "Sigorta"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "scratched": "B1",
+   "parking": "B1",
+   "huge": "B1",
+   "honest": "B1",
+   "quote": "B2",
+   "sort": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-057",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Eski öğretmen",
+  "task": "Neden arıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is Mrs Hall. I taught you English at Bayside High, many years ago!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We're organising a reunion for the class of twenty-ten, on the eighth of November at the school hall."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd be delighted if you could come. Please ring the school office on nine-five-five-two, one-one-four-oh."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi sınıfın buluşması?",
+    "options": [
+     "2010 mezunları",
+     "2001 mezunları",
+     "2012 mezunları"
+    ]
+   },
+   {
+    "q": "Tarih?",
+    "options": [
+     "8 Kasım",
+     "18 Kasım",
+     "8 Ekim"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "eighth": "?",
+   "delighted": "B1",
+   "one-one-four-oh": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-058",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Sosyal medyada etiketlenmek",
+  "task": "Ne istiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can you take down that photo from Saturday? The one where I'm eating."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What's wrong with it? You look happy!"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My boss follows you, and I told work I was ill that day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Ah. Say no more. Deleting it now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden fotoğrafı kaldırmasını istiyor?",
+    "options": [
+     "İşe hasta olduğunu söylemiş",
+     "Fotoğrafta kötü çıkmış",
+     "Gizlilik"
+    ]
+   },
+   {
+    "q": "Fotoğrafı kim görebilir?",
+    "options": [
+     "Patronu",
+     "Annesi",
+     "Eski sevgilisi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-059",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kültür farkı yemekte",
+  "task": "Ne öğreniyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In Turkey, we always fight over the bill. Everyone wants to pay."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Really? Here we usually just split it."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Even on a first date?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "These days, often, yes. Or the person who invited pays."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Türkiye'de ne olur?",
+    "options": [
+     "Herkes hesabı ödemek ister",
+     "Hesap bölünür",
+     "Davet eden öder"
+    ]
+   },
+   {
+    "q": "Burada genelde?",
+    "options": [
+     "Hesap bölünür",
+     "Erkek öder",
+     "Kadın öder"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-060",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Spor maçı izlemek",
+  "task": "Nerede izleyecekler?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Are you watching the final on Saturday?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course! Want to come round? I've got the big TV."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Sure. What time does it start?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Kick-off's at half seven, but come at seven. Bring some snacks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Maç saat kaçta?",
+    "options": [
+     "7.30",
+     "7.00",
+     "7.15"
+    ]
+   },
+   {
+    "q": "Ne getirecek?",
+    "options": [
+     "Atıştırmalık",
+     "İçecek",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-061",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Arkadaşın değişmesi",
+  "task": "Ne fark etmiş?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Have you noticed that Ellie's been really quiet lately?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yeah, she cancelled on me twice last week."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm a bit worried. She hasn't been herself since she lost her job."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let's invite her for dinner. Just the three of us, nothing big."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ellie'ye ne olmuş?",
+    "options": [
+     "İşini kaybetmiş",
+     "Taşınmış",
+     "Ayrılmış"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Üçü akşam yemeği",
+     "Büyük parti",
+     "Mesaj atmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "lately": "B1",
+   "cancelled": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-062",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Yanlış düğün",
+  "task": "Ne oldu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My cousin went to a wedding in Delhi and sat down at a table near the front."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "He chatted to everyone, ate the food, even danced."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Then he realised he didn't know anyone, not even the bride."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The wedding he was invited to was in the next hall!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yanlış düğüne gitmiş",
+     "Geç kalmış",
+     "Hediye unutmuş"
+    ]
+   },
+   {
+    "q": "Doğru düğün nerede?",
+    "options": [
+     "Yandaki salonda",
+     "Başka şehirde",
+     "Ertesi gün"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-063",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Planı unutmak",
+  "task": "Ne olmuş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Where are you? I've been waiting at the restaurant for half an hour!"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh no. Was that tonight? I thought it was tomorrow."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's in your calendar. I sent you the invite!"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm so sorry. I can be there in twenty minutes, or we can do tomorrow, my treat."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne kadar beklemiş?",
+    "options": [
+     "Yarım saat",
+     "20 dakika",
+     "1 saat"
+    ]
+   },
+   {
+    "q": "B'nin teklifi?",
+    "options": [
+     "Yarın, hesap ondan",
+     "Hemen gelmek değil",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "treat": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-064",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Gönüllü çalışma",
+  "task": "Nerede gönüllü?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What are you doing on Sunday mornings these days? You're never around."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I volunteer at an animal shelter. I walk the dogs."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That sounds lovely. Do they need more people?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Always! There's an information evening on Thursday if you're interested."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede gönüllü?",
+    "options": [
+     "Hayvan barınağında",
+     "Hastanede",
+     "Okulda"
+    ]
+   },
+   {
+    "q": "Bilgilendirme ne zaman?",
+    "options": [
+     "Perşembe akşamı",
+     "Pazar sabahı",
+     "Cuma"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "volunteer": "B1",
+   "shelter": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-065",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Davetsiz misafir",
+  "task": "Ne soruyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Would it be okay if I brought my cousin to your party? He's staying with me this week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Of course! The more the merrier."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks. He's a bit shy, and he doesn't speak much English."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. My flatmate speaks Spanish. They'll get on fine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimi getirmek istiyor?",
+    "options": [
+     "Kuzenini",
+     "Sevgilisini",
+     "İş arkadaşını"
+    ]
+   },
+   {
+    "q": "Kuzen hangi dili konuşuyor?",
+    "options": [
+     "İspanyolca",
+     "İngilizce",
+     "Türkçe"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "flatmate": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-066",
+  "domain": "social",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Teşekkür mesajı",
+  "task": "Neden teşekkür ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi Rob, it's Helen. I just wanted to say thank you for driving me to the airport at five this morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know it was horribly early. I made my flight with ten minutes to spare!"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've brought you back some chocolate from Switzerland. See you next week!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden teşekkür ediyor?",
+    "options": [
+     "Havalimanına götürdüğü için",
+     "Hediye için",
+     "Yemek için"
+    ]
+   },
+   {
+    "q": "Ne getirmiş?",
+    "options": [
+     "İsviçre çikolatası",
+     "Saat",
+     "Peynir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "horribly": "?",
+   "spare": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-067",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Davetin altındaki beklenti",
+  "task": "Neyi tartışıyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Sophie's invited us to her wedding in Italy. It's lovely, but flights, hotel, a gift... it'll cost us over a thousand pounds."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "We can't really say no. She came to ours."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hers was in London, though. Ours cost her a train ticket."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fair point. Maybe we go, but skip the pre-wedding events and stay somewhere cheaper."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Düğün çok pahalıya patlayacak",
+     "Davet edilmemişler",
+     "Tarih uymuyor"
+    ]
+   },
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Sophie'nin gelmesi ucuzdu",
+     "Sophie'yi sevmiyor",
+     "Çalışıyor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "sophie": "?",
+   "pounds": "B1",
+   "skip": "B2",
+   "pre-wedding": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-068",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Arkadaş grubundaki gerginlik",
+  "task": "Ne öneriliyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Things have been weird since Ben and Kate broke up. Nobody knows who to invite."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I know. I had to have two separate birthday dinners."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's ridiculous. They're adults."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "True, but it's only been a month. Maybe give it time and invite both, but tell them in advance so nobody's ambushed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Gerginliğin sebebi?",
+    "options": [
+     "Ben ve Kate'in ayrılması",
+     "Para",
+     "Doğum günü"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "İkisini de çağırıp önceden haber vermek",
+     "Birini seçmek",
+     "Hiç parti yapmamak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "weird": "B1",
+   "ridiculous": "B1",
+   "advance": "B1",
+   "ambushed": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-069",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Kırgın arkadaş",
+  "task": "Mesajın tonu ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hey, it's Mel. I've been thinking about Saturday, and I just want to say I didn't mean what I said about your job."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I was tired and stressed and it came out completely wrong."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd really like to talk properly. Can we grab a coffee this week? My treat."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mesajın amacı?",
+    "options": [
+     "Özür dilemek",
+     "Davet etmek",
+     "Şikâyet etmek"
+    ]
+   },
+   {
+    "q": "Ne hakkında konuşmuş?",
+    "options": [
+     "Arkadaşının işi",
+     "Sevgilisi",
+     "Parası"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "stressed": "B1",
+   "completely": "B1",
+   "properly": "B1",
+   "grab": "B1",
+   "treat": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-070",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Sevgilinin ailesiyle tanışma",
+  "task": "Neye hazırlanıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm meeting Arjun's parents on Sunday. Any advice?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Touch their feet when you greet them? No, I'm joking. Just be yourself."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Very funny. Seriously, I'm terrified."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ask his mum about her cooking, and compliment it. That's half the battle won, trust me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman tanışacak?",
+    "options": [
+     "Pazar",
+     "Cumartesi",
+     "Bugün"
+    ]
+   },
+   {
+    "q": "Önerinin özü?",
+    "options": [
+     "Annesinin yemeklerini sormak ve övmek",
+     "Hediye götürmek",
+     "Az konuşmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "feet": "B1",
+   "terrified": "B1",
+   "compliment": "B1",
+   "battle": "B1",
+   "won": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-071",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Kafede iki arkadaş",
+  "task": "Ne ima ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So Jess says she's \"too busy\" for us now that she's got a new boyfriend."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "She's not too busy. She posted three photos from a bar on Friday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe it's just a phase."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe. But it'd be nice if she remembered who was there for her after the last one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne ima ediyor?",
+    "options": [
+     "Jess onları ihmal ediyor",
+     "Jess hasta",
+     "Jess çok çalışıyor"
+    ]
+   },
+   {
+    "q": "Kanıtı?",
+    "options": [
+     "Cuma bardan üç fotoğraf",
+     "Mesaj",
+     "Telefon"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "phase": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-072",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Arkadaşa dürüst geri bildirim",
+  "task": "Ne soruluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Be honest. Did you like my singing at the open mic night?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Your voice is lovely. I think the song choice was a bit high for you, though."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You think? I wanted something impressive."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Impressive is singing something you're comfortable with. Try something lower next time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin eleştirisi?",
+    "options": [
+     "Şarkı onun için fazla tizdi",
+     "Sesi kötü",
+     "Çok sessizdi"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Daha pes bir şarkı",
+     "Ders almak",
+     "Bırakmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "honest": "B1",
+   "mic": "?",
+   "impressive": "B1",
+   "lower": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-073",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yeni şehirde yalnızlık",
+  "task": "Arkadaş ne öneriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Everyone here already has their groups. They're friendly, but nobody actually invites me anywhere."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Have you tried inviting them?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Not really. I don't want to seem desperate."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It doesn't look desperate. People assume newcomers are busy. Host something small, like a games night, and see who comes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kimse onu bir yere davet etmiyor",
+     "İnsanlar kaba",
+     "İş çok"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Küçük bir oyun gecesi düzenlemek",
+     "Kulübe katılmak",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "friendly": "B2",
+   "desperate": "B1",
+   "assume": "B1",
+   "newcomers": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-074",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Düğün konuşması",
+  "task": "Konuşmada ne olmamalı?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've drafted my best man speech. Can I read it to you?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Go on."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "\"I first met Dan when he was being sick in a fountain in Prague...\""
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Stop right there. His grandmother will be in the front row."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay, maybe I'll lose the Prague story."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Hikâye büyükanne için uygun değil",
+     "Konuşma çok uzun",
+     "Yanlış isim"
+    ]
+   },
+   {
+    "q": "A'nın kararı?",
+    "options": [
+     "Prag hikâyesini çıkarmak",
+     "Konuşmayı iptal",
+     "Aynen okumak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "drafted": "B2",
+   "fountain": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-075",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Doğum günü hediyeleri",
+  "task": "Hangi görüşler var?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've stopped buying birthday presents for adults. I just suggest dinner instead."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Isn't that a bit cheap?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It usually costs more, actually. But people get time together instead of another candle they'll never light."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I suppose. Although some people genuinely love unwrapping things."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne yapıyor?",
+    "options": [
+     "Hediye yerine yemek öneriyor",
+     "Para veriyor",
+     "Hiçbir şey"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Bazıları paket açmayı sever",
+     "Yemek pahalı",
+     "Kaba bir davranış"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "candle": "B1",
+   "suppose": "B1",
+   "genuinely": "B2",
+   "unwrapping": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-076",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ortak tatil masrafları",
+  "task": "Neyi çözmeye çalışıyorlar?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So the villa was twelve hundred for the week, split six ways. That's two hundred each."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But Sam and Leo only came for three nights."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "True. Should they pay half?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Half seems fair. The others cover a bit more. Let's ask them before anyone gets upset."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Villa toplam?",
+    "options": [
+     "1.200",
+     "1.000",
+     "2.000"
+    ]
+   },
+   {
+    "q": "Sam ve Leo için öneri?",
+    "options": [
+     "Yarı ücret",
+     "Tam ücret",
+     "Bedava"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "villa": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-077",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Etkinlik bilet hattı",
+  "task": "Bilet iadesi için?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for calling the Riverside Arts Centre box office."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To book tickets for an upcoming show, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If your event has been cancelled or postponed, press two to hear your refund options."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For accessible seating and companion tickets, press three. All other enquiries, please hold."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İptal olan etkinlik için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "q": "Engelli erişimli koltuk için?",
+    "options": [
+     "3",
+     "1",
+     "Beklemek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "upcoming": "?",
+   "press": "B1",
+   "cancelled": "B1",
+   "postponed": "B2",
+   "refund": "B1",
+   "options": "B1",
+   "accessible": "B1",
+   "companion": "B1",
+   "enquiries": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-078",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Arkadaşın sevgilisini sevmemek",
+  "task": "Ne yapmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I really don't like Priya's new boyfriend. He talks over her constantly."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Have you said anything to her?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "No. I'm worried she'll think I'm being jealous."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Don't criticise him. Just ask her how she feels when he does it. Let her reach her own conclusion."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden sevmiyor?",
+    "options": [
+     "Sürekli Priya'nın sözünü kesiyor",
+     "Kaba",
+     "Parası yok"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Priya'ya nasıl hissettiğini sormak",
+     "Açıkça eleştirmek",
+     "Hiçbir şey söylememek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "constantly": "B1",
+   "jealous": "B1",
+   "conclusion": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-079",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Düğüne +1",
+  "task": "Neden gergin?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The invitation says my name only. No plus-one."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And you've been with Chris for two years?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Exactly. It feels like a statement."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Or it's a small wedding with a tight budget. Ask the couple nicely before you assume anything."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Davette sevgilisi yok",
+     "Tarih",
+     "Mekan"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Varsayım yapmadan kibarca sormak",
+     "Gitmemek",
+     "Sevgiliyle gitmek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "invitation": "B1",
+   "nicely": "B2",
+   "assume": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-080",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Dil hatası",
+  "task": "Ne oldu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In my first month in Spain, I wanted to tell my host family I was embarrassed."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So I said \"estoy embarazada\", which I assumed meant \"I'm embarrassed\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The whole table went quiet. Then my host mother burst into tears of joy."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It means \"I'm pregnant\". I'm a man, by the way."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne demek istedi?",
+    "options": [
+     "Utandığını",
+     "Hamile olduğunu",
+     "Yorgun olduğunu"
+    ]
+   },
+   {
+    "q": "Aile nasıl tepki verdi?",
+    "options": [
+     "Sessizlik, sonra sevinç gözyaşı",
+     "Kahkaha",
+     "Kızgınlık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "embarrassed": "B1",
+   "estoy": "?",
+   "embarazada": "?",
+   "assumed": "B1",
+   "burst": "B1",
+   "means": "B2",
+   "pregnant": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-081",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Davete geç cevap",
+  "task": "Ev sahibi neden rahatsız?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I asked people to reply by Monday. It's Thursday and half of them haven't."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's normal these days, unfortunately."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But the caterer needs final numbers tomorrow!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Send one friendly reminder saying you'll assume they're not coming if you don't hear by tonight. That usually works."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Son cevap tarihi?",
+    "options": [
+     "Pazartesi",
+     "Perşembe",
+     "Yarın"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Gelmeyecek sayılacakları bir hatırlatma",
+     "Hepsini aramak",
+     "Partiyi iptal"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "caterer": "?",
+   "friendly": "B2",
+   "reminder": "B2",
+   "assume": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-082",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Mahalle etkinliği",
+  "task": "Ne isteniyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is Anita from the residents' association. We're holding a street party on the twenty-first to celebrate the new park."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We're looking for volunteers to set up tables from nine, and for anyone who can bake something to sell."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "All money raised goes to new playground equipment. Please let me know by the fifteenth."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Etkinlik ne için?",
+    "options": [
+     "Yeni parkı kutlamak",
+     "Bayram",
+     "Doğum günü"
+    ]
+   },
+   {
+    "q": "Para nereye gidecek?",
+    "options": [
+     "Oyun parkı ekipmanı",
+     "Okula",
+     "Hayır kurumuna"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "volunteers": "B1",
+   "equipment": "B1",
+   "fifteenth": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-083",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Arkadaşa hayır demek",
+  "task": "Nasıl reddediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Could you be my guarantor for the new flat? It's just a formality."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd love to help, but I made a rule after something went badly wrong with my brother. I don't sign financial things for anyone."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Oh. Okay."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's not about you, honestly. Could your parents do it? Or I can help you find a guarantor service."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istenmiş?",
+    "options": [
+     "Kira kefili olmak",
+     "Borç",
+     "Ev bulmak"
+    ]
+   },
+   {
+    "q": "Neden reddediyor?",
+    "options": [
+     "Kardeşiyle kötü bir deneyim",
+     "Parası yok",
+     "A'ya güvenmiyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "guarantor": "?",
+   "formality": "C1",
+   "financial": "B1",
+   "honestly": "B1",
+   "service": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-084",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefon başında yemek",
+  "task": "Neden tartışıyorlar?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You've checked your phone four times since we sat down."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sorry, it's work. My boss keeps messaging."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "On a Saturday night?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You're right. I'm putting it on silent. Phone in the bag, see?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kez bakmış?",
+    "options": [
+     "Dört",
+     "Üç",
+     "Beş"
+    ]
+   },
+   {
+    "q": "Sonuç?",
+    "options": [
+     "Telefonu sessize alıp çantaya koyuyor",
+     "Ayrılıyor",
+     "Patronu arıyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "times": "B2",
+   "silent": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-085",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Eski arkadaştan mesaj",
+  "task": "Ne yapmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I got a message from Hannah. We haven't spoken since we fell out three years ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What does it say?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Just \"I miss you. Can we talk?\" I don't know how to feel."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "You don't have to decide everything now. Maybe just reply that you're open to a coffee, and see how it feels in person."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır konuşmuyorlar?",
+    "options": [
+     "Üç yıl",
+     "Üç ay",
+     "Bir yıl"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Kahve için açık olduğunu yazmak",
+     "Görmezden gelmek",
+     "Hemen aramak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-SOC-086",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Arkadaşın iş teklifi",
+  "task": "Neden tereddüt?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My best friend wants me to join her new business. I'd be her partner."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's exciting! Why do you look worried?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Because if it goes wrong, I lose my job and my best friend at the same time."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then put everything in writing first. Roles, money, how you'd leave. Good friends can handle a contract."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Endişesi?",
+    "options": [
+     "Hem işi hem arkadaşı kaybetmek",
+     "Para yok",
+     "Deneyim yok"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Her şeyi yazılı yapmak",
+     "Reddetmek",
+     "Kabul etmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "contract": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-087",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Festival duyurusu",
+  "task": "Ne değişti?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Attention, festival-goers. Due to the strong winds, tonight's headline act on the main stage has been moved to the Big Top tent."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The start time has been pushed back to nine forty-five."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The Big Top holds fewer people, so entry is first come, first served. Please follow the stewards' directions."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden değişiklik?",
+    "options": [
+     "Kuvvetli rüzgâr",
+     "Yağmur",
+     "Sanatçı hasta"
+    ]
+   },
+   {
+    "q": "Yeni saat?",
+    "options": [
+     "9.45",
+     "9.15",
+     "10.45"
+    ]
+   },
+   {
+    "q": "Giriş nasıl?",
+    "options": [
+     "İlk gelen girer",
+     "Bilet ile",
+     "Davetiye ile"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "festival-goers": "?",
+   "headline": "B1",
+   "main": "B1",
+   "tent": "B1",
+   "entry": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-088",
+  "domain": "social",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tatilde ev bakımı",
+  "task": "Neler isteniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks so much for watching the house while we're away."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. What do I need to do?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Water the plants every two days, feed the cat morning and evening, and bring the bins in on Thursday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And the alarm code?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'll text it to you. Please don't write it down anywhere."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bitkiler ne sıklıkla?",
+    "options": [
+     "İki günde bir",
+     "Her gün",
+     "Haftada bir"
+    ]
+   },
+   {
+    "q": "Alarm kodu nasıl gelecek?",
+    "options": [
+     "Mesajla",
+     "Kâğıtta",
+     "Kapıda"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "bins": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-089",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Yetişkinlikte arkadaşlık",
+  "task": "Konuşmacılar neyi fark ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Someone told me it takes about two hundred hours together to become close friends with someone."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Which explains why it's so much harder after university. Nobody has two hundred spare hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Exactly. At school, friendship is a by-product of being in the same place. As adults, it has to be deliberate."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And there's something slightly unromantic about scheduling a friendship."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Perhaps. But the alternative is waiting for proximity that never comes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yakın arkadaş olmak için gereken?",
+    "options": [
+     "Yaklaşık 200 saat",
+     "20 saat",
+     "2 yıl"
+    ]
+   },
+   {
+    "q": "A'ya göre yetişkinlikte arkadaşlık?",
+    "options": [
+     "Bilinçli çaba ister",
+     "Kendiliğinden olur",
+     "Gereksizdir"
+    ]
+   },
+   {
+    "q": "B'nin çekincesi?",
+    "options": [
+     "Planlamak romantik değil",
+     "Zaman kaybı",
+     "Pahalı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "spare": "B2",
+   "deliberate": "B2",
+   "slightly": "B1",
+   "unromantic": "?",
+   "alternative": "B1",
+   "proximity": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-090",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Kültürel nezaket kuralları",
+  "task": "Ne yanlış anlaşılmış?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My English neighbour said \"you must come round for dinner sometime.\" So I asked which day suited her."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh no. What did she say?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "She looked panicked and said she'd \"check her diary\". That was four months ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "\"You must come round sometime\" is a pleasantry. It roughly translates as \"I like you, but not enough to plan anything.\""
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne yapmış?",
+    "options": [
+     "Hangi gün uygun olduğunu sormuş",
+     "Davete gitmemiş",
+     "Davet etmiş"
+    ]
+   },
+   {
+    "q": "B'ye göre ifadenin anlamı?",
+    "options": [
+     "Kibarlık, gerçek davet değil",
+     "Gerçek davet",
+     "Kabalık"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "sometime": "B1",
+   "panicked": "?",
+   "pleasantry": "?",
+   "translates": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-091",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Sosyal etkinlik yorgunluğu",
+  "task": "Hangi kavram tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've started saying no to things I'd normally go to out of obligation. Engagement drinks for people I barely know, that sort of thing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Doesn't that risk making you seem antisocial?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Possibly. But I'd rather be fully present at fewer things than half-present at everything."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I envy you. I still have this nagging fear that if I stop turning up, the invitations will stop too."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Some will. The ones worth keeping won't."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne yapmaya başlamış?",
+    "options": [
+     "Zorunluluktan gittiği davetlere hayır demek",
+     "Daha çok etkinliğe gitmek",
+     "Parti vermek"
+    ]
+   },
+   {
+    "q": "B'nin korkusu?",
+    "options": [
+     "Davetlerin kesilmesi",
+     "Yalnız kalmak",
+     "Para"
+    ]
+   },
+   {
+    "q": "A'nın son cümlesinin anlamı?",
+    "options": [
+     "Değerli ilişkiler devam eder",
+     "Kimse davet etmez",
+     "Herkes kırılır"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "normally": "B1",
+   "obligation": "B2",
+   "barely": "B1",
+   "sort": "B1",
+   "risk": "B1",
+   "antisocial": "?",
+   "nagging": "?",
+   "turning": "B1",
+   "invitations": "B1",
+   "worth": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-092",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Yas tutan arkadaşa destek",
+  "task": "Ne öğreniyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I never know what to say to Maya since her dad died. So I've said nothing, which is probably worse."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It usually is. People who are grieving often say the silence hurts more than any clumsy words."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "But what if I say the wrong thing?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You probably will, a little. That's fine. \"I don't know what to say, but I'm here\" is honest, and it's enough."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın sorunu?",
+    "options": [
+     "Ne diyeceğini bilmediği için hiç konuşmamış",
+     "Cenazeye gitmemiş",
+     "Maya'yla kavga etmiş"
+    ]
+   },
+   {
+    "q": "B'ye göre yas tutanlar?",
+    "options": [
+     "Sessizliği beceriksiz sözlerden daha acı bulur",
+     "Yalnız kalmak ister",
+     "Tavsiye ister"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "grieving": "B2",
+   "clumsy": "B2",
+   "honest": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-093",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Grup sohbetleri",
+  "task": "Ne eleştiriliyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm in fourteen group chats. I've muted eleven of them, and I still feel guilty about all fourteen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Group chats have made friendship feel like admin."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Exactly. A hundred messages about where to meet, and somehow nobody ever meets."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "My rule now: if the plan isn't made in ten messages, I just phone someone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç grubu sessize almış?",
+    "options": [
+     "11",
+     "14",
+     "4"
+    ]
+   },
+   {
+    "q": "B'nin kuralı?",
+    "options": [
+     "10 mesajda plan yapılmazsa telefon açmak",
+     "Gruplardan çıkmak",
+     "Hiç yazmamak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "muted": "?",
+   "guilty": "B1",
+   "admin": "?",
+   "somehow": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-094",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Yabancı bir şehirde ilk dostluk",
+  "task": "Anlatıcı neyi fark etti?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When I moved to Tokyo, I didn't speak a word of Japanese, and I was desperately lonely for the first few months."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Every morning I bought coffee from the same tiny shop, run by an elderly woman who spoke no English."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We communicated entirely through smiles, nods and, eventually, terrible drawings on napkins."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When I left three years later, she cried. I realised she'd been the closest friend I had there, and we'd never had a single conversation."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk aylar nasıldı?",
+    "options": [
+     "Çok yalnız",
+     "Çok eğlenceli",
+     "Yoğun"
+    ]
+   },
+   {
+    "q": "Nasıl iletişim kurdular?",
+    "options": [
+     "Gülümseme, baş sallama ve çizimlerle",
+     "İngilizce",
+     "Çeviri uygulaması"
+    ]
+   },
+   {
+    "q": "Anlatıcının fark ettiği?",
+    "options": [
+     "Dil olmadan da derin dostluk olabilir",
+     "Japonca öğrenmeliydi",
+     "Kahve önemlidir"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "desperately": "B2",
+   "tiny": "B1",
+   "entirely": "B1",
+   "nods": "B1",
+   "eventually": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-095",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Arkadaşlar arası para farkı",
+  "task": "Gerilim nereden geliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Half my friends earn twice what I do now. Every plan is an expensive restaurant or a weekend away."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Have you told them?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It feels humiliating. And I don't want them to pity me or pay for me."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You could suggest the next plan yourself. Something cheap but good, a picnic, a walk. Most people are relieved when someone else breaks the pattern."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Arkadaşlarının planları pahalı",
+     "Arkadaşları kaba",
+     "İşini kaybetmiş"
+    ]
+   },
+   {
+    "q": "A neden söylemiyor?",
+    "options": [
+     "Utanç verici buluyor",
+     "Önemsemiyor",
+     "Unutuyor"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Ucuz ama güzel bir plan önermek",
+     "Daha çok kazanmak",
+     "Arkadaşları bırakmak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "humiliating": "B2",
+   "relieved": "B2",
+   "pattern": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-096",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "İlişki tavsiyesi",
+  "task": "Arkadaş nasıl yaklaşıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Tom wants us to move in together. I love him, but I've only known him eight months."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What's the actual worry? Timing, or him?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Timing, I think. I've done it too fast before, and it ended badly."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Then say exactly that. Not \"no\", but \"not yet, and here's why\". If he's right for you, he'll understand."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır tanışıyorlar?",
+    "options": [
+     "Sekiz ay",
+     "Sekiz hafta",
+     "İki yıl"
+    ]
+   },
+   {
+    "q": "Asıl endişe?",
+    "options": [
+     "Zamanlama",
+     "Tom'un kendisi",
+     "Para"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "\"Şimdi değil\" deyip nedenini açıklamak",
+     "Kabul etmek",
+     "Ayrılmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "tom": "?",
+   "actual": "B2",
+   "timing": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-097",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Mesajla ayrılmak",
+  "task": "Görüşler nasıl farklı?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Breaking up by text is cowardly. Full stop."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "After two dates? I'd rather get a polite text than an awkward coffee where someone ends it in person."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Two dates, fine. But I know someone who ended a three-year relationship with a text."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, that's indefensible. I suppose it depends on how much of someone's life you've shared."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın başta görüşü?",
+    "options": [
+     "Mesajla ayrılmak korkaklıktır",
+     "Her durumda kabul edilir",
+     "Önemli değil"
+    ]
+   },
+   {
+    "q": "B nerede katılıyor?",
+    "options": [
+     "Üç yıllık ilişki mesajla bitirilmemeli",
+     "İki randevu sonrası da yüz yüze",
+     "Hiçbir yerde"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "cowardly": "B2",
+   "awkward": "B1",
+   "relationship": "B1",
+   "indefensible": "?",
+   "suppose": "B1"
+  }
+ },
+ {
+  "id": "LIS-SOC-098",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Yıllar sonra arkadaşa",
+  "task": "Mesajın amacı ne?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Jess. It's Kate. I know, it's been... what, six years? I've wanted to call so many times and never quite managed it."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I was going through some old photos and found one of us at Byron Bay, both sunburnt and laughing at something."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I don't expect anything. I just wanted to say I'm sorry I let us drift. If you ever fancy a chat, I'd really love that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır konuşmuyorlar?",
+    "options": [
+     "Altı yıl",
+     "Altı ay",
+     "On yıl"
+    ]
+   },
+   {
+    "q": "Ne tetiklemiş?",
+    "options": [
+     "Eski bir fotoğraf",
+     "Ortak arkadaş",
+     "Doğum günü"
+    ]
+   },
+   {
+    "q": "Kate'in tutumu?",
+    "options": [
+     "Beklentisiz, pişman ve sıcak",
+     "Kızgın",
+     "Talepkar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "times": "B2",
+   "sunburnt": "?",
+   "drift": "?"
+  }
+ },
+ {
+  "id": "LIS-SOC-099",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Komşuluk toplantısı",
+  "task": "Hangi uzlaşma bulunuyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The proposal is to close our street to traffic every second Sunday so children can play outside."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I support the idea, but I'm a carer. I need to drive my mother to church every Sunday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'd have marshals at both ends. Residents could still drive in and out slowly."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "In that case, I'm happy. Could we trial it for three months before making it permanent?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think that's very sensible."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Öneri ne?",
+    "options": [
+     "İki pazarda bir sokağı trafiğe kapatmak",
+     "Park yapmak",
+     "Hız sınırı"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Annesini kiliseye götürmek",
+     "Gürültü",
+     "Güvenlik"
+    ]
+   },
+   {
+    "q": "Uzlaşma?",
+    "options": [
+     "Üç aylık deneme",
+     "Kalıcı kapatma",
+     "Reddetmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "proposal": "B1",
+   "marshals": "?",
+   "trial": "B2",
+   "permanent": "B1",
+   "sensible": "B2"
+  }
+ },
+ {
+  "id": "LIS-SOC-100",
+  "domain": "social",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Nezaket mi, dürüstlük mü?",
+  "task": "Hangi ikilem tartışılıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My friend asked me what I thought of her new restaurant. Honestly, the food was mediocre."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Did you tell her?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I said the décor was beautiful, which is true."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Clever, but she'll notice what you didn't say. If she's still able to change the menu, a kind but honest word now is worth more than praise."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yemek nasılmış?",
+    "options": [
+     "Vasat",
+     "Harika",
+     "Çok kötü"
+    ]
+   },
+   {
+    "q": "A ne demiş?",
+    "options": [
+     "Dekorasyon güzel",
+     "Yemek güzel",
+     "Hiçbir şey"
+    ]
+   },
+   {
+    "q": "B'nin görüşü?",
+    "options": [
+     "Şimdi nazik ama dürüst olmak daha değerli",
+     "Hiçbir şey söylememek",
+     "Övmek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "mediocre": "B2",
+   "dcor": "?",
+   "able": "B1",
+   "honest": "B1",
+   "worth": "B1",
+   "praise": "B1"
+  }
  }
 ]

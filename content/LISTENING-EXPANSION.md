@@ -23,7 +23,7 @@ Zamanlanmış görev bu dosyayı izler. Kullanıcıya soru sorulmaz; her çalı�
 | `src/listening.10.txt` | home | ✅ |
 | `src/listening.11.txt` | services | ✅ |
 | `src/listening.12.txt` | work | ✅ |
-| `src/listening.13.txt` | social | ⏳ |
+| `src/listening.13.txt` | social | ✅ |
 | `src/listening.14.txt` | phone | ⏳ |
 | `src/listening.15.txt` | conflict | ⏳ |
 | `src/listening.16.txt` | opinion | ⏳ |
@@ -67,6 +67,8 @@ B(en-IN): farklı aksanlı replik
 4. Bu dosyadaki tabloyu güncelle.
 
 ## Bitince
+
+- Dikte satırı kontrolü: 16 kelimeyi aşan dikte satırlarını (`! n`) daha kısa bir satıra kaydır ya da satırı böl; hedef 6–14 kelime.
 
 - Toplam ≥ 1.200 ise: `PLAN.md` Aşama 3 satırında "katalog 1.200+" için dinleme kataloğunu ✅ yap, aşağıya "Sonuç" bölümü ekle (toplam, CEFR,
   biçim, aksan dağılımı), zamanlanmış görevi ("EnglishBird dinleme genişletme") kapat, sohbete kısa bir Türkçe özet yaz.

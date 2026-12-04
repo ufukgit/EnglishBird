@@ -1,0 +1,828 @@
+## social
+
+@ A1 | dialogue | Partide tanışma | Nereli? | en-US | slow | none
+A: Hi, I'm Jake. Are you a friend of Lisa's?
+B: Yes, we work together. I'm Deniz.
+A: Nice to meet you. Where are you from?
+B: I'm from Turkey, from Izmir.
+? Deniz Lisa'yı nereden tanıyor? | İş yerinden | Okuldan | Komşu
+? Deniz nereli? | İzmir | İstanbul | Ankara
+! 4
+
+@ A1 | dialogue | Kahve daveti | Ne zaman? | en-GB | slow | cafe
+A: Would you like to have a coffee on Saturday?
+B: Yes, I'd love to. What time?
+A: About eleven? At the café near the station.
+B: Great. See you there.
+? Hangi gün? | Cumartesi | Pazar | Cuma
+? Saat kaçta? | 11 | 10 | 12
+! 3
+
+@ A1 | voicemail | Akşam yemeği daveti | Ne zaman, saat kaç? | en-AU | slow | none
+A: Hi, it's Emma. We're having a barbecue at our place on Sunday.
+A: Come at four o'clock. Bring your sister!
+A: Call me back on oh-four-one-two, three-three-five, six-seven-eight.
+? Hangi gün? | Pazar | Cumartesi | Cuma
+? Saat kaçta? | 4 | 5 | 2
+! 2
+
+@ A1 | dialogue | Telefon numarası | Numara ne? | en-IN | slow | none
+A: Can I have your phone number?
+B: Sure. It's oh-seven-seven-one, four-five-two, nine-eight-three.
+A: Four-five-two?
+B: Yes, that's right.
+? Numaranın ortası? | 452 | 425 | 542
+? A ne istiyor? | Telefon numarası | E-posta | Adres
+! 2
+
+@ A1 | dialogue | Hafta sonu | Ne yaptı? | en-US | slow | none
+A: How was your weekend?
+B: Good, thanks. I went to the beach with my friends.
+A: Was the weather nice?
+B: Yes, it was very hot.
+? Nereye gitti? | Sahile | Parka | Sinemaya
+? Hava nasıldı? | Çok sıcak | Yağmurlu | Soğuk
+! 2
+
+@ A1 | dialogue | Yeni komşu | Komşu nerede oturuyor? | en-GB | slow | street
+A: Hello! Are you new here?
+B(en-IN): Yes, I live at number twelve. I'm Ravi.
+A: I'm Margaret, from number fourteen. Welcome!
+B(en-IN): Thank you very much.
+? Ravi kaç numarada? | 12 | 14 | 20
+? Margaret kaç numarada? | 14 | 12 | 40
+! 3
+
+@ A1 | dialogue | Doğum günü | Kaç yaşında? | en-AU | slow | none
+A: Happy birthday, Tom! How old are you today?
+B: I'm thirty!
+A: Wow! Are you having a party?
+B: Yes, tonight at my house. Come at eight!
+? Tom kaç yaşında? | 30 | 13 | 33
+? Parti saat kaçta? | 8 | 7 | 9
+! 4
+
+@ A1 | dialogue | Hobi | Ne seviyor? | en-US | slow | none
+A: What do you like doing in your free time?
+B: I like playing football and watching films.
+A: Me too! What's your favourite film?
+B: I love old films.
+? Ne yapmayı seviyor? | Futbol ve film | Kitap okumak | Yemek yapmak
+? Hangi filmleri sever? | Eski filmleri | Yeni filmleri | Korku filmlerini
+! 2
+
+@ A1 | voicemail | Buluşma yeri | Nerede buluşacaklar? | en-GB | slow | none
+A: Hi, it's Ben. Let's meet outside the cinema at seven, not inside.
+A: The film starts at seven fifteen.
+A: See you later!
+? Nerede buluşacaklar? | Sinemanın dışında | Sinemanın içinde | Kafede
+? Film saat kaçta? | 7.15 | 7.00 | 7.50
+! 1
+
+@ A1 | dialogue | Aile fotoğrafı | Fotoğrafta kim var? | en-IN | slow | none
+A: Who's this in the photo?
+B: That's my brother. He's a doctor in London.
+A: And this little girl?
+B: That's his daughter. She's five.
+? Abi/kardeşin mesleği? | Doktor | Öğretmen | Mühendis
+? Kız kaç yaşında? | 5 | 15 | 9
+! 2
+
+@ A1 | dialogue | Hasta arkadaş | Arkadaş nasıl? | en-AU | slow | none
+A: Hi Sarah, are you okay? You weren't at school today.
+B: I've got a cold. I'm in bed.
+A: Oh no! Do you need anything?
+B: No, thanks. My mum is here.
+? Sarah'nın nesi var? | Soğuk algınlığı | Bacağı kırık | Baş ağrısı
+? Yanında kim var? | Annesi | Arkadaşı | Babası
+! 2
+
+@ A1 | dialogue | Teşekkür | Neden teşekkür ediyor? | en-US | slow | none
+A: Thank you for the flowers! They're beautiful.
+B: You're welcome. Happy new job!
+A: Thanks. I start on Monday.
+B: Good luck!
+? Ne hediye edilmiş? | Çiçek | Kitap | Çikolata
+? Yeni işe ne zaman başlıyor? | Pazartesi | Salı | Bugün
+! 1
+
+@ A2 | dialogue | Düğün daveti | Düğün ne zaman, nerede? | en-GB | normal | none
+A: Guess what? Tom and I are getting married!
+B: Congratulations! When's the wedding?
+A: The twenty-third of June, in a little church near Oxford.
+B: I wouldn't miss it for the world.
+? Düğün tarihi? | 23 Haziran | 13 Haziran | 23 Temmuz
+? Nerede? | Oxford yakınında küçük bir kilise | Londra'da | Bir otelde
+! 3
+
+@ A2 | dialogue | Ev partisi hazırlığı | Ne getiriyor? | en-US | normal | none
+A: Is there anything I can bring tonight?
+B: Could you bring some drinks? We've got lots of food.
+A: Sure. Juice or something stronger?
+B: Both, maybe. And some ice, if you can.
+? Ne getirecek? | İçecek ve buz | Yemek | Tatlı
+? Ev sahibinde ne çok var? | Yemek | İçecek | Sandalye
+! 2
+
+@ A2 | voicemail | Plan iptali | Neden iptal? | en-AU | normal | none
+A: Hi Kim, it's Josh. I'm really sorry, but I can't come to the beach tomorrow.
+A: My car's broken down, and the garage can't fix it until Monday.
+A: Maybe we can go next weekend instead? Let me know.
+? Neden gelemiyor? | Arabası bozuldu | Hasta | Çalışıyor
+? Araba ne zaman tamir olacak? | Pazartesi | Yarın | Cuma
+! 2
+
+@ A2 | dialogue | Tatil anısı | Tatil nasıldı? | en-IN | normal | none
+A: How was your holiday in Greece?
+B(en-US): Amazing! The food was great, and the sea was so clear.
+A: Did you visit Athens?
+B(en-US): Only for one day. We spent most of the time on an island.
+? Nereye gitmiş? | Yunanistan | İtalya | İspanya
+? Atina'da kaç gün? | Bir | İki | Hiç
+! 2
+
+@ A2 | dialogue | Yeni sevgili | Nerede tanışmışlar? | en-GB | normal | cafe
+A: So, tell me about your new boyfriend!
+B: His name's Mark. We met at a cooking class.
+A: How long have you been together?
+B: About two months. He's really funny.
+? Nerede tanışmışlar? | Yemek kursunda | İşte | İnternette
+? Ne zamandır birlikteler? | İki ay | İki hafta | İki yıl
+! 2
+
+@ A2 | dialogue | Spor salonu arkadaşı | Ne zaman gidiyorlar? | en-AU | normal | none
+A: Do you want to go to the gym together?
+B: Sure. I usually go on Tuesdays and Thursdays after work.
+A: What time?
+B: Around six. It's quieter then.
+? Hangi günler? | Salı ve perşembe | Pazartesi ve çarşamba | Hafta sonu
+? Saat kaçta? | 6 civarı | 5 civarı | 7 civarı
+! 2
+
+@ A2 | voicemail | Hediye fikri | Ne alınacak? | en-US | normal | none
+A: Hey, it's Mia. About Dad's birthday present.
+A: I don't think he needs another sweater. What about tickets to the football?
+A: They're about sixty dollars each. We could share the cost.
+? Ne öneriyor? | Futbol bileti | Kazak | Kitap
+? Bilet başı fiyat? | 60 dolar | 16 dolar | 66 dolar
+! 2
+
+@ A2 | dialogue | Bebek haberi | Bebek ne zaman? | en-GB | normal | none
+A: We have some news. We're having a baby!
+B: Oh, that's wonderful! When is it due?
+A: In March. We don't know if it's a boy or a girl yet.
+B: I'm so happy for you both.
+? Bebek ne zaman? | Mart | Mayıs | Ekim
+? Cinsiyeti biliyorlar mı? | Hayır | Evet, kız | Evet, erkek
+! 3
+
+@ A2 | dialogue | Kitap kulübü | Kulüp ne zaman? | en-IN | normal | none
+A: I've joined a book club. Do you want to come?
+B: Maybe. When do you meet?
+A: The first Wednesday of every month, at the library.
+B: What are you reading now?
+A: A detective story. It's really good.
+? Ne zaman toplanıyorlar? | Her ayın ilk çarşambası | Her çarşamba | Ayın son günü
+? Nerede? | Kütüphanede | Kafede | Evde
+! 3
+
+@ A2 | dialogue | Eski arkadaşa rastlamak | En son ne zaman görüşmüşler? | en-US | normal | street
+A: Lucy? Is that you? I haven't seen you since school!
+B: Oh my goodness, Sam! That's over ten years ago!
+A: You look great. Do you still live in Boston?
+B: No, I moved to Chicago. I'm just visiting my parents.
+? En son ne zaman görüşmüşler? | Okulda, 10 yıldan fazla önce | Geçen yıl | 2 yıl önce
+? Lucy nerede yaşıyor? | Chicago | Boston | New York
+! 2
+
+@ A2 | dialogue | Taşınma yardımı | Ne zaman yardım istiyor? | en-AU | normal | none
+A: I'm moving flat on Saturday. Could you help me carry some boxes?
+B: Sure. What time?
+A: Nine in the morning. I'll buy pizza for lunch!
+B: Deal. Is there a lift?
+A: No, I'm on the third floor. Sorry!
+? Saat kaçta? | Sabah 9 | Öğlen | Sabah 10
+? Kaçıncı kat? | 3 | 2 | 4
+! 3
+
+@ A2 | voicemail | Kayıp anahtar | Ne istiyor? | en-GB | normal | none
+A: Hi Anna, it's Paul from next door. I've locked myself out again!
+A: Have you still got my spare key? I'm waiting outside.
+A: Call me as soon as you get this. Thanks!
+? Sorun ne? | Kapıda kalmış | Anahtarı kırılmış | Evi su basmış
+? Ne istiyor? | Yedek anahtar | Çilingir numarası | Kahve
+! 1
+
+@ A2 | dialogue | Konser | Konser nasıldı? | en-IN | normal | none
+A: How was the concert last night?
+B(en-AU): Brilliant! But it was so crowded. We stood at the back.
+A: Could you see anything?
+B(en-AU): Not much, but the music was amazing.
+? Konser nasıldı? | Harika ama kalabalık | Sıkıcı | İptal oldu
+? Nerede durmuşlar? | Arkada | Önde | Ortada
+! 2
+
+@ A2 | dialogue | Evcil hayvan | Köpek kaç yaşında? | en-US | normal | street
+A: What a cute dog! What's his name?
+B: Max. He's only six months old.
+A: Is he friendly?
+B: Very. A bit too friendly sometimes!
+? Köpeğin adı? | Max | Mike | Rex
+? Kaç aylık? | 6 | 16 | 9
+! 2
+
+@ A2 | dialogue | Mezuniyet | Ne kutlanıyor? | en-GB | normal | none
+A: Congratulations on finishing university! What are you going to do now?
+B: Thanks! I'm going to travel for three months first.
+A: Where to?
+B: South America. Then I'll look for a job.
+? Ne kadar seyahat edecek? | 3 ay | 3 hafta | 1 yıl
+? Nereye? | Güney Amerika | Asya | Avrupa
+! 2
+
+@ A2 | voicemail | Yemek tarifi | Ne istiyor? | en-AU | normal | none
+A: Hi Grace, it's Liz. Your lemon cake at the party was delicious!
+A: Could you send me the recipe? I'd love to make it for my mum's birthday next week.
+A: Thanks a million!
+? Ne istiyor? | Limonlu kek tarifi | Kek | Parti bilgisi
+? Kimin için yapacak? | Annesi | Kız kardeşi | Arkadaşı
+! 2
+
+@ A2 | dialogue | Film önerisi | Film nasıl? | en-US | normal | none
+A: Have you seen the new Spider film?
+B: Yes, last week. Don't bother. It's really long and boring.
+A: Really? Everyone says it's great.
+B: Well, I fell asleep after an hour!
+? B'nin fikri? | Uzun ve sıkıcı | Harika | Komik
+? Ne zaman uyumuş? | Bir saat sonra | Başında | Sonunda
+! 2
+
+@ A2 | dialogue | Yeni hobi | Ne öğreniyor? | en-IN | normal | none
+A: What are you doing this evening?
+B: I've started salsa lessons! Every Monday at seven.
+A: Is it difficult?
+B: Very! But the teacher is really patient.
+? Ne öğreniyor? | Salsa | Gitar | Yemek
+? Ders ne zaman? | Pazartesi 7'de | Salı 7'de | Pazartesi 8'de
+! 2
+
+@ A2 | dialogue | Piknik planı | Ne getirecekler? | en-GB | normal | none
+A: Shall we have a picnic in the park tomorrow?
+B: Good idea! I'll make some sandwiches.
+A: I'll bring fruit and a blanket.
+B: What if it rains?
+A: Then we'll have the picnic at my place!
+? B ne getirecek? | Sandviç | Meyve | Battaniye
+? Yağmur yağarsa? | A'nın evinde piknik | İptal | Kafeye gidecekler
+! 5
+
+@ A2 | dialogue | Geç kalan arkadaş | Neden geç kaldı? | en-AU | normal | cafe
+A: Sorry I'm late! The bus didn't come.
+B: Don't worry. I've only been here ten minutes.
+A: Have you ordered?
+B: Just a coffee. Let's look at the menu.
+? Neden geç kaldı? | Otobüs gelmedi | Uyuyakaldı | Kayboldu
+? B ne kadardır bekliyor? | 10 dakika | 20 dakika | 1 saat
+! 1
+
+@ B1 | dialogue | Ev arkadaşı sorunu | Neden şikâyet ediyor? | en-GB | normal | none
+A: Can I talk to you about something? It's about the kitchen.
+B(en-IN): Oh, is it the dishes again?
+A: Well, yes. I've washed everything this week, and it's getting a bit much.
+B(en-IN): You're right, sorry. I've been working late. Shall we make a rota?
+A: That'd be great.
+? Sorun ne? | Bulaşıkları hep A yıkıyor | Gürültü | Kira
+? Çözüm? | Nöbet çizelgesi | Bulaşık makinesi | Temizlikçi
+! 4
+
+@ B1 | dialogue | Yabancı ülkede arkadaş edinmek | Öneriler neler? | en-US | normal | cafe
+A: I've been here six months and I still don't really have friends.
+B: It's hard as an adult. Have you tried joining a club or a team?
+A: I'm not very sporty.
+B: It doesn't have to be sport. There's a language exchange every Thursday at the library. People go there to meet people.
+? Ne zamandır orada? | Altı ay | Altı hafta | Bir yıl
+? Öneri? | Perşembe dil değişimi | Spor takımı | Uygulama
+! 4
+
+@ B1 | voicemail | Sürpriz parti | Ne isteniyor? | en-AU | normal | none
+A: Hi, it's Olivia. We're planning a surprise party for Jack's fortieth on the fifteenth.
+A: Please don't say anything to him! Get to the restaurant by seven, he's arriving at half past.
+A: And if you can, put twenty dollars towards a present. Text me if you're coming.
+? Jack kaç yaşına giriyor? | 40 | 14 | 50
+? Misafirler ne zaman orada olmalı? | 7 | 7.30 | 8
+! 2
+
+@ B1 | dialogue | Çocuk bakıcılığı ricası | Ne rica ediyor? | en-IN | normal | none
+A: Could I ask you a big favour? Could you look after the kids on Friday evening?
+B(en-GB): Sure. What's the occasion?
+A: It's our tenth anniversary. We're going out for dinner.
+B(en-GB): Lovely! What time should I come?
+A: Around half six. They'll be in bed by eight.
+? Neden? | 10. evlilik yıl dönümü | İş yemeği | Düğün
+? Çocuklar ne zaman yatar? | 8 | 6.30 | 9
+! 3
+
+@ B1 | dialogue | Arkadaşa borç | Neden konuşuyorlar? | en-US | normal | none
+A: Hey, this is a bit awkward, but do you remember the hundred dollars I lent you in May?
+B: Oh no, I completely forgot! I'm so sorry.
+A: It's fine, it's just that my rent's due next week.
+B: I'll transfer it tonight. Thanks for reminding me.
+? Ne kadar borç? | 100 dolar | 50 dolar | 1000 dolar
+? Ne zaman ödeyecek? | Bu akşam | Haftaya | Ay sonu
+! 4
+
+@ B1 | story | Kayıp çanta | Nasıl sonuçlandı? | en-GB | normal | none
+A: Last summer, I left my bag on a train in Italy. Passport, money, everything.
+A: I was panicking at the station when an old man came running up the platform.
+A: He'd seen me leave it and got off at the next stop to bring it back.
+A: He wouldn't even let me buy him a coffee.
+? Çantayı nerede unuttu? | İtalya'da trende | Otelde | Restoranda
+? Yaşlı adam ne yaptı? | Çantayı geri getirdi | Polisi aradı | Çantayı çaldı
+! 3
+
+@ B1 | dialogue | Davet edilmemek | Neden üzgün? | en-AU | normal | none
+A: Did you go to Chloe's party on Saturday?
+B: I didn't know she had a party.
+A: Oh. Sorry, I thought everyone was invited.
+B: Apparently not. Never mind, I'm sure she had her reasons.
+? B neden şaşırdı? | Partiden haberi yoktu | Parti iptal olmuş | Geç kalmış
+? B'nin tepkisi? | Kırgın ama sakin | Çok kızgın | Umursamaz
+! 4
+
+@ B1 | dialogue | Online tanışma | Buluşma nasıldı? | en-US | normal | cafe
+A: So, how was the date?
+B: Honestly? He looked nothing like his photos. They must be ten years old.
+A: Oh no! Was he nice, at least?
+B: Actually, yes. He was really funny. We're meeting again on Friday.
+? Sorun ne? | Fotoğraflarına benzemiyordu | Geç kaldı | Kabaydı
+? Sonuç? | Cuma tekrar buluşacaklar | Bir daha görüşmeyecekler | Belli değil
+! 4
+
+@ B1 | dialogue | Komşu şikâyeti | Nasıl çözülüyor? | en-GB | normal | none
+A: Hi, sorry to bother you. Your music was quite loud last night, until about two.
+B(en-AU): Oh, I'm really sorry. It was my birthday.
+A: Happy birthday! It's just that I start work at six.
+B(en-AU): Of course. Next time I'll let you know in advance, and we'll keep it down after eleven.
+? Müzik ne zamana kadar sürdü? | Saat 2 | Saat 12 | Saat 11
+? Söz ne? | Önceden haber vermek, 11'den sonra kısmak | Parti yapmamak | Taşınmak
+! 4
+
+@ B1 | dialogue | Hediyeyi beğenmemek | Ne yapıyor? | en-IN | normal | none
+A: My aunt gave me a jumper for my birthday. It's bright orange with a cat on it.
+B(en-US): Oh dear. Are you going to wear it?
+A: I'll have to when she visits. She'll be upset otherwise.
+B(en-US): That's kind of you. I'd probably give it to charity.
+? Hediye ne? | Turuncu, kedili kazak | Atkı | Çanta
+? A ne yapacak? | Teyzesi gelince giyecek | Bağışlayacak | Geri verecek
+! 3
+
+@ B1 | voicemail | Taziye | Mesajın amacı ne? | en-US | slow | none
+A: Hi Laura, it's Mike. I just heard about your grandmother. I'm so sorry.
+A: I know how close you two were.
+A: You don't need to call back. I just wanted you to know I'm thinking of you. If you need anything at all, I'm here.
+? Ne olmuş? | Laura'nın büyükannesi ölmüş | Laura hasta | Laura taşınmış
+? Mike geri arama istiyor mu? | Hayır | Evet, bugün | Evet, yarın
+! 3
+
+@ B1 | dialogue | Grup tatili planı | Neye karar veriyorlar? | en-AU | normal | none
+A: So, where are we going this summer? Spain or Portugal?
+B: Portugal's cheaper. And the beaches are less crowded.
+A: But half the group has already been to Lisbon.
+B: We don't have to go to Lisbon. What about the Algarve, in the south?
+A: Good idea. I'll check flights tonight.
+? Neden Portekiz? | Daha ucuz, plajlar sakin | Daha sıcak | Arkadaşları var
+? Nereye karar veriyorlar? | Algarve | Lizbon | İspanya
+! 2
+
+@ B1 | dialogue | İyi haber | Haber ne? | en-GB | normal | cafe
+A: You look happy. What's going on?
+B(en-IN): I passed my driving test! On the fourth try.
+A: Brilliant! Congratulations! What went wrong the first three times?
+B(en-IN): Nerves, mostly. This time I just pretended the examiner wasn't there.
+? Kaçıncı denemede geçti? | Dördüncü | Üçüncü | İlk
+? Önceki sorun? | Heyecan | Park etmek | Hız
+! 2
+
+@ B1 | dialogue | Bayram daveti | Kimi davet ediyor? | en-US | normal | none
+A: It's Eid next week. Would you like to come to my family's place for lunch?
+B: I'd love to! But I don't really know the customs. What should I bring?
+A: Nothing, honestly. Maybe some sweets if you want. My mum will cook enough for twenty people.
+B: Should I dress up?
+A: Smart casual is fine. Just come hungry.
+? Ne getirebilir? | Tatlı | Şarap | Çiçek
+? Kıyafet? | Şık ama rahat | Takım elbise | Fark etmez
+! 3
+
+@ B1 | dialogue | Arkadaşın arabası | Ne oldu? | en-GB | normal | street
+A: I've got some bad news. I scratched your car when I was parking.
+B: Oh no. How bad is it?
+A: Not huge, but you can see it. It's on the back door.
+B: Well, thanks for being honest. Let's get a quote and sort it out.
+A: Of course. I'll pay for everything.
+? Hasar nerede? | Arka kapıda | Ön tamponda | Camda
+? Kim ödeyecek? | A | B | Sigorta
+! 4
+
+@ B1 | voicemail | Eski öğretmen | Neden arıyor? | en-AU | normal | none
+A: Hello, this is Mrs Hall. I taught you English at Bayside High, many years ago!
+A: We're organising a reunion for the class of twenty-ten, on the eighth of November at the school hall.
+A: I'd be delighted if you could come. Please ring the school office on nine-five-five-two, one-one-four-oh.
+? Hangi sınıfın buluşması? | 2010 mezunları | 2001 mezunları | 2012 mezunları
+? Tarih? | 8 Kasım | 18 Kasım | 8 Ekim
+! 2
+
+@ B1 | dialogue | Sosyal medyada etiketlenmek | Ne istiyor? | en-IN | normal | none
+A: Can you take down that photo from Saturday? The one where I'm eating.
+B(en-US): What's wrong with it? You look happy!
+A: My boss follows you, and I told work I was ill that day.
+B(en-US): Ah. Say no more. Deleting it now.
+? Neden fotoğrafı kaldırmasını istiyor? | İşe hasta olduğunu söylemiş | Fotoğrafta kötü çıkmış | Gizlilik
+? Fotoğrafı kim görebilir? | Patronu | Annesi | Eski sevgilisi
+! 3
+
+@ B1 | dialogue | Kültür farkı yemekte | Ne öğreniyor? | en-GB | normal | cafe
+A: In Turkey, we always fight over the bill. Everyone wants to pay.
+B(en-AU): Really? Here we usually just split it.
+A: Even on a first date?
+B(en-AU): These days, often, yes. Or the person who invited pays.
+? Türkiye'de ne olur? | Herkes hesabı ödemek ister | Hesap bölünür | Davet eden öder
+? Burada genelde? | Hesap bölünür | Erkek öder | Kadın öder
+! 1
+
+@ B1 | dialogue | Spor maçı izlemek | Nerede izleyecekler? | en-AU | fast | none
+A: Are you watching the final on Saturday?
+B: Of course! Want to come round? I've got the big TV.
+A: Sure. What time does it start?
+B: Kick-off's at half seven, but come at seven. Bring some snacks.
+? Maç saat kaçta? | 7.30 | 7.00 | 7.15
+? Ne getirecek? | Atıştırmalık | İçecek | Hiçbir şey
+! 4
+
+@ B1 | dialogue | Arkadaşın değişmesi | Ne fark etmiş? | en-US | normal | cafe
+A: Have you noticed that Ellie's been really quiet lately?
+B: Yeah, she cancelled on me twice last week.
+A: I'm a bit worried. She hasn't been herself since she lost her job.
+B: Let's invite her for dinner. Just the three of us, nothing big.
+? Ellie'ye ne olmuş? | İşini kaybetmiş | Taşınmış | Ayrılmış
+? Öneri? | Üçü akşam yemeği | Büyük parti | Mesaj atmak
+! 3
+
+@ B1 | story | Yanlış düğün | Ne oldu? | en-IN | normal | none
+A: My cousin went to a wedding in Delhi and sat down at a table near the front.
+A: He chatted to everyone, ate the food, even danced.
+A: Then he realised he didn't know anyone, not even the bride.
+A: The wedding he was invited to was in the next hall!
+? Sorun ne? | Yanlış düğüne gitmiş | Geç kalmış | Hediye unutmuş
+? Doğru düğün nerede? | Yandaki salonda | Başka şehirde | Ertesi gün
+! 4
+
+@ B1 | dialogue | Planı unutmak | Ne olmuş? | en-GB | normal | none
+A: Where are you? I've been waiting at the restaurant for half an hour!
+B(en-US): Oh no. Was that tonight? I thought it was tomorrow.
+A: It's in your calendar. I sent you the invite!
+B(en-US): I'm so sorry. I can be there in twenty minutes, or we can do tomorrow, my treat.
+? A ne kadar beklemiş? | Yarım saat | 20 dakika | 1 saat
+? B'nin teklifi? | Yarın, hesap ondan | Hemen gelmek değil | Hiçbir şey
+! 4
+
+@ B1 | dialogue | Gönüllü çalışma | Nerede gönüllü? | en-AU | normal | none
+A: What are you doing on Sunday mornings these days? You're never around.
+B: I volunteer at an animal shelter. I walk the dogs.
+A: That sounds lovely. Do they need more people?
+B: Always! There's an information evening on Thursday if you're interested.
+? Nerede gönüllü? | Hayvan barınağında | Hastanede | Okulda
+? Bilgilendirme ne zaman? | Perşembe akşamı | Pazar sabahı | Cuma
+! 2
+
+@ B1 | dialogue | Davetsiz misafir | Ne soruyor? | en-US | normal | none
+A: Would it be okay if I brought my cousin to your party? He's staying with me this week.
+B: Of course! The more the merrier.
+A: Thanks. He's a bit shy, and he doesn't speak much English.
+B: No problem. My flatmate speaks Spanish. They'll get on fine.
+? Kimi getirmek istiyor? | Kuzenini | Sevgilisini | İş arkadaşını
+? Kuzen hangi dili konuşuyor? | İspanyolca | İngilizce | Türkçe
+! 2
+
+@ B1 | voicemail | Teşekkür mesajı | Neden teşekkür ediyor? | en-GB | normal | none
+A: Hi Rob, it's Helen. I just wanted to say thank you for driving me to the airport at five this morning.
+A: I know it was horribly early. I made my flight with ten minutes to spare!
+A: I've brought you back some chocolate from Switzerland. See you next week!
+? Neden teşekkür ediyor? | Havalimanına götürdüğü için | Hediye için | Yemek için
+? Ne getirmiş? | İsviçre çikolatası | Saat | Peynir
+! 1
+
+@ B2 | dialogue | Davetin altındaki beklenti | Neyi tartışıyorlar? | en-GB | normal | none
+A: Sophie's invited us to her wedding in Italy. It's lovely, but flights, hotel, a gift... it'll cost us over a thousand pounds.
+B: We can't really say no. She came to ours.
+A: Hers was in London, though. Ours cost her a train ticket.
+B: Fair point. Maybe we go, but skip the pre-wedding events and stay somewhere cheaper.
+? Sorun ne? | Düğün çok pahalıya patlayacak | Davet edilmemişler | Tarih uymuyor
+? A'nın argümanı? | Sophie'nin gelmesi ucuzdu | Sophie'yi sevmiyor | Çalışıyor
+! 4
+
+@ B2 | dialogue | Arkadaş grubundaki gerginlik | Ne öneriliyor? | en-US | fast | cafe
+A: Things have been weird since Ben and Kate broke up. Nobody knows who to invite.
+B: I know. I had to have two separate birthday dinners.
+A: That's ridiculous. They're adults.
+B: True, but it's only been a month. Maybe give it time and invite both, but tell them in advance so nobody's ambushed.
+? Gerginliğin sebebi? | Ben ve Kate'in ayrılması | Para | Doğum günü
+? B'nin önerisi? | İkisini de çağırıp önceden haber vermek | Birini seçmek | Hiç parti yapmamak
+! 4
+
+@ B2 | voicemail | Kırgın arkadaş | Mesajın tonu ne? | en-AU | normal | none
+A: Hey, it's Mel. I've been thinking about Saturday, and I just want to say I didn't mean what I said about your job.
+A: I was tired and stressed and it came out completely wrong.
+A: I'd really like to talk properly. Can we grab a coffee this week? My treat.
+? Mesajın amacı? | Özür dilemek | Davet etmek | Şikâyet etmek
+? Ne hakkında konuşmuş? | Arkadaşının işi | Sevgilisi | Parası
+! 2
+
+@ B2 | dialogue | Sevgilinin ailesiyle tanışma | Neye hazırlanıyor? | en-IN | normal | none
+A: I'm meeting Arjun's parents on Sunday. Any advice?
+B(en-GB): Touch their feet when you greet them? No, I'm joking. Just be yourself.
+A: Very funny. Seriously, I'm terrified.
+B(en-GB): Ask his mum about her cooking, and compliment it. That's half the battle won, trust me.
+? Ne zaman tanışacak? | Pazar | Cumartesi | Bugün
+? Önerinin özü? | Annesinin yemeklerini sormak ve övmek | Hediye götürmek | Az konuşmak
+! 4
+
+@ B2 | overheard | Kafede iki arkadaş | Ne ima ediliyor? | en-GB | normal | cafe
+A: So Jess says she's "too busy" for us now that she's got a new boyfriend.
+B: She's not too busy. She posted three photos from a bar on Friday.
+A: Maybe it's just a phase.
+B: Maybe. But it'd be nice if she remembered who was there for her after the last one.
+? B ne ima ediyor? | Jess onları ihmal ediyor | Jess hasta | Jess çok çalışıyor
+? Kanıtı? | Cuma bardan üç fotoğraf | Mesaj | Telefon
+! 4
+
+@ B2 | dialogue | Arkadaşa dürüst geri bildirim | Ne soruluyor? | en-US | normal | none
+A: Be honest. Did you like my singing at the open mic night?
+B: Your voice is lovely. I think the song choice was a bit high for you, though.
+A: You think? I wanted something impressive.
+B: Impressive is singing something you're comfortable with. Try something lower next time.
+? B'nin eleştirisi? | Şarkı onun için fazla tizdi | Sesi kötü | Çok sessizdi
+? Öneri? | Daha pes bir şarkı | Ders almak | Bırakmak
+! 4
+
+@ B2 | dialogue | Yeni şehirde yalnızlık | Arkadaş ne öneriyor? | en-AU | normal | none
+A: Everyone here already has their groups. They're friendly, but nobody actually invites me anywhere.
+B: Have you tried inviting them?
+A: Not really. I don't want to seem desperate.
+B: It doesn't look desperate. People assume newcomers are busy. Host something small, like a games night, and see who comes.
+? Sorun ne? | Kimse onu bir yere davet etmiyor | İnsanlar kaba | İş çok
+? Öneri? | Küçük bir oyun gecesi düzenlemek | Kulübe katılmak | Taşınmak
+! 4
+
+@ B2 | dialogue | Düğün konuşması | Konuşmada ne olmamalı? | en-GB | fast | none
+A: I've drafted my best man speech. Can I read it to you?
+B(en-IN): Go on.
+A: "I first met Dan when he was being sick in a fountain in Prague..."
+B(en-IN): Stop right there. His grandmother will be in the front row.
+A: Okay, maybe I'll lose the Prague story.
+? Sorun ne? | Hikâye büyükanne için uygun değil | Konuşma çok uzun | Yanlış isim
+? A'nın kararı? | Prag hikâyesini çıkarmak | Konuşmayı iptal | Aynen okumak
+! 3
+
+@ B2 | discussion | Doğum günü hediyeleri | Hangi görüşler var? | en-US | normal | none
+A: I've stopped buying birthday presents for adults. I just suggest dinner instead.
+B: Isn't that a bit cheap?
+A: It usually costs more, actually. But people get time together instead of another candle they'll never light.
+B: I suppose. Although some people genuinely love unwrapping things.
+? A ne yapıyor? | Hediye yerine yemek öneriyor | Para veriyor | Hiçbir şey
+? B'nin itirazı? | Bazıları paket açmayı sever | Yemek pahalı | Kaba bir davranış
+! 3
+
+@ B2 | dialogue | Ortak tatil masrafları | Neyi çözmeye çalışıyorlar? | en-AU | fast | none
+A: So the villa was twelve hundred for the week, split six ways. That's two hundred each.
+B: But Sam and Leo only came for three nights.
+A: True. Should they pay half?
+B: Half seems fair. The others cover a bit more. Let's ask them before anyone gets upset.
+? Villa toplam? | 1.200 | 1.000 | 2.000
+? Sam ve Leo için öneri? | Yarı ücret | Tam ücret | Bedava
+! 4
+
+@ B2 | phone-menu | Etkinlik bilet hattı | Bilet iadesi için? | en-GB | normal | none
+A: Thank you for calling the Riverside Arts Centre box office.
+A: To book tickets for an upcoming show, press one.
+A: If your event has been cancelled or postponed, press two to hear your refund options.
+A: For accessible seating and companion tickets, press three. All other enquiries, please hold.
+? İptal olan etkinlik için? | 2 | 1 | 3
+? Engelli erişimli koltuk için? | 3 | 1 | Beklemek
+! 3
+
+@ B2 | dialogue | Arkadaşın sevgilisini sevmemek | Ne yapmalı? | en-IN | normal | none
+A: I really don't like Priya's new boyfriend. He talks over her constantly.
+B(en-AU): Have you said anything to her?
+A: No. I'm worried she'll think I'm being jealous.
+B(en-AU): Don't criticise him. Just ask her how she feels when he does it. Let her reach her own conclusion.
+? A neden sevmiyor? | Sürekli Priya'nın sözünü kesiyor | Kaba | Parası yok
+? Öneri? | Priya'ya nasıl hissettiğini sormak | Açıkça eleştirmek | Hiçbir şey söylememek
+! 4
+
+@ B2 | dialogue | Düğüne +1 | Neden gergin? | en-US | normal | none
+A: The invitation says my name only. No plus-one.
+B: And you've been with Chris for two years?
+A: Exactly. It feels like a statement.
+B: Or it's a small wedding with a tight budget. Ask the couple nicely before you assume anything.
+? Sorun ne? | Davette sevgilisi yok | Tarih | Mekan
+? B'nin önerisi? | Varsayım yapmadan kibarca sormak | Gitmemek | Sevgiliyle gitmek
+! 4
+
+@ B2 | story | Dil hatası | Ne oldu? | en-GB | normal | none
+A: In my first month in Spain, I wanted to tell my host family I was embarrassed.
+A: So I said "estoy embarazada", which I assumed meant "I'm embarrassed".
+A: The whole table went quiet. Then my host mother burst into tears of joy.
+A: It means "I'm pregnant". I'm a man, by the way.
+? Ne demek istedi? | Utandığını | Hamile olduğunu | Yorgun olduğunu
+? Aile nasıl tepki verdi? | Sessizlik, sonra sevinç gözyaşı | Kahkaha | Kızgınlık
+! 2
+
+@ B2 | dialogue | Davete geç cevap | Ev sahibi neden rahatsız? | en-AU | normal | none
+A: I asked people to reply by Monday. It's Thursday and half of them haven't.
+B: That's normal these days, unfortunately.
+A: But the caterer needs final numbers tomorrow!
+B: Send one friendly reminder saying you'll assume they're not coming if you don't hear by tonight. That usually works.
+? Son cevap tarihi? | Pazartesi | Perşembe | Yarın
+? Öneri? | Gelmeyecek sayılacakları bir hatırlatma | Hepsini aramak | Partiyi iptal
+! 4
+
+@ B2 | voicemail | Mahalle etkinliği | Ne isteniyor? | en-IN | normal | none
+A: Hello, this is Anita from the residents' association. We're holding a street party on the twenty-first to celebrate the new park.
+A: We're looking for volunteers to set up tables from nine, and for anyone who can bake something to sell.
+A: All money raised goes to new playground equipment. Please let me know by the fifteenth.
+? Etkinlik ne için? | Yeni parkı kutlamak | Bayram | Doğum günü
+? Para nereye gidecek? | Oyun parkı ekipmanı | Okula | Hayır kurumuna
+! 3
+
+@ B2 | dialogue | Arkadaşa hayır demek | Nasıl reddediyor? | en-GB | normal | none
+A: Could you be my guarantor for the new flat? It's just a formality.
+B: I'd love to help, but I made a rule after something went badly wrong with my brother. I don't sign financial things for anyone.
+A: Oh. Okay.
+B: It's not about you, honestly. Could your parents do it? Or I can help you find a guarantor service.
+? Ne istenmiş? | Kira kefili olmak | Borç | Ev bulmak
+? Neden reddediyor? | Kardeşiyle kötü bir deneyim | Parası yok | A'ya güvenmiyor
+! 2
+
+@ B2 | dialogue | Telefon başında yemek | Neden tartışıyorlar? | en-US | fast | cafe
+A: You've checked your phone four times since we sat down.
+B: Sorry, it's work. My boss keeps messaging.
+A: On a Saturday night?
+B: You're right. I'm putting it on silent. Phone in the bag, see?
+? Kaç kez bakmış? | Dört | Üç | Beş
+? Sonuç? | Telefonu sessize alıp çantaya koyuyor | Ayrılıyor | Patronu arıyor
+! 2
+
+@ B2 | dialogue | Eski arkadaştan mesaj | Ne yapmalı? | en-AU | normal | none
+A: I got a message from Hannah. We haven't spoken since we fell out three years ago.
+B: What does it say?
+A: Just "I miss you. Can we talk?" I don't know how to feel.
+B: You don't have to decide everything now. Maybe just reply that you're open to a coffee, and see how it feels in person.
+? Ne zamandır konuşmuyorlar? | Üç yıl | Üç ay | Bir yıl
+? Öneri? | Kahve için açık olduğunu yazmak | Görmezden gelmek | Hemen aramak
+! 4
+
+@ B2 | dialogue | Arkadaşın iş teklifi | Neden tereddüt? | en-IN | normal | none
+A: My best friend wants me to join her new business. I'd be her partner.
+B(en-US): That's exciting! Why do you look worried?
+A: Because if it goes wrong, I lose my job and my best friend at the same time.
+B(en-US): Then put everything in writing first. Roles, money, how you'd leave. Good friends can handle a contract.
+? Endişesi? | Hem işi hem arkadaşı kaybetmek | Para yok | Deneyim yok
+? Öneri? | Her şeyi yazılı yapmak | Reddetmek | Kabul etmek
+! 3
+
+@ B2 | announcement | Festival duyurusu | Ne değişti? | en-GB | normal | street
+A: Attention, festival-goers. Due to the strong winds, tonight's headline act on the main stage has been moved to the Big Top tent.
+A: The start time has been pushed back to nine forty-five.
+A: The Big Top holds fewer people, so entry is first come, first served. Please follow the stewards' directions.
+? Neden değişiklik? | Kuvvetli rüzgâr | Yağmur | Sanatçı hasta
+? Yeni saat? | 9.45 | 9.15 | 10.45
+? Giriş nasıl? | İlk gelen girer | Bilet ile | Davetiye ile
+! 2
+
+@ B2 | dialogue | Tatilde ev bakımı | Neler isteniyor? | en-US | normal | none
+A: Thanks so much for watching the house while we're away.
+B: No problem. What do I need to do?
+A: Water the plants every two days, feed the cat morning and evening, and bring the bins in on Thursday.
+B: And the alarm code?
+A: I'll text it to you. Please don't write it down anywhere.
+? Bitkiler ne sıklıkla? | İki günde bir | Her gün | Haftada bir
+? Alarm kodu nasıl gelecek? | Mesajla | Kâğıtta | Kapıda
+! 3
+
+@ C1 | discussion | Yetişkinlikte arkadaşlık | Konuşmacılar neyi fark ediyor? | en-GB | normal | none
+A: Someone told me it takes about two hundred hours together to become close friends with someone.
+B: Which explains why it's so much harder after university. Nobody has two hundred spare hours.
+A: Exactly. At school, friendship is a by-product of being in the same place. As adults, it has to be deliberate.
+B: And there's something slightly unromantic about scheduling a friendship.
+A: Perhaps. But the alternative is waiting for proximity that never comes.
+? Yakın arkadaş olmak için gereken? | Yaklaşık 200 saat | 20 saat | 2 yıl
+? A'ya göre yetişkinlikte arkadaşlık? | Bilinçli çaba ister | Kendiliğinden olur | Gereksizdir
+? B'nin çekincesi? | Planlamak romantik değil | Zaman kaybı | Pahalı
+! 3
+
+@ C1 | dialogue | Kültürel nezaket kuralları | Ne yanlış anlaşılmış? | en-US | normal | none
+A: My English neighbour said "you must come round for dinner sometime." So I asked which day suited her.
+B(en-GB): Oh no. What did she say?
+A: She looked panicked and said she'd "check her diary". That was four months ago.
+B(en-GB): "You must come round sometime" is a pleasantry. It roughly translates as "I like you, but not enough to plan anything."
+? A ne yapmış? | Hangi gün uygun olduğunu sormuş | Davete gitmemiş | Davet etmiş
+? B'ye göre ifadenin anlamı? | Kibarlık, gerçek davet değil | Gerçek davet | Kabalık
+! 3
+
+@ C1 | discussion | Sosyal etkinlik yorgunluğu | Hangi kavram tartışılıyor? | en-AU | normal | none
+A: I've started saying no to things I'd normally go to out of obligation. Engagement drinks for people I barely know, that sort of thing.
+B: Doesn't that risk making you seem antisocial?
+A: Possibly. But I'd rather be fully present at fewer things than half-present at everything.
+B: I envy you. I still have this nagging fear that if I stop turning up, the invitations will stop too.
+A: Some will. The ones worth keeping won't.
+? A ne yapmaya başlamış? | Zorunluluktan gittiği davetlere hayır demek | Daha çok etkinliğe gitmek | Parti vermek
+? B'nin korkusu? | Davetlerin kesilmesi | Yalnız kalmak | Para
+? A'nın son cümlesinin anlamı? | Değerli ilişkiler devam eder | Kimse davet etmez | Herkes kırılır
+! 5
+
+@ C1 | dialogue | Yas tutan arkadaşa destek | Ne öğreniyor? | en-IN | slow | none
+A: I never know what to say to Maya since her dad died. So I've said nothing, which is probably worse.
+B(en-US): It usually is. People who are grieving often say the silence hurts more than any clumsy words.
+A: But what if I say the wrong thing?
+B(en-US): You probably will, a little. That's fine. "I don't know what to say, but I'm here" is honest, and it's enough.
+? A'nın sorunu? | Ne diyeceğini bilmediği için hiç konuşmamış | Cenazeye gitmemiş | Maya'yla kavga etmiş
+? B'ye göre yas tutanlar? | Sessizliği beceriksiz sözlerden daha acı bulur | Yalnız kalmak ister | Tavsiye ister
+! 4
+
+@ C1 | discussion | Grup sohbetleri | Ne eleştiriliyor? | en-GB | fast | none
+A: I'm in fourteen group chats. I've muted eleven of them, and I still feel guilty about all fourteen.
+B: Group chats have made friendship feel like admin.
+A: Exactly. A hundred messages about where to meet, and somehow nobody ever meets.
+B: My rule now: if the plan isn't made in ten messages, I just phone someone.
+? Kaç grubu sessize almış? | 11 | 14 | 4
+? B'nin kuralı? | 10 mesajda plan yapılmazsa telefon açmak | Gruplardan çıkmak | Hiç yazmamak
+! 3
+
+@ C1 | story | Yabancı bir şehirde ilk dostluk | Anlatıcı neyi fark etti? | en-AU | normal | none
+A: When I moved to Tokyo, I didn't speak a word of Japanese, and I was desperately lonely for the first few months.
+A: Every morning I bought coffee from the same tiny shop, run by an elderly woman who spoke no English.
+A: We communicated entirely through smiles, nods and, eventually, terrible drawings on napkins.
+A: When I left three years later, she cried. I realised she'd been the closest friend I had there, and we'd never had a single conversation.
+? İlk aylar nasıldı? | Çok yalnız | Çok eğlenceli | Yoğun
+? Nasıl iletişim kurdular? | Gülümseme, baş sallama ve çizimlerle | İngilizce | Çeviri uygulaması
+? Anlatıcının fark ettiği? | Dil olmadan da derin dostluk olabilir | Japonca öğrenmeliydi | Kahve önemlidir
+! 2
+
+@ C1 | discussion | Arkadaşlar arası para farkı | Gerilim nereden geliyor? | en-US | normal | cafe
+A: Half my friends earn twice what I do now. Every plan is an expensive restaurant or a weekend away.
+B(en-IN): Have you told them?
+A: It feels humiliating. And I don't want them to pity me or pay for me.
+B(en-IN): You could suggest the next plan yourself. Something cheap but good, a picnic, a walk. Most people are relieved when someone else breaks the pattern.
+? Sorun ne? | Arkadaşlarının planları pahalı | Arkadaşları kaba | İşini kaybetmiş
+? A neden söylemiyor? | Utanç verici buluyor | Önemsemiyor | Unutuyor
+? Öneri? | Ucuz ama güzel bir plan önermek | Daha çok kazanmak | Arkadaşları bırakmak
+! 1
+
+@ C1 | dialogue | İlişki tavsiyesi | Arkadaş nasıl yaklaşıyor? | en-GB | normal | none
+A: Tom wants us to move in together. I love him, but I've only known him eight months.
+B(en-AU): What's the actual worry? Timing, or him?
+A: Timing, I think. I've done it too fast before, and it ended badly.
+B(en-AU): Then say exactly that. Not "no", but "not yet, and here's why". If he's right for you, he'll understand.
+? Ne zamandır tanışıyorlar? | Sekiz ay | Sekiz hafta | İki yıl
+? Asıl endişe? | Zamanlama | Tom'un kendisi | Para
+? Öneri? | "Şimdi değil" deyip nedenini açıklamak | Kabul etmek | Ayrılmak
+! 4
+
+@ C1 | discussion | Mesajla ayrılmak | Görüşler nasıl farklı? | en-US | fast | none
+A: Breaking up by text is cowardly. Full stop.
+B: After two dates? I'd rather get a polite text than an awkward coffee where someone ends it in person.
+A: Two dates, fine. But I know someone who ended a three-year relationship with a text.
+B: Okay, that's indefensible. I suppose it depends on how much of someone's life you've shared.
+? A'nın başta görüşü? | Mesajla ayrılmak korkaklıktır | Her durumda kabul edilir | Önemli değil
+? B nerede katılıyor? | Üç yıllık ilişki mesajla bitirilmemeli | İki randevu sonrası da yüz yüze | Hiçbir yerde
+! 4
+
+@ C1 | voicemail | Yıllar sonra arkadaşa | Mesajın amacı ne? | en-AU | slow | none
+A: Hi Jess. It's Kate. I know, it's been... what, six years? I've wanted to call so many times and never quite managed it.
+A: I was going through some old photos and found one of us at Byron Bay, both sunburnt and laughing at something.
+A: I don't expect anything. I just wanted to say I'm sorry I let us drift. If you ever fancy a chat, I'd really love that.
+? Ne zamandır konuşmuyorlar? | Altı yıl | Altı ay | On yıl
+? Ne tetiklemiş? | Eski bir fotoğraf | Ortak arkadaş | Doğum günü
+? Kate'in tutumu? | Beklentisiz, pişman ve sıcak | Kızgın | Talepkar
+! 3
+
+@ C1 | meeting | Komşuluk toplantısı | Hangi uzlaşma bulunuyor? | en-GB | normal | none
+A: The proposal is to close our street to traffic every second Sunday so children can play outside.
+B(en-IN): I support the idea, but I'm a carer. I need to drive my mother to church every Sunday.
+A: We'd have marshals at both ends. Residents could still drive in and out slowly.
+B(en-IN): In that case, I'm happy. Could we trial it for three months before making it permanent?
+A: I think that's very sensible.
+? Öneri ne? | İki pazarda bir sokağı trafiğe kapatmak | Park yapmak | Hız sınırı
+? B'nin endişesi? | Annesini kiliseye götürmek | Gürültü | Güvenlik
+? Uzlaşma? | Üç aylık deneme | Kalıcı kapatma | Reddetmek
+! 3
+
+@ C1 | discussion | Nezaket mi, dürüstlük mü? | Hangi ikilem tartışılıyor? | en-IN | normal | none
+A: My friend asked me what I thought of her new restaurant. Honestly, the food was mediocre.
+B(en-GB): Did you tell her?
+A: I said the décor was beautiful, which is true.
+B(en-GB): Clever, but she'll notice what you didn't say. If she's still able to change the menu, a kind but honest word now is worth more than praise.
+? Yemek nasılmış? | Vasat | Harika | Çok kötü
+? A ne demiş? | Dekorasyon güzel | Yemek güzel | Hiçbir şey
+? B'nin görüşü? | Şimdi nazik ama dürüst olmak daha değerli | Hiçbir şey söylememek | Övmek
+! 4
