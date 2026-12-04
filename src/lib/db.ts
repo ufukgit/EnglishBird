@@ -124,6 +124,7 @@ interface MetaMap {
   deck: import('./deck').Deck; // çevrilebilir kartlar
   retells: import('./retell').RetellRecord[]; // "Anlat bakalım" sonuçları
   diary: import('./diary').DiaryEntry[]; // Günün 1 dakikası
+  pronCamp: import('./pronCamp').CampRecord[]; // Telaffuz kampı turları
   [audio: `diaryAudio:${string}`]: Blob; // günlük ses kaydı (yedeğe girmez)
 }
 

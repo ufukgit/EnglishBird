@@ -822,3 +822,19 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .face-mistake b { color: var(--ok); }
 .face-mistake::before { content: '⚠️ Sık yapılan hata'; font-size: 11px; font-weight: 800; color: var(--muted); }
 .face.back { justify-content: safe center; overflow-y: auto; }
+.camp-list { display: grid; gap: 8px; }
+.camp-item { display: grid; grid-template-columns: 64px 1fr auto; align-items: center; gap: 10px; text-align: left; padding: 12px 14px; color: var(--text); }
+.camp-item.first { border-color: var(--primary); }
+.camp-item:disabled { opacity: 0.5; }
+.camp-ipa { font-size: 24px; font-weight: 800; color: var(--primary-dark); text-align: center; font-family: 'Charis SIL', 'Doulos SIL', serif, system-ui; }
+.camp-ipa.big { font-size: 56px; }
+.camp-meta { display: grid; gap: 2px; }
+.camp-meta small { font-size: 13px; font-weight: 600; }
+.camp-hero { display: grid; justify-items: center; gap: 4px; text-align: center; font-size: 18px; }
+.camp-tip p { margin: 0; font-size: 17px; line-height: 1.45; }
+.camp-step-ipa { margin: 0; text-align: center; font-size: 14px; font-weight: 800; color: var(--muted); }
+.camp-target { display: grid; place-items: center; min-height: 140px; text-align: center; font-size: 40px; font-weight: 800; }
+.camp-target.sentence { font-size: 24px; line-height: 1.35; }
+.camp-results { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.camp-results .ok { border-color: var(--ok); color: var(--ok); }
+.camp-results .miss { border-color: var(--bad); color: var(--bad); }

@@ -487,3 +487,10 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Kart arkası: büyük yazı Türkçe karşılık, altında İngilizcesi, küçük işlev ("kibar rica") ve "⚠️ Sık yapılan hata" (yanlış → doğru). 🇹🇷→🇬🇧 ve 🎤 Sesli modda önde artık bu Türkçe karşılık var.
 - Destede eski kalıp kartları (arkasında işlev yazan) açılışta kendiliğinden güncellenir; kutu/takvim korunur.
 - Günün kalıbı (ana ekran ve ders kartı) ve Kütüphane listesi de Türkçe karşılığı gösterir.
+
+## 37. Telaffuz kampı (`#/camp`, ana ekran → Daha fazla → Telaffuz)
+- Kayıtlı telaffuz sorunları (meta `pronIssues`: kelime → kaç kez, duyulan, doğrusu, IPA) ses gruplarına ayrılır: θ (think), w/v, kısa ɪ / uzun iː, kelime sonu ünsüzler (bag – back, asked), ð (this), æ, ɜː. Sınıflama IPA ipucu + yazım + duyulan biçimden (`soundOf`).
+- Liste en çok zorlandığın sesten başlar (kaç kez, kendi kelimelerin kırmızı); kayıt yoksa Türk konuşucuların en sık zorlandığı sırayla (th, w/v, i/iː, son ünsüz…).
+- Bir tur: ağız/dil ipucu + karşılaştırmalı dinleme (think – sink), sonra 6 kelime (önce kendi kelimelerin, en fazla 3) + 2 cümle. Her birinde dinle / 🐢 yavaş, söyle → mevcut telaffuz değerlendirmesi (Gemini, sesin kendisinden): puan, sorunlu kelime, "sen → doğrusu", ipucu. 3 deneme hakkı.
+- Özet: temiz / sorunlu listesi, "Bir tur daha" (farklı kelimeler) ya da "Başka ses". Turlar meta `pronCamp`; temiz söylenen kendi kelimenin sorun sayacı 1 azalır (0'da silinir), böylece zayıf yön raporu da düzelir.
+- Test: `tests/speech.test.ts` (ses sınıflama, tur kelimeleri, duraklama işaretleme), `tests/e2e-camp.cjs`.

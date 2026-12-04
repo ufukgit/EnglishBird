@@ -12,7 +12,7 @@ import { isStandalone } from '../lib/speech';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
 
-type StartKind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips' | 'talk' | 'cards' | 'diary';
+type StartKind = 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test' | 'shadow' | 'micro' | 'clips' | 'talk' | 'cards' | 'diary' | 'camp';
 
 interface HomeData {
   usable: number;
@@ -197,6 +197,10 @@ export default function Home({ start }: { start: (kind: StartKind) => void }) {
           <button className="small-tile shadow-btn" onClick={() => start('shadow')}>
             <Icon name="wave" size={22} />
             Taklit
+          </button>
+          <button className="small-tile camp-btn" onClick={() => start('camp')}>
+            <Icon name="mic" size={22} />
+            Telaffuz
           </button>
           <button className="small-tile micro-btn" onClick={() => start('micro')}>
             <Icon name="tune" size={22} />
