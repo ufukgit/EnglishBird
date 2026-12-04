@@ -20334,5 +20334,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-in-my-opinion",
+  "text": "in my opinion",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bence",
+  "examples": [
+   "In my opinion, it's too expensive.",
+   "What's your opinion?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bence filmin çok uzun olduğunu söyle.",
+    "en": "In my opinion, the film was too long."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-as-far-as-im-concerned",
+  "text": "as far as I'm concerned",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bana kalırsa",
+  "examples": [
+   "As far as I'm concerned, it's fine.",
+   "As far as I'm concerned, the matter is closed."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bana kalırsa sorunun olmadığını söyle.",
+    "en": "As far as I'm concerned, there's no problem."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-personally",
+  "text": "personally",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "şahsen",
+  "examples": [
+   "Personally, I prefer tea.",
+   "Personally, I wouldn't do it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Şahsen trenle gitmeyi tercih ettiğini söyle.",
+    "en": "Personally, I'd rather go by train."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-if-you-ask-me",
+  "text": "if you ask me",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bana sorarsan",
+  "examples": [
+   "If you ask me, he's lying.",
+   "If you ask me, it's a waste of money."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bana sorarsan bunun para israfı olduğunu söyle.",
+    "en": "If you ask me, it's a waste of money."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-reckon",
+  "text": "I reckon",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bence, sanırım",
+  "examples": [
+   "I reckon it'll rain.",
+   "I reckon he's right."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bence geç kalacaklarını söyle.",
+    "en": "I reckon they'll be late."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-id-say",
+  "text": "I'd say",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "derim ki, bence",
+  "examples": [
+   "I'd say about twenty people.",
+   "I'd say it's worth it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yaklaşık iki saat süreceğini tahmin ettiğini söyle.",
+    "en": "I'd say it'll take about two hours."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-tend-to-think",
+  "text": "I tend to think",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "genelde ... diye düşünürüm",
+  "examples": [
+   "I tend to think it's better to wait.",
+   "I tend to think small cities are friendlier."
+  ],
+  "sayIt": [
+   {
+    "tr": "Genelde küçük şehirlerin daha samimi olduğunu düşündüğünü söyle.",
+    "en": "I tend to think small towns are friendlier."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-feel-strongly-about",
+  "text": "I feel strongly about",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "...konusunda hassasım",
+  "examples": [
+   "I feel strongly about this.",
+   "She feels strongly about animal rights."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu konuda hassas olduğunu söyle.",
+    "en": "I feel quite strongly about this."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-couldnt-agree-more",
+  "text": "I couldn't agree more",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "kesinlikle katılıyorum",
+  "examples": [
+   "I couldn't agree more.",
+   "You're right; I couldn't agree more."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşının fikrine tamamen katıldığını söyle.",
+    "en": "I couldn't agree more."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-absolutely",
+  "text": "absolutely",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "kesinlikle",
+  "examples": [
+   "Absolutely!",
+   "You're absolutely right."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kesinlikle haklı olduğunu söyle.",
+    "en": "You're absolutely right."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-definitely",
+  "text": "definitely",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "kesinlikle, mutlaka",
+  "examples": [
+   "I'll definitely come.",
+   "Definitely not."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partiye kesinlikle geleceğini söyle.",
+    "en": "I'll definitely be there."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-not-necessarily",
+  "text": "not necessarily",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "illa ki değil",
+  "examples": [
+   "Expensive isn't necessarily better.",
+   "\"So he's wrong?\" \"Not necessarily.\""
+  ],
+  "sayIt": [
+   {
+    "tr": "Pahalının illa daha iyi olmadığını söyle.",
+    "en": "Expensive doesn't necessarily mean better."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-see-your-point",
+  "text": "I see your point",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "ne demek istediğini anlıyorum",
+  "examples": [
+   "I see your point, but…",
+   "Okay, I see your point."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ne demek istediğini anladığını ama katılmadığını söyle.",
+    "en": "I see your point, but I don't agree."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-thats-a-fair-point",
+  "text": "that's a fair point",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "haklı bir nokta",
+  "examples": [
+   "That's a fair point.",
+   "Fair point, I hadn't thought of that."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına haklı bir noktaya değindiğini söyle.",
+    "en": "That's a fair point. I hadn't thought of that."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-im-not-convinced",
+  "text": "I'm not convinced",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "ikna olmadım",
+  "examples": [
+   "I'm not convinced it'll work.",
+   "I'm still not convinced."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına planın işe yarayacağına ikna olmadığını söyle.",
+    "en": "I'm not convinced it'll work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-doubt-it",
+  "text": "I doubt it",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "sanmıyorum, şüpheliyim",
+  "examples": [
+   "\"Will he come?\" \"I doubt it.\"",
+   "I doubt it'll be ready."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın otobüsün zamanında geleceğini sorunca sanmadığını söyle.",
+    "en": "I doubt it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-debatable",
+  "text": "debatable",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "tartışmaya açık",
+  "examples": [
+   "That's debatable.",
+   "Whether it's art is debatable."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bunun tartışmaya açık olduğunu söyle.",
+    "en": "Hmm, that's debatable."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-its-up-to-you",
+  "text": "it's up to you",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "sana kalmış",
+  "examples": [
+   "It's up to you.",
+   "Where do you want to eat? It's up to you."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına nereye gideceğinizin ona kalmış olduğunu söyle.",
+    "en": "It's up to you. I'm happy either way."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-either-way",
+  "text": "either way",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "her iki durumda da",
+  "examples": [
+   "Either way, I'm happy.",
+   "Either way, we'll need more time."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına her iki seçeneğin de olur olduğunu söyle.",
+    "en": "Either way is fine with me."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-having-said-that",
+  "text": "having said that",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bununla birlikte",
+  "examples": [
+   "Having said that, it's still worth it.",
+   "It's expensive. Having said that, the quality is great."
+  ],
+  "sayIt": [
+   {
+    "tr": "Pahalı olduğunu, bununla birlikte kalitesinin iyi olduğunu söyle.",
+    "en": "It's pricey. Having said that, the quality is excellent."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-then-again",
+  "text": "then again",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "öte yandan, ama",
+  "examples": [
+   "Then again, I might be wrong.",
+   "It's far. Then again, it's cheap."
+  ],
+  "sayIt": [
+   {
+    "tr": "Uzak olduğunu ama öte yandan ucuz olduğunu söyle.",
+    "en": "It's a bit far. Then again, it's really cheap."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-at-the-end-of-the-day",
+  "text": "at the end of the day",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "sonuçta",
+  "examples": [
+   "At the end of the day, it's your decision.",
+   "At the end of the day, money isn't everything."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sonuçta kararın onun olduğunu söyle.",
+    "en": "At the end of the day, it's your decision."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overall",
+  "text": "overall",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "genel olarak",
+  "examples": [
+   "Overall, it was a good trip.",
+   "Overall, I'm happy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına genel olarak tatilin güzel geçtiğini söyle.",
+    "en": "Overall, it was a great holiday."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-in-general",
+  "text": "in general",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "genel olarak",
+  "examples": [
+   "In general, I like it.",
+   "People in general are kind."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına genel olarak şehir hayatını sevdiğini söyle.",
+    "en": "In general, I like city life."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-main-reason",
+  "text": "the main reason",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "asıl sebep",
+  "examples": [
+   "The main reason is money.",
+   "That's the main reason I left."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına taşınmanın asıl sebebinin iş olduğunu söyle.",
+    "en": "The main reason I moved was work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-for-instance",
+  "text": "for instance",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "örneğin",
+  "examples": [
+   "For instance, you could take the bus.",
+   "Some cities, for instance Rome, are very old."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına örneğin otobüsü kullanabileceğini söyle.",
+    "en": "You could, for instance, take the bus."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-such-as",
+  "text": "such as",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "gibi",
+  "examples": [
+   "Fruit such as apples and pears.",
+   "Cities such as Paris."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına elma ve muz gibi meyveleri sevdiğini söyle.",
+    "en": "I like fruit such as apples and bananas."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-due-to",
+  "text": "due to",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "...nedeniyle",
+  "examples": [
+   "The train was cancelled due to the weather.",
+   "Due to the strike, we worked from home."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hava nedeniyle uçuşun iptal edildiğini söyle.",
+    "en": "The flight was cancelled due to bad weather."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-as-a-result",
+  "text": "as a result",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "sonuç olarak",
+  "examples": [
+   "As a result, we were late.",
+   "He didn't study. As a result, he failed."
+  ],
+  "sayIt": [
+   {
+    "tr": "Trenin geciktiğini ve sonuç olarak toplantıyı kaçırdığını söyle.",
+    "en": "The train was late. As a result, I missed the meeting."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-thats-why",
+  "text": "that's why",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bu yüzden",
+  "examples": [
+   "That's why I'm late.",
+   "That's why I love it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına trafiğin berbat olduğunu, bu yüzden geç kaldığını söyle.",
+    "en": "The traffic was awful. That's why I'm late."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-problem-is",
+  "text": "the problem is",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "sorun şu ki",
+  "examples": [
+   "The problem is, it's too far.",
+   "The problem is we don't have time."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sorunun vakit olmaması olduğunu söyle.",
+    "en": "The problem is, we don't have time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-point-is",
+  "text": "the point is",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "mesele şu ki",
+  "examples": [
+   "The point is, we need to decide.",
+   "The point is, it's not fair."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına asıl meselenin karar vermek olduğunu söyle.",
+    "en": "The point is, we need to decide today."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-what-i-mean-is",
+  "text": "what I mean is",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "demek istediğim",
+  "examples": [
+   "What I mean is, it's not the right time.",
+   "Sorry, what I mean is…"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına demek istediğinin şimdi doğru zaman olmadığı olduğunu söyle.",
+    "en": "What I mean is, it's not the right time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-in-other-words",
+  "text": "in other words",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "başka bir deyişle",
+  "examples": [
+   "In other words, no.",
+   "In other words, we're broke."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına başka bir deyişle param yok de.",
+    "en": "In other words, I'm broke."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-to-put-it-simply",
+  "text": "to put it simply",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "basitçe söylemek gerekirse",
+  "examples": [
+   "To put it simply, it doesn't work.",
+   "To put it simply, we need more money."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına basitçe daha fazla zamana ihtiyacınız olduğunu söyle.",
+    "en": "To put it simply, we need more time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-it-seems-to-me",
+  "text": "it seems to me",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "bana öyle geliyor ki",
+  "examples": [
+   "It seems to me that he's unhappy.",
+   "It seems to me we're going in circles."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bana öyle geliyor ki o mutsuz de.",
+    "en": "It seems to me that she's not happy."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-apparently",
+  "text": "apparently",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "anlaşılan, duyduğuma göre",
+  "examples": [
+   "Apparently, it's closed.",
+   "Apparently they're getting married."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına duyduğuna göre restoranın kapandığını söyle.",
+    "en": "Apparently, that restaurant's closed down."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-according-to",
+  "text": "according to",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "...e göre",
+  "examples": [
+   "According to the news, it'll snow.",
+   "According to Sam, it's great."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hava durumuna göre kar yağacağını söyle.",
+    "en": "According to the forecast, it's going to snow."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-evidence",
+  "text": "evidence",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "kanıt",
+  "examples": [
+   "There's no evidence.",
+   "What's the evidence for that?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bunun bir kanıtı olup olmadığını sor.",
+    "en": "Is there any evidence for that?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fact",
+  "text": "fact",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "gerçek",
+  "examples": [
+   "That's a fact.",
+   "The fact is, we're late."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bunun fikir değil gerçek olduğunu söyle.",
+    "en": "That's not an opinion; it's a fact."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-prove",
+  "text": "prove",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "kanıtlamak",
+  "examples": [
+   "Can you prove it?",
+   "It proves I was right."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bunu kanıtlayıp kanıtlayamayacağını sor.",
+    "en": "Can you prove it?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-biased",
+  "text": "biased",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "taraflı",
+  "examples": [
+   "That article is biased.",
+   "You're biased because he's your friend."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arkadaşı olduğu için taraflı olduğunu söyle.",
+    "en": "You're biased because she's your friend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fair",
+  "text": "fair",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "adil",
+  "examples": [
+   "That's not fair.",
+   "It's a fair price."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fiyatın adil olduğunu söyle.",
+    "en": "That seems like a fair price."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-realistic",
+  "text": "realistic",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "gerçekçi",
+  "examples": [
+   "Let's be realistic.",
+   "Is that a realistic deadline?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına gerçekçi olmayı öner.",
+    "en": "Let's be realistic about the deadline."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overrated",
+  "text": "overrated",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "abartılmış",
+  "examples": [
+   "That film is so overrated.",
+   "I think it's overrated."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o restoranın abartıldığını düşündüğünü söyle.",
+    "en": "I think that restaurant's overrated."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-underrated",
+  "text": "underrated",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "hak ettiği değeri görmeyen",
+  "examples": [
+   "It's a really underrated band.",
+   "Sleep is underrated."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu dizinin hak ettiği değeri görmediğini söyle.",
+    "en": "This show is so underrated."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-worth-a-try",
+  "text": "worth a try",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "denemeye değer",
+  "examples": [
+   "It's worth a try.",
+   "Why not? It's worth a try."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni yöntemin denemeye değer olduğunu söyle.",
+    "en": "Why not? It's worth a try."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-im-in-favour-of",
+  "text": "I'm in favour of",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "...den yanayım",
+  "examples": [
+   "I'm in favour of the plan.",
+   "Who's in favour?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Toplantıda dört günlük çalışmaya taraftar olduğunu söyle.",
+    "en": "I'm in favour of a four-day week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-against",
+  "text": "against",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "karşı",
+  "examples": [
+   "I'm against it.",
+   "Are you for or against?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu fikre karşı olduğunu söyle.",
+    "en": "I'm against the idea."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-support",
+  "text": "support",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "desteklemek",
+  "examples": [
+   "I support your decision.",
+   "We all support the idea."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kararını desteklediğini söyle.",
+    "en": "I support your decision."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-prefer",
+  "text": "prefer",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "tercih etmek",
+  "examples": [
+   "I prefer the blue one.",
+   "Which do you prefer?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çayı kahveye tercih ettiğini söyle.",
+    "en": "I prefer tea to coffee."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-rather-than",
+  "text": "rather than",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "...yerine",
+  "examples": [
+   "Let's walk rather than drive.",
+   "I'd text rather than call."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına araba yerine yürümeyi öner.",
+    "en": "Let's walk rather than drive."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-way-i-see-it",
+  "text": "the way I see it",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "benim gördüğüm kadarıyla",
+  "examples": [
+   "The way I see it, we have two options.",
+   "The way I see it, it's fine."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına senin gözünden iki seçenek olduğunu söyle.",
+    "en": "The way I see it, we've got two options."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sounds-good",
+  "text": "sounds good",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "iyi fikir, olur",
+  "examples": [
+   "Sounds good to me.",
+   "Pizza? Sounds good."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın pizza önerince olur de.",
+    "en": "Pizza? Sounds good to me."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-im-torn",
+  "text": "I'm torn",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "ikilemdeyim",
+  "examples": [
+   "I'm torn between the two.",
+   "I'm really torn."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iki iş arasında kaldığını söyle.",
+    "en": "I'm torn between the two jobs."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-balance",
+  "text": "on balance",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "her şey göz önüne alındığında",
+  "examples": [
+   "On balance, I think we should go.",
+   "On balance, it was a success."
+  ],
+  "sayIt": [
+   {
+    "tr": "Her şeyi tartınca gitmeniz gerektiğini düşündüğünü söyle.",
+    "en": "On balance, I think we should go."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-keep-an-open-mind",
+  "text": "keep an open mind",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "açık fikirli olmak",
+  "examples": [
+   "Try to keep an open mind.",
+   "I'm keeping an open mind."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni fikre açık olmasını söyle.",
+    "en": "Try to keep an open mind."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-change-my-mind",
+  "text": "change my mind",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "opinion"
+  ],
+  "tr": "fikrimi değiştirmek",
+  "examples": [
+   "I've changed my mind.",
+   "What made you change your mind?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fikrini değiştirdiğini söyle.",
+    "en": "Actually, I've changed my mind."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

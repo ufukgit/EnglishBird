@@ -14381,6 +14381,1978 @@
    }
   ]
  },
+ "w-in-my-opinion": {
+  "sayIt": [
+   {
+    "tr": "Toplantıda bence en iyi seçeneğin ikinci plan olduğunu söyle.",
+    "en": "In my opinion, the second plan is the best option."
+   }
+  ],
+  "natural": [
+   {
+    "good": "In my opinion, it's great.",
+    "bad": "According to me, it's great.",
+    "whyTr": "\"According to me\" doğal değil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ my opinion, it's too risky.",
+    "options": [
+     "In",
+     "For",
+     "On"
+    ],
+    "answer": "In",
+    "whyTr": "In my opinion."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For me opinion, it's good.",
+    "right": "In my opinion, it's good.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-as-far-as-im-concerned": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bana kalırsa istediği zaman gelebileceğini söyle.",
+    "en": "As far as I'm concerned, you can come whenever you like."
+   }
+  ],
+  "natural": [
+   {
+    "good": "As far as I'm concerned, it's fine.",
+    "bad": "As far as I concern, it's fine.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "As far as I'm ___, it's over.",
+    "options": [
+     "concerned",
+     "concerning",
+     "concern"
+    ],
+    "answer": "concerned",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "As long as I'm concerned…",
+    "right": "As far as I'm concerned…",
+    "whyTr": "\"As far as\"."
+   }
+  ]
+ },
+ "w-personally": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına şahsen o diziyi sıkıcı bulduğunu söyle.",
+    "en": "Personally, I found that show boring."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Personally, I'd wait.",
+    "bad": "Personal, I'd wait.",
+    "whyTr": "Zarf: personally."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___, I don't mind.",
+    "options": [
+     "Personally",
+     "Personal",
+     "Person"
+    ],
+    "answer": "Personally",
+    "whyTr": "Zarf."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For myself personally, I like it.",
+    "right": "Personally, I like it.",
+    "whyTr": "Kısa."
+   }
+  ]
+ },
+ "w-if-you-ask-me": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bana sorarsan ondan ayrılması gerektiğini söyle.",
+    "en": "If you ask me, you should leave him."
+   }
+  ],
+  "natural": [
+   {
+    "good": "If you ask me, it's too late.",
+    "bad": "If you ask to me, it's too late.",
+    "whyTr": "Ask + kişi."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "If you ___ me, he's right.",
+    "options": [
+     "ask",
+     "asked",
+     "asking"
+    ],
+    "answer": "ask",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "If you are asking to me…",
+    "right": "If you ask me…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-reckon": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bence yarın güneşli olacağını söyle.",
+    "en": "I reckon it'll be sunny tomorrow."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I reckon so.",
+    "bad": "I reckon it so.",
+    "whyTr": "Kalıp: I reckon so."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ he'll say yes.",
+    "options": [
+     "reckon",
+     "recognise",
+     "reckoning"
+    ],
+    "answer": "reckon",
+    "whyTr": "Reckon = think."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I recognise it will rain.",
+    "right": "I reckon it'll rain.",
+    "whyTr": "Recognise = tanımak."
+   }
+  ]
+ },
+ "w-id-say": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evin yaklaşık yüz yıllık olduğunu tahmin ettiğini söyle.",
+    "en": "I'd say the house is about a hundred years old."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'd say so.",
+    "bad": "I'd tell so.",
+    "whyTr": "Tahmin: I'd say."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd ___ she's about thirty.",
+    "options": [
+     "say",
+     "tell",
+     "speak"
+    ],
+    "answer": "say",
+    "whyTr": "I'd say."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I would tell about 50.",
+    "right": "I'd say about 50.",
+    "whyTr": "Say."
+   }
+  ]
+ },
+ "w-i-tend-to-think": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına genelde ilk izlenimlerin doğru olduğunu düşündüğünü söyle.",
+    "en": "I tend to think first impressions are right."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I tend to agree.",
+    "bad": "I tend agreeing.",
+    "whyTr": "Tend to + fiil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I tend ___ think it's a good idea.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "whyTr": "Tend to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I usually think like that tend.",
+    "right": "I tend to think so.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-feel-strongly-about": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına çevre konusunda hassas olduğunu söyle.",
+    "en": "I feel strongly about the environment."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I feel strongly about it.",
+    "bad": "I feel strong about it.",
+    "whyTr": "Zarf: strongly."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She feels ___ about equal pay.",
+    "options": [
+     "strongly",
+     "strong",
+     "strength"
+    ],
+    "answer": "strongly",
+    "whyTr": "Strongly."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This topic is very sensitive for me.",
+    "right": "I feel strongly about this.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-couldnt-agree-more": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın eğitimin önemli olduğunu söyleyince tamamen katıldığını söyle.",
+    "en": "I couldn't agree more."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I couldn't agree more.",
+    "bad": "I can't agree more.",
+    "whyTr": "Kalıp (couldn't)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ agree more.",
+    "options": [
+     "couldn't",
+     "can",
+     "don't"
+    ],
+    "answer": "couldn't",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I agree with you too much.",
+    "right": "I couldn't agree more.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-absolutely": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın yardım isteyince elbette diye cevap ver.",
+    "en": "Absolutely! What do you need?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Absolutely!",
+    "bad": "Absolutely yes sure!",
+    "whyTr": "Tek kelime yeter."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You're ___ right.",
+    "options": [
+     "absolutely",
+     "very",
+     "absolute"
+    ],
+    "answer": "absolutely",
+    "whyTr": "Absolutely right."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You are very right.",
+    "right": "You're absolutely right.",
+    "whyTr": "\"Very right\" doğal değil."
+   }
+  ]
+ },
+ "w-definitely": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o restorana kesinlikle tekrar gideceğini söyle.",
+    "en": "I'm definitely going back to that restaurant."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Definitely not.",
+    "bad": "Definitely no.",
+    "whyTr": "Kalıp: definitely not."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll ___ call you tomorrow.",
+    "options": [
+     "definitely",
+     "definite",
+     "definitly"
+    ],
+    "answer": "definitely",
+    "whyTr": "Yazım."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will come surely definitely.",
+    "right": "I'll definitely come.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-not-necessarily": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yaşlı olmanın illa bilge olmak anlamına gelmediğini söyle.",
+    "en": "Being older doesn't necessarily make you wiser."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Not necessarily.",
+    "bad": "Not necessary.",
+    "whyTr": "Zarf: necessarily."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's not ___ true.",
+    "options": [
+     "necessarily",
+     "necessary",
+     "need"
+    ],
+    "answer": "necessarily",
+    "whyTr": "Zarf."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's not must be true.",
+    "right": "It's not necessarily true.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-see-your-point": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bakış açısını anladığını ama yine de gitmek istediğini söyle.",
+    "en": "I see your point, but I still want to go."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I see your point.",
+    "bad": "I see your idea point.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ your point.",
+    "options": [
+     "see",
+     "look",
+     "watch"
+    ],
+    "answer": "see",
+    "whyTr": "See your point."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I understand your point of view, but no.",
+    "right": "I see your point, but…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-thats-a-fair-point": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına bütçe konusunda haklı bir noktaya değindiğini söyle.",
+    "en": "That's a fair point about the budget."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Fair point.",
+    "bad": "Right point.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's a ___ point.",
+    "options": [
+     "fair",
+     "right",
+     "just"
+    ],
+    "answer": "fair",
+    "whyTr": "Fair point."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You have a true point.",
+    "right": "That's a fair point.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-im-not-convinced": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya ürünün buna değdiğine ikna olmadığını söyle.",
+    "en": "I'm not convinced it's worth it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm not convinced.",
+    "bad": "I'm not convinced from it.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm still not ___.",
+    "options": [
+     "convinced",
+     "convincing",
+     "convince"
+    ],
+    "answer": "convinced",
+    "whyTr": "-ed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm not persuaded to it.",
+    "right": "I'm not convinced.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-doubt-it": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın patronun maaş zammı verip vermeyeceğini sorunca sanmadığını söyle.",
+    "en": "A pay rise? I doubt it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I doubt it.",
+    "bad": "I doubt about it.",
+    "whyTr": "Doubt + nesne."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ he'll come.",
+    "options": [
+     "doubt",
+     "suspect about",
+     "unsure"
+    ],
+    "answer": "doubt",
+    "whyTr": "Doubt."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I doubt from it.",
+    "right": "I doubt it.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-debatable": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına filmin en iyisi olup olmadığının tartışmaya açık olduğunu söyle.",
+    "en": "Whether it's the best film ever is debatable."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's debatable.",
+    "bad": "That's discussable.",
+    "whyTr": "Tartışmaya açık = debatable."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Whether it helps is ___.",
+    "options": [
+     "debatable",
+     "debate",
+     "debating"
+    ],
+    "answer": "debatable",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is open to discussing.",
+    "right": "That's debatable.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-its-up-to-you": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına filmi onun seçmesini söyle.",
+    "en": "You choose the film. It's up to you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's up to you.",
+    "bad": "It's on you to choose.",
+    "whyTr": "Sana kalmış = it's up to you."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's ___ to you.",
+    "options": [
+     "up",
+     "down",
+     "on"
+    ],
+    "answer": "up",
+    "whyTr": "Up to you."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's your decision what you want.",
+    "right": "It's up to you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-either-way": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sinema da olur restoran da olur, her ikisi de olur de.",
+    "en": "Cinema or restaurant, I'm happy either way."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Either way is fine.",
+    "bad": "Both way is fine.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ way, we'll be late.",
+    "options": [
+     "Either",
+     "Both",
+     "Each"
+    ],
+    "answer": "Either",
+    "whyTr": "Either way."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In both situation it's OK.",
+    "right": "Either way is fine.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-having-said-that": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işini sevmediğini, bununla birlikte meslektaşlarını sevdiğini söyle.",
+    "en": "I don't love my job. Having said that, my colleagues are great."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Having said that…",
+    "bad": "Having told that…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Having ___ that, it's still a good deal.",
+    "options": [
+     "said",
+     "say",
+     "told"
+    ],
+    "answer": "said",
+    "whyTr": "Having said that."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "But after saying this…",
+    "right": "Having said that…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-then-again": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yağmur yağabileceğini, öte yandan belki de yağmayacağını söyle.",
+    "en": "It might rain. Then again, it might not."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Then again, maybe not.",
+    "bad": "Again then, maybe not.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's expensive. Then ___, it lasts.",
+    "options": [
+     "again",
+     "also",
+     "too"
+    ],
+    "answer": "again",
+    "whyTr": "Then again."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "But again from other side…",
+    "right": "Then again…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-at-the-end-of-the-day": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sonuçta sağlığın her şeyden önemli olduğunu söyle.",
+    "en": "At the end of the day, your health is what matters."
+   }
+  ],
+  "natural": [
+   {
+    "good": "At the end of the day, it's your call.",
+    "bad": "In the end of the day, it's your call.",
+    "whyTr": "Kalıp (at)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ the end of the day, it's just a game.",
+    "options": [
+     "At",
+     "In",
+     "By"
+    ],
+    "answer": "At",
+    "whyTr": "At the end of the day."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In the end of the day…",
+    "right": "At the end of the day…",
+    "whyTr": "At."
+   }
+  ]
+ },
+ "w-overall": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına genel olarak toplantının iyi geçtiğini söyle.",
+    "en": "Overall, the meeting went well."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Overall, it was fine.",
+    "bad": "In overall, it was fine.",
+    "whyTr": "\"In\" yok."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___, I'm happy with it.",
+    "options": [
+     "Overall",
+     "In overall",
+     "Totally"
+    ],
+    "answer": "Overall",
+    "whyTr": "Overall."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In overall, good.",
+    "right": "Overall, it was good.",
+    "whyTr": "\"In\" gereksiz."
+   }
+  ]
+ },
+ "w-in-general": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına genel olarak insanların burada yardımsever olduğunu söyle.",
+    "en": "In general, people here are really helpful."
+   }
+  ],
+  "natural": [
+   {
+    "good": "In general, yes.",
+    "bad": "Generally speaking general.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ general, I agree.",
+    "options": [
+     "In",
+     "On",
+     "At"
+    ],
+    "answer": "In",
+    "whyTr": "In general."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Generally to say, yes.",
+    "right": "In general, yes.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-the-main-reason": {
+  "sayIt": [
+   {
+    "tr": "İş görüşmesinde başvurmanın asıl sebebinin şirketin değerleri olduğunu söyle.",
+    "en": "The main reason I applied is your company's values."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's the main reason.",
+    "bad": "That's the main cause reason.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ reason is the price.",
+    "options": [
+     "main",
+     "most",
+     "big"
+    ],
+    "answer": "main",
+    "whyTr": "Main reason."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The biggest reason is money.",
+    "right": "The main reason is money.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-for-instance": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına daha sağlıklı yiyebileceğini, örneğin daha fazla sebze yiyebileceğini söyle.",
+    "en": "You could eat more healthily, for instance more vegetables."
+   }
+  ],
+  "natural": [
+   {
+    "good": "For instance, Spain.",
+    "bad": "For instant, Spain.",
+    "whyTr": "Yazım: instance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take Paris, for ___.",
+    "options": [
+     "instance",
+     "instant",
+     "example of"
+    ],
+    "answer": "instance",
+    "whyTr": "For instance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For instant…",
+    "right": "For instance…",
+    "whyTr": "Yazım."
+   }
+  ]
+ },
+ "w-such-as": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ev işleri gibi sıkıcı şeyleri ertelediğini söyle.",
+    "en": "I put off boring things such as housework."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sports such as tennis.",
+    "bad": "Sports such like tennis.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Countries ___ as Italy and Spain.",
+    "options": [
+     "such",
+     "like",
+     "so"
+    ],
+    "answer": "such",
+    "whyTr": "Such as."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Fruits like as apples.",
+    "right": "Fruit such as apples.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-due-to": {
+  "sayIt": [
+   {
+    "tr": "Yolculara grev nedeniyle trenlerin iptal edildiğini duyur.",
+    "en": "Trains are cancelled due to the strike."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It was delayed due to fog.",
+    "bad": "It was delayed due of fog.",
+    "whyTr": "Due to."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The match was cancelled ___ to rain.",
+    "options": [
+     "due",
+     "because",
+     "since"
+    ],
+    "answer": "due",
+    "whyTr": "Due to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Because of due to the rain…",
+    "right": "Due to the rain…",
+    "whyTr": "Tek bağlaç."
+   }
+  ]
+ },
+ "w-as-a-result": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına alarmın çalmadığını, sonuç olarak işe geç kaldığını söyle.",
+    "en": "My alarm didn't go off. As a result, I was late for work."
+   }
+  ],
+  "natural": [
+   {
+    "good": "As a result, we lost.",
+    "bad": "As result, we lost.",
+    "whyTr": "Kalıp: as a result."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "As a ___, the shop closed.",
+    "options": [
+     "result",
+     "reason",
+     "end"
+    ],
+    "answer": "result",
+    "whyTr": "As a result."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In result, we lost.",
+    "right": "As a result, we lost.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-thats-why": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çok yorgun olduğunu, bu yüzden erken çıktığını söyle.",
+    "en": "I was exhausted. That's why I left early."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's why I called.",
+    "bad": "That's because I called.",
+    "whyTr": "Bu yüzden = that's why."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's cheap. That's ___ I bought it.",
+    "options": [
+     "why",
+     "because",
+     "so"
+    ],
+    "answer": "why",
+    "whyTr": "That's why."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For this reason why I'm late.",
+    "right": "That's why I'm late.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-the-problem-is": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine evin güzel olduğunu, sorunun kira olduğunu söyle.",
+    "en": "The flat's lovely. The problem is the rent."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The problem is, it's late.",
+    "bad": "The problem, it's late.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ is, I can't afford it.",
+    "options": [
+     "problem",
+     "trouble is",
+     "issue of"
+    ],
+    "answer": "problem",
+    "whyTr": "The problem is."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Problem is that, it's far.",
+    "right": "The problem is, it's far.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-the-point-is": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına asıl meselenin onun sözünü tutmaması olduğunu söyle.",
+    "en": "The point is, you didn't keep your promise."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The point is…",
+    "bad": "The main thing point is…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ is, we're running out of time.",
+    "options": [
+     "point",
+     "main",
+     "issue"
+    ],
+    "answer": "point",
+    "whyTr": "The point is."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The subject is that…",
+    "right": "The point is…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-what-i-mean-is": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış anlaşıldığını, demek istediğinin onun daha çok dinlenmesi gerektiği olduğunu söyle.",
+    "en": "What I mean is, you need to rest more."
+   }
+  ],
+  "natural": [
+   {
+    "good": "What I mean is…",
+    "bad": "What I want to say is mean…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What I ___ is, it's not urgent.",
+    "options": [
+     "mean",
+     "meant",
+     "say mean"
+    ],
+    "answer": "mean",
+    "whyTr": "What I mean is."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What I want to tell is…",
+    "right": "What I mean is…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-in-other-words": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına patronun \"bakarız\" demesinin başka bir deyişle hayır demek olduğunu söyle.",
+    "en": "\"We'll see\" means, in other words, no."
+   }
+  ],
+  "natural": [
+   {
+    "good": "In other words, no.",
+    "bad": "With other words, no.",
+    "whyTr": "In other words."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ other words, we failed.",
+    "options": [
+     "In",
+     "With",
+     "By"
+    ],
+    "answer": "In",
+    "whyTr": "In other words."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "With other words…",
+    "right": "In other words…",
+    "whyTr": "In."
+   }
+  ]
+ },
+ "w-to-put-it-simply": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye teknik sorunu basitçe açıkla.",
+    "en": "To put it simply, the server's down."
+   }
+  ],
+  "natural": [
+   {
+    "good": "To put it simply…",
+    "bad": "To say it easy…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "To put it ___, it's broken.",
+    "options": [
+     "simply",
+     "simple",
+     "easy"
+    ],
+    "answer": "simply",
+    "whyTr": "Simply."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Simply saying…",
+    "right": "To put it simply…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-it-seems-to-me": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bana öyle geliyor ki çok çalışıyorsun de.",
+    "en": "It seems to me you're working too hard."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It seems to me that…",
+    "bad": "It seems me that…",
+    "whyTr": "Seem to me."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It seems ___ me that he's lying.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "whyTr": "Seem to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's coming to me that…",
+    "right": "It seems to me that…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-apparently": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına duyduğuna göre yeni müdürün çok sert olduğunu söyle.",
+    "en": "Apparently, the new manager is really strict."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Apparently, it's true.",
+    "bad": "Appearingly, it's true.",
+    "whyTr": "Duyduğuma göre = apparently."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___, they've split up.",
+    "options": [
+     "Apparently",
+     "Apparent",
+     "Clearly seen"
+    ],
+    "answer": "Apparently",
+    "whyTr": "Apparently."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "As I heard, they broke up.",
+    "right": "Apparently, they broke up.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-according-to": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına haritaya göre on dakika kaldığını söyle.",
+    "en": "According to the map, we're ten minutes away."
+   }
+  ],
+  "natural": [
+   {
+    "good": "According to Tom…",
+    "bad": "According to Tom's opinion…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ to the report, sales are up.",
+    "options": [
+     "According",
+     "Accordingly",
+     "Agree"
+    ],
+    "answer": "According",
+    "whyTr": "According to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "According to me…",
+    "right": "In my opinion…",
+    "whyTr": "Kendin için: in my opinion."
+   }
+  ]
+ },
+ "w-evidence": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kanıt olmadan kimseyi suçlamamasını söyle.",
+    "en": "Don't accuse anyone without evidence."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's no evidence.",
+    "bad": "There's no evidences.",
+    "whyTr": "Sayılamaz."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is there any ___ for that?",
+    "options": [
+     "evidence",
+     "evidences",
+     "proof of"
+    ],
+    "answer": "evidence",
+    "whyTr": "Sayılamaz."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Show me an evidence.",
+    "right": "Show me some evidence.",
+    "whyTr": "Sayılamaz."
+   }
+  ]
+ },
+ "w-fact": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aslında havalimanının sanıldığından yakın olduğunu söyle.",
+    "en": "In fact, the airport's closer than people think."
+   }
+  ],
+  "natural": [
+   {
+    "good": "In fact, it's free.",
+    "bad": "In fact of, it's free.",
+    "whyTr": "Kalıp: in fact."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ is, we're late.",
+    "options": [
+     "fact",
+     "true",
+     "truth fact"
+    ],
+    "answer": "fact",
+    "whyTr": "The fact is."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In real, it's free.",
+    "right": "In fact, it's free.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-prove": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına herkese yanıldıklarını kanıtlayacağını söyle.",
+    "en": "I'll prove them all wrong."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Prove it.",
+    "bad": "Proof it.",
+    "whyTr": "Fiil: prove; isim: proof."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ that?",
+    "options": [
+     "prove",
+     "proof",
+     "approve"
+    ],
+    "answer": "prove",
+    "whyTr": "Fiil."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Give me a prove.",
+    "right": "Give me some proof.",
+    "whyTr": "İsim: proof."
+   }
+  ]
+ },
+ "w-biased": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına haber sitesinin taraflı olduğunu söyle.",
+    "en": "That news site is really biased."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a bit biased.",
+    "bad": "It's a bit biasing.",
+    "whyTr": "Taraflı = biased."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The referee was ___.",
+    "options": [
+     "biased",
+     "bias",
+     "biasing"
+    ],
+    "answer": "biased",
+    "whyTr": "Biased."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You are side-taking.",
+    "right": "You're biased.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-fair": {
+  "sayIt": [
+   {
+    "tr": "Çocuklarına sırayla oynamanın adil olduğunu söyle.",
+    "en": "Take turns. That's fair."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's not fair.",
+    "bad": "That's not just.",
+    "whyTr": "Adil = fair."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is it ___ to pay more?",
+    "options": [
+     "fair",
+     "fairly",
+     "fairness"
+    ],
+    "answer": "fair",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's not justice.",
+    "right": "It's not fair.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-realistic": {
+  "sayIt": [
+   {
+    "tr": "Ekibe bu tarihin gerçekçi olmadığını söyle.",
+    "en": "That date just isn't realistic."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's be realistic.",
+    "bad": "Let's be real-like.",
+    "whyTr": "Gerçekçi = realistic."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is that a ___ goal?",
+    "options": [
+     "realistic",
+     "real",
+     "reality"
+    ],
+    "answer": "realistic",
+    "whyTr": "Realistic."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Be real about it.",
+    "right": "Be realistic about it.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-overrated": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o ünlü müzenin abartıldığını düşündüğünü söyle.",
+    "en": "Honestly, I think that museum's overrated."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's overrated.",
+    "bad": "It's over-valued much.",
+    "whyTr": "Abartılmış = overrated."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That band is so ___.",
+    "options": [
+     "overrated",
+     "overrate",
+     "over-rate"
+    ],
+    "answer": "overrated",
+    "whyTr": "Overrated."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "People exaggerate it too much.",
+    "right": "It's overrated.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-underrated": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu şehrin çok hak ettiği değeri görmediğini söyle.",
+    "en": "This city is so underrated."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's really underrated.",
+    "bad": "It's really low-valued.",
+    "whyTr": "Kelime."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's a very ___ actor.",
+    "options": [
+     "underrated",
+     "underrate",
+     "under-rating"
+    ],
+    "answer": "underrated",
+    "whyTr": "Underrated."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "People don't value it enough.",
+    "right": "It's underrated.",
+    "whyTr": "Kısa."
+   }
+  ]
+ },
+ "w-worth-a-try": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni diyeti denemeye değer bulduğunu söyle.",
+    "en": "I think the new diet is worth a try."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's worth a try.",
+    "bad": "It's worth to try.",
+    "whyTr": "Worth a try / worth trying."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's ___ a try.",
+    "options": [
+     "worth",
+     "worthy",
+     "value"
+    ],
+    "answer": "worth",
+    "whyTr": "Worth a try."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It deserves trying.",
+    "right": "It's worth a try.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-im-in-favour-of": {
+  "sayIt": [
+   {
+    "tr": "Toplantıda planın ertelenmesinden yana olduğunu söyle.",
+    "en": "I'm in favour of postponing the plan."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm in favour of it.",
+    "bad": "I'm in favour with it.",
+    "whyTr": "In favour of."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Most people are ___ favour.",
+    "options": [
+     "in",
+     "on",
+     "for"
+    ],
+    "answer": "in",
+    "whyTr": "In favour."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm on the side of this idea favour.",
+    "right": "I'm in favour of this idea.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-against": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına zorunlu fazla mesaiye karşı olduğunu söyle.",
+    "en": "I'm against compulsory overtime."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm against it.",
+    "bad": "I'm opposite it.",
+    "whyTr": "Karşı = against."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you for or ___ it?",
+    "options": [
+     "against",
+     "opposite",
+     "contra"
+    ],
+    "answer": "against",
+    "whyTr": "Against."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am opposite to this.",
+    "right": "I'm against this.",
+    "whyTr": "Against."
+   }
+  ]
+ },
+ "w-support": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ne karar verirse versin onu destekleyeceğini söyle.",
+    "en": "Whatever you decide, I'll support you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I support it.",
+    "bad": "I give support to it idea.",
+    "whyTr": "Desteklemek = support."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We all ___ the idea.",
+    "options": [
+     "support",
+     "supporting",
+     "back up to"
+    ],
+    "answer": "support",
+    "whyTr": "Support."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I make support to you.",
+    "right": "I support you.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-prefer": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evde kalmayı dışarı çıkmaya tercih ettiğini söyle.",
+    "en": "I prefer staying in to going out."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I prefer tea to coffee.",
+    "bad": "I prefer tea than coffee.",
+    "whyTr": "Prefer X to Y."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I prefer walking ___ driving.",
+    "options": [
+     "to",
+     "than",
+     "from"
+    ],
+    "answer": "to",
+    "whyTr": "Prefer to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I prefer coffee than tea.",
+    "right": "I prefer coffee to tea.",
+    "whyTr": "To."
+   }
+  ]
+ },
+ "w-rather-than": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesaj yerine aramayı tercih ettiğini söyle.",
+    "en": "I'd call rather than text."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's walk rather than drive.",
+    "bad": "Let's walk instead than drive.",
+    "whyTr": "Rather than / instead of."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd stay in ___ than go out.",
+    "options": [
+     "rather",
+     "better",
+     "more"
+    ],
+    "answer": "rather",
+    "whyTr": "Rather than."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Instead than driving, walk.",
+    "right": "Walk rather than drive.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-the-way-i-see-it": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına senin açından onun bir şey kaybetmediğini söyle.",
+    "en": "The way I see it, you've got nothing to lose."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The way I see it…",
+    "bad": "How I see it is the way…",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ I see it, it's fine.",
+    "options": [
+     "way",
+     "how",
+     "mode"
+    ],
+    "answer": "way",
+    "whyTr": "The way I see it."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In my seeing…",
+    "right": "The way I see it…",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-sounds-good": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın saat yedide buluşmayı önerince olur de.",
+    "en": "Seven? Sounds good."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sounds good!",
+    "bad": "Sounds well!",
+    "whyTr": "Sounds + sıfat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That sounds ___.",
+    "options": [
+     "good",
+     "well",
+     "nicely"
+    ],
+    "answer": "good",
+    "whyTr": "Sound + sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It sounds well.",
+    "right": "Sounds good.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-im-torn": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iki ev arasında karar veremediğini söyle.",
+    "en": "I'm torn between the two flats."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm torn.",
+    "bad": "I'm teared.",
+    "whyTr": "Tear → torn."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm ___ between staying and leaving.",
+    "options": [
+     "torn",
+     "tear",
+     "teared"
+    ],
+    "answer": "torn",
+    "whyTr": "Torn."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm in dilemma between two.",
+    "right": "I'm torn between the two.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-on-balance": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına her şeyi düşündüğünde yeni sistemin daha iyi olduğunu söyle.",
+    "en": "On balance, the new system is better."
+   }
+  ],
+  "natural": [
+   {
+    "good": "On balance, yes.",
+    "bad": "In balance, yes.",
+    "whyTr": "On balance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ balance, it was worth it.",
+    "options": [
+     "On",
+     "In",
+     "At"
+    ],
+    "answer": "On",
+    "whyTr": "On balance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In the balance, I agree.",
+    "right": "On balance, I agree.",
+    "whyTr": "On."
+   }
+  ]
+ },
+ "w-keep-an-open-mind": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni iş arkadaşı hakkında önyargılı olmamasını söyle.",
+    "en": "Keep an open mind about the new guy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Keep an open mind.",
+    "bad": "Keep an open brain.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Try to keep an ___ mind.",
+    "options": [
+     "open",
+     "opened",
+     "opening"
+    ],
+    "answer": "open",
+    "whyTr": "Open mind."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Be open-minded thinking.",
+    "right": "Keep an open mind.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-change-my-mind": {
+  "sayIt": [
+   {
+    "tr": "Garsona fikrini değiştirdiğini, balık yerine makarna istediğini söyle.",
+    "en": "Sorry, I've changed my mind. Could I have the pasta instead?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I changed my mind.",
+    "bad": "I changed my idea.",
+    "whyTr": "Fikir değiştirmek = change your mind."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She ___ her mind at the last minute.",
+    "options": [
+     "changed",
+     "turned",
+     "moved"
+    ],
+    "answer": "changed",
+    "whyTr": "Change your mind."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I changed my thought.",
+    "right": "I changed my mind.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {

@@ -23,7 +23,7 @@ Kullanıcı kararı (04.12.2026): "Kelime ve kalıp havuzunu genişlet; işler b
 | words.10.txt | drills.words.13.txt | social | ✅ |
 | words.11.txt | drills.words.14.txt | phone | ✅ |
 | words.12.txt | drills.words.15.txt | conflict | ✅ |
-| words.13.txt | drills.words.16.txt | opinion | ⏳ |
+| words.13.txt | drills.words.16.txt | opinion | ✅ |
 
 ## Kalıplar
 
