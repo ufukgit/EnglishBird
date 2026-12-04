@@ -20,6 +20,7 @@ import {
   type Analysis,
   type TurnRecord,
 } from '../lib/scenario';
+import { trackPractice } from '../lib/placement';
 import { sfx } from '../lib/sfx';
 import { speak, stopSpeaking, type Accent, type HeardResult } from '../lib/voice';
 import type { Cefr, ScenarioSkeleton, TurnNotes } from '../lib/types';
@@ -247,6 +248,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
         if (a.goalAchieved) sfx.correct();
       }
       await rememberScenario(scenario, !!a?.goalAchieved);
+      if (a) await trackPractice('speak', a.goalAchieved ? 1 : 0);
       setAnalysis(a);
       setPhase('result');
     } catch (e) {

@@ -1,3 +1,4 @@
+import { currentStep, stepLabel } from '../lib/placement';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { getPattern, getWord, PATTERNS, WORDS } from '../lib/content';
 import { allItems, exportAll, getSettings, importAll, setMeta, type ItemState, type Settings } from '../lib/db';
@@ -263,12 +264,12 @@ function SettingsPanel({ initial }: { initial: Settings }) {
       <h2>Seviye</h2>
       <div className="segmented">
         {(['A1', 'A2', 'B1', 'B2', 'C1'] as const).map((l) => (
-          <button key={l} aria-pressed={s.level === l} onClick={() => save({ ...s, level: l })}>
+          <button key={l} aria-pressed={s.level === l} onClick={() => save({ ...s, level: l, speakStep: 2 })}>
             {l}
           </button>
         ))}
       </div>
-      <p className="muted small">Senaryoların zorluğu. Seviye testi gelene kadar elle seçilir.</p>
+      <p className="muted small">Konuşma seviyen ({stepLabel(currentStep(s, 'speak'))}). Seviye testi ve günlük başarın bunu ayarlar; istersen elle değiştir.</p>
 
       <h2>Hatırlatma</h2>
       <div className="row">

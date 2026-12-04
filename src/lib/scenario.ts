@@ -6,7 +6,8 @@ import analysisTpl from '../../content/prompts/analysis.md?raw';
 import levels from '../../content/prompts/levels.json';
 import twistsJson from '../../content/twists.json';
 import { getPattern, getWord, SPEAKING_SCENARIOS } from './content';
-import { allItems, getMeta, setMeta, type ItemState, type Settings } from './db';
+import { allItems, getMeta, getSettings, setMeta, type ItemState, type Settings } from './db';
+import { neighbourBias } from './placement';
 import { sessionDay } from './day';
 import { chatJson, fill, type ChatMessage } from './llm';
 import { ensureItem, newItemState, putItem, recordAttempt } from './srs';
@@ -26,12 +27,15 @@ export async function pickScenario(domains: string[], level: Cefr, length: 'quic
   const playedRecently = new Set(hist.filter((h) => daysAgo(h.day) < 14).map((h) => h.id));
   const baseRecently = new Set(hist.filter((h) => daysAgo(h.day) < 7).map((h) => h.base));
   const li = CEFR.indexOf(level);
+  // Basamak 3: üst seviyeden senaryo sık; basamak 1: alt seviyeden sık (hedef: %70–80 başarı)
+  const bias = neighbourBias((await getSettings()).speakStep);
+  const near = (x: number) => 30 - x * 6; // bias 0.5 → 27, 2 → 18, 3.5 → 9, 5 → 0
 
   const score = (s: ScenarioSkeleton) => {
     let sc = 0;
     if (domains.includes(s.domain)) sc += 40;
-    const d = Math.abs(CEFR.indexOf(s.cefr) - li);
-    sc += d === 0 ? 30 : d === 1 ? 12 : -30;
+    const d = CEFR.indexOf(s.cefr) - li;
+    sc += d === 0 ? 30 : d === 1 ? near(bias.up) : d === -1 ? near(bias.down) : -30;
     if (s.length === length) sc += 10;
     if (playedRecently.has(s.id)) sc -= 100;
     if (baseRecently.has(baseOf(s.id))) sc -= 50;

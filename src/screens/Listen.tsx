@@ -26,6 +26,7 @@ import {
   type MissReason,
   type PlayHandle,
 } from '../lib/listening';
+import { listenScore, trackPractice } from '../lib/placement';
 import { sfx } from '../lib/sfx';
 import { speak } from '../lib/voice';
 import type { Cefr } from '../lib/types';
@@ -69,10 +70,11 @@ interface QState {
   firstOk: boolean;
 }
 
-function ListenItemStep({ item, settings, onRate, onDone }: { item: ListeningItem; settings: Settings; onRate: (r: number) => void; onDone: (r: ListenRecord) => void }) {
+/** test: seviye testi modu — hız sabit, her soruya tek hak, en fazla iki dinleyiş, metin ekranı yok. */
+export function ListenItemStep({ item, settings, onRate, onDone, test }: { item: ListeningItem; settings: Settings; onRate?: (r: number) => void; onDone: (r: ListenRecord) => void; test?: boolean }) {
   const [phase, setPhase] = useState<'intro' | 'questions' | 'dictation' | 'transcript'>('intro');
   const [noiseOn, setNoiseOn] = useState(item.noise !== 'none');
-  const userRate = settings.listenRate ?? 1;
+  const userRate = test ? 1 : (settings.listenRate ?? 1);
   const rate = itemRate(item, userRate);
   const { play, stop, playing, line } = usePlayer(item, noiseOn);
   const [listens, setListens] = useState(0);
@@ -100,10 +102,10 @@ function ListenItemStep({ item, settings, onRate, onDone }: { item: ListeningIte
         const ok = opt === 0;
         if (ok) sfx.correct();
         else sfx.wrong();
-        return { ...q, picked, done: ok || picked.length >= 2, firstOk: ok && picked.length === 1 };
+        return { ...q, picked, done: ok || picked.length >= (test ? 1 : 2), firstOk: ok && picked.length === 1 };
       }),
     );
-    if (opt !== 0) setUnlocked(false);
+    if (opt !== 0 && !test) setUnlocked(false);
   };
 
   const allDone = qs.every((q) => q.done);
@@ -182,10 +184,10 @@ function ListenItemStep({ item, settings, onRate, onDone }: { item: ListeningIte
     </div>
   );
 
-  const rateChips = (
+  const rateChips = test ? null : (
     <div className="row center rate-row">
       {RATES.map((r) => (
-        <button key={r} className="chip" aria-pressed={userRate === r} onClick={() => onRate(r)}>
+        <button key={r} className="chip" aria-pressed={userRate === r} onClick={() => onRate?.(r)}>
           {r}×
         </button>
       ))}
@@ -241,11 +243,13 @@ function ListenItemStep({ item, settings, onRate, onDone }: { item: ListeningIte
             </div>
           );
         })}
-        <div className="row center">
-          <button className="secondary" disabled={playing} onClick={() => void listen()}>
-            <Icon name="speaker" size={20} /> Bir daha dinle
-          </button>
-        </div>
+        {(!test || (listens < 2 && !allDone)) && (
+          <div className="row center">
+            <button className="secondary" disabled={playing} onClick={() => void listen()}>
+              <Icon name="speaker" size={20} /> Bir daha dinle
+            </button>
+          </div>
+        )}
         {playing && <SpeakerDots item={item} line={line} />}
         {allDone && <Continue good={qs.every((q) => q.firstOk)} onClick={() => setPhase('dictation')} />}
       </div>
@@ -291,7 +295,7 @@ function ListenItemStep({ item, settings, onRate, onDone }: { item: ListeningIte
               </p>
               {diff.some((w) => w.typo) && <p className="muted small">Altı çizililer: doğru duydun, yazımı biraz farklı.</p>}
             </div>
-            <Continue good={diff.every((w) => w.ok)} onClick={() => setPhase('transcript')} />
+            <Continue good={diff.every((w) => w.ok)} onClick={() => (test ? finish() : setPhase('transcript'))} />
           </>
         )}
       </div>
@@ -438,6 +442,7 @@ export default function Listen({ onExit }: { onExit: () => void }) {
     const recs = r ? [...records, r] : records;
     if (r) {
       await saveListen(r);
+      await trackPractice('listen', listenScore(r));
       setRecords(recs);
     }
     if (index + 1 < queue.length) setIndex(index + 1);

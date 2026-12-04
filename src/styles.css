@@ -209,7 +209,7 @@ button.chip { min-height: 40px; padding: 6px 12px; border-radius: 14px; font-siz
 .tabs button[aria-pressed="true"] { color: var(--primary); background: var(--primary-soft); border-radius: 16px; }
 
 /* ---------- Ana ekran ---------- */
-.home-top { display: flex; justify-content: space-between; align-items: center; }
+.home-top { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; }
 .pill {
   display: inline-flex; align-items: center; gap: 6px;
   background: var(--surface); border: 2px solid var(--line); border-radius: 999px;
@@ -530,3 +530,22 @@ button.t-line.now { background: var(--primary-soft); }
 .reason p { margin: 2px 0 0; }
 .word-chip.small { padding: 4px 10px; }
 button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-chip.small b { font-size: 18px; }
+
+/* ---------- Seviye testi ---------- */
+.good { color: var(--ok); }
+.stats.two { grid-template-columns: repeat(2, 1fr); }
+.level-card { display: grid; gap: 10px; }
+.level-head { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 17px; }
+.level-big { margin-left: auto; font-size: 30px; color: var(--primary); letter-spacing: 0.5px; }
+.step-bar { display: grid; grid-template-columns: repeat(15, 1fr); gap: 3px; position: relative; padding-bottom: 18px; }
+.step-bar > span { height: 14px; border-radius: 4px; background: var(--line); }
+.step-bar > span.band { margin-left: 4px; }
+.step-bar > span.on { background: linear-gradient(180deg, var(--mint), var(--mint-dark)); }
+.step-bar > span.prev { outline: 2px dashed var(--sun-dark); outline-offset: 1px; }
+.step-bar-labels { position: absolute; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: repeat(5, 1fr); }
+.step-bar-labels small { color: var(--muted); font-weight: 700; font-size: 11px; padding-left: 4px; }
+.test-btn { width: 100%; margin-top: 12px; display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; font-size: 17px; border-color: var(--sun-dark); color: var(--sun-dark); }
+.test-btn small { color: var(--muted); font-weight: 600; font-size: 13px; }
+.level-pills { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.level-pill { font-size: 14px; gap: 4px; padding: 4px 12px; min-height: 0; margin-top: -6px; }
+.level-pill svg:nth-of-type(2) { margin-left: 6px; }

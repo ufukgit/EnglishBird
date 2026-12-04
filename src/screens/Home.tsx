@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { getPattern } from '../lib/content';
-import { allItems, allSessions, getMeta } from '../lib/db';
+import { allItems, allSessions, getMeta, getSettings } from '../lib/db';
+import { currentStep, stepLabel, testDue } from '../lib/placement';
 import { sessionDay } from '../lib/day';
 import { dueItems, getTodayPlan } from '../lib/srs';
 import { ensureDailyDrills } from '../lib/drills';
@@ -17,9 +18,12 @@ interface HomeData {
   due: number;
   focus: string | null;
   reducedLoad: boolean;
+  testDue: boolean;
+  speak: string;
+  listen: string;
 }
 
-export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen') => void }) {
+export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extra' | 'review' | 'patterns' | 'writing' | 'listen' | 'test') => void }) {
   const [d, setD] = useState<HomeData | null>(null);
 
   useEffect(() => {
@@ -32,6 +36,7 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
       const done = (await getMeta('doneDays')) ?? [];
       const last = sessions.sort((a, b) => a.startedAt.localeCompare(b.startedAt)).at(-1);
       const p = getPattern(plan.patternId);
+      const st = await getSettings();
       setD({
         usable: items.filter((i) => i.rung >= 5).length,
         pattern: p?.text ?? '',
@@ -41,6 +46,9 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
         due: (await dueItems()).length,
         focus: last?.reportLines.find((l) => l.startsWith('Yarın')) ?? null,
         reducedLoad: plan.reducedLoad,
+        testDue: await testDue(),
+        speak: stepLabel(currentStep(st, 'speak')),
+        listen: stepLabel(currentStep(st, 'listen')),
       });
     })();
   }, []);
@@ -66,6 +74,14 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
 
       <div className="hero">
         <Bird mood={d.doneToday ? 'happy' : 'idle'} size={112} say={d.doneToday ? 'Bugün tamam!' : 'Hazır mısın?'} />
+      </div>
+      <div className="row center">
+        <button className="pill blue level-pill" title="Konuşma / dinleme seviyen" onClick={() => (location.hash = '#/report')}>
+          <Icon name="mic" size={14} />
+          {d.speak}
+          <Icon name="ear" size={14} />
+          {d.listen}
+        </button>
       </div>
 
       <div className="pattern-card">
@@ -95,6 +111,13 @@ export default function Home({ start }: { start: (kind: 'quick' | 'deep' | 'extr
             <small>5 dk</small>
           </button>
         </div>
+      )}
+      {d.testDue && (
+        <button className="secondary test-btn" onClick={() => start('test')}>
+          <Icon name="flag" size={26} />
+          Seviye testi
+          <small>~12 dk</small>
+        </button>
       )}
       <button className="secondary listen-btn" onClick={() => start('listen')}>
         <Icon name="ear" size={28} />

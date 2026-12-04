@@ -6,6 +6,7 @@ import Report from './screens/Report';
 import Library from './screens/Library';
 import ReviewMenu from './screens/ReviewMenu';
 import Listen from './screens/Listen';
+import LevelTest from './screens/LevelTest';
 import type { ReviewSource } from './lib/srs';
 import Icon from './components/Icon';
 import { getSettings } from './lib/db';
@@ -50,6 +51,7 @@ export default function App() {
   const reviewMatch = hash.match(/^#\/session\/review\/(due|weak|today|mixed|custom)$/);
   if (reviewMatch) return <Session key={hash} kind="review" source={reviewMatch[1] as ReviewSource} onExit={() => go(reviewMatch[1] === 'custom' ? '#/library' : '#/review')} />;
   if (hash === '#/listen') return <Listen key={hash} onExit={() => go('#/')} />;
+  if (hash === '#/level') return <LevelTest key={hash} onExit={() => go('#/')} />;
   if (hash === '#/session/writing') return <Session key={hash} kind="writing" onExit={() => go('#/')} />;
   const sessionMatch = hash.match(/^#\/session\/(quick|deep|extra)$/);
   if (sessionMatch) return <Session key={hash} kind={sessionMatch[1] as 'quick' | 'deep' | 'extra'} onExit={() => go('#/')} />;
@@ -60,7 +62,7 @@ export default function App() {
       <div className="page">
         {tab === 'home' && (
           <Home
-            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : `#/session/${k}`)}
+            start={(k) => go(k === 'review' ? '#/review' : k === 'patterns' ? '#/review/patterns' : k === 'listen' ? '#/listen' : k === 'test' ? '#/level' : `#/session/${k}`)}
           />
         )}
         {tab === 'report' && <Report />}

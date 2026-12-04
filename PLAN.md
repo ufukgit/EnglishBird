@@ -112,7 +112,7 @@ senaryo iskeletleri, dinleme metinleri ve soruları.
 |---|---|---|
 | **0 · Temel ve içerik iskeleti** | Proje iskeleti, **iPhone ses testi sayfası**, Worker iskeleti; 300 kelime + 60 kalıp (CEFR etiketli), 100 senaryo iskeleti, beklenmedik olay listesi, sistem talimatları | iPhone ses testi sonucu → ses tanıma kararı |
 | **1 · MVP: konuşma ve kelime** | Günlük akış, merdiven + FSRS, sesli roleplay, yardım merdiveni, düzeltme kartları, kapanış kartı, yedek, hatırlatma | 14 gün kullanım, habersiz testte ≥ %70 |
-| **2 · Dinleme ve seviye** | Dinleme modülü, seviye testi, ayrı seviyeler, zayıf yön motoru, haftalık rapor | Rapordaki zayıf yönler gözlemle örtüşüyor |
+| **2 · Dinleme ve seviye** | Dinleme modülü ✅, seviye testi ✅, ayrı seviyeler ✅, zayıf yön motoru, haftalık rapor | Rapordaki zayıf yönler gözlemle örtüşüyor |
 | **3 · Derinleşme** | Shadowing, perde eğrisi, mikro beceriler, katalog 1.200+ / 1.200+ (konuşma kataloğu ✅ 1.209 senaryo, 04.12.2026; dinleme kataloğu bekliyor) | — |
 | **4 · Genişleme** | Dizi/film kesitleri (YouTube gömülü oynatıcı) | — |
 
@@ -252,3 +252,20 @@ Ana ekranda **Dinleme** (2 kısa metin, sonunda "Bir tane daha"). Pratiktir, gü
   → dikte (bir satır; küçük yazım hataları sayılmaz) → metin: kaçırılanlar işaretli, satıra dokununca o satır çalar, 🇹🇷 Türkçesi (yapay zekâ, önbellekli), zor kelimeler
   → **Neden kaçırdın?** sayı/isim, bilmediğin kelime (seviyenin üstü), bağlı/zayıf okunan sesler, aksan farkı, hız.
 - Kayıt: `meta.listenHistory` (ilk dinleyişte doğru, dikte, nedenler); oturum kaydı `kind: 'listening'`. Seçim: dinleme seviyesine göre, son 14 günde dinlenmemiş, alanlar karışık.
+
+## 16. Seviye testi — konuşma ve dinleme ayrı (04.12.2026)
+
+Ana ekranda **Seviye testi** (hiç test yoksa ya da son test 28 günden eskiyse görünür); Rapor → Seviye → "Yeniden ölç". Rota `#/level`.
+- **Ölçek:** 15 basamak, A1-1 … C1-3 (her seviye üç basamak). Ayarlarda `level` + `speakStep`, `listenLevel` + `listenStep`.
+- **Dinleme (6 metin, ~6 dk):** dinleme modülünün test modu: hız sabit, her soruya tek hak, en fazla iki dinleyiş, metin ekranı yok.
+  Başarı = %60 sorular + %40 dikte (ikinci dinleyişte ×0.88). Metnin zorluğu: seviyesi + hız, gürültü, aksan, uzunluk.
+- **Konuşma (6 görev, ~6 dk):** 30 görev (her basamağa 2; soru-cevap, anlatma, fikir savunma, canlandırma). Soru sesli sorulur, Türkçe görev yazılı.
+  Yapay zekâ değerlendirici (`content/prompts/level-speak.md`) cevabın gösterdiği basamağı ve hedef seviyeye göre başarıyı (0–1) verir;
+  yapay zekâ yoksa kaba tahmin (uzunluk, çeşitlilik, bağlaçlar, hız).
+- **Uyarlama:** Rasch modeli, Bayesçi tahmin (geniş ön kabul, tüm cevaplar birlikte). İlk üç görevde başarılıysan 2 basamak yukarı yoklar, sonra tahmine oturur.
+  Konuşma sonucu = uyarlamalı tahmin ile değerlendiricinin basamak tahminlerinin ortancasının ortalaması.
+  Simülasyon (6 görev): sonuçların %85–95'i gerçek basamağın ±1 içinde.
+- **Sonrası (%70–80 kuralı):** seçiciler basamağa bakar — basamak 3'te bir üst seviyeden görev sık, basamak 1'de bir alt seviyeden.
+  Günlük sonuçlar izlenir (`meta.levelTrack`): son 6 sonucun ortalaması ≥ %88 → bir basamak yukarı, < %60 → bir basamak aşağı.
+  Dinlemede her metnin başarısı, konuşmada senaryo hedefine ulaşma kullanılır.
+- Kayıt: `meta.levelTests` (tarih, iki basamak, konuşmadaki zayıflıklar); oturum `kind: 'leveltest'`. Testler: `tests/e2e-level.cjs`.

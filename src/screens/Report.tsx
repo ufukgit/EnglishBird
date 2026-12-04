@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react';
-import { allItems, allSessions, getMeta, type SessionRecord } from '../lib/db';
+import { allItems, allSessions, getMeta, getSettings, type SessionRecord } from '../lib/db';
+import { currentStep, stepLabel, type LevelTest } from '../lib/placement';
+import Icon from '../components/Icon';
+import { StepBar } from './LevelTest';
 import { formatDuration } from '../lib/day';
 import { RUNG_NAMES, type Rung } from '../lib/types';
 
@@ -7,6 +10,7 @@ export default function Report() {
   const [sessions, setSessions] = useState<SessionRecord[]>([]);
   const [rungs, setRungs] = useState<number[]>([]);
   const [pron, setPron] = useState<{ word: string; count: number; heard: string; correct: string; ipa: string }[]>([]);
+  const [lvl, setLvl] = useState<{ speak: number; listen: number; tests: LevelTest[] } | null>(null);
   const [gate, setGate] = useState<{ days: number; blind: { day: string; total: number; correct: number }[] }>({ days: 0, blind: [] });
 
   useEffect(() => {
@@ -15,6 +19,8 @@ export default function Report() {
       setGate({ days: ((await getMeta('doneDays')) ?? []).length, blind: (await getMeta('blindTests')) ?? [] });
       const pi = (await getMeta('pronIssues')) ?? {};
       setPron(Object.entries(pi).map(([word, v]) => ({ word, ...v })).sort((a, b) => b.count - a.count).slice(0, 6));
+      const st = await getSettings();
+      setLvl({ speak: currentStep(st, 'speak'), listen: currentStep(st, 'listen'), tests: (await getMeta('levelTests')) ?? [] });
       const items = await allItems();
       setRungs([0, 1, 2, 3, 4, 5, 6].map((r) => items.filter((i) => i.type === 'word' && i.rung === r).length));
     })();
@@ -38,6 +44,28 @@ export default function Report() {
             <p key={l}>{l}</p>
           ))}
         </div>
+      )}
+
+      {lvl && (
+        <>
+          <h2>Seviye</h2>
+          <div className="card level-card">
+            <div className="level-head">
+              <Icon name="mic" size={22} /> Konuşma <b className="level-big">{stepLabel(lvl.speak)}</b>
+            </div>
+            <StepBar value={lvl.speak} prev={lvl.tests.at(-1)?.speak} />
+            <div className="level-head">
+              <Icon name="ear" size={22} /> Dinleme <b className="level-big">{stepLabel(lvl.listen)}</b>
+            </div>
+            <StepBar value={lvl.listen} prev={lvl.tests.at(-1)?.listen} />
+            <p className="muted small">
+              {lvl.tests.length ? `Son test: ${lvl.tests.at(-1)!.day}. Kesikli çizgi = test sonucu; günlük başarına göre basamak kayabilir.` : 'Henüz test yok: seviye elle seçildi.'}
+            </p>
+            <button className="secondary" onClick={() => (location.hash = '#/level')}>
+              {lvl.tests.length ? 'Yeniden ölç' : 'Seviye testi'}
+            </button>
+          </div>
+        </>
       )}
 
       <h2>Aşama 1 hedefi</h2>
