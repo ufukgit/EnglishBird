@@ -19375,5 +19375,2075 @@
    "accent": "en-US"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-005-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Dil değişim buluşmasında tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Türkçe öğrenen yerel biri",
+  "goal": "Kendini tanıt, neden İngilizce öğrendiğini anlat ve onun hikâyesini sor",
+  "functions": [
+   "tanışma",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; kişi yavaş konuşur",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "heyecanlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-005-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Dil değişim buluşmasında tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Türkçe öğrenen yerel biri",
+  "goal": "Kendini tanıt, neden İngilizce öğrendiğini anlat ve onun hikâyesini sor",
+  "functions": [
+   "tanışma",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi Türkçe bir kelimeyi yanlış anlamında kullanır ve ikiniz de güleriniz",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-005-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Dil değişim buluşmasında tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Türkçe öğrenen yerel biri",
+  "goal": "Kendini tanıt, neden İngilizce öğrendiğini anlat ve onun hikâyesini sor",
+  "functions": [
+   "tanışma",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Kişi sürekli Türkiye'deki tatilini anlatır; sohbeti İngilizce pratiğe çevirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "coşkulu",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-006-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Parkta köpek sahibiyle sohbet",
+  "userRole": "Parkta yürüyen biri",
+  "aiRole": "Köpeğini gezdiren yerel biri",
+  "goal": "Köpeği sev ve kısa bir sohbet başlat",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "iltifat"
+  ],
+  "twist": "Olay yok; sahip köpeğin adını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-006-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Parkta köpek sahibiyle sohbet",
+  "userRole": "Parkta yürüyen biri",
+  "aiRole": "Köpeğini gezdiren yerel biri",
+  "goal": "Köpeği sev ve kısa bir sohbet başlat",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "iltifat"
+  ],
+  "twist": "Sahip köpeğin \"a rescue\" olduğunu söyler; ne demek olduğunu sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıcak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-006-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Parkta köpek sahibiyle sohbet",
+  "userRole": "Parkta yürüyen biri",
+  "aiRole": "Köpeğini gezdiren yerel biri",
+  "goal": "Köpeği sev ve kısa bir sohbet başlat",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "iltifat"
+  ],
+  "twist": "Sahip tuvalete gitmek için köpeğini beş dakika tutmanı rica eder",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-007-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın doğum gününü kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Doğum günü olan arkadaş",
+  "goal": "Doğum gününü kutla ve hediyeni ver",
+  "functions": [
+   "kutlama",
+   "iltifat",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; arkadaş çok sevinir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mutlu",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-007-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın doğum gününü kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Doğum günü olan arkadaş",
+  "goal": "Doğum gününü kutla ve hediyeni ver",
+  "functions": [
+   "kutlama",
+   "iltifat",
+   "küçük sohbet"
+  ],
+  "twist": "Arkadaşının yaşını yanlış söylersin",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-007-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın doğum gününü kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Doğum günü olan arkadaş",
+  "goal": "Doğum gününü kutla ve hediyeni ver",
+  "functions": [
+   "kutlama",
+   "iltifat",
+   "küçük sohbet"
+  ],
+  "twist": "Arkadaş yaşlandığı için biraz hüzünlüdür ve otuzuna girdiği için dertlenir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hüzünlü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-008-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa iltifat etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni saç kesimi yaptırmış arkadaş",
+  "goal": "Arkadaşının yeni saçını öv ve nerede kestirdiğini sor",
+  "functions": [
+   "iltifat",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; arkadaş teşekkür eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-008-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa iltifat etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni saç kesimi yaptırmış arkadaş",
+  "goal": "Arkadaşının yeni saçını öv ve nerede kestirdiğini sor",
+  "functions": [
+   "iltifat",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Arkadaş iltifatı kabul etmek yerine kendini küçümser (\"Oh, it's a mess\")",
+  "twistType": "cultural-trap",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "alçakgönüllü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-008-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa iltifat etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni saç kesimi yaptırmış arkadaş",
+  "goal": "Arkadaşının yeni saçını öv ve nerede kestirdiğini sor",
+  "functions": [
+   "iltifat",
+   "soru sorma",
+   "küçük sohbet"
+  ],
+  "twist": "Arkadaş saçını beğenmediğini ve çok kısa kesildiğini söyler; onu rahatlatman gerekir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "üzgün",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-009-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşı sinemaya davet etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Cumartesi için sinema planı yap, film ve saati kararlaştır",
+  "functions": [
+   "davet",
+   "öneri",
+   "plan yapma"
+  ],
+  "twist": "Olay yok; arkadaş kabul eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-009-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşı sinemaya davet etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Cumartesi için sinema planı yap, film ve saati kararlaştır",
+  "functions": [
+   "davet",
+   "öneri",
+   "plan yapma"
+  ],
+  "twist": "Seçtiğiniz seans dolu; başka saat ya da film seçmeniz gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-009-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşı sinemaya davet etmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Cumartesi için sinema planı yap, film ve saati kararlaştır",
+  "functions": [
+   "davet",
+   "öneri",
+   "plan yapma"
+  ],
+  "twist": "Arkadaş \"Maybe, I'll let you know\" der; net bir cevap almak istiyorsun",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-010-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yeni tanıştığın biriyle numara alışverişi",
+  "userRole": "Yeni tanışan kişi",
+  "aiRole": "Sohbet ettiğin yeni tanıdık",
+  "goal": "Tekrar görüşmek için numaranızı paylaşın",
+  "functions": [
+   "öneri",
+   "rica",
+   "sayı"
+  ],
+  "twist": "Olay yok; kişi numarasını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "samimi",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-010-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yeni tanıştığın biriyle numara alışverişi",
+  "userRole": "Yeni tanışan kişi",
+  "aiRole": "Sohbet ettiğin yeni tanıdık",
+  "goal": "Tekrar görüşmek için numaranızı paylaşın",
+  "functions": [
+   "öneri",
+   "rica",
+   "sayı"
+  ],
+  "twist": "Kişi numarayı hızlı söyler ve sen iki rakamı karıştırırsın",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "fast",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-010-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yeni tanıştığın biriyle numara alışverişi",
+  "userRole": "Yeni tanışan kişi",
+  "aiRole": "Sohbet ettiğin yeni tanıdık",
+  "goal": "Tekrar görüşmek için numaranızı paylaşın",
+  "functions": [
+   "öneri",
+   "rica",
+   "sayı"
+  ],
+  "twist": "Kişi numara yerine Instagram hesabını vermeyi tercih eder; bunun reddetme olup olmadığını anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-011-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Hediye için teşekkür etmek",
+  "userRole": "Hediye alan kişi",
+  "aiRole": "Hediye veren arkadaş",
+  "goal": "Hediyeni aç, teşekkür et ve beğendiğini göster",
+  "functions": [
+   "teşekkür",
+   "iltifat",
+   "duygu ifade etme"
+  ],
+  "twist": "Olay yok; hediye bir kitap",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "heyecanlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-011-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Hediye için teşekkür etmek",
+  "userRole": "Hediye alan kişi",
+  "aiRole": "Hediye veren arkadaş",
+  "goal": "Hediyeni aç, teşekkür et ve beğendiğini göster",
+  "functions": [
+   "teşekkür",
+   "iltifat",
+   "duygu ifade etme"
+  ],
+  "twist": "Hediye zaten sende olan bir şey; bunu belli etmeden teşekkür etmen gerekir",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "beklentili",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-011-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Hediye için teşekkür etmek",
+  "userRole": "Hediye alan kişi",
+  "aiRole": "Hediye veren arkadaş",
+  "goal": "Hediyeni aç, teşekkür et ve beğendiğini göster",
+  "functions": [
+   "teşekkür",
+   "iltifat",
+   "duygu ifade etme"
+  ],
+  "twist": "Arkadaş hediyeyi kendi eliyle yaptığını söyler ve çok emek vermiş",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "duygulu",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-012-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşının ailesiyle tanışmak",
+  "userRole": "Misafir",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşının ailesine kendini tanıt ve nezaketle sohbet et",
+  "functions": [
+   "tanışma",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; anne seni sıcak karşılar",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-012-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşının ailesiyle tanışmak",
+  "userRole": "Misafir",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşının ailesine kendini tanıt ve nezaketle sohbet et",
+  "functions": [
+   "tanışma",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Anne Türkiye hakkında ilginç sorular sormaya başlar",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-012-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşının ailesiyle tanışmak",
+  "userRole": "Misafir",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşının ailesine kendini tanıt ve nezaketle sohbet et",
+  "functions": [
+   "tanışma",
+   "nezaket",
+   "küçük sohbet"
+  ],
+  "twist": "Anne seni \"love\" ve \"darling\" diye çağırır; bunun yakınlık değil bölgesel bir alışkanlık olduğunu anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-013-A1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Kitap kulübüne ilk kez katılmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kitap kulübü düzenleyicisi",
+  "goal": "Kendini tanıt ve okuduğun kitap hakkında kısa bir fikir söyle",
+  "functions": [
+   "tanışma",
+   "fikir bildirme",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; düzenleyici seni grupla tanıştırır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-013-A2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Kitap kulübüne ilk kez katılmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kitap kulübü düzenleyicisi",
+  "goal": "Kendini tanıt ve okuduğun kitap hakkında kısa bir fikir söyle",
+  "functions": [
+   "tanışma",
+   "fikir bildirme",
+   "soru sorma"
+  ],
+  "twist": "Kitabın sadece yarısını okuduğunu itiraf etmen gerekir",
+  "twistType": "your-mistake",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-013-B1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Kitap kulübüne ilk kez katılmak",
+  "userRole": "Yeni üye",
+  "aiRole": "Kitap kulübü düzenleyicisi",
+  "goal": "Kendini tanıt ve okuduğun kitap hakkında kısa bir fikir söyle",
+  "functions": [
+   "tanışma",
+   "fikir bildirme",
+   "soru sorma"
+  ],
+  "twist": "Düzenleyici bir sonraki ay için kitap önermeni ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-014-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borç para istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yakın arkadaş",
+  "goal": "Kira için kısa süreli borç iste ve ne zaman geri ödeyeceğini söyle",
+  "functions": [
+   "rica",
+   "açıklama",
+   "söz verme"
+  ],
+  "twist": "Olay yok; arkadaş yardım eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-014-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borç para istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yakın arkadaş",
+  "goal": "Kira için kısa süreli borç iste ve ne zaman geri ödeyeceğini söyle",
+  "functions": [
+   "rica",
+   "açıklama",
+   "söz verme"
+  ],
+  "twist": "Arkadaş arkadaşlara borç vermeme kuralı olduğunu söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-014-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borç para istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Yakın arkadaş",
+  "goal": "Kira için kısa süreli borç iste ve ne zaman geri ödeyeceğini söyle",
+  "functions": [
+   "rica",
+   "açıklama",
+   "söz verme"
+  ],
+  "twist": "Arkadaş borç verir ama faiz gibi bir \"small extra\" ister",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-015-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borcunu geri istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Borcunu ödemeyen arkadaş",
+  "goal": "Üç ay önce verdiğin parayı kibarca geri iste",
+  "functions": [
+   "hatırlatma",
+   "ısrar",
+   "nezaket"
+  ],
+  "twist": "Olay yok; arkadaş unuttuğunu söyleyip özür diler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mahcup",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-015-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borcunu geri istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Borcunu ödemeyen arkadaş",
+  "goal": "Üç ay önce verdiğin parayı kibarca geri iste",
+  "functions": [
+   "hatırlatma",
+   "ısrar",
+   "nezaket"
+  ],
+  "twist": "Arkadaş \"Soon, I promise\" der ama tarih vermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-015-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaştan borcunu geri istemek",
+  "userRole": "Arkadaş",
+  "aiRole": "Borcunu ödemeyen arkadaş",
+  "goal": "Üç ay önce verdiğin parayı kibarca geri iste",
+  "functions": [
+   "hatırlatma",
+   "ısrar",
+   "nezaket"
+  ],
+  "twist": "Arkadaş zor durumda olduğunu söyleyip sana parayı istediğin için bencil olduğunu ima eder",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "alıngan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-016-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sürpriz parti planlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınız için sürpriz parti planla: yer, misafirler, görev dağılımı",
+  "functions": [
+   "planlama",
+   "öneri",
+   "görev dağıtma"
+  ],
+  "twist": "Olay yok; arkadaş fikirleri sever",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-016-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sürpriz parti planlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınız için sürpriz parti planla: yer, misafirler, görev dağılımı",
+  "functions": [
+   "planlama",
+   "öneri",
+   "görev dağıtma"
+  ],
+  "twist": "Sürpriz yapılacak kişinin o hafta sonu şehir dışında olduğunu öğrenirsiniz",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "panik",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-016-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sürpriz parti planlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Ortak arkadaş",
+  "goal": "Ortak arkadaşınız için sürpriz parti planla: yer, misafirler, görev dağılımı",
+  "functions": [
+   "planlama",
+   "öneri",
+   "görev dağıtma"
+  ],
+  "twist": "Arkadaş her şeyi kendi kontrol etmek ister ve önerilerini reddeder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-017-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "İlk buluşma",
+  "userRole": "Buluşmaya gelen kişi",
+  "aiRole": "Uygulamadan tanıştığın kişi",
+  "goal": "Doğal bir sohbet kur, kendini anlat ve karşındakini tanı",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "kendini anlatma"
+  ],
+  "twist": "Olay yok; kişi rahat ve konuşkan",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-017-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "İlk buluşma",
+  "userRole": "Buluşmaya gelen kişi",
+  "aiRole": "Uygulamadan tanıştığın kişi",
+  "goal": "Doğal bir sohbet kur, kendini anlat ve karşındakini tanı",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "kendini anlatma"
+  ],
+  "twist": "Kişi sürekli eski sevgilisinden bahseder",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "dağınık",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-017-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "İlk buluşma",
+  "userRole": "Buluşmaya gelen kişi",
+  "aiRole": "Uygulamadan tanıştığın kişi",
+  "goal": "Doğal bir sohbet kur, kendini anlat ve karşındakini tanı",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "kendini anlatma"
+  ],
+  "twist": "Kişi hesabı tamamen sana bırakmak ister gibi davranır; nasıl idare edeceğine karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-018-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yanlış anlaşılan şaka",
+  "userRole": "Arkadaş",
+  "aiRole": "Şakana kırılan arkadaş",
+  "goal": "Şakanın kötü niyetli olmadığını anlat ve özür dile",
+  "functions": [
+   "açıklama",
+   "özür",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş şakanı ciddi bir eleştiri sanır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-018-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yanlış anlaşılan şaka",
+  "userRole": "Arkadaş",
+  "aiRole": "Şakana kırılan arkadaş",
+  "goal": "Şakanın kötü niyetli olmadığını anlat ve özür dile",
+  "functions": [
+   "açıklama",
+   "özür",
+   "uzlaşma"
+  ],
+  "twist": "Türkiye'de normal olan bir şaka burada kabalık olarak algılanır",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-018-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Yanlış anlaşılan şaka",
+  "userRole": "Arkadaş",
+  "aiRole": "Şakana kırılan arkadaş",
+  "goal": "Şakanın kötü niyetli olmadığını anlat ve özür dile",
+  "functions": [
+   "açıklama",
+   "özür",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş bu konuda zaten hassas olduğunu ve şakanın yarasına dokunduğunu söyler",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırılgan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-019-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sohbet eden bir gruba katılmak",
+  "userRole": "Partideki misafir",
+  "aiRole": "Gruptaki en konuşkan kişi",
+  "goal": "Sohbet eden bir gruba doğal şekilde katıl ve konuya dahil ol",
+  "functions": [
+   "sohbete katılma",
+   "soru sorma",
+   "fikir bildirme"
+  ],
+  "twist": "Olay yok; grup seni hemen dahil eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıcak",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-019-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sohbet eden bir gruba katılmak",
+  "userRole": "Partideki misafir",
+  "aiRole": "Gruptaki en konuşkan kişi",
+  "goal": "Sohbet eden bir gruba doğal şekilde katıl ve konuya dahil ol",
+  "functions": [
+   "sohbete katılma",
+   "soru sorma",
+   "fikir bildirme"
+  ],
+  "twist": "Grup senin bilmediğin bir TV dizisini konuşuyor",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "coşkulu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-019-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sohbet eden bir gruba katılmak",
+  "userRole": "Partideki misafir",
+  "aiRole": "Gruptaki en konuşkan kişi",
+  "goal": "Sohbet eden bir gruba doğal şekilde katıl ve konuya dahil ol",
+  "functions": [
+   "sohbete katılma",
+   "soru sorma",
+   "fikir bildirme"
+  ],
+  "twist": "Grup ironik ve alaycı bir dille konuşuyor; söylediklerinin ciddi olup olmadığını anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "alaycı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-020-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın yeni işini kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni işe girmiş arkadaş",
+  "goal": "Arkadaşını tebrik et ve yeni işini sor",
+  "functions": [
+   "kutlama",
+   "soru sorma",
+   "ilgi gösterme"
+  ],
+  "twist": "Olay yok; arkadaş heyecanla anlatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mutlu",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-020-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın yeni işini kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni işe girmiş arkadaş",
+  "goal": "Arkadaşını tebrik et ve yeni işini sor",
+  "functions": [
+   "kutlama",
+   "soru sorma",
+   "ilgi gösterme"
+  ],
+  "twist": "Arkadaş işi aldığı için sevinçli ama senin başvurup alamadığın iş olduğunu biliyor ve mahcup",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "mahcup",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-020-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın yeni işini kutlamak",
+  "userRole": "Arkadaş",
+  "aiRole": "Yeni işe girmiş arkadaş",
+  "goal": "Arkadaşını tebrik et ve yeni işini sor",
+  "functions": [
+   "kutlama",
+   "soru sorma",
+   "ilgi gösterme"
+  ],
+  "twist": "Arkadaş maaşından ve lüks planlarından sürekli bahsederek seni rahatsız eder",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "övüngen",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-021-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Düğünde gelin ve damadı tebrik etmek",
+  "userRole": "Davetli",
+  "aiRole": "Damat",
+  "goal": "Damadı tebrik et, güzel bir dilek söyle ve kısa sohbet et",
+  "functions": [
+   "tebrik",
+   "dilek",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; damat teşekkür eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "mutlu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-021-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Düğünde gelin ve damadı tebrik etmek",
+  "userRole": "Davetli",
+  "aiRole": "Damat",
+  "goal": "Damadı tebrik et, güzel bir dilek söyle ve kısa sohbet et",
+  "functions": [
+   "tebrik",
+   "dilek",
+   "küçük sohbet"
+  ],
+  "twist": "Sen konuşurken fotoğrafçı damadı çağırır ve sözün yarıda kalır",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "telaşlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-021-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Düğünde gelin ve damadı tebrik etmek",
+  "userRole": "Davetli",
+  "aiRole": "Damat",
+  "goal": "Damadı tebrik et, güzel bir dilek söyle ve kısa sohbet et",
+  "functions": [
+   "tebrik",
+   "dilek",
+   "küçük sohbet"
+  ],
+  "twist": "Damat son anda masada kısa bir konuşma yapmanı rica eder",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-022-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa ilişki tavsiyesi vermek",
+  "userRole": "Arkadaş",
+  "aiRole": "Sevgilisiyle sorun yaşayan arkadaş",
+  "goal": "Arkadaşını dinle ve yargılamadan tavsiye ver",
+  "functions": [
+   "dinleme",
+   "empati",
+   "tavsiye"
+  ],
+  "twist": "Olay yok; arkadaş sadece dertleşmek istiyor",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "üzgün",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-022-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa ilişki tavsiyesi vermek",
+  "userRole": "Arkadaş",
+  "aiRole": "Sevgilisiyle sorun yaşayan arkadaş",
+  "goal": "Arkadaşını dinle ve yargılamadan tavsiye ver",
+  "functions": [
+   "dinleme",
+   "empati",
+   "tavsiye"
+  ],
+  "twist": "Arkadaş sevgilisinin telefonunu karıştırmak istediğini söyler ve fikrini sorar",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheci",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-022-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa ilişki tavsiyesi vermek",
+  "userRole": "Arkadaş",
+  "aiRole": "Sevgilisiyle sorun yaşayan arkadaş",
+  "goal": "Arkadaşını dinle ve yargılamadan tavsiye ver",
+  "functions": [
+   "dinleme",
+   "empati",
+   "tavsiye"
+  ],
+  "twist": "Arkadaş ne istediğini net söylemiyor; sorularla anlaman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "karmaşık",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-023-A2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Davete geç kalmak",
+  "userRole": "Davetli",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Yemeğe bir saat geç kalacağını haber ver ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "plan değişikliği"
+  ],
+  "twist": "Olay yok; arkadaş anlayışla karşılar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-023-B1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Davete geç kalmak",
+  "userRole": "Davetli",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Yemeğe bir saat geç kalacağını haber ver ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "plan değişikliği"
+  ],
+  "twist": "Arkadaş yemeğin soğuyacağını ve herkesin seni beklediğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-023-B2-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Davete geç kalmak",
+  "userRole": "Davetli",
+  "aiRole": "Ev sahibi arkadaş",
+  "goal": "Yemeğe bir saat geç kalacağını haber ver ve özür dile",
+  "functions": [
+   "özür",
+   "açıklama",
+   "plan değişikliği"
+  ],
+  "twist": "Arkadaş \"No worries at all!\" der ama ses tonundan kırıldığı anlaşılıyor",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pasif agresif",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-024-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Taziyelerde bulunmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Babasını kaybetmiş arkadaş",
+  "goal": "Arkadaşına taziyelerini ilet ve destek teklif et",
+  "functions": [
+   "taziye",
+   "empati",
+   "destek teklif etme"
+  ],
+  "twist": "Arkadaş ağlamaya başlar ve ne diyeceğini bilemezsin",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yıkılmış",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-024-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Taziyelerde bulunmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Babasını kaybetmiş arkadaş",
+  "goal": "Arkadaşına taziyelerini ilet ve destek teklif et",
+  "functions": [
+   "taziye",
+   "empati",
+   "destek teklif etme"
+  ],
+  "twist": "Arkadaş cenaze hakkında Türkiye'den çok farklı gelenekleri anlatır; uygun tepki vermen gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-024-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Taziyelerde bulunmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Babasını kaybetmiş arkadaş",
+  "goal": "Arkadaşına taziyelerini ilet ve destek teklif et",
+  "functions": [
+   "taziye",
+   "empati",
+   "destek teklif etme"
+  ],
+  "twist": "Arkadaş acısından kaçmak için sürekli başka konulardan bahseder; onu zorlamadan yanında olduğunu hissettirmen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçınan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-025-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ayrılık konuşması",
+  "userRole": "Sevgili",
+  "aiRole": "Ayrılmak istediğin sevgili",
+  "goal": "İlişkiyi bitirmek istediğini saygılı ve net şekilde anlat",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Sevgili ağlar ve neden olduğunu anlamaz",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yıkılmış",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-025-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ayrılık konuşması",
+  "userRole": "Sevgili",
+  "aiRole": "Ayrılmak istediğin sevgili",
+  "goal": "İlişkiyi bitirmek istediğini saygılı ve net şekilde anlat",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Sevgili seni suçlar ve geçmişteki hataları sayar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-025-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ayrılık konuşması",
+  "userRole": "Sevgili",
+  "aiRole": "Ayrılmak istediğin sevgili",
+  "goal": "İlişkiyi bitirmek istediğini saygılı ve net şekilde anlat",
+  "functions": [
+   "zor haber verme",
+   "açıklama",
+   "sınır koyma"
+  ],
+  "twist": "Sevgili \"Let's just take a break\" der; ara mı ayrılık mı olduğunu netleştirmen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-026-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşlıktaki kırgınlığı konuşmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Seni uzun süredir aramayan arkadaş",
+  "goal": "Arkadaşınla aranızdaki soğukluğu dürüstçe konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş senin ona kırgın olduğunu sanıyormuş; ikiniz de yanlış anlamışsınız",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-026-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşlıktaki kırgınlığı konuşmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Seni uzun süredir aramayan arkadaş",
+  "goal": "Arkadaşınla aranızdaki soğukluğu dürüstçe konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş konuyu değiştirip yüzeysel şeylerden bahseder",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçınan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-026-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşlıktaki kırgınlığı konuşmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Seni uzun süredir aramayan arkadaş",
+  "goal": "Arkadaşınla aranızdaki soğukluğu dürüstçe konuş",
+  "functions": [
+   "duygu ifade etme",
+   "açıklama",
+   "uzlaşma"
+  ],
+  "twist": "Arkadaş zor bir dönemden geçtiğini ve kimseye söyleyemediğini itiraf eder",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırılgan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-027-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ağzından bir sır kaçırmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Sırrı sana emanet etmiş arkadaş",
+  "goal": "Sırrı yanlışlıkla başkasına söylediğini itiraf et ve özür dile",
+  "functions": [
+   "itiraf",
+   "özür",
+   "güveni yeniden kurma"
+  ],
+  "twist": "Arkadaş bunu başka birinden duymuş ve senden duymayı bekliyormuş",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırgın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-027-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ağzından bir sır kaçırmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Sırrı sana emanet etmiş arkadaş",
+  "goal": "Sırrı yanlışlıkla başkasına söylediğini itiraf et ve özür dile",
+  "functions": [
+   "itiraf",
+   "özür",
+   "güveni yeniden kurma"
+  ],
+  "twist": "Arkadaş sana bir daha güvenemeyeceğini söyler",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "hayal kırıklığına uğramış",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-027-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Ağzından bir sır kaçırmak",
+  "userRole": "Arkadaş",
+  "aiRole": "Sırrı sana emanet etmiş arkadaş",
+  "goal": "Sırrı yanlışlıkla başkasına söylediğini itiraf et ve özür dile",
+  "functions": [
+   "itiraf",
+   "özür",
+   "güveni yeniden kurma"
+  ],
+  "twist": "Sırrı söylemenin aslında arkadaşını korumak için olduğunu düşünüyorsun; bunu açıklarken savunmacı olmaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "öfkeli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-028-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Partnerin ailesiyle siyaset konuşmak",
+  "userRole": "Misafir",
+  "aiRole": "Partnerinin babası",
+  "goal": "Hassas bir siyasi tartışmada saygıyı koruyarak fikrini söyle ya da konuyu yönlendir",
+  "functions": [
+   "fikir bildirme",
+   "nezaket",
+   "konuyu değiştirme"
+  ],
+  "twist": "Baba göçmenlik hakkında konuşmaya başlar ve fikrini sorar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "fikirli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-028-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Partnerin ailesiyle siyaset konuşmak",
+  "userRole": "Misafir",
+  "aiRole": "Partnerinin babası",
+  "goal": "Hassas bir siyasi tartışmada saygıyı koruyarak fikrini söyle ya da konuyu yönlendir",
+  "functions": [
+   "fikir bildirme",
+   "nezaket",
+   "konuyu değiştirme"
+  ],
+  "twist": "Baba Türkiye hakkında önyargılı yorumlar yapar",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibirli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-028-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Partnerin ailesiyle siyaset konuşmak",
+  "userRole": "Misafir",
+  "aiRole": "Partnerinin babası",
+  "goal": "Hassas bir siyasi tartışmada saygıyı koruyarak fikrini söyle ya da konuyu yönlendir",
+  "functions": [
+   "fikir bildirme",
+   "nezaket",
+   "konuyu değiştirme"
+  ],
+  "twist": "Partnerin masanın altından sana susmanı işaret ediyor; hem kendine hem ilişkine saygılı bir yol bulman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "tartışmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-029-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın evliliğine dair fikir sorması",
+  "userRole": "Arkadaş",
+  "aiRole": "Nişanlı arkadaş",
+  "goal": "Arkadaşının evlilik kararı hakkında dürüst ama nazik fikir ver",
+  "functions": [
+   "fikir bildirme",
+   "empati",
+   "nezaket"
+  ],
+  "twist": "Arkadaş fikrini sorar ama aslında sadece onay bekliyor",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-029-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın evliliğine dair fikir sorması",
+  "userRole": "Arkadaş",
+  "aiRole": "Nişanlı arkadaş",
+  "goal": "Arkadaşının evlilik kararı hakkında dürüst ama nazik fikir ver",
+  "functions": [
+   "fikir bildirme",
+   "empati",
+   "nezaket"
+  ],
+  "twist": "Nişanlının arkadaşına kötü davrandığını gördün; söyleyip söylememeye karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "tedirgin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-029-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın evliliğine dair fikir sorması",
+  "userRole": "Arkadaş",
+  "aiRole": "Nişanlı arkadaş",
+  "goal": "Arkadaşının evlilik kararı hakkında dürüst ama nazik fikir ver",
+  "functions": [
+   "fikir bildirme",
+   "empati",
+   "nezaket"
+  ],
+  "twist": "Arkadaş sözlerine çok kırılır ve \"I thought you'd be happy for me\" der",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırgın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-030-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Grup tatilinde para anlaşmazlığı",
+  "userRole": "Grup üyesi",
+  "aiRole": "Grubun organizatörü",
+  "goal": "Tatil masraflarının nasıl bölüşüleceğini konuş",
+  "functions": [
+   "pazarlık",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Organizatör pahalı villa ve aktiviteleri herkesin ödemesini istiyor ama sen katılmıyorsun",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-030-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Grup tatilinde para anlaşmazlığı",
+  "userRole": "Grup üyesi",
+  "aiRole": "Grubun organizatörü",
+  "goal": "Tatil masraflarının nasıl bölüşüleceğini konuş",
+  "functions": [
+   "pazarlık",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Organizatör itirazını \"Don't be so stingy\" diyerek küçümser",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-030-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Grup tatilinde para anlaşmazlığı",
+  "userRole": "Grup üyesi",
+  "aiRole": "Grubun organizatörü",
+  "goal": "Tatil masraflarının nasıl bölüşüleceğini konuş",
+  "functions": [
+   "pazarlık",
+   "itiraz",
+   "uzlaşma"
+  ],
+  "twist": "Tartışma geçmiş tatillerdeki eski kırgınlıklara döner; bugünkü soruna odaklanman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-031-B1-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa sağlık endişeni dile getirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Çok içki içmeye başlayan arkadaş",
+  "goal": "Arkadaşına endişeni yargılamadan anlat",
+  "functions": [
+   "endişe ifade etme",
+   "empati",
+   "destek"
+  ],
+  "twist": "Arkadaş savunmaya geçer ve \"I'm fine, I just like a drink\" der",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-031-B2-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa sağlık endişeni dile getirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Çok içki içmeye başlayan arkadaş",
+  "goal": "Arkadaşına endişeni yargılamadan anlat",
+  "functions": [
+   "endişe ifade etme",
+   "empati",
+   "destek"
+  ],
+  "twist": "Arkadaş sana kendi hatalarını hatırlatarak karşılık verir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-031-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşa sağlık endişeni dile getirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Çok içki içmeye başlayan arkadaş",
+  "goal": "Arkadaşına endişeni yargılamadan anlat",
+  "functions": [
+   "endişe ifade etme",
+   "empati",
+   "destek"
+  ],
+  "twist": "Arkadaş sorunun olduğunu kabul eder ama ailesine söylememeni ister; ne yapacağına karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırılgan",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-032-B2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sağdıç olarak düğün konuşması",
+  "userRole": "Sağdıç",
+  "aiRole": "Damat",
+  "goal": "Konuşma öncesi damatla neyi anlatıp neyi anlatmayacağını kararlaştır",
+  "functions": [
+   "planlama",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Damat konuşmayı kısaltmanı ve sevdiğin bir hikâyeyi çıkarmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "gergin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-032-C1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sağdıç olarak düğün konuşması",
+  "userRole": "Sağdıç",
+  "aiRole": "Damat",
+  "goal": "Konuşma öncesi damatla neyi anlatıp neyi anlatmayacağını kararlaştır",
+  "functions": [
+   "planlama",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Damat eski sevgilisiyle ilgili komik bir hikâyeyi anlatmanı ister ama gelinin ailesi muhafazakâr",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-032-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Sağdıç olarak düğün konuşması",
+  "userRole": "Sağdıç",
+  "aiRole": "Damat",
+  "goal": "Konuşma öncesi damatla neyi anlatıp neyi anlatmayacağını kararlaştır",
+  "functions": [
+   "planlama",
+   "öneri",
+   "uzlaşma"
+  ],
+  "twist": "Damat düğün öncesi korktuğunu ve emin olmadığını itiraf eder",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "panik içinde",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-033-B2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Eski sevgiliyle karşılaşmak",
+  "userRole": "Kişi",
+  "aiRole": "Eski sevgili",
+  "goal": "Bir kafede eski sevgilinle karşılaştığında olgun ve rahat bir sohbet yürüt",
+  "functions": [
+   "küçük sohbet",
+   "duygu kontrolü",
+   "sınır koyma"
+  ],
+  "twist": "Olay yok; eski sevgili samimi ve rahat",
+  "twistType": "none",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-SOC-033-C1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Eski sevgiliyle karşılaşmak",
+  "userRole": "Kişi",
+  "aiRole": "Eski sevgili",
+  "goal": "Bir kafede eski sevgilinle karşılaştığında olgun ve rahat bir sohbet yürüt",
+  "functions": [
+   "küçük sohbet",
+   "duygu kontrolü",
+   "sınır koyma"
+  ],
+  "twist": "Eski sevgili ilişkinin bitişinden dolayı özür dilemek ister ve duygusallaşır",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "duygulu",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-033-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Eski sevgiliyle karşılaşmak",
+  "userRole": "Kişi",
+  "aiRole": "Eski sevgili",
+  "goal": "Bir kafede eski sevgilinle karşılaştığında olgun ve rahat bir sohbet yürüt",
+  "functions": [
+   "küçük sohbet",
+   "duygu kontrolü",
+   "sınır koyma"
+  ],
+  "twist": "Eski sevgili tekrar görüşmeyi önerir; şu anki partnerini düşünerek net bir cevap vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "flörtöz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-034-B2-a",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın iş fikrine yatırım istemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Girişimci arkadaş",
+  "goal": "Arkadaşının iş fikrine yatırım isteğine dostluğu bozmadan cevap ver",
+  "functions": [
+   "soru sorma",
+   "değerlendirme",
+   "reddetme"
+  ],
+  "twist": "Arkadaş iş planını sorduğunda \"It's all in my head for now\" der",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-034-C1-b",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın iş fikrine yatırım istemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Girişimci arkadaş",
+  "goal": "Arkadaşının iş fikrine yatırım isteğine dostluğu bozmadan cevap ver",
+  "functions": [
+   "soru sorma",
+   "değerlendirme",
+   "reddetme"
+  ],
+  "twist": "Arkadaş reddetmeni dostluğuna güvenmemek olarak yorumlar",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "alıngan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-SOC-034-C1-c",
+  "modality": "speaking",
+  "domain": "social",
+  "situation": "Arkadaşın iş fikrine yatırım istemesi",
+  "userRole": "Arkadaş",
+  "aiRole": "Girişimci arkadaş",
+  "goal": "Arkadaşının iş fikrine yatırım isteğine dostluğu bozmadan cevap ver",
+  "functions": [
+   "soru sorma",
+   "değerlendirme",
+   "reddetme"
+  ],
+  "twist": "Arkadaş küçük bir miktar ve ortaklık payı teklif eder; hem riskleri hem dostluğu düşünerek pazarlık etmen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ikna edici",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]

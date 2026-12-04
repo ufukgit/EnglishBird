@@ -1,0 +1,124 @@
+# Konuşma senaryoları — genişletme 10: social
+# Biçim için content/EXPANSION.md
+
+## social
+= Dil değişim buluşmasında tanışmak | Katılımcı | Türkçe öğrenen yerel biri | Kendini tanıt, neden İngilizce öğrendiğini anlat ve onun hikâyesini sor | tanışma, soru sorma, küçük sohbet
+- none | A1 | quick | Olay yok; kişi yavaş konuşur | slow | heyecanlı | en-GB
+- misunderstanding | A2 | quick | Kişi Türkçe bir kelimeyi yanlış anlamında kullanır ve ikiniz de güleriniz | normal | şakacı | en-US
+- topic-drift | B1 | deep | Kişi sürekli Türkiye'deki tatilini anlatır; sohbeti İngilizce pratiğe çevirmen gerekir | normal | coşkulu | en-AU
+= Parkta köpek sahibiyle sohbet | Parkta yürüyen biri | Köpeğini gezdiren yerel biri | Köpeği sev ve kısa bir sohbet başlat | küçük sohbet, soru sorma, iltifat
+- none | A1 | quick | Olay yok; sahip köpeğin adını söyler | slow | neşeli | en-AU
+- misunderstanding | A2 | quick | Sahip köpeğin "a rescue" olduğunu söyler; ne demek olduğunu sorman gerekir | normal | sıcak | en-GB
+- unexpected-request | B1 | quick | Sahip tuvalete gitmek için köpeğini beş dakika tutmanı rica eder | normal | aceleci | en-US
+= Arkadaşın doğum gününü kutlamak | Arkadaş | Doğum günü olan arkadaş | Doğum gününü kutla ve hediyeni ver | kutlama, iltifat, küçük sohbet
+- none | A1 | quick | Olay yok; arkadaş çok sevinir | slow | mutlu | en-US
+- your-mistake | A2 | quick | Arkadaşının yaşını yanlış söylersin | normal | şakacı | en-US
+- emotion | B1 | quick | Arkadaş yaşlandığı için biraz hüzünlüdür ve otuzuna girdiği için dertlenir | slow | hüzünlü | en-GB
+= Arkadaşa iltifat etmek | Arkadaş | Yeni saç kesimi yaptırmış arkadaş | Arkadaşının yeni saçını öv ve nerede kestirdiğini sor | iltifat, soru sorma, küçük sohbet
+- none | A1 | quick | Olay yok; arkadaş teşekkür eder | slow | neşeli | en-AU
+- cultural-trap | A2 | quick | Arkadaş iltifatı kabul etmek yerine kendini küçümser ("Oh, it's a mess") | normal | alçakgönüllü | en-GB
+- emotion | B1 | quick | Arkadaş saçını beğenmediğini ve çok kısa kesildiğini söyler; onu rahatlatman gerekir | normal | üzgün | en-US
+= Arkadaşı sinemaya davet etmek | Arkadaş | Arkadaş | Cumartesi için sinema planı yap, film ve saati kararlaştır | davet, öneri, plan yapma
+- none | A1 | quick | Olay yok; arkadaş kabul eder | slow | neşeli | en-US
+- plan-breaks | A2 | quick | Seçtiğiniz seans dolu; başka saat ya da film seçmeniz gerekir | normal | rahat | en-US
+- vague-answer | B1 | quick | Arkadaş "Maybe, I'll let you know" der; net bir cevap almak istiyorsun | normal | kararsız | en-GB
+= Yeni tanıştığın biriyle numara alışverişi | Yeni tanışan kişi | Sohbet ettiğin yeni tanıdık | Tekrar görüşmek için numaranızı paylaşın | öneri, rica, sayı
+- none | A1 | quick | Olay yok; kişi numarasını söyler | slow | samimi | en-AU
+- misunderstanding | A2 | quick | Kişi numarayı hızlı söyler ve sen iki rakamı karıştırırsın | fast | neşeli | en-AU
+- cultural-trap | B1 | quick | Kişi numara yerine Instagram hesabını vermeyi tercih eder; bunun reddetme olup olmadığını anlaman gerekir | normal | belirsiz | en-US
+= Hediye için teşekkür etmek | Hediye alan kişi | Hediye veren arkadaş | Hediyeni aç, teşekkür et ve beğendiğini göster | teşekkür, iltifat, duygu ifade etme
+- none | A1 | quick | Olay yok; hediye bir kitap | slow | heyecanlı | en-GB
+- your-mistake | A2 | quick | Hediye zaten sende olan bir şey; bunu belli etmeden teşekkür etmen gerekir | normal | beklentili | en-US
+- emotion | B1 | quick | Arkadaş hediyeyi kendi eliyle yaptığını söyler ve çok emek vermiş | slow | duygulu | en-AU
+= Arkadaşının ailesiyle tanışmak | Misafir | Arkadaşının annesi | Arkadaşının ailesine kendini tanıt ve nezaketle sohbet et | tanışma, nezaket, küçük sohbet
+- none | A1 | quick | Olay yok; anne seni sıcak karşılar | slow | sıcak | en-GB
+- topic-drift | A2 | quick | Anne Türkiye hakkında ilginç sorular sormaya başlar | normal | meraklı | en-GB
+- cultural-trap | B1 | quick | Anne seni "love" ve "darling" diye çağırır; bunun yakınlık değil bölgesel bir alışkanlık olduğunu anlaman gerekir | normal | samimi | en-GB
+= Kitap kulübüne ilk kez katılmak | Yeni üye | Kitap kulübü düzenleyicisi | Kendini tanıt ve okuduğun kitap hakkında kısa bir fikir söyle | tanışma, fikir bildirme, soru sorma
+- none | A1 | quick | Olay yok; düzenleyici seni grupla tanıştırır | slow | nazik | en-US
+- your-mistake | A2 | quick | Kitabın sadece yarısını okuduğunu itiraf etmen gerekir | normal | anlayışlı | en-US
+- unexpected-request | B1 | deep | Düzenleyici bir sonraki ay için kitap önermeni ister | normal | heyecanlı | en-AU
+= Arkadaştan borç para istemek | Arkadaş | Yakın arkadaş | Kira için kısa süreli borç iste ve ne zaman geri ödeyeceğini söyle | rica, açıklama, söz verme
+- none | A2 | quick | Olay yok; arkadaş yardım eder | normal | anlayışlı | en-US
+- saying-no | B1 | deep | Arkadaş arkadaşlara borç vermeme kuralı olduğunu söyler | normal | kararlı | en-GB
+- grey-area | B2 | deep | Arkadaş borç verir ama faiz gibi bir "small extra" ister | normal | pazarlıkçı | en-AU
+= Arkadaştan borcunu geri istemek | Arkadaş | Borcunu ödemeyen arkadaş | Üç ay önce verdiğin parayı kibarca geri iste | hatırlatma, ısrar, nezaket
+- none | A2 | quick | Olay yok; arkadaş unuttuğunu söyleyip özür diler | normal | mahcup | en-US
+- vague-answer | B1 | deep | Arkadaş "Soon, I promise" der ama tarih vermez | normal | kaçamak | en-GB
+- emotion | B2 | deep | Arkadaş zor durumda olduğunu söyleyip sana parayı istediğin için bencil olduğunu ima eder | normal | alıngan | en-US
+= Sürpriz parti planlamak | Arkadaş | Ortak arkadaş | Ortak arkadaşınız için sürpriz parti planla: yer, misafirler, görev dağılımı | planlama, öneri, görev dağıtma
+- none | A2 | quick | Olay yok; arkadaş fikirleri sever | normal | heyecanlı | en-US
+- plan-breaks | B1 | deep | Sürpriz yapılacak kişinin o hafta sonu şehir dışında olduğunu öğrenirsiniz | normal | panik | en-GB
+- difficult-person | B2 | deep | Arkadaş her şeyi kendi kontrol etmek ister ve önerilerini reddeder | fast | baskın | en-AU
+= İlk buluşma | Buluşmaya gelen kişi | Uygulamadan tanıştığın kişi | Doğal bir sohbet kur, kendini anlat ve karşındakini tanı | küçük sohbet, soru sorma, kendini anlatma
+- none | A2 | quick | Olay yok; kişi rahat ve konuşkan | normal | neşeli | en-GB
+- topic-drift | B1 | deep | Kişi sürekli eski sevgilisinden bahseder | normal | dağınık | en-US
+- grey-area | B2 | deep | Kişi hesabı tamamen sana bırakmak ister gibi davranır; nasıl idare edeceğine karar vermen gerekir | normal | belirsiz | en-AU
+= Yanlış anlaşılan şaka | Arkadaş | Şakana kırılan arkadaş | Şakanın kötü niyetli olmadığını anlat ve özür dile | açıklama, özür, uzlaşma
+- misunderstanding | A2 | quick | Arkadaş şakanı ciddi bir eleştiri sanır | normal | kırgın | en-GB
+- cultural-trap | B1 | deep | Türkiye'de normal olan bir şaka burada kabalık olarak algılanır | normal | şaşkın | en-US
+- emotion | B2 | deep | Arkadaş bu konuda zaten hassas olduğunu ve şakanın yarasına dokunduğunu söyler | slow | kırılgan | en-AU
+= Sohbet eden bir gruba katılmak | Partideki misafir | Gruptaki en konuşkan kişi | Sohbet eden bir gruba doğal şekilde katıl ve konuya dahil ol | sohbete katılma, soru sorma, fikir bildirme
+- none | A2 | quick | Olay yok; grup seni hemen dahil eder | normal | sıcak | en-US
+- topic-drift | B1 | quick | Grup senin bilmediğin bir TV dizisini konuşuyor | fast | coşkulu | en-GB
+- cultural-trap | B2 | deep | Grup ironik ve alaycı bir dille konuşuyor; söylediklerinin ciddi olup olmadığını anlaman gerekir | fast | alaycı | en-GB
+= Arkadaşın yeni işini kutlamak | Arkadaş | Yeni işe girmiş arkadaş | Arkadaşını tebrik et ve yeni işini sor | kutlama, soru sorma, ilgi gösterme
+- none | A2 | quick | Olay yok; arkadaş heyecanla anlatır | normal | mutlu | en-US
+- emotion | B1 | deep | Arkadaş işi aldığı için sevinçli ama senin başvurup alamadığın iş olduğunu biliyor ve mahcup | slow | mahcup | en-GB
+- topic-drift | B2 | deep | Arkadaş maaşından ve lüks planlarından sürekli bahsederek seni rahatsız eder | normal | övüngen | en-AU
+= Düğünde gelin ve damadı tebrik etmek | Davetli | Damat | Damadı tebrik et, güzel bir dilek söyle ve kısa sohbet et | tebrik, dilek, küçük sohbet
+- none | A2 | quick | Olay yok; damat teşekkür eder | normal | mutlu | en-GB
+- interruption | B1 | quick | Sen konuşurken fotoğrafçı damadı çağırır ve sözün yarıda kalır | fast | telaşlı | en-GB
+- unexpected-request | B2 | deep | Damat son anda masada kısa bir konuşma yapmanı rica eder | normal | heyecanlı | en-AU
+= Arkadaşa ilişki tavsiyesi vermek | Arkadaş | Sevgilisiyle sorun yaşayan arkadaş | Arkadaşını dinle ve yargılamadan tavsiye ver | dinleme, empati, tavsiye
+- none | A2 | quick | Olay yok; arkadaş sadece dertleşmek istiyor | normal | üzgün | en-US
+- grey-area | B1 | deep | Arkadaş sevgilisinin telefonunu karıştırmak istediğini söyler ve fikrini sorar | normal | şüpheci | en-GB
+- vague-answer | B2 | deep | Arkadaş ne istediğini net söylemiyor; sorularla anlaman gerekir | slow | karmaşık | en-AU
+= Davete geç kalmak | Davetli | Ev sahibi arkadaş | Yemeğe bir saat geç kalacağını haber ver ve özür dile | özür, açıklama, plan değişikliği
+- none | A2 | quick | Olay yok; arkadaş anlayışla karşılar | normal | anlayışlı | en-US
+- emotion | B1 | quick | Arkadaş yemeğin soğuyacağını ve herkesin seni beklediğini söyler | normal | kırgın | en-GB
+- cultural-trap | B2 | deep | Arkadaş "No worries at all!" der ama ses tonundan kırıldığı anlaşılıyor | normal | pasif agresif | en-GB
+= Taziyelerde bulunmak | Arkadaş | Babasını kaybetmiş arkadaş | Arkadaşına taziyelerini ilet ve destek teklif et | taziye, empati, destek teklif etme
+- emotion | B1 | deep | Arkadaş ağlamaya başlar ve ne diyeceğini bilemezsin | slow | yıkılmış | en-US
+- cultural-trap | B2 | deep | Arkadaş cenaze hakkında Türkiye'den çok farklı gelenekleri anlatır; uygun tepki vermen gerekir | slow | sakin | en-GB
+- topic-drift | C1 | deep | Arkadaş acısından kaçmak için sürekli başka konulardan bahseder; onu zorlamadan yanında olduğunu hissettirmen gerekir | normal | kaçınan | en-AU
+= Ayrılık konuşması | Sevgili | Ayrılmak istediğin sevgili | İlişkiyi bitirmek istediğini saygılı ve net şekilde anlat | zor haber verme, açıklama, sınır koyma
+- emotion | B1 | deep | Sevgili ağlar ve neden olduğunu anlamaz | slow | yıkılmış | en-US
+- difficult-person | B2 | deep | Sevgili seni suçlar ve geçmişteki hataları sayar | fast | öfkeli | en-GB
+- grey-area | C1 | deep | Sevgili "Let's just take a break" der; ara mı ayrılık mı olduğunu netleştirmen gerekir | normal | pazarlıkçı | en-AU
+= Arkadaşlıktaki kırgınlığı konuşmak | Arkadaş | Seni uzun süredir aramayan arkadaş | Arkadaşınla aranızdaki soğukluğu dürüstçe konuş | duygu ifade etme, açıklama, uzlaşma
+- misunderstanding | B1 | deep | Arkadaş senin ona kırgın olduğunu sanıyormuş; ikiniz de yanlış anlamışsınız | normal | şaşkın | en-GB
+- topic-drift | B2 | deep | Arkadaş konuyu değiştirip yüzeysel şeylerden bahseder | normal | kaçınan | en-US
+- emotion | C1 | deep | Arkadaş zor bir dönemden geçtiğini ve kimseye söyleyemediğini itiraf eder | slow | kırılgan | en-AU
+= Ağzından bir sır kaçırmak | Arkadaş | Sırrı sana emanet etmiş arkadaş | Sırrı yanlışlıkla başkasına söylediğini itiraf et ve özür dile | itiraf, özür, güveni yeniden kurma
+- your-mistake | B1 | deep | Arkadaş bunu başka birinden duymuş ve senden duymayı bekliyormuş | normal | kırgın | en-US
+- emotion | B2 | deep | Arkadaş sana bir daha güvenemeyeceğini söyler | slow | hayal kırıklığına uğramış | en-GB
+- grey-area | C1 | deep | Sırrı söylemenin aslında arkadaşını korumak için olduğunu düşünüyorsun; bunu açıklarken savunmacı olmaman gerekir | normal | öfkeli | en-AU
+= Partnerin ailesiyle siyaset konuşmak | Misafir | Partnerinin babası | Hassas bir siyasi tartışmada saygıyı koruyarak fikrini söyle ya da konuyu yönlendir | fikir bildirme, nezaket, konuyu değiştirme
+- topic-drift | B1 | deep | Baba göçmenlik hakkında konuşmaya başlar ve fikrini sorar | normal | fikirli | en-GB
+- difficult-person | B2 | deep | Baba Türkiye hakkında önyargılı yorumlar yapar | normal | kibirli | en-US
+- grey-area | C1 | deep | Partnerin masanın altından sana susmanı işaret ediyor; hem kendine hem ilişkine saygılı bir yol bulman gerekir | normal | tartışmacı | en-GB
+= Arkadaşın evliliğine dair fikir sorması | Arkadaş | Nişanlı arkadaş | Arkadaşının evlilik kararı hakkında dürüst ama nazik fikir ver | fikir bildirme, empati, nezaket
+- vague-answer | B1 | deep | Arkadaş fikrini sorar ama aslında sadece onay bekliyor | normal | heyecanlı | en-US
+- grey-area | B2 | deep | Nişanlının arkadaşına kötü davrandığını gördün; söyleyip söylememeye karar vermen gerekir | slow | tedirgin | en-GB
+- emotion | C1 | deep | Arkadaş sözlerine çok kırılır ve "I thought you'd be happy for me" der | normal | kırgın | en-AU
+= Grup tatilinde para anlaşmazlığı | Grup üyesi | Grubun organizatörü | Tatil masraflarının nasıl bölüşüleceğini konuş | pazarlık, itiraz, uzlaşma
+- grey-area | B1 | deep | Organizatör pahalı villa ve aktiviteleri herkesin ödemesini istiyor ama sen katılmıyorsun | normal | heyecanlı | en-GB
+- difficult-person | B2 | deep | Organizatör itirazını "Don't be so stingy" diyerek küçümser | fast | baskın | en-US
+- topic-drift | C1 | deep | Tartışma geçmiş tatillerdeki eski kırgınlıklara döner; bugünkü soruna odaklanman gerekir | fast | gergin | en-AU
+= Arkadaşa sağlık endişeni dile getirmek | Arkadaş | Çok içki içmeye başlayan arkadaş | Arkadaşına endişeni yargılamadan anlat | endişe ifade etme, empati, destek
+- emotion | B1 | deep | Arkadaş savunmaya geçer ve "I'm fine, I just like a drink" der | normal | savunmacı | en-GB
+- difficult-person | B2 | deep | Arkadaş sana kendi hatalarını hatırlatarak karşılık verir | fast | öfkeli | en-US
+- grey-area | C1 | deep | Arkadaş sorunun olduğunu kabul eder ama ailesine söylememeni ister; ne yapacağına karar vermen gerekir | slow | kırılgan | en-AU
+= Sağdıç olarak düğün konuşması | Sağdıç | Damat | Konuşma öncesi damatla neyi anlatıp neyi anlatmayacağını kararlaştır | planlama, öneri, uzlaşma
+- unexpected-request | B2 | deep | Damat konuşmayı kısaltmanı ve sevdiğin bir hikâyeyi çıkarmanı ister | normal | gergin | en-GB
+- grey-area | C1 | deep | Damat eski sevgilisiyle ilgili komik bir hikâyeyi anlatmanı ister ama gelinin ailesi muhafazakâr | normal | rahat | en-GB
+- emotion | C1 | deep | Damat düğün öncesi korktuğunu ve emin olmadığını itiraf eder | slow | panik içinde | en-AU
+= Eski sevgiliyle karşılaşmak | Kişi | Eski sevgili | Bir kafede eski sevgilinle karşılaştığında olgun ve rahat bir sohbet yürüt | küçük sohbet, duygu kontrolü, sınır koyma
+- none | B2 | quick | Olay yok; eski sevgili samimi ve rahat | normal | rahat | en-US
+- emotion | C1 | deep | Eski sevgili ilişkinin bitişinden dolayı özür dilemek ister ve duygusallaşır | slow | duygulu | en-GB
+- grey-area | C1 | deep | Eski sevgili tekrar görüşmeyi önerir; şu anki partnerini düşünerek net bir cevap vermen gerekir | normal | flörtöz | en-AU
+= Arkadaşın iş fikrine yatırım istemesi | Arkadaş | Girişimci arkadaş | Arkadaşının iş fikrine yatırım isteğine dostluğu bozmadan cevap ver | soru sorma, değerlendirme, reddetme
+- vague-answer | B2 | deep | Arkadaş iş planını sorduğunda "It's all in my head for now" der | normal | heyecanlı | en-US
+- saying-no | C1 | deep | Arkadaş reddetmeni dostluğuna güvenmemek olarak yorumlar | normal | alıngan | en-GB
+- grey-area | C1 | deep | Arkadaş küçük bir miktar ve ortaklık payı teklif eder; hem riskleri hem dostluğu düşünerek pazarlık etmen gerekir | fast | ikna edici | en-AU
