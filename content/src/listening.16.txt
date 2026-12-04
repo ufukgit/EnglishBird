@@ -1,0 +1,826 @@
+## opinion
+
+@ A1 | dialogue | Çay mı kahve mi | Kim neyi seviyor? | en-GB | slow | cafe
+A: Do you like tea or coffee?
+B: I love coffee. I drink three cups a day!
+A: Three? I only drink tea.
+B: Tea is nice too, but coffee is better.
+? B ne seviyor? | Kahve | Çay | Su
+? Günde kaç fincan? | Üç | Bir | İki
+! 2
+
+@ A1 | dialogue | Deniz mi dağ mı | Tatilde nereyi seviyorlar? | en-US | slow | none
+A: Do you like the sea or the mountains?
+B: The sea. I love swimming.
+A: I like the mountains. It's quiet there.
+B: Maybe we can go to both!
+? B neden denizi seviyor? | Yüzmeyi seviyor | Sıcak | Balık
+? A neden dağı seviyor? | Sessiz | Soğuk | Ucuz
+! 2
+
+@ A1 | dialogue | En sevilen renk | Hangi renk? | en-AU | slow | none
+A: What's your favourite colour?
+B: Green. Like the trees.
+A: My favourite colour is blue.
+B: Blue is nice. Like the sky.
+? B'nin sevdiği renk? | Yeşil | Mavi | Kırmızı
+? A'nın sevdiği renk? | Mavi | Yeşil | Sarı
+! 2
+
+@ A1 | dialogue | Sabah mı akşam mı | Ne zaman çalışmayı seviyor? | en-IN | slow | none
+A: Do you like mornings?
+B: No! I'm very tired in the morning. I like the evening.
+A: I love mornings. I get up at six.
+B: Six? That's very early!
+? B ne zaman enerjik? | Akşam | Sabah | Öğlen
+? A kaçta kalkıyor? | 6 | 7 | 8
+! 2
+
+@ A1 | dialogue | Otobüs mü bisiklet mi | İşe nasıl gidiyor? | en-GB | slow | street
+A: How do you go to work?
+B: By bike. It's good exercise.
+A: I go by bus. It's too far for a bike.
+B: How far is it?
+A: Fifteen kilometres.
+? B nasıl gidiyor? | Bisikletle | Otobüsle | Yürüyerek
+? Mesafe? | 15 km | 50 km | 5 km
+! 2
+
+@ A1 | dialogue | Pizza mı burger mi | Ne yemek istiyorlar? | en-US | slow | none
+A: Pizza or burgers tonight?
+B: Pizza! I don't like burgers.
+A: Okay. Cheese or vegetable?
+B: Vegetable, please.
+? B neyi sevmiyor? | Burger | Pizza | Sebze
+? Hangi pizza? | Sebzeli | Peynirli | Etli
+! 1
+
+@ A1 | dialogue | En sevdiği mevsim | Hangi mevsim? | en-AU | slow | none
+A: What's your favourite season?
+B: Autumn. I love the colours of the leaves.
+A: Not summer?
+B: No. Summer is too hot for me.
+? En sevdiği mevsim? | Sonbahar | Yaz | İlkbahar
+? Yazı neden sevmiyor? | Çok sıcak | Çok kalabalık | Yağmurlu
+! 2
+
+@ A1 | dialogue | Şehrini sevmek | Şehir hakkında ne düşünüyor? | en-IN | slow | none
+A: Do you like your city?
+B: Yes, I love it. The food is great and people are friendly.
+A: Is it big?
+B: Very big. And very busy!
+? Neyi seviyor? | Yemek ve insanlar | Hava | Parklar
+? Şehir nasıl? | Büyük ve kalabalık | Küçük ve sakin | Pahalı
+! 2
+
+@ A1 | dialogue | Kitap mı telefon mu | Akşam ne yapıyor? | en-GB | slow | none
+A: What do you do in the evening?
+B: I read a book. I don't like phones at night.
+A: Why not?
+B: I can't sleep after.
+? Akşam ne yapıyor? | Kitap okuyor | Telefona bakıyor | TV izliyor
+? Telefonun sorunu? | Sonra uyuyamıyor | Pahalı | Gözleri ağrıyor
+! 2
+
+@ A1 | dialogue | Kalabalık mı sakin mi | Hangi restoranı seviyor? | en-US | slow | cafe
+A: Do you like this restaurant?
+B: The food is good, but it's very noisy.
+A: I like it. I like busy places.
+B: I like quiet places.
+? B neyi sevmiyor? | Gürültüyü | Yemeği | Fiyatı
+? A neyi seviyor? | Kalabalık yerleri | Sakin yerleri | Evde yemek
+! 2
+
+@ A1 | dialogue | Spor sevmek | Hangi sporu seviyor? | en-AU | slow | none
+A: Do you like sport?
+B: I love tennis. I play every Sunday.
+A: I don't play sport. I like watching football on TV.
+B: That's not sport!
+? B hangi sporu yapıyor? | Tenis | Futbol | Yüzme
+? Ne zaman oynuyor? | Her pazar | Her cumartesi | Her gün
+! 2
+
+@ A1 | dialogue | Yağmur sevmek | Hava hakkında ne düşünüyor? | en-GB | slow | street
+A: It's raining again!
+B: I like rain. It's good for the garden.
+A: I don't. I want sun!
+B: Maybe tomorrow.
+? B neden yağmuru seviyor? | Bahçe için iyi | Serin | Sessiz
+? A ne istiyor? | Güneş | Kar | Rüzgâr
+! 2
+
+@ A2 | dialogue | Evcil hayvan beslemek | Neden istemiyor? | en-US | normal | none
+A: I think we should get a dog. The kids would love it.
+B: I'm not sure. Who's going to walk it every day?
+A: The kids promised.
+B: They promised to tidy their rooms too!
+? Kim köpek istiyor? | A | B | Komşu
+? B'nin endişesi? | Kim gezdirecek | Pahalı | Alerji
+! 2
+
+@ A2 | dialogue | Okul üniforması | Ne düşünüyorlar? | en-GB | normal | none
+A: I think school uniforms are a good idea. Everyone looks the same.
+B(en-IN): But children can't show their personality.
+A: Maybe, but parents don't have to buy expensive clothes.
+B(en-IN): That's true. I didn't think of that.
+? A neden destekliyor? | Herkes aynı görünür, para tasarrufu | Güzel | Sıcak
+? B'nin itirazı? | Kişilik gösterilemez | Pahalı | Rahatsız
+! 3
+
+@ A2 | dialogue | Hafta sonu planı | Nerede anlaşıyorlar? | en-AU | normal | none
+A: Let's stay at home this weekend. I'm so tired.
+B: But the weather's going to be beautiful!
+A: Okay. A walk on Saturday, and we stay home on Sunday?
+B: Perfect.
+? A neden evde kalmak istiyor? | Çok yorgun | Hasta | Yağmur
+? Anlaşma? | Cumartesi yürüyüş, pazar ev | Hep evde | Hep dışarıda
+! 3
+
+@ A2 | dialogue | Ekran süresi | Çocuklar için ne düşünüyorlar? | en-IN | normal | none
+A: My son plays computer games for four hours a day.
+B(en-US): That's a lot. I give my daughter one hour.
+A: Only one hour? Is she okay with that?
+B(en-US): No! But she reads more now.
+? Oğul günde kaç saat oynuyor? | Dört | Bir | İki
+? Kızın değişimi? | Daha çok okuyor | Daha çok uyuyor | Spor yapıyor
+! 2
+
+@ A2 | dialogue | Toplu taşıma | Ne düşünüyorlar? | en-US | normal | station
+A: The buses in this city are terrible. They're always late.
+B: I think the trains are better. They're quick and clean.
+A: But they're more expensive.
+B: Yes, but I save time.
+? Otobüslerin sorunu? | Hep geç kalıyor | Kirli | Pahalı
+? Trenlerin dezavantajı? | Daha pahalı | Yavaş | Kalabalık
+! 2
+
+@ A2 | dialogue | Kahvaltı önemli mi? | Görüşleri ne? | en-GB | normal | none
+A: I never eat breakfast. I'm not hungry in the morning.
+B: Really? I can't work without breakfast.
+A: I just have a coffee and eat at twelve.
+B: I'd be so hungry by then!
+? A kahvaltıda ne yapıyor? | Sadece kahve içiyor | Yumurta yiyor | Hiçbir şey içmiyor
+? A ne zaman yiyor? | 12'de | 10'da | 2'de
+! 3
+
+@ A2 | dialogue | Tatil tipi | Hangi tatili seviyorlar? | en-AU | normal | none
+A: I like relaxing holidays. A beach, a book, nothing else.
+B: That's boring for me. I like to see museums and walk around cities.
+A: You come back more tired than before!
+B: Maybe, but I come back with lots of stories.
+? A nasıl tatil sever? | Dinlendirici, plajda | Şehir turu | Kamp
+? B'nin cevabı? | Çok hikâyeyle döner | Daha dinlenmiş döner | Para biriktirir
+! 1
+
+@ A2 | dialogue | Yemek yapmak | Kim yemek yapmayı seviyor? | en-IN | normal | none
+A: Do you enjoy cooking?
+B(en-GB): Not really. I cook because I have to.
+A: I love it. It helps me relax after work.
+B(en-GB): Then you can cook for me!
+? B neden yemek yapıyor? | Zorunda olduğu için | Seviyor | İşi
+? A için yemek yapmak? | Rahatlatıcı | Sıkıcı | Zor
+! 3
+
+@ A2 | dialogue | Erken yatmak | Kim haklı? | en-US | normal | none
+A: You should go to bed earlier. You're always tired.
+B: I know, but the evening is my only free time.
+A: Then maybe get up earlier and have free time in the morning?
+B: No way. I'm not a morning person.
+? B neden geç yatıyor? | Akşam tek boş zamanı | İş | Uyuyamıyor
+? A'nın önerisi? | Erken kalkmak | Kahve | İlaç
+! 2
+
+@ A2 | dialogue | Hediye mi para mı | Ne tercih ediyorlar? | en-GB | normal | none
+A: For my birthday, I prefer money. Then I can buy what I want.
+B: I think money is a bit boring. A present shows you thought about the person.
+A: But what if I don't like the present?
+B: Then you smile and say thank you!
+? A ne tercih ediyor? | Para | Hediye | Çiçek
+? B'ye göre hediye neyi gösterir? | Kişiyi düşündüğünü | Zenginliği | Hiçbir şey
+! 2
+
+@ A2 | dialogue | Yeni bina | Ne düşünüyorlar? | en-AU | normal | street
+A: What do you think of the new shopping centre?
+B: I don't like it. It's too big and ugly.
+A: But we needed more shops here.
+B: Maybe. But they cut down the old park for it.
+? B neden sevmiyor? | Çok büyük ve çirkin | Pahalı | Uzak
+? Ne kaybedilmiş? | Eski park | Okul | Kütüphane
+! 4
+
+@ A2 | dialogue | Şehirde araba | Araba gerekli mi? | en-IN | normal | none
+A: I want to sell my car. I hardly use it.
+B(en-AU): Really? How do you go shopping?
+A: I walk to the supermarket. For big things, I order online.
+B(en-AU): That's a good idea. And you'll save a lot of money.
+? Neden satmak istiyor? | Neredeyse hiç kullanmıyor | Bozuk | Eski
+? Büyük alışveriş için? | İnternetten sipariş | Taksi | Arkadaşın arabası
+! 3
+
+@ A2 | dialogue | Tek başına seyahat | Ne düşünüyorlar? | en-US | normal | none
+A: I'm going to Japan alone next month.
+B: Alone? Aren't you scared?
+A: No, I think it's exciting. I can do what I want.
+B: I'd feel lonely. I like travelling with friends.
+? Nereye gidiyor? | Japonya | Çin | Kore
+? B'nin hissi? | Yalnız hisseder | Heyecanlanır | Korkmaz
+! 3
+
+@ A2 | dialogue | Müzik zevki | Kim neyi dinliyor? | en-GB | normal | none
+A: What kind of music do you like?
+B: Mostly jazz. My dad always played it at home.
+A: I like pop. Jazz is a bit slow for me.
+B: Try it again. It gets better!
+? B ne dinliyor? | Caz | Pop | Rock
+? Neden caz? | Babası evde çalardı | Okulda öğrendi | Arkadaşı
+! 2
+
+@ A2 | dialogue | Ev mi apartman mı | Nerede yaşamak istiyorlar? | en-AU | normal | none
+A: When I'm older, I want a house with a big garden.
+B: I prefer a flat in the city centre. Everything is near.
+A: But it's so noisy!
+B: I like the noise. It's never boring.
+? A ne istiyor? | Bahçeli ev | Merkezde daire | Köy evi
+? B neden daire istiyor? | Her şey yakın | Ucuz | Güvenli
+! 2
+
+@ A2 | dialogue | Sosyal medya | Kim ne düşünüyor? | en-IN | normal | none
+A: I deleted all my social media last month.
+B(en-US): Wow! Do you miss it?
+A: At first, yes. Now I feel calmer, and I sleep better.
+B(en-US): Maybe I should try. I spend hours on it.
+? Ne zaman silmiş? | Geçen ay | Geçen yıl | Geçen hafta
+? Şimdi nasıl? | Daha sakin, daha iyi uyuyor | Yalnız | Sıkılıyor
+! 3
+
+@ A2 | voicemail | Radyo yorumu | Arayan ne düşünüyor? | en-US | normal | none
+A: Hi, this is Mark from Denver, calling about the new bike lanes.
+A: I think they're great. I cycle to work now, and it's much safer.
+A: But please, put some on the north side of the city too!
+? Arayan ne düşünüyor? | Bisiklet yolları harika | Gereksiz | Tehlikeli
+? İsteği? | Şehrin kuzeyine de | Daha geniş | Kaldırılması
+! 2
+
+@ A2 | dialogue | Ödev çok mu? | Ne düşünüyorlar? | en-GB | normal | none
+A: My daughter has two hours of homework every night. She's only ten!
+B: That's too much. My son gets thirty minutes.
+A: She has no time to play.
+B: Maybe talk to her teacher?
+? Kızın ödevi? | Her gece iki saat | Otuz dakika | Bir saat
+? Kız kaç yaşında? | 10 | 12 | 8
+! 1
+
+@ A2 | dialogue | Fast food | Görüşleri ne? | en-US | normal | none
+A: I try not to eat fast food. It's not very healthy.
+B: Me too, but sometimes I'm busy and it's quick.
+A: I cook a lot on Sunday and eat it all week.
+B: That's clever. I should do that.
+? A'nın yöntemi? | Pazar çok pişirip hafta boyu yemek | Hep dışarıda | Sadece salata
+? B neden fast food yiyor? | Meşgul ve hızlı | Lezzetli | Ucuz
+! 3
+
+@ A2 | dialogue | Kütüphane mi ev mi | Nerede çalışıyorlar? | en-AU | normal | none
+A: I can't study at home. My brothers are too loud.
+B: I always go to the library. It's quiet and free.
+A: What time does it close?
+B: Eight in the evening, and it's open on Saturdays too.
+? A'nın sorunu? | Kardeşleri gürültülü | Bilgisayar yok | İnternet yok
+? Kütüphane ne zaman kapanıyor? | Akşam 8 | Akşam 6 | Akşam 10
+! 2
+
+@ B1 | discussion | Çocuklara telefon | Hangi yaşta? | en-US | normal | none
+A: My son's nine, and he says everyone in his class has a smartphone.
+B(en-GB): That's probably an exaggeration. But I understand the pressure.
+A: I'm thinking about a simple phone, just for calls and messages.
+B(en-GB): That sounds sensible. He can stay in touch, but without social media and games.
+? Oğul kaç yaşında? | 9 | 10 | 12
+? A'nın planı? | Sadece arama ve mesajlı basit telefon | Akıllı telefon | Hiç telefon
+! 3
+
+@ B1 | discussion | Çalışırken müzik | Faydalı mı? | en-AU | normal | office
+A: I can't concentrate without music. It blocks out the office noise.
+B: I'm the opposite. If there are lyrics, I start listening instead of working.
+A: Try music without words. Classical, or film soundtracks.
+B: Maybe. Or I just use earplugs.
+? A neden müzik dinliyor? | Ofis gürültüsünü engellemek | Eğlenmek | Uyanık kalmak
+? A'nın önerisi? | Sözsüz müzik | Daha yüksek ses | Radyo
+! 3
+
+@ B1 | voicemail | Radyo programına arama | Arayanın görüşü ne? | en-GB | normal | none
+A: Hello, it's Brenda from Leeds. I'm calling about the plan to close the town library.
+A: I think it's a terrible idea. For many older people like me, it's the only place we meet others.
+A: And not everyone has internet at home. Please keep it open.
+? Ne kapanacak? | Kütüphane | Postane | Park
+? Neden karşı? | Yaşlıların buluşma yeri, herkesin interneti yok | Kitaplar ucuz | Yakın
+! 2
+
+@ B1 | discussion | Turistik yerler | Kalabalık mı, otantik mi? | en-IN | normal | none
+A: When I travel, I avoid the famous places. They're always full of tourists.
+B(en-US): But they're famous for a reason! You can't go to Paris and not see the Eiffel Tower.
+A: I'd rather sit in a small café where the locals go.
+B(en-US): Why not both? See the tower early in the morning, then find your café.
+? A neyi tercih ediyor? | Yerlilerin gittiği küçük kafeler | Ünlü yerler | Müzeler
+? B'nin önerisi? | Sabah erken kule, sonra kafe | Sadece kule | Sadece kafe
+! 4
+
+@ B1 | discussion | Uzaktan eğitim | Görüşler neler? | en-US | normal | none
+A: I did my whole master's degree online. It was perfect because I could work at the same time.
+B: I tried an online course, but I gave up after a month. I need a teacher in the room.
+A: You need discipline, that's true.
+B: And I miss talking to other students. Online, it felt so lonely.
+? A için avantaj? | Aynı anda çalışabilmek | Ucuz | Kolay
+? B neden bırakmış? | Sınıfta öğretmen ve öğrenci istiyor | Pahalı | Zor
+! 1
+
+@ B1 | discussion | Kahve dükkânları | Ne tartışılıyor? | en-GB | normal | street
+A: There are five coffee shops on this street now, and the old bookshop closed.
+B(en-AU): That's what people want, though.
+A: Maybe. But every high street is starting to look the same.
+B(en-AU): That's true. I do miss the little independent shops.
+? Ne kapanmış? | Kitapçı | Fırın | Kasap
+? A'nın endişesi? | Her cadde birbirine benziyor | Kahve pahalı | Kalabalık
+! 3
+
+@ B1 | dialogue | Elektrikli araba | Almalı mı? | en-AU | normal | none
+A: I'm thinking about buying an electric car.
+B: They're still really expensive.
+A: Yes, but I'd save a lot on petrol. And I can charge it at home.
+B: What about long trips? Where would you charge it?
+A: There are more chargers on the highways now. It's getting easier.
+? Avantajı? | Benzinden tasarruf | Hızlı | Büyük
+? B'nin endişesi? | Uzun yolda şarj | Güvenlik | Renk
+! 3
+
+@ B1 | discussion | İlk randevuda kim öder? | Görüşler neler? | en-US | normal | cafe
+A: I think the person who invites should pay on a first date.
+B(en-IN): I prefer splitting the bill. Then nobody feels they owe anything.
+A: That's a bit unromantic, isn't it?
+B(en-IN): Maybe. But it's fair, and fair is more important to me.
+? A'nın görüşü? | Davet eden öder | Bölünür | Erkek öder
+? B için önemli olan? | Adil olmak | Romantik olmak | Ucuz olmak
+! 2
+
+@ B1 | discussion | Çocuklara harçlık işi | Ev işi için para? | en-GB | normal | none
+A: Should children get paid for doing housework?
+B: I don't think so. They live in the house, so they should help.
+A: But paying them teaches them about money.
+B: Then pay them for extra jobs, like washing the car. Not for making their bed.
+? B neden karşı? | Evde yaşıyorlar, yardım etmeliler | Pahalı | Küçükler
+? B'nin uzlaşması? | Ekstra işler için para | Hiç para | Her iş için para
+! 4
+
+@ B1 | discussion | Tatilde iş e-postası | Okumalı mı? | en-AU | normal | none
+A: I always check my work emails on holiday. Just once a day.
+B: Why? You need a break!
+A: It actually helps me relax. Otherwise I worry about what's waiting for me.
+B: I turn my phone off completely. The emails will still be there when I'm back.
+? A ne sıklıkla bakıyor? | Günde bir | Hiç | Sürekli
+? A neden bakıyor? | Yoksa endişeleniyor | Patron istiyor | Sıkılıyor
+! 3
+
+@ B1 | discussion | Yaşlı akrabalarla yaşamak | Ne düşünüyorlar? | en-IN | normal | none
+A: In my culture, grandparents usually live with the family.
+B(en-GB): That's less common here. Older people often prefer their independence.
+A: But don't they get lonely?
+B(en-GB): Some do, definitely. But others would hate to feel like a burden.
+? A'nın kültüründe? | Büyükanne ve büyükbaba aileyle yaşar | Yalnız yaşar | Huzurevi
+? B'ye göre bazı yaşlılar ne istemez? | Yük olmak | Yalnızlık | Çocuklar
+! 2
+
+@ B1 | dialogue | Film eleştirisi | Filmi beğendiler mi? | en-US | normal | none
+A: So, what did you think?
+B: The acting was brilliant, but the story was far too slow.
+A: I disagree. I liked that it took its time.
+B: Two hours and forty minutes, though! I checked my watch three times.
+? B'nin eleştirisi? | Hikâye çok yavaş | Oyunculuk kötü | Müzik kötü
+? Film ne kadar? | 2 saat 40 dk | 2 saat | 3 saat
+! 2
+
+@ B1 | discussion | Spor salonu mu doğa mı | Nerede spor? | en-GB | normal | none
+A: I've cancelled my gym membership. I run in the park now.
+B(en-US): Isn't it cold in winter?
+A: A bit, but I feel better outside. And it's free.
+B(en-US): I need the gym. I'd never go running in the rain.
+? A neden parkta koşuyor? | Dışarıda daha iyi ve bedava | Salon kapalı | Hızlı
+? B'nin itirazı? | Yağmurda koşmaz | Pahalı | Sıkıcı
+! 3
+
+@ B1 | discussion | Hayvanat bahçeleri | Görüşler neler? | en-US | normal | none
+A: I don't like zoos. Animals should be free, not in cages.
+B(en-AU): Modern zoos are different, though. Many of them protect animals that are almost extinct.
+A: Some do. But a lion walking in circles all day can't be happy.
+B(en-AU): I agree that big animals need much more space. Maybe zoos should only keep animals they can really look after.
+? A neden karşı? | Hayvanlar özgür olmalı | Pahalı | Tehlikeli
+? B'nin savunması? | Nesli tükenen hayvanları koruyorlar | Eğlenceli | Eğitim
+! 4
+
+@ B1 | discussion | Kitap mı e-kitap mı | Hangisi daha iyi? | en-GB | normal | none
+A: I've switched to e-books. I can carry hundreds on holiday.
+B: I still prefer paper. I like the smell, and I remember more when I read a real book.
+A: Is that true, or just a feeling?
+B: I've read that some studies agree with me. Anyway, my eyes get tired on a screen.
+? A'nın avantajı? | Yüzlerce kitap taşımak | Ucuz | Işık
+? B neden kâğıdı tercih ediyor? | Kokusu, daha iyi hatırlama, göz yorgunluğu | Ucuz | Hafif
+! 3
+
+@ B1 | voicemail | Podcast dinleyici yorumu | Dinleyici ne öneriyor? | en-IN | normal | none
+A: Hi, I'm a big fan of the show. I listen every Monday on my way to work.
+A: I loved last week's episode about saving money, but I think you forgot one thing: cooking at home.
+A: It saved my family over two hundred a month. Maybe you could do an episode about it?
+? Ne zaman dinliyor? | Pazartesi işe giderken | Akşam | Hafta sonu
+? Aile ne kadar tasarruf etmiş? | Ayda 200'den fazla | Yılda 200 | Ayda 20
+! 3
+
+@ B1 | discussion | Yazın okullar | Tatil çok mu uzun? | en-US | normal | none
+A: I think the summer holidays are too long. Kids forget a lot in ten weeks.
+B: But they need a break. And families need time together.
+A: What about shorter summers, and more short holidays during the year?
+B: That makes sense. Though it would be harder for parents who work.
+? A'nın endişesi? | Çocuklar çok şey unutuyor | Pahalı | Sıkıcı
+? Öneri? | Daha kısa yaz, yıl içinde daha çok kısa tatil | Tatil yok | Daha uzun yaz
+! 3
+
+@ B1 | discussion | Dövme | Ne düşünüyorlar? | en-AU | normal | cafe
+A: I want to get a tattoo, but my parents think it'll stop me getting a job.
+B: That was true twenty years ago. Now lots of people at work have tattoos.
+A: Depends on the job, maybe. A lawyer or a doctor?
+B: Even then, if it's small and easy to cover, nobody cares.
+? Ailesinin endişesi? | İş bulmasını engeller | Acıtır | Pahalı
+? B'nin görüşü? | Küçük ve kapatılabilirse sorun yok | Asla | Her yerde sorun
+! 2
+
+@ B1 | discussion | Plastik poşet ücreti | Faydalı mı? | en-GB | normal | street
+A: Since shops started charging for plastic bags, I always bring my own.
+B(en-US): Me too. It's only ten pence, but it changed my habits.
+A: Funny how a small price makes such a big difference.
+B(en-US): Apparently, plastic bag use dropped by over ninety percent here.
+? Poşet ücreti? | 10 peni | 1 sterlin | 50 peni
+? Kullanım ne kadar azalmış? | Yüzde 90'dan fazla | Yüzde 50 | Yüzde 19
+! 2
+
+@ B1 | discussion | Şehirde yeşil alan | Ne öneriliyor? | en-IN | normal | none
+A: Our neighbourhood has no parks at all. The children play in the car park.
+B: The council says there's no free land.
+A: What about the old factory site? It's been empty for years.
+B: That's a good point. We could start a petition.
+? Sorun ne? | Mahallede hiç park yok | Trafik | Gürültü
+? Fikir? | Eski fabrika alanı için dilekçe | Otopark kapatmak | Taşınmak
+! 4
+
+@ B1 | dialogue | Restoran yorumları | Yorumlara güvenilir mi? | en-US | normal | none
+A: This restaurant has five stars from over a thousand reviews. It must be good.
+B: I don't trust online reviews much. Some are fake.
+A: All thousand of them?
+B: Probably not. I just read the three-star reviews. They're usually the most honest.
+? B neye güvenmiyor? | İnternet yorumlarına | Restorana | Fiyatlara
+? B hangi yorumları okuyor? | Üç yıldızlı | Beş yıldızlı | Bir yıldızlı
+! 4
+
+@ B1 | discussion | Dil öğrenme yaşı | Ne zaman öğrenilmeli? | en-GB | normal | none
+A: Children learn languages much faster than adults, so schools should start at five.
+B(en-AU): They learn pronunciation more easily, yes. But adults can be faster at grammar.
+A: Really? I've never heard that.
+B(en-AU): Adults understand rules. Children just copy what they hear.
+? A'nın önerisi? | Okulda 5 yaşında başlamak | 10 yaşında | Üniversitede
+? B'ye göre yetişkinlerin avantajı? | Dilbilgisi | Telaffuz | Hız
+! 2
+
+@ B1 | discussion | Erken emeklilik | Ne istiyorlar? | en-AU | normal | none
+A: My goal is to retire at fifty-five. I'm saving as much as I can.
+B: I don't think I'll ever stop working completely. I'd get bored.
+A: I don't want to stop doing things. I just want to choose what I do.
+B: That's different. Freedom, not retirement.
+? A'nın hedefi? | 55'te emeklilik | 65'te | 45'te
+? B'nin yorumu? | Emeklilik değil, özgürlük | İmkânsız | Tembellik
+! 3
+
+@ B1 | discussion | Sokak sanatı | Sanat mı, vandalizm mi? | en-US | normal | street
+A: Look at that painting on the wall. It's amazing.
+B(en-IN): It's nice, but the owner of the building didn't ask for it.
+A: The building was ugly before. Now people stop and take photos.
+B(en-IN): I agree it's beautiful. I just think artists should ask permission first.
+? B'nin itirazı? | Bina sahibinden izin alınmamış | Çirkin | Pahalı
+? A'nın savunması? | Bina önce çirkindi, şimdi insanlar fotoğraf çekiyor | Sanatçı ünlü | Ücretsiz
+! 3
+
+@ B1 | discussion | Sabah sporu | En iyi zaman ne? | en-GB | normal | none
+A: I exercise at six in the morning, before work. Then the day is mine.
+B: I'd never manage that. My body doesn't wake up until nine.
+A: It's just habit. The first two weeks are hard.
+B: Maybe. But I'd rather go after work and actually enjoy it.
+? A ne zaman spor yapıyor? | Sabah 6 | Akşam | Öğlen
+? A'ya göre ilk iki hafta? | Zor | Kolay | Eğlenceli
+! 1
+
+@ B2 | discussion | Turizm vergisi | Adil mi? | en-GB | normal | none
+A: Several cities now charge tourists a daily tax. Venice even charges day-trippers just to enter.
+B(en-IN): It seems fair to me. Locals pay for the streets and the cleaning that tourists use.
+A: But it makes travel more expensive for ordinary families.
+B(en-IN): A few euros a day? Compared to the flight and hotel, it's nothing. And if it protects the city, it's worth it.
+? Venedik kimden ücret alıyor? | Günübirlikçilerden | Yerlilerden | Öğrencilerden
+? B'nin argümanı? | Turistlerin kullandığı hizmetleri yerliler ödüyor | Turistler zengin | Turizm kötü
+! 4
+
+@ B2 | discussion | Robotlar ve yaşlı bakımı | Kaygılar neler? | en-US | normal | none
+A: In Japan, some care homes use robots to talk to elderly residents and remind them to take medicine.
+B: That sounds practical, but a bit sad, doesn't it?
+A: Not if it frees up the human carers to spend more quality time with people.
+B: That's the theory. In practice, I worry it'll be used as an excuse to employ fewer carers.
+? Robotlar ne yapıyor? | Sohbet ve ilaç hatırlatma | Yemek | Temizlik
+? B'nin kaygısı? | Daha az bakıcı çalıştırma bahanesi | Robotlar tehlikeli | Pahalı
+! 4
+
+@ B2 | voicemail | Radyo tartışmasına katkı | Arayanın tutumu ne? | en-AU | normal | none
+A: Hi, it's Steve from Perth, responding to your guest who said young people are lazy.
+A: I'm twenty-six. I work two jobs, and I still can't afford to rent a place on my own.
+A: We're not lazy. We're exhausted. Maybe your guest should try living on today's wages.
+? Konuk ne demiş? | Gençler tembel | Gençler zeki | Gençler zengin
+? Steve'in durumu? | İki işte çalışıp kira ödeyemiyor | İşsiz | Öğrenci
+! 3
+
+@ B2 | discussion | Yerel ürün mü ithal mi | Ne tartışılıyor? | en-GB | fast | none
+A: I try to buy only local food. It's better for the environment.
+B(en-US): Not always. Tomatoes grown in heated greenhouses here can use more energy than ones shipped from Spain.
+A: Really? I didn't know that.
+B(en-US): It depends on the product and the season. "Local" doesn't automatically mean "green".
+? A neyi tercih ediyor? | Yerel gıda | İthal gıda | Organik
+? B'nin itirazı? | Isıtmalı serada yetişen yerel ürün daha çok enerji harcayabilir | Yerel pahalı | Lezzet
+! 4
+
+@ B2 | discussion | Ünlülerin siyaseti | Görüş bildirmeli mi? | en-US | normal | none
+A: I hate it when actors talk about politics. They should stick to acting.
+B: Why? They're citizens too, and they have the right to an opinion.
+A: Sure, but they have millions of followers. Their opinion carries too much weight.
+B: So does a newspaper editor's. Influence isn't a reason to stay silent. It's a reason to be careful.
+? A'nın itirazı? | Görüşleri çok ağır basıyor | Bilgisizler | Para alıyorlar
+? B'nin sonucu? | Etki susmak için değil, dikkatli olmak için neden | Susmalılar | Hepsi haklı
+! 4
+
+@ B2 | discussion | Uçuşları azaltmak | Bireysel mi, sistemsel mi? | en-AU | normal | none
+A: I've decided to stop flying for holidays. Trains only, from now on.
+B: That's admirable. But one person flying less won't change the climate.
+A: True, but behaviour spreads. Three of my friends have done the same since I told them.
+B: Fair point. Though I'd argue governments taxing aviation fuel would do more in a year than all of us together.
+? A'nın kararı? | Tatilde uçmamak | Araba satmak | Et yememek
+? A'nın argümanı? | Davranış yayılır | Bir kişi yeter | Ucuz
+? B'ye göre daha etkili? | Hükümetin uçak yakıtını vergilendirmesi | Bireysel karar | Tren yapımı
+! 4
+
+@ B2 | phone-menu | Kamuoyu araştırma hattı | Ne yapmalı? | en-GB | normal | none
+A: Thank you for taking part in the City Transport Survey. This will take about five minutes.
+A: For each statement, press one if you agree, two if you disagree, or three if you're not sure.
+A: Statement one: the city centre should be closed to private cars on weekends.
+? Anket ne kadar sürer? | 5 dakika | 15 dakika | 2 dakika
+? Katılmıyorsa? | 2 | 1 | 3
+! 2
+
+@ B2 | discussion | Tek çocuk | Görüşler nasıl? | en-IN | normal | none
+A: People always say only children are spoilt and lonely. I was one, and I wasn't either.
+B(en-AU): I think the research mostly agrees with you. Any differences are tiny.
+A: The only thing I missed was having someone to share the responsibility when my parents got older.
+B(en-AU): That's a real point, and one people rarely mention.
+? Yaygın önyargı? | Tek çocuklar şımarık ve yalnız | Tek çocuklar zeki | Tek çocuklar başarılı
+? A'nın özlediği? | Ebeveyn bakımını paylaşacak biri | Oyun arkadaşı | Kardeş kavgası
+! 1
+
+@ B2 | discussion | Müzelerde iade | Eserler geri verilmeli mi? | en-GB | normal | none
+A: I think museums should return objects that were taken during colonial times.
+B: In some cases, definitely. But some of those countries can't protect them properly.
+A: That argument has been used for a hundred years. Many of them now have excellent museums.
+B: That's true. Perhaps long-term loans could be a first step.
+? A'nın görüşü? | Sömürge döneminde alınan eserler iade edilmeli | Hepsi kalmalı | Satılmalı
+? B'nin ara önerisi? | Uzun süreli ödünç | Kopya | Ortak müze
+! 1
+
+@ B2 | dialogue | Gece hayatı ve komşular | Ne tartışılıyor? | en-US | fast | street
+A: The city wants to close all bars at midnight because of noise complaints.
+B(en-GB): That'd kill the nightlife. Half the restaurants would close.
+A: But people living above the bars need to sleep.
+B(en-GB): Then enforce noise limits properly. Punishing everyone for a few bad venues isn't the answer.
+? Şehrin planı? | Barları gece yarısı kapatmak | Barları yasaklamak | Vergi
+? B'nin önerisi? | Gürültü sınırlarını düzgün uygulamak | Barları kapatmak | Hiçbir şey
+! 4
+
+@ B2 | discussion | Okulda telefon yasağı | Faydalı mı? | en-AU | normal | none
+A: Our school banned phones completely this year. Grades went up, and bullying went down.
+B: That's impressive. What do parents think?
+A: Some complained they can't reach their kids. But the office phone works fine.
+B: I think it's sensible. Kids actually talk to each other at lunch now.
+? Yasağın sonuçları? | Notlar arttı, zorbalık azaldı | Değişiklik yok | Notlar düştü
+? Velilerin şikâyeti? | Çocuklarına ulaşamamak | Pahalı | Adaletsiz
+! 1
+
+@ B2 | discussion | Otomatik kasalar | Görüşler neler? | en-GB | normal | none
+A: I refuse to use self-checkouts. They're replacing real jobs.
+B(en-IN): I use them because they're faster. But I see your point.
+A: And when something goes wrong, you still need a person anyway.
+B(en-IN): True. "Unexpected item in the bagging area" is my least favourite sentence in English.
+? A neden kullanmıyor? | Gerçek işlerin yerini alıyor | Yavaş | Zor
+? B neden kullanıyor? | Daha hızlı | Ucuz | Eğlenceli
+! 1
+
+@ B2 | discussion | Vejetaryen okul yemekleri | Ne öneriliyor? | en-US | normal | none
+A: Our school board wants two meat-free days a week in the cafeteria.
+B: Some parents are furious. They say it's forcing a lifestyle on their kids.
+A: I don't see it that way. It's two days, and the meals are still healthy.
+B: Maybe the problem is how it was announced. Nobody asked the parents first.
+? Öneri? | Haftada iki etsiz gün | Tamamen vejetaryen | Et zorunlu
+? B'ye göre asıl sorun? | Velilere sorulmadan duyurulması | Yemekler kötü | Pahalı
+! 4
+
+@ B2 | overheard | Kafede iki emekli | Ne yakınıyorlar? | en-AU | normal | cafe
+A: Everything's an app now. I just wanted to pay for parking, and it asked me to download something.
+B: My grandson set mine up. I still don't know my password.
+A: What happens to people who don't have smartphones?
+B: Exactly. They're just left behind, and nobody seems to care.
+? Neye yakınıyorlar? | Her şeyin uygulama olmasına | Fiyatlara | Gençlere
+? A'nın sorusu? | Akıllı telefonu olmayanlara ne olacak | Park nerede | Şifre ne
+! 3
+
+@ B2 | discussion | Dört gün okul | Çocuklar için iyi mi? | en-IN | normal | none
+A: Some rural schools have moved to a four-day week to save money and attract teachers.
+B(en-US): Kids might like it, but what about working parents on the fifth day?
+A: Some schools offer optional activities on that day.
+B(en-US): Then it's not really saving money, is it? It's just moving the cost.
+? Neden dört gün? | Para tasarrufu ve öğretmen çekmek | Çocuklar istedi | Yasa
+? B'nin endişesi? | Çalışan veliler beşinci gün ne yapacak | Notlar düşer | Öğretmenler kızar
+! 1
+
+@ B2 | announcement | Halk oylaması duyurusu | Ne oylanıyor? | en-GB | normal | none
+A: Residents are reminded that voting on the proposed new cycle network closes this Friday at midnight.
+A: You can vote online or at any library, and you'll need your council tax reference number.
+A: The results will be published next month, and the council has promised to follow the majority decision.
+? Oylama konusu? | Yeni bisiklet ağı | Yeni okul | Vergi
+? Oylama ne zaman bitiyor? | Cuma gece yarısı | Pazar | Gelecek ay
+! 2
+
+@ B2 | discussion | Spor maaşları | Futbolcular fazla mı kazanıyor? | en-US | fast | none
+A: It's crazy that a footballer earns more in a week than a nurse does in ten years.
+B(en-AU): It's the market, though. Millions of people pay to watch them.
+A: That explains it. It doesn't make it right.
+B(en-AU): Agreed. But capping their salaries would just mean the club owners keep the money instead.
+? A'nın karşılaştırması? | Futbolcunun haftalığı hemşirenin on yılı | Doktor | Öğretmen
+? B'ye göre maaş sınırı? | Parayı kulüp sahipleri alır | Adil olur | Futbol biter
+! 1
+
+@ B2 | discussion | Sahte haberler | Kim sorumlu? | en-GB | normal | none
+A: Social media companies should be responsible for false information on their platforms.
+B: But who decides what's false? I don't want a tech company deciding what's true.
+A: Fair. But they already decide what we see, through their algorithms.
+B: That's a good point. Maybe the problem is less what's allowed, and more what's promoted.
+? A ne istiyor? | Şirketler yanlış bilgiden sorumlu olsun | Sosyal medya yasaklansın | Hiçbir şey
+? B'nin varılan sonucu? | Asıl sorun neyin öne çıkarıldığı | Her şey serbest | Hükümet karar versin
+! 4
+
+@ B2 | discussion | Yeni stadyum | Kimin yararına? | en-AU | normal | none
+A: The government's spending eight hundred million on a new stadium. The hospital still has a two-year waiting list.
+B: The stadium will bring tourism and jobs.
+A: Temporary jobs, during construction. And the old stadium was only fifteen years old.
+B: I take your point. It's hard to justify when basic services are struggling.
+? Stadyum maliyeti? | 800 milyon | 80 milyon | 8 milyar
+? A'nın karşılaştırması? | Hastane bekleme listesi | Okul | Yollar
+! 3
+
+@ B2 | dialogue | Radyo konuğu | Konuk ne savunuyor? | en-IN | normal | none
+A: My guest today argues that we should all work fewer hours. Dr Rao, isn't that a luxury most people can't afford?
+B(en-GB): For many, yes. But countries with shorter working weeks are often just as productive per hour.
+A: So longer hours don't mean more output?
+B(en-GB): After about fifty hours a week, research shows productivity drops sharply. People are present, but not effective.
+? Konuğun savunduğu? | Daha az çalışma saati | Daha çok çalışma | Uzaktan çalışma
+? Kaç saatten sonra verim düşüyor? | 50 | 40 | 60
+! 4
+
+@ B2 | discussion | Plastik ambalaj | Kimin sorumluluğu? | en-US | normal | none
+A: I spend ages washing and sorting my recycling, and then I read that most of it isn't recycled anyway.
+B: That's depressing. So what's the point?
+A: The point is to make less of it in the first place. That's on the manufacturers, not us.
+B: I'd still recycle. But you're right, the pressure should be on the companies.
+? A ne okumuş? | Çoğu geri dönüştürülmüyor | Geri dönüşüm zorunlu | Plastik yasak
+? A'ya göre sorumlu? | Üreticiler | Tüketiciler | Belediye
+! 1
+
+@ B2 | overheard | Toplantı çıkışı iki öğretmen | Neyi eleştiriyorlar? | en-GB | normal | office
+A: Another new teaching method. That's the fourth in three years.
+B: And no time to see if the last one worked.
+A: I'd love one year where we're just allowed to teach.
+B: Maybe the people who design these should spend a week in a classroom first.
+? Kaç yılda kaç yöntem? | Üç yılda dört | Dört yılda üç | Bir yılda iki
+? B'nin önerisi? | Tasarlayanlar bir hafta sınıfta geçirsin | Eski yönteme dönmek | İstifa
+! 3
+
+@ C1 | discussion | Meritokrasi efsanesi | Konuşmacılar neyi sorguluyor? | en-GB | normal | none
+A: The idea that anyone can succeed through hard work is inspiring, but I think it's mostly a myth.
+B(en-US): Mostly? That seems strong. Plenty of people have risen from nothing.
+A: Some have. But we hear about them precisely because they're exceptions. The best predictor of a child's income is still their parents' income.
+B(en-US): So the danger is that if we believe the system's fair, we blame people for their own poverty.
+A: Exactly. A myth that comforts the winners isn't harmless.
+? A'nın iddiası? | Herkesin çalışarak başarması çoğunlukla efsane | Herkes başarabilir | Zenginler çalışkan
+? En iyi gelir göstergesi (A'ya göre)? | Ebeveynlerin geliri | Eğitim | Zekâ
+? B'nin vardığı tehlike? | Yoksulluk için insanları suçlamak | Tembellik | Hırs
+! 3
+
+@ C1 | discussion | Yapay zekâ sanatı | Sanat mı değil mi? | en-US | fast | none
+A: If a machine can produce a painting people find moving, I don't see why it isn't art.
+B(en-AU): Because art, for me, is communication between minds. A machine has nothing it's trying to say.
+A: But the viewer brings the meaning anyway. Half the art in museums is interpreted in ways the artist never intended.
+B(en-AU): That's true. Still, I'd feel cheated if I wept at a poem and then found out no one had felt anything writing it.
+? A'nın argümanı? | Duygulandırıyorsa sanattır | Makine sanat yapamaz | Sanat pahalıdır
+? B'ye göre sanat nedir? | Zihinler arası iletişim | Güzellik | Teknik
+? B neden aldatılmış hissederdi? | Yazarken kimse bir şey hissetmediği için | Şiir kötü olduğu için | Pahalı olduğu için
+! 4
+
+@ C1 | discussion | Mutluluk ölçümü | Ne öneriliyor? | en-AU | normal | none
+A: Countries measure success by economic growth. But GDP rises when people buy more medicine or rebuild after a flood.
+B(en-IN): So you'd prefer measuring happiness?
+A: Wellbeing, more broadly. Health, free time, trust in institutions. Bhutan and New Zealand have experimented with it.
+B(en-IN): My worry is that happiness is so subjective. Governments could manipulate the figures far more easily.
+? A'nın GSYH eleştirisi? | Sel sonrası yeniden yapım bile büyüme sayılır | Çok karmaşık | Yanlış hesaplanır
+? Hangi ülkeler denemiş? | Butan ve Yeni Zelanda | Japonya ve Kanada | Norveç ve İsveç
+? B'nin endişesi? | Öznel olması, manipülasyon | Pahalı olması | Gereksiz olması
+! 1
+
+@ C1 | discussion | Ünlü eserler ve sanatçının ahlakı | İkilem ne? | en-GB | slow | none
+A: Can you still enjoy a film once you know the director behaved terribly?
+B: I struggle with it. Part of me thinks the work should stand alone.
+A: And the other part?
+B: The other part knows that every ticket I buy puts money in his pocket. So I separate old work from new: I'll rewatch the classics, but I won't pay for anything new.
+? Tartışılan ikilem? | Eseri sanatçının davranışından ayırmak | Bilet fiyatı | Sansür
+? B'nin çözümü? | Eskileri izler, yenilere para vermez | Hiç izlemez | Her şeyi izler
+! 4
+
+@ C1 | discussion | Doğum oranları | Nedenler neler? | en-IN | normal | none
+A: Birth rates are falling almost everywhere. Governments offer money for having children, and it barely works.
+B(en-US): Because money isn't really the issue. It's housing, childcare, and the fact that women still do most of the unpaid work.
+A: So you'd fix the structure rather than pay the bonus.
+B(en-US): Precisely. A one-off payment doesn't change the next eighteen years.
+? Para teşviki işe yarıyor mu? | Neredeyse hiç | Çok | Bazen
+? B'ye göre asıl nedenler? | Konut, çocuk bakımı, ücretsiz iş yükü | Para | Kariyer
+! 2
+
+@ C1 | meeting | Belediye bütçe önceliği | Hangi gerilim var? | en-GB | normal | office
+A: We have enough budget for one of two projects: repairing the roads, or extending the youth centre's hours.
+B(en-AU): The roads are what residents complain about most.
+A: Loudly, yes. But the police tell us anti-social behaviour drops sharply when the youth centre is open.
+B(en-AU): So the question is whether we respond to the loudest complaints, or the most important outcomes.
+A: And whether we're brave enough to explain that choice publicly.
+? İki seçenek? | Yol onarımı ve gençlik merkezi saatleri | Park ve okul | Hastane ve yol
+? Gençlik merkezi açıkken ne düşüyor? | Anti-sosyal davranış | Trafik | Maliyet
+? B'nin formüle ettiği soru? | En yüksek şikâyet mi, en önemli sonuç mu | Hangisi ucuz | Hangisi hızlı
+! 3
+
+@ C1 | discussion | Turizmin otantikliği | Neyi eleştiriyorlar? | en-US | normal | none
+A: There's something uncomfortable about villages performing their "traditional" life for tourists.
+B(en-GB): Is it worse than the village disappearing altogether because the young people leave?
+A: Not necessarily. But when the dances only happen when a tour bus arrives, what exactly are we watching?
+B(en-GB): A business. Which isn't the same as a lie. Culture has always adapted to survive.
+? A'yı rahatsız eden? | Köylerin turistlere geleneksel hayat oynaması | Turistlerin kabalığı | Fiyatlar
+? B'nin karşı argümanı? | Alternatif köyün yok olması | Turizm iyidir | Gelenek değişmez
+? B'ye göre kültür? | Hayatta kalmak için hep uyum sağlamıştır | Değişmemeli | Satılmamalı
+! 4
+
+@ C1 | discussion | Kişisel veri ve ücretsiz hizmet | Ne tartışılıyor? | en-AU | fast | none
+A: People say "I've got nothing to hide" about data collection. I find that argument fascinating, and wrong.
+B: Why wrong? If you're not doing anything illegal...
+A: Because privacy isn't about hiding wrongdoing. It's about power. Whoever knows the most about you can influence you the most.
+B: I suppose the real price of "free" apps is that we're the product.
+A: And the product rarely gets a say in its own price.
+? A'ya göre mahremiyet ne ile ilgili? | Güç | Suç | Para
+? B'nin vardığı sonuç? | Ücretsiz uygulamada ürün biziz | Uygulamalar zararsız | Veriler güvende
+! 3
+
+@ C1 | story | Fikir değiştirmek | Anlatıcı neyi fark etti? | en-GB | slow | none
+A: For years, I argued passionately against nuclear power. I marched, I signed petitions, I was absolutely certain.
+A: Then I was asked to debate the other side at university, and I had to actually read the research.
+A: What shook me wasn't that I lost the debate. It was realising I'd held such a strong view without ever really examining it.
+A: I'm not sure where I stand now. But I'm far more suspicious of my own certainty.
+? Neye karşıydı? | Nükleer enerji | Rüzgâr enerjisi | Kömür
+? Onu ne sarstı? | Görüşünü hiç incelemeden savunmuş olması | Tartışmayı kaybetmesi | Hocası
+? Şimdiki tutumu? | Kendi kesinliğinden şüpheleniyor | Nükleer savunucusu | Hâlâ karşı
+! 3
+
+@ C1 | discussion | Hayırseverlik etkinliği | Nasıl bağış yapılmalı? | en-US | normal | none
+A: Some philosophers argue you should give to whichever charity saves the most lives per dollar, even if it's on another continent.
+B(en-IN): Logically, I see it. Emotionally, I want to help the homeless shelter down my street.
+A: Is that a bias or a virtue?
+B(en-IN): Maybe both. Communities hold together because people care about what's close. I'd hate to lose that in the name of efficiency.
+? Filozofların önerisi? | Dolar başına en çok hayat kurtaran kuruma vermek | Yerel kurumlara | Hiç vermemek
+? B'nin endişesi? | Verimlilik adına topluluk bağını kaybetmek | Dolandırıcılık | Vergi
+! 4
+
+@ C1 | discussion | Sınavlar ve öğrenme | Ne eleştiriliyor? | en-GB | normal | none
+A: We test children constantly, then wonder why they've learnt to pass tests rather than to think.
+B: Without tests, how do you know what's working?
+A: I'm not against assessment. I'm against teaching to the test, where the exam becomes the whole curriculum.
+B: That I agree with. The measurement shouldn't become the goal.
+? A neyi eleştiriyor? | Sınava göre öğretmeyi | Her türlü değerlendirmeyi | Öğretmenleri
+? Anlaştıkları ilke? | Ölçüm hedef haline gelmemeli | Sınav kaldırılmalı | Daha çok sınav
+! 3
+
+@ C1 | voicemail | Gazeteye okuyucu yorumu | Okuyucu ne savunuyor? | en-AU | normal | none
+A: Hello, this is Margaret Kelly, responding to Saturday's editorial on young people and phones.
+A: Your writer complained that teenagers are addicted to their screens. I'd gently point out that the same adults designed those screens to be addictive, and profit from it.
+A: Perhaps the editorial should have been addressed to the companies rather than the children.
+? Yorumlanan yazı? | Gençler ve telefon | Eğitim | Siyaset
+? Margaret'in argümanı? | Bağımlılık yapacak şekilde tasarlayanlar yetişkinler | Gençler suçlu | Telefon yasaklanmalı
+? Kime hitap edilmeliydi? | Şirketlere | Ebeveynlere | Öğretmenlere
+! 2

@@ -65330,5 +65330,5198 @@
    "battles": "B1",
    "resentful": "?"
   }
+ },
+ {
+  "id": "LIS-OPN-010",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Çay mı kahve mi",
+  "task": "Kim neyi seviyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do you like tea or coffee?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I love coffee. I drink three cups a day!"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Three? I only drink tea."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Tea is nice too, but coffee is better."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne seviyor?",
+    "options": [
+     "Kahve",
+     "Çay",
+     "Su"
+    ]
+   },
+   {
+    "q": "Günde kaç fincan?",
+    "options": [
+     "Üç",
+     "Bir",
+     "İki"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-011",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Deniz mi dağ mı",
+  "task": "Tatilde nereyi seviyorlar?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you like the sea or the mountains?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The sea. I love swimming."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I like the mountains. It's quiet there."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Maybe we can go to both!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden denizi seviyor?",
+    "options": [
+     "Yüzmeyi seviyor",
+     "Sıcak",
+     "Balık"
+    ]
+   },
+   {
+    "q": "A neden dağı seviyor?",
+    "options": [
+     "Sessiz",
+     "Soğuk",
+     "Ucuz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-012",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "En sevilen renk",
+  "task": "Hangi renk?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What's your favourite colour?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Green. Like the trees."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My favourite colour is blue."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Blue is nice. Like the sky."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin sevdiği renk?",
+    "options": [
+     "Yeşil",
+     "Mavi",
+     "Kırmızı"
+    ]
+   },
+   {
+    "q": "A'nın sevdiği renk?",
+    "options": [
+     "Mavi",
+     "Yeşil",
+     "Sarı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-013",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Sabah mı akşam mı",
+  "task": "Ne zaman çalışmayı seviyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you like mornings?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No! I'm very tired in the morning. I like the evening."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I love mornings. I get up at six."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Six? That's very early!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne zaman enerjik?",
+    "options": [
+     "Akşam",
+     "Sabah",
+     "Öğlen"
+    ]
+   },
+   {
+    "q": "A kaçta kalkıyor?",
+    "options": [
+     "6",
+     "7",
+     "8"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-014",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Otobüs mü bisiklet mi",
+  "task": "İşe nasıl gidiyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How do you go to work?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "By bike. It's good exercise."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I go by bus. It's too far for a bike."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "How far is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fifteen kilometres."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B nasıl gidiyor?",
+    "options": [
+     "Bisikletle",
+     "Otobüsle",
+     "Yürüyerek"
+    ]
+   },
+   {
+    "q": "Mesafe?",
+    "options": [
+     "15 km",
+     "50 km",
+     "5 km"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-015",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Pizza mı burger mi",
+  "task": "Ne yemek istiyorlar?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Pizza or burgers tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Pizza! I don't like burgers."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Okay. Cheese or vegetable?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Vegetable, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neyi sevmiyor?",
+    "options": [
+     "Burger",
+     "Pizza",
+     "Sebze"
+    ]
+   },
+   {
+    "q": "Hangi pizza?",
+    "options": [
+     "Sebzeli",
+     "Peynirli",
+     "Etli"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-016",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "En sevdiği mevsim",
+  "task": "Hangi mevsim?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What's your favourite season?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Autumn. I love the colours of the leaves."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Not summer?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No. Summer is too hot for me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En sevdiği mevsim?",
+    "options": [
+     "Sonbahar",
+     "Yaz",
+     "İlkbahar"
+    ]
+   },
+   {
+    "q": "Yazı neden sevmiyor?",
+    "options": [
+     "Çok sıcak",
+     "Çok kalabalık",
+     "Yağmurlu"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "season": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-017",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Şehrini sevmek",
+  "task": "Şehir hakkında ne düşünüyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you like your city?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, I love it. The food is great and people are friendly."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is it big?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Very big. And very busy!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi seviyor?",
+    "options": [
+     "Yemek ve insanlar",
+     "Hava",
+     "Parklar"
+    ]
+   },
+   {
+    "q": "Şehir nasıl?",
+    "options": [
+     "Büyük ve kalabalık",
+     "Küçük ve sakin",
+     "Pahalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "friendly": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-018",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kitap mı telefon mu",
+  "task": "Akşam ne yapıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What do you do in the evening?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I read a book. I don't like phones at night."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Why not?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I can't sleep after."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Akşam ne yapıyor?",
+    "options": [
+     "Kitap okuyor",
+     "Telefona bakıyor",
+     "TV izliyor"
+    ]
+   },
+   {
+    "q": "Telefonun sorunu?",
+    "options": [
+     "Sonra uyuyamıyor",
+     "Pahalı",
+     "Gözleri ağrıyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-019",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kalabalık mı sakin mi",
+  "task": "Hangi restoranı seviyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you like this restaurant?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The food is good, but it's very noisy."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I like it. I like busy places."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I like quiet places."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neyi sevmiyor?",
+    "options": [
+     "Gürültüyü",
+     "Yemeği",
+     "Fiyatı"
+    ]
+   },
+   {
+    "q": "A neyi seviyor?",
+    "options": [
+     "Kalabalık yerleri",
+     "Sakin yerleri",
+     "Evde yemek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-020",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Spor sevmek",
+  "task": "Hangi sporu seviyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do you like sport?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I love tennis. I play every Sunday."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I don't play sport. I like watching football on TV."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's not sport!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B hangi sporu yapıyor?",
+    "options": [
+     "Tenis",
+     "Futbol",
+     "Yüzme"
+    ]
+   },
+   {
+    "q": "Ne zaman oynuyor?",
+    "options": [
+     "Her pazar",
+     "Her cumartesi",
+     "Her gün"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-021",
+  "domain": "opinion",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Yağmur sevmek",
+  "task": "Hava hakkında ne düşünüyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's raining again!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I like rain. It's good for the garden."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I don't. I want sun!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden yağmuru seviyor?",
+    "options": [
+     "Bahçe için iyi",
+     "Serin",
+     "Sessiz"
+    ]
+   },
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Güneş",
+     "Kar",
+     "Rüzgâr"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-022",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Evcil hayvan beslemek",
+  "task": "Neden istemiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think we should get a dog. The kids would love it."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm not sure. Who's going to walk it every day?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The kids promised."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "They promised to tidy their rooms too!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kim köpek istiyor?",
+    "options": [
+     "A",
+     "B",
+     "Komşu"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Kim gezdirecek",
+     "Pahalı",
+     "Alerji"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-023",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Okul üniforması",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think school uniforms are a good idea. Everyone looks the same."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "But children can't show their personality."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe, but parents don't have to buy expensive clothes."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's true. I didn't think of that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden destekliyor?",
+    "options": [
+     "Herkes aynı görünür, para tasarrufu",
+     "Güzel",
+     "Sıcak"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Kişilik gösterilemez",
+     "Pahalı",
+     "Rahatsız"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-024",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hafta sonu planı",
+  "task": "Nerede anlaşıyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Let's stay at home this weekend. I'm so tired."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But the weather's going to be beautiful!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. A walk on Saturday, and we stay home on Sunday?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Perfect."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden evde kalmak istiyor?",
+    "options": [
+     "Çok yorgun",
+     "Hasta",
+     "Yağmur"
+    ]
+   },
+   {
+    "q": "Anlaşma?",
+    "options": [
+     "Cumartesi yürüyüş, pazar ev",
+     "Hep evde",
+     "Hep dışarıda"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-025",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ekran süresi",
+  "task": "Çocuklar için ne düşünüyorlar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My son plays computer games for four hours a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's a lot. I give my daughter one hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Only one hour? Is she okay with that?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No! But she reads more now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Oğul günde kaç saat oynuyor?",
+    "options": [
+     "Dört",
+     "Bir",
+     "İki"
+    ]
+   },
+   {
+    "q": "Kızın değişimi?",
+    "options": [
+     "Daha çok okuyor",
+     "Daha çok uyuyor",
+     "Spor yapıyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-026",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Toplu taşıma",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The buses in this city are terrible. They're always late."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I think the trains are better. They're quick and clean."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But they're more expensive."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, but I save time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otobüslerin sorunu?",
+    "options": [
+     "Hep geç kalıyor",
+     "Kirli",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "Trenlerin dezavantajı?",
+    "options": [
+     "Daha pahalı",
+     "Yavaş",
+     "Kalabalık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-027",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kahvaltı önemli mi?",
+  "task": "Görüşleri ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I never eat breakfast. I'm not hungry in the morning."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Really? I can't work without breakfast."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I just have a coffee and eat at twelve."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd be so hungry by then!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A kahvaltıda ne yapıyor?",
+    "options": [
+     "Sadece kahve içiyor",
+     "Yumurta yiyor",
+     "Hiçbir şey içmiyor"
+    ]
+   },
+   {
+    "q": "A ne zaman yiyor?",
+    "options": [
+     "12'de",
+     "10'da",
+     "2'de"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-028",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tatil tipi",
+  "task": "Hangi tatili seviyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I like relaxing holidays. A beach, a book, nothing else."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's boring for me. I like to see museums and walk around cities."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You come back more tired than before!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Maybe, but I come back with lots of stories."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A nasıl tatil sever?",
+    "options": [
+     "Dinlendirici, plajda",
+     "Şehir turu",
+     "Kamp"
+    ]
+   },
+   {
+    "q": "B'nin cevabı?",
+    "options": [
+     "Çok hikâyeyle döner",
+     "Daha dinlenmiş döner",
+     "Para biriktirir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "relaxing": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-029",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yemek yapmak",
+  "task": "Kim yemek yapmayı seviyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Do you enjoy cooking?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Not really. I cook because I have to."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I love it. It helps me relax after work."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then you can cook for me!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden yemek yapıyor?",
+    "options": [
+     "Zorunda olduğu için",
+     "Seviyor",
+     "İşi"
+    ]
+   },
+   {
+    "q": "A için yemek yapmak?",
+    "options": [
+     "Rahatlatıcı",
+     "Sıkıcı",
+     "Zor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-030",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Erken yatmak",
+  "task": "Kim haklı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You should go to bed earlier. You're always tired."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I know, but the evening is my only free time."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then maybe get up earlier and have free time in the morning?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No way. I'm not a morning person."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden geç yatıyor?",
+    "options": [
+     "Akşam tek boş zamanı",
+     "İş",
+     "Uyuyamıyor"
+    ]
+   },
+   {
+    "q": "A'nın önerisi?",
+    "options": [
+     "Erken kalkmak",
+     "Kahve",
+     "İlaç"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-031",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hediye mi para mı",
+  "task": "Ne tercih ediyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For my birthday, I prefer money. Then I can buy what I want."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I think money is a bit boring. A present shows you thought about the person."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But what if I don't like the present?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then you smile and say thank you!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne tercih ediyor?",
+    "options": [
+     "Para",
+     "Hediye",
+     "Çiçek"
+    ]
+   },
+   {
+    "q": "B'ye göre hediye neyi gösterir?",
+    "options": [
+     "Kişiyi düşündüğünü",
+     "Zenginliği",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-032",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yeni bina",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What do you think of the new shopping centre?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I don't like it. It's too big and ugly."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But we needed more shops here."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Maybe. But they cut down the old park for it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden sevmiyor?",
+    "options": [
+     "Çok büyük ve çirkin",
+     "Pahalı",
+     "Uzak"
+    ]
+   },
+   {
+    "q": "Ne kaybedilmiş?",
+    "options": [
+     "Eski park",
+     "Okul",
+     "Kütüphane"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-033",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Şehirde araba",
+  "task": "Araba gerekli mi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I want to sell my car. I hardly use it."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Really? How do you go shopping?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I walk to the supermarket. For big things, I order online."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's a good idea. And you'll save a lot of money."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden satmak istiyor?",
+    "options": [
+     "Neredeyse hiç kullanmıyor",
+     "Bozuk",
+     "Eski"
+    ]
+   },
+   {
+    "q": "Büyük alışveriş için?",
+    "options": [
+     "İnternetten sipariş",
+     "Taksi",
+     "Arkadaşın arabası"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-034",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tek başına seyahat",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm going to Japan alone next month."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Alone? Aren't you scared?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No, I think it's exciting. I can do what I want."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'd feel lonely. I like travelling with friends."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gidiyor?",
+    "options": [
+     "Japonya",
+     "Çin",
+     "Kore"
+    ]
+   },
+   {
+    "q": "B'nin hissi?",
+    "options": [
+     "Yalnız hisseder",
+     "Heyecanlanır",
+     "Korkmaz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "scared": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-035",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Müzik zevki",
+  "task": "Kim neyi dinliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What kind of music do you like?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Mostly jazz. My dad always played it at home."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I like pop. Jazz is a bit slow for me."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Try it again. It gets better!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne dinliyor?",
+    "options": [
+     "Caz",
+     "Pop",
+     "Rock"
+    ]
+   },
+   {
+    "q": "Neden caz?",
+    "options": [
+     "Babası evde çalardı",
+     "Okulda öğrendi",
+     "Arkadaşı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "jazz": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-036",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ev mi apartman mı",
+  "task": "Nerede yaşamak istiyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When I'm older, I want a house with a big garden."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I prefer a flat in the city centre. Everything is near."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But it's so noisy!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I like the noise. It's never boring."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Bahçeli ev",
+     "Merkezde daire",
+     "Köy evi"
+    ]
+   },
+   {
+    "q": "B neden daire istiyor?",
+    "options": [
+     "Her şey yakın",
+     "Ucuz",
+     "Güvenli"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-037",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sosyal medya",
+  "task": "Kim ne düşünüyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I deleted all my social media last month."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Wow! Do you miss it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "At first, yes. Now I feel calmer, and I sleep better."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Maybe I should try. I spend hours on it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman silmiş?",
+    "options": [
+     "Geçen ay",
+     "Geçen yıl",
+     "Geçen hafta"
+    ]
+   },
+   {
+    "q": "Şimdi nasıl?",
+    "options": [
+     "Daha sakin, daha iyi uyuyor",
+     "Yalnız",
+     "Sıkılıyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "deleted": "B1",
+   "media": "B2",
+   "wow": "?",
+   "calmer": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-038",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Radyo yorumu",
+  "task": "Arayan ne düşünüyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Mark from Denver, calling about the new bike lanes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think they're great. I cycle to work now, and it's much safer."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But please, put some on the north side of the city too!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Arayan ne düşünüyor?",
+    "options": [
+     "Bisiklet yolları harika",
+     "Gereksiz",
+     "Tehlikeli"
+    ]
+   },
+   {
+    "q": "İsteği?",
+    "options": [
+     "Şehrin kuzeyine de",
+     "Daha geniş",
+     "Kaldırılması"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cycle": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-039",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ödev çok mu?",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My daughter has two hours of homework every night. She's only ten!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's too much. My son gets thirty minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "She has no time to play."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe talk to her teacher?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kızın ödevi?",
+    "options": [
+     "Her gece iki saat",
+     "Otuz dakika",
+     "Bir saat"
+    ]
+   },
+   {
+    "q": "Kız kaç yaşında?",
+    "options": [
+     "10",
+     "12",
+     "8"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-040",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Fast food",
+  "task": "Görüşleri ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I try not to eat fast food. It's not very healthy."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Me too, but sometimes I'm busy and it's quick."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I cook a lot on Sunday and eat it all week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's clever. I should do that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın yöntemi?",
+    "options": [
+     "Pazar çok pişirip hafta boyu yemek",
+     "Hep dışarıda",
+     "Sadece salata"
+    ]
+   },
+   {
+    "q": "B neden fast food yiyor?",
+    "options": [
+     "Meşgul ve hızlı",
+     "Lezzetli",
+     "Ucuz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "sometimes": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-041",
+  "domain": "opinion",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kütüphane mi ev mi",
+  "task": "Nerede çalışıyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I can't study at home. My brothers are too loud."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I always go to the library. It's quiet and free."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What time does it close?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Eight in the evening, and it's open on Saturdays too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın sorunu?",
+    "options": [
+     "Kardeşleri gürültülü",
+     "Bilgisayar yok",
+     "İnternet yok"
+    ]
+   },
+   {
+    "q": "Kütüphane ne zaman kapanıyor?",
+    "options": [
+     "Akşam 8",
+     "Akşam 6",
+     "Akşam 10"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "loud": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-042",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Çocuklara telefon",
+  "task": "Hangi yaşta?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My son's nine, and he says everyone in his class has a smartphone."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's probably an exaggeration. But I understand the pressure."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm thinking about a simple phone, just for calls and messages."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That sounds sensible. He can stay in touch, but without social media and games."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Oğul kaç yaşında?",
+    "options": [
+     "9",
+     "10",
+     "12"
+    ]
+   },
+   {
+    "q": "A'nın planı?",
+    "options": [
+     "Sadece arama ve mesajlı basit telefon",
+     "Akıllı telefon",
+     "Hiç telefon"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "smartphone": "?",
+   "exaggeration": "B2",
+   "sensible": "B2",
+   "media": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-043",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Çalışırken müzik",
+  "task": "Faydalı mı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I can't concentrate without music. It blocks out the office noise."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm the opposite. If there are lyrics, I start listening instead of working."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Try music without words. Classical, or film soundtracks."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Maybe. Or I just use earplugs."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden müzik dinliyor?",
+    "options": [
+     "Ofis gürültüsünü engellemek",
+     "Eğlenmek",
+     "Uyanık kalmak"
+    ]
+   },
+   {
+    "q": "A'nın önerisi?",
+    "options": [
+     "Sözsüz müzik",
+     "Daha yüksek ses",
+     "Radyo"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "lyrics": "B2",
+   "working": "B1",
+   "soundtracks": "B2",
+   "earplugs": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-044",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Radyo programına arama",
+  "task": "Arayanın görüşü ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, it's Brenda from Leeds. I'm calling about the plan to close the town library."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think it's a terrible idea. For many older people like me, it's the only place we meet others."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And not everyone has internet at home. Please keep it open."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kapanacak?",
+    "options": [
+     "Kütüphane",
+     "Postane",
+     "Park"
+    ]
+   },
+   {
+    "q": "Neden karşı?",
+    "options": [
+     "Yaşlıların buluşma yeri, herkesin interneti yok",
+     "Kitaplar ucuz",
+     "Yakın"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-045",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Turistik yerler",
+  "task": "Kalabalık mı, otantik mi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "When I travel, I avoid the famous places. They're always full of tourists."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "But they're famous for a reason! You can't go to Paris and not see the Eiffel Tower."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'd rather sit in a small café where the locals go."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Why not both? See the tower early in the morning, then find your café."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi tercih ediyor?",
+    "options": [
+     "Yerlilerin gittiği küçük kafeler",
+     "Ünlü yerler",
+     "Müzeler"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Sabah erken kule, sonra kafe",
+     "Sadece kule",
+     "Sadece kafe"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "caf": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-046",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Uzaktan eğitim",
+  "task": "Görüşler neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I did my whole master's degree online. It was perfect because I could work at the same time."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I tried an online course, but I gave up after a month. I need a teacher in the room."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You need discipline, that's true."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And I miss talking to other students. Online, it felt so lonely."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A için avantaj?",
+    "options": [
+     "Aynı anda çalışabilmek",
+     "Ucuz",
+     "Kolay"
+    ]
+   },
+   {
+    "q": "B neden bırakmış?",
+    "options": [
+     "Sınıfta öğretmen ve öğrenci istiyor",
+     "Pahalı",
+     "Zor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "master": "B2",
+   "discipline": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-047",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Kahve dükkânları",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There are five coffee shops on this street now, and the old bookshop closed."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's what people want, though."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Maybe. But every high street is starting to look the same."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's true. I do miss the little independent shops."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kapanmış?",
+    "options": [
+     "Kitapçı",
+     "Fırın",
+     "Kasap"
+    ]
+   },
+   {
+    "q": "A'nın endişesi?",
+    "options": [
+     "Her cadde birbirine benziyor",
+     "Kahve pahalı",
+     "Kalabalık"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "independent": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-048",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Elektrikli araba",
+  "task": "Almalı mı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm thinking about buying an electric car."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "They're still really expensive."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Yes, but I'd save a lot on petrol. And I can charge it at home."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What about long trips? Where would you charge it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There are more chargers on the highways now. It's getting easier."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Avantajı?",
+    "options": [
+     "Benzinden tasarruf",
+     "Hızlı",
+     "Büyük"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Uzun yolda şarj",
+     "Güvenlik",
+     "Renk"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "charge": "B1",
+   "chargers": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-049",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "İlk randevuda kim öder?",
+  "task": "Görüşler neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think the person who invites should pay on a first date."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I prefer splitting the bill. Then nobody feels they owe anything."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's a bit unromantic, isn't it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Maybe. But it's fair, and fair is more important to me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın görüşü?",
+    "options": [
+     "Davet eden öder",
+     "Bölünür",
+     "Erkek öder"
+    ]
+   },
+   {
+    "q": "B için önemli olan?",
+    "options": [
+     "Adil olmak",
+     "Romantik olmak",
+     "Ucuz olmak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "owe": "B1",
+   "unromantic": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-050",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Çocuklara harçlık işi",
+  "task": "Ev işi için para?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Should children get paid for doing housework?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I don't think so. They live in the house, so they should help."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But paying them teaches them about money."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then pay them for extra jobs, like washing the car. Not for making their bed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden karşı?",
+    "options": [
+     "Evde yaşıyorlar, yardım etmeliler",
+     "Pahalı",
+     "Küçükler"
+    ]
+   },
+   {
+    "q": "B'nin uzlaşması?",
+    "options": [
+     "Ekstra işler için para",
+     "Hiç para",
+     "Her iş için para"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "housework": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-051",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Tatilde iş e-postası",
+  "task": "Okumalı mı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I always check my work emails on holiday. Just once a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Why? You need a break!"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It actually helps me relax. Otherwise I worry about what's waiting for me."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I turn my phone off completely. The emails will still be there when I'm back."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne sıklıkla bakıyor?",
+    "options": [
+     "Günde bir",
+     "Hiç",
+     "Sürekli"
+    ]
+   },
+   {
+    "q": "A neden bakıyor?",
+    "options": [
+     "Yoksa endişeleniyor",
+     "Patron istiyor",
+     "Sıkılıyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "completely": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-052",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Yaşlı akrabalarla yaşamak",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "In my culture, grandparents usually live with the family."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's less common here. Older people often prefer their independence."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "But don't they get lonely?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Some do, definitely. But others would hate to feel like a burden."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın kültüründe?",
+    "options": [
+     "Büyükanne ve büyükbaba aileyle yaşar",
+     "Yalnız yaşar",
+     "Huzurevi"
+    ]
+   },
+   {
+    "q": "B'ye göre bazı yaşlılar ne istemez?",
+    "options": [
+     "Yük olmak",
+     "Yalnızlık",
+     "Çocuklar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "definitely": "B1",
+   "burden": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-053",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Film eleştirisi",
+  "task": "Filmi beğendiler mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So, what did you think?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The acting was brilliant, but the story was far too slow."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I disagree. I liked that it took its time."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Two hours and forty minutes, though! I checked my watch three times."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin eleştirisi?",
+    "options": [
+     "Hikâye çok yavaş",
+     "Oyunculuk kötü",
+     "Müzik kötü"
+    ]
+   },
+   {
+    "q": "Film ne kadar?",
+    "options": [
+     "2 saat 40 dk",
+     "2 saat",
+     "3 saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-054",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Spor salonu mu doğa mı",
+  "task": "Nerede spor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've cancelled my gym membership. I run in the park now."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Isn't it cold in winter?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A bit, but I feel better outside. And it's free."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I need the gym. I'd never go running in the rain."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden parkta koşuyor?",
+    "options": [
+     "Dışarıda daha iyi ve bedava",
+     "Salon kapalı",
+     "Hızlı"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Yağmurda koşmaz",
+     "Pahalı",
+     "Sıkıcı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cancelled": "B1",
+   "gym": "B1",
+   "membership": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-055",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Hayvanat bahçeleri",
+  "task": "Görüşler neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I don't like zoos. Animals should be free, not in cages."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Modern zoos are different, though. Many of them protect animals that are almost extinct."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Some do. But a lion walking in circles all day can't be happy."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I agree that big animals need much more space. Maybe zoos should only keep animals they can really look after."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden karşı?",
+    "options": [
+     "Hayvanlar özgür olmalı",
+     "Pahalı",
+     "Tehlikeli"
+    ]
+   },
+   {
+    "q": "B'nin savunması?",
+    "options": [
+     "Nesli tükenen hayvanları koruyorlar",
+     "Eğlenceli",
+     "Eğitim"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cages": "B1",
+   "protect": "B1",
+   "extinct": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-056",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Kitap mı e-kitap mı",
+  "task": "Hangisi daha iyi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've switched to e-books. I can carry hundreds on holiday."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I still prefer paper. I like the smell, and I remember more when I read a real book."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Is that true, or just a feeling?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I've read that some studies agree with me. Anyway, my eyes get tired on a screen."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın avantajı?",
+    "options": [
+     "Yüzlerce kitap taşımak",
+     "Ucuz",
+     "Işık"
+    ]
+   },
+   {
+    "q": "B neden kâğıdı tercih ediyor?",
+    "options": [
+     "Kokusu, daha iyi hatırlama, göz yorgunluğu",
+     "Ucuz",
+     "Hafif"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "switched": "B1",
+   "e-books": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-057",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Podcast dinleyici yorumu",
+  "task": "Dinleyici ne öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I'm a big fan of the show. I listen every Monday on my way to work."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I loved last week's episode about saving money, but I think you forgot one thing: cooking at home."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It saved my family over two hundred a month. Maybe you could do an episode about it?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman dinliyor?",
+    "options": [
+     "Pazartesi işe giderken",
+     "Akşam",
+     "Hafta sonu"
+    ]
+   },
+   {
+    "q": "Aile ne kadar tasarruf etmiş?",
+    "options": [
+     "Ayda 200'den fazla",
+     "Yılda 200",
+     "Ayda 20"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "saving": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-058",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Yazın okullar",
+  "task": "Tatil çok mu uzun?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think the summer holidays are too long. Kids forget a lot in ten weeks."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "But they need a break. And families need time together."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What about shorter summers, and more short holidays during the year?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That makes sense. Though it would be harder for parents who work."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın endişesi?",
+    "options": [
+     "Çocuklar çok şey unutuyor",
+     "Pahalı",
+     "Sıkıcı"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Daha kısa yaz, yıl içinde daha çok kısa tatil",
+     "Tatil yok",
+     "Daha uzun yaz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-059",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Dövme",
+  "task": "Ne düşünüyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I want to get a tattoo, but my parents think it'll stop me getting a job."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That was true twenty years ago. Now lots of people at work have tattoos."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Depends on the job, maybe. A lawyer or a doctor?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Even then, if it's small and easy to cover, nobody cares."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ailesinin endişesi?",
+    "options": [
+     "İş bulmasını engeller",
+     "Acıtır",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "B'nin görüşü?",
+    "options": [
+     "Küçük ve kapatılabilirse sorun yok",
+     "Asla",
+     "Her yerde sorun"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "tattoo": "B2",
+   "tattoos": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-060",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Plastik poşet ücreti",
+  "task": "Faydalı mı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Since shops started charging for plastic bags, I always bring my own."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Me too. It's only ten pence, but it changed my habits."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Funny how a small price makes such a big difference."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Apparently, plastic bag use dropped by over ninety percent here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Poşet ücreti?",
+    "options": [
+     "10 peni",
+     "1 sterlin",
+     "50 peni"
+    ]
+   },
+   {
+    "q": "Kullanım ne kadar azalmış?",
+    "options": [
+     "Yüzde 90'dan fazla",
+     "Yüzde 50",
+     "Yüzde 19"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "charging": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-061",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Şehirde yeşil alan",
+  "task": "Ne öneriliyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Our neighbourhood has no parks at all. The children play in the car park."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The council says there's no free land."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What about the old factory site? It's been empty for years."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's a good point. We could start a petition."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Mahallede hiç park yok",
+     "Trafik",
+     "Gürültü"
+    ]
+   },
+   {
+    "q": "Fikir?",
+    "options": [
+     "Eski fabrika alanı için dilekçe",
+     "Otopark kapatmak",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "neighbourhood": "B1",
+   "council": "B1",
+   "petition": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-062",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Restoran yorumları",
+  "task": "Yorumlara güvenilir mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "This restaurant has five stars from over a thousand reviews. It must be good."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I don't trust online reviews much. Some are fake."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "All thousand of them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Probably not. I just read the three-star reviews. They're usually the most honest."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neye güvenmiyor?",
+    "options": [
+     "İnternet yorumlarına",
+     "Restorana",
+     "Fiyatlara"
+    ]
+   },
+   {
+    "q": "B hangi yorumları okuyor?",
+    "options": [
+     "Üç yıldızlı",
+     "Beş yıldızlı",
+     "Bir yıldızlı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "fake": "B1",
+   "honest": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-063",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Dil öğrenme yaşı",
+  "task": "Ne zaman öğrenilmeli?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Children learn languages much faster than adults, so schools should start at five."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "They learn pronunciation more easily, yes. But adults can be faster at grammar."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Really? I've never heard that."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Adults understand rules. Children just copy what they hear."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın önerisi?",
+    "options": [
+     "Okulda 5 yaşında başlamak",
+     "10 yaşında",
+     "Üniversitede"
+    ]
+   },
+   {
+    "q": "B'ye göre yetişkinlerin avantajı?",
+    "options": [
+     "Dilbilgisi",
+     "Telaffuz",
+     "Hız"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-064",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Erken emeklilik",
+  "task": "Ne istiyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My goal is to retire at fifty-five. I'm saving as much as I can."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I don't think I'll ever stop working completely. I'd get bored."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I don't want to stop doing things. I just want to choose what I do."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's different. Freedom, not retirement."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın hedefi?",
+    "options": [
+     "55'te emeklilik",
+     "65'te",
+     "45'te"
+    ]
+   },
+   {
+    "q": "B'nin yorumu?",
+    "options": [
+     "Emeklilik değil, özgürlük",
+     "İmkânsız",
+     "Tembellik"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "saving": "B2",
+   "working": "B1",
+   "completely": "B1",
+   "retirement": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-065",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Sokak sanatı",
+  "task": "Sanat mı, vandalizm mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Look at that painting on the wall. It's amazing."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It's nice, but the owner of the building didn't ask for it."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The building was ugly before. Now people stop and take photos."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I agree it's beautiful. I just think artists should ask permission first."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Bina sahibinden izin alınmamış",
+     "Çirkin",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "A'nın savunması?",
+    "options": [
+     "Bina önce çirkindi, şimdi insanlar fotoğraf çekiyor",
+     "Sanatçı ünlü",
+     "Ücretsiz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "amazing": "B1",
+   "artists": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-066",
+  "domain": "opinion",
+  "cefr": "B1",
+  "format": "discussion",
+  "title": "Sabah sporu",
+  "task": "En iyi zaman ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I exercise at six in the morning, before work. Then the day is mine."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'd never manage that. My body doesn't wake up until nine."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's just habit. The first two weeks are hard."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe. But I'd rather go after work and actually enjoy it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne zaman spor yapıyor?",
+    "options": [
+     "Sabah 6",
+     "Akşam",
+     "Öğlen"
+    ]
+   },
+   {
+    "q": "A'ya göre ilk iki hafta?",
+    "options": [
+     "Zor",
+     "Kolay",
+     "Eğlenceli"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-OPN-067",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Turizm vergisi",
+  "task": "Adil mi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Several cities now charge tourists a daily tax. Venice even charges day-trippers just to enter."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It seems fair to me. Locals pay for the streets and the cleaning that tourists use."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But it makes travel more expensive for ordinary families."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "A few euros a day? Compared to the flight and hotel, it's nothing. And if it protects the city, it's worth it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Venedik kimden ücret alıyor?",
+    "options": [
+     "Günübirlikçilerden",
+     "Yerlilerden",
+     "Öğrencilerden"
+    ]
+   },
+   {
+    "q": "B'nin argümanı?",
+    "options": [
+     "Turistlerin kullandığı hizmetleri yerliler ödüyor",
+     "Turistler zengin",
+     "Turizm kötü"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "charge": "B1",
+   "tax": "B1",
+   "charges": "B1",
+   "day-trippers": "?",
+   "ordinary": "B1",
+   "protects": "B1",
+   "worth": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-068",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Robotlar ve yaşlı bakımı",
+  "task": "Kaygılar neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In Japan, some care homes use robots to talk to elderly residents and remind them to take medicine."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That sounds practical, but a bit sad, doesn't it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Not if it frees up the human carers to spend more quality time with people."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's the theory. In practice, I worry it'll be used as an excuse to employ fewer carers."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Robotlar ne yapıyor?",
+    "options": [
+     "Sohbet ve ilaç hatırlatma",
+     "Yemek",
+     "Temizlik"
+    ]
+   },
+   {
+    "q": "B'nin kaygısı?",
+    "options": [
+     "Daha az bakıcı çalıştırma bahanesi",
+     "Robotlar tehlikeli",
+     "Pahalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "robots": "B1",
+   "residents": "B1",
+   "practical": "B1",
+   "carers": "?",
+   "theory": "B1",
+   "employ": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-069",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Radyo tartışmasına katkı",
+  "task": "Arayanın tutumu ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Steve from Perth, responding to your guest who said young people are lazy."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm twenty-six. I work two jobs, and I still can't afford to rent a place on my own."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We're not lazy. We're exhausted. Maybe your guest should try living on today's wages."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Konuk ne demiş?",
+    "options": [
+     "Gençler tembel",
+     "Gençler zeki",
+     "Gençler zengin"
+    ]
+   },
+   {
+    "q": "Steve'in durumu?",
+    "options": [
+     "İki işte çalışıp kira ödeyemiyor",
+     "İşsiz",
+     "Öğrenci"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "responding": "B1",
+   "afford": "B1",
+   "exhausted": "B1",
+   "wages": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-070",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Yerel ürün mü ithal mi",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I try to buy only local food. It's better for the environment."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Not always. Tomatoes grown in heated greenhouses here can use more energy than ones shipped from Spain."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Really? I didn't know that."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It depends on the product and the season. \"Local\" doesn't automatically mean \"green\"."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi tercih ediyor?",
+    "options": [
+     "Yerel gıda",
+     "İthal gıda",
+     "Organik"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Isıtmalı serada yetişen yerel ürün daha çok enerji harcayabilir",
+     "Yerel pahalı",
+     "Lezzet"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "environment": "B2",
+   "grown": "?",
+   "greenhouses": "B1",
+   "energy": "B2",
+   "season": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-071",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Ünlülerin siyaseti",
+  "task": "Görüş bildirmeli mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I hate it when actors talk about politics. They should stick to acting."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Why? They're citizens too, and they have the right to an opinion."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sure, but they have millions of followers. Their opinion carries too much weight."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So does a newspaper editor's. Influence isn't a reason to stay silent. It's a reason to be careful."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın itirazı?",
+    "options": [
+     "Görüşleri çok ağır basıyor",
+     "Bilgisizler",
+     "Para alıyorlar"
+    ]
+   },
+   {
+    "q": "B'nin sonucu?",
+    "options": [
+     "Etki susmak için değil, dikkatli olmak için neden",
+     "Susmalılar",
+     "Hepsi haklı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "politics": "B1",
+   "stick": "B1",
+   "followers": "B2",
+   "silent": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-072",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Uçuşları azaltmak",
+  "task": "Bireysel mi, sistemsel mi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've decided to stop flying for holidays. Trains only, from now on."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's admirable. But one person flying less won't change the climate."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "True, but behaviour spreads. Three of my friends have done the same since I told them."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Fair point. Though I'd argue governments taxing aviation fuel would do more in a year than all of us together."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın kararı?",
+    "options": [
+     "Tatilde uçmamak",
+     "Araba satmak",
+     "Et yememek"
+    ]
+   },
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Davranış yayılır",
+     "Bir kişi yeter",
+     "Ucuz"
+    ]
+   },
+   {
+    "q": "B'ye göre daha etkili?",
+    "options": [
+     "Hükümetin uçak yakıtını vergilendirmesi",
+     "Bireysel karar",
+     "Tren yapımı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "admirable": "B2",
+   "climate": "B1",
+   "taxing": "B1",
+   "aviation": "?",
+   "fuel": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-073",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Kamuoyu araştırma hattı",
+  "task": "Ne yapmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for taking part in the City Transport Survey. This will take about five minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For each statement, press one if you agree, two if you disagree, or three if you're not sure."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Statement one: the city centre should be closed to private cars on weekends."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Anket ne kadar sürer?",
+    "options": [
+     "5 dakika",
+     "15 dakika",
+     "2 dakika"
+    ]
+   },
+   {
+    "q": "Katılmıyorsa?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-074",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Tek çocuk",
+  "task": "Görüşler nasıl?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "People always say only children are spoilt and lonely. I was one, and I wasn't either."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I think the research mostly agrees with you. Any differences are tiny."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The only thing I missed was having someone to share the responsibility when my parents got older."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's a real point, and one people rarely mention."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yaygın önyargı?",
+    "options": [
+     "Tek çocuklar şımarık ve yalnız",
+     "Tek çocuklar zeki",
+     "Tek çocuklar başarılı"
+    ]
+   },
+   {
+    "q": "A'nın özlediği?",
+    "options": [
+     "Ebeveyn bakımını paylaşacak biri",
+     "Oyun arkadaşı",
+     "Kardeş kavgası"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "spoilt": "?",
+   "tiny": "B1",
+   "responsibility": "B1",
+   "rarely": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-075",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Müzelerde iade",
+  "task": "Eserler geri verilmeli mi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I think museums should return objects that were taken during colonial times."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "In some cases, definitely. But some of those countries can't protect them properly."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That argument has been used for a hundred years. Many of them now have excellent museums."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's true. Perhaps long-term loans could be a first step."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın görüşü?",
+    "options": [
+     "Sömürge döneminde alınan eserler iade edilmeli",
+     "Hepsi kalmalı",
+     "Satılmalı"
+    ]
+   },
+   {
+    "q": "B'nin ara önerisi?",
+    "options": [
+     "Uzun süreli ödünç",
+     "Kopya",
+     "Ortak müze"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "objects": "B1",
+   "colonial": "B2",
+   "times": "B2",
+   "definitely": "B1",
+   "protect": "B1",
+   "properly": "B1",
+   "long-term": "B1",
+   "loans": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-076",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gece hayatı ve komşular",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The city wants to close all bars at midnight because of noise complaints."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That'd kill the nightlife. Half the restaurants would close."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But people living above the bars need to sleep."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then enforce noise limits properly. Punishing everyone for a few bad venues isn't the answer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şehrin planı?",
+    "options": [
+     "Barları gece yarısı kapatmak",
+     "Barları yasaklamak",
+     "Vergi"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Gürültü sınırlarını düzgün uygulamak",
+     "Barları kapatmak",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "nightlife": "B1",
+   "enforce": "B2",
+   "limits": "B1",
+   "properly": "B1",
+   "venues": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-077",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Okulda telefon yasağı",
+  "task": "Faydalı mı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Our school banned phones completely this year. Grades went up, and bullying went down."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's impressive. What do parents think?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Some complained they can't reach their kids. But the office phone works fine."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I think it's sensible. Kids actually talk to each other at lunch now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yasağın sonuçları?",
+    "options": [
+     "Notlar arttı, zorbalık azaldı",
+     "Değişiklik yok",
+     "Notlar düştü"
+    ]
+   },
+   {
+    "q": "Velilerin şikâyeti?",
+    "options": [
+     "Çocuklarına ulaşamamak",
+     "Pahalı",
+     "Adaletsiz"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "banned": "B2",
+   "completely": "B1",
+   "bullying": "B2",
+   "impressive": "B1",
+   "sensible": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-078",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Otomatik kasalar",
+  "task": "Görüşler neler?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I refuse to use self-checkouts. They're replacing real jobs."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I use them because they're faster. But I see your point."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And when something goes wrong, you still need a person anyway."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "True. \"Unexpected item in the bagging area\" is my least favourite sentence in English."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden kullanmıyor?",
+    "options": [
+     "Gerçek işlerin yerini alıyor",
+     "Yavaş",
+     "Zor"
+    ]
+   },
+   {
+    "q": "B neden kullanıyor?",
+    "options": [
+     "Daha hızlı",
+     "Ucuz",
+     "Eğlenceli"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "refuse": "B1",
+   "self-checkouts": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-079",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Vejetaryen okul yemekleri",
+  "task": "Ne öneriliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Our school board wants two meat-free days a week in the cafeteria."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Some parents are furious. They say it's forcing a lifestyle on their kids."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I don't see it that way. It's two days, and the meals are still healthy."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Maybe the problem is how it was announced. Nobody asked the parents first."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Öneri?",
+    "options": [
+     "Haftada iki etsiz gün",
+     "Tamamen vejetaryen",
+     "Et zorunlu"
+    ]
+   },
+   {
+    "q": "B'ye göre asıl sorun?",
+    "options": [
+     "Velilere sorulmadan duyurulması",
+     "Yemekler kötü",
+     "Pahalı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "furious": "B2",
+   "announced": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-080",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Kafede iki emekli",
+  "task": "Ne yakınıyorlar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Everything's an app now. I just wanted to pay for parking, and it asked me to download something."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "My grandson set mine up. I still don't know my password."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What happens to people who don't have smartphones?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Exactly. They're just left behind, and nobody seems to care."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neye yakınıyorlar?",
+    "options": [
+     "Her şeyin uygulama olmasına",
+     "Fiyatlara",
+     "Gençlere"
+    ]
+   },
+   {
+    "q": "A'nın sorusu?",
+    "options": [
+     "Akıllı telefonu olmayanlara ne olacak",
+     "Park nerede",
+     "Şifre ne"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "app": "?",
+   "parking": "B1",
+   "password": "B1",
+   "smartphones": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-081",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Dört gün okul",
+  "task": "Çocuklar için iyi mi?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Some rural schools have moved to a four-day week to save money and attract teachers."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Kids might like it, but what about working parents on the fifth day?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Some schools offer optional activities on that day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then it's not really saving money, is it? It's just moving the cost."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden dört gün?",
+    "options": [
+     "Para tasarrufu ve öğretmen çekmek",
+     "Çocuklar istedi",
+     "Yasa"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Çalışan veliler beşinci gün ne yapacak",
+     "Notlar düşer",
+     "Öğretmenler kızar"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "rural": "B2",
+   "attract": "B1",
+   "working": "B1",
+   "fifth": "B1",
+   "optional": "B2",
+   "saving": "B2",
+   "moving": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-082",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Halk oylaması duyurusu",
+  "task": "Ne oylanıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Residents are reminded that voting on the proposed new cycle network closes this Friday at midnight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can vote online or at any library, and you'll need your council tax reference number."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The results will be published next month, and the council has promised to follow the majority decision."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Oylama konusu?",
+    "options": [
+     "Yeni bisiklet ağı",
+     "Yeni okul",
+     "Vergi"
+    ]
+   },
+   {
+    "q": "Oylama ne zaman bitiyor?",
+    "options": [
+     "Cuma gece yarısı",
+     "Pazar",
+     "Gelecek ay"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "residents": "B1",
+   "proposed": "B2",
+   "cycle": "B1",
+   "network": "B1",
+   "council": "B1",
+   "tax": "B1",
+   "reference": "B2",
+   "majority": "B1",
+   "decision": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-083",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Spor maaşları",
+  "task": "Futbolcular fazla mı kazanıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's crazy that a footballer earns more in a week than a nurse does in ten years."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's the market, though. Millions of people pay to watch them."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That explains it. It doesn't make it right."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Agreed. But capping their salaries would just mean the club owners keep the money instead."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın karşılaştırması?",
+    "options": [
+     "Futbolcunun haftalığı hemşirenin on yılı",
+     "Doktor",
+     "Öğretmen"
+    ]
+   },
+   {
+    "q": "B'ye göre maaş sınırı?",
+    "options": [
+     "Parayı kulüp sahipleri alır",
+     "Adil olur",
+     "Futbol biter"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "salaries": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-084",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Sahte haberler",
+  "task": "Kim sorumlu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Social media companies should be responsible for false information on their platforms."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "But who decides what's false? I don't want a tech company deciding what's true."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fair. But they already decide what we see, through their algorithms."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a good point. Maybe the problem is less what's allowed, and more what's promoted."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne istiyor?",
+    "options": [
+     "Şirketler yanlış bilgiden sorumlu olsun",
+     "Sosyal medya yasaklansın",
+     "Hiçbir şey"
+    ]
+   },
+   {
+    "q": "B'nin varılan sonucu?",
+    "options": [
+     "Asıl sorun neyin öne çıkarıldığı",
+     "Her şey serbest",
+     "Hükümet karar versin"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "media": "B2",
+   "responsible": "B1",
+   "platforms": "B1",
+   "tech": "?",
+   "algorithms": "?",
+   "promoted": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-085",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Yeni stadyum",
+  "task": "Kimin yararına?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The government's spending eight hundred million on a new stadium. The hospital still has a two-year waiting list."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The stadium will bring tourism and jobs."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Temporary jobs, during construction. And the old stadium was only fifteen years old."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I take your point. It's hard to justify when basic services are struggling."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Stadyum maliyeti?",
+    "options": [
+     "800 milyon",
+     "80 milyon",
+     "8 milyar"
+    ]
+   },
+   {
+    "q": "A'nın karşılaştırması?",
+    "options": [
+     "Hastane bekleme listesi",
+     "Okul",
+     "Yollar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "tourism": "B1",
+   "temporary": "B1",
+   "construction": "B1",
+   "justify": "B2",
+   "services": "B1",
+   "struggling": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-086",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Radyo konuğu",
+  "task": "Konuk ne savunuyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My guest today argues that we should all work fewer hours. Dr Rao, isn't that a luxury most people can't afford?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "For many, yes. But countries with shorter working weeks are often just as productive per hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "So longer hours don't mean more output?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "After about fifty hours a week, research shows productivity drops sharply. People are present, but not effective."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Konuğun savunduğu?",
+    "options": [
+     "Daha az çalışma saati",
+     "Daha çok çalışma",
+     "Uzaktan çalışma"
+    ]
+   },
+   {
+    "q": "Kaç saatten sonra verim düşüyor?",
+    "options": [
+     "50",
+     "40",
+     "60"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "luxury": "B1",
+   "afford": "B1",
+   "working": "B1",
+   "productive": "B1",
+   "per": "B1",
+   "output": "B2",
+   "productivity": "?",
+   "sharply": "B2",
+   "effective": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-087",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Plastik ambalaj",
+  "task": "Kimin sorumluluğu?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I spend ages washing and sorting my recycling, and then I read that most of it isn't recycled anyway."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's depressing. So what's the point?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The point is to make less of it in the first place. That's on the manufacturers, not us."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'd still recycle. But you're right, the pressure should be on the companies."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne okumuş?",
+    "options": [
+     "Çoğu geri dönüştürülmüyor",
+     "Geri dönüşüm zorunlu",
+     "Plastik yasak"
+    ]
+   },
+   {
+    "q": "A'ya göre sorumlu?",
+    "options": [
+     "Üreticiler",
+     "Tüketiciler",
+     "Belediye"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "sorting": "B1",
+   "recycling": "B1",
+   "recycled": "B1",
+   "depressing": "B1",
+   "manufacturers": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-088",
+  "domain": "opinion",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Toplantı çıkışı iki öğretmen",
+  "task": "Neyi eleştiriyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Another new teaching method. That's the fourth in three years."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And no time to see if the last one worked."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd love one year where we're just allowed to teach."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Maybe the people who design these should spend a week in a classroom first."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yılda kaç yöntem?",
+    "options": [
+     "Üç yılda dört",
+     "Dört yılda üç",
+     "Bir yılda iki"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Tasarlayanlar bir hafta sınıfta geçirsin",
+     "Eski yönteme dönmek",
+     "İstifa"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "teaching": "B1",
+   "fourth": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-089",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Meritokrasi efsanesi",
+  "task": "Konuşmacılar neyi sorguluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The idea that anyone can succeed through hard work is inspiring, but I think it's mostly a myth."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Mostly? That seems strong. Plenty of people have risen from nothing."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Some have. But we hear about them precisely because they're exceptions. The best predictor of a child's income is still their parents' income."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So the danger is that if we believe the system's fair, we blame people for their own poverty."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Exactly. A myth that comforts the winners isn't harmless."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın iddiası?",
+    "options": [
+     "Herkesin çalışarak başarması çoğunlukla efsane",
+     "Herkes başarabilir",
+     "Zenginler çalışkan"
+    ]
+   },
+   {
+    "q": "En iyi gelir göstergesi (A'ya göre)?",
+    "options": [
+     "Ebeveynlerin geliri",
+     "Eğitim",
+     "Zekâ"
+    ]
+   },
+   {
+    "q": "B'nin vardığı tehlike?",
+    "options": [
+     "Yoksulluk için insanları suçlamak",
+     "Tembellik",
+     "Hırs"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "inspiring": "B1",
+   "myth": "B1",
+   "risen": "?",
+   "precisely": "B2",
+   "exceptions": "B2",
+   "predictor": "B2",
+   "income": "B1",
+   "poverty": "B1",
+   "comforts": "B1",
+   "harmless": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-090",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Yapay zekâ sanatı",
+  "task": "Sanat mı değil mi?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If a machine can produce a painting people find moving, I don't see why it isn't art."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Because art, for me, is communication between minds. A machine has nothing it's trying to say."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But the viewer brings the meaning anyway. Half the art in museums is interpreted in ways the artist never intended."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's true. Still, I'd feel cheated if I wept at a poem and then found out no one had felt anything writing it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Duygulandırıyorsa sanattır",
+     "Makine sanat yapamaz",
+     "Sanat pahalıdır"
+    ]
+   },
+   {
+    "q": "B'ye göre sanat nedir?",
+    "options": [
+     "Zihinler arası iletişim",
+     "Güzellik",
+     "Teknik"
+    ]
+   },
+   {
+    "q": "B neden aldatılmış hissederdi?",
+    "options": [
+     "Yazarken kimse bir şey hissetmediği için",
+     "Şiir kötü olduğu için",
+     "Pahalı olduğu için"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "moving": "B2",
+   "trying": "C1",
+   "viewer": "B2",
+   "interpreted": "B2",
+   "artist": "B1",
+   "intended": "B1",
+   "cheated": "B2",
+   "wept": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-091",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Mutluluk ölçümü",
+  "task": "Ne öneriliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Countries measure success by economic growth. But GDP rises when people buy more medicine or rebuild after a flood."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "So you'd prefer measuring happiness?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Wellbeing, more broadly. Health, free time, trust in institutions. Bhutan and New Zealand have experimented with it."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "My worry is that happiness is so subjective. Governments could manipulate the figures far more easily."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın GSYH eleştirisi?",
+    "options": [
+     "Sel sonrası yeniden yapım bile büyüme sayılır",
+     "Çok karmaşık",
+     "Yanlış hesaplanır"
+    ]
+   },
+   {
+    "q": "Hangi ülkeler denemiş?",
+    "options": [
+     "Butan ve Yeni Zelanda",
+     "Japonya ve Kanada",
+     "Norveç ve İsveç"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Öznel olması, manipülasyon",
+     "Pahalı olması",
+     "Gereksiz olması"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "measure": "B1",
+   "economic": "B1",
+   "growth": "B1",
+   "rises": "B1",
+   "rebuild": "B1",
+   "measuring": "B1",
+   "wellbeing": "?",
+   "broadly": "B2",
+   "institutions": "B2",
+   "experimented": "B1",
+   "subjective": "?",
+   "manipulate": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-092",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Ünlü eserler ve sanatçının ahlakı",
+  "task": "İkilem ne?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can you still enjoy a film once you know the director behaved terribly?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I struggle with it. Part of me thinks the work should stand alone."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And the other part?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The other part knows that every ticket I buy puts money in his pocket. So I separate old work from new: I'll rewatch the classics, but I won't pay for anything new."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tartışılan ikilem?",
+    "options": [
+     "Eseri sanatçının davranışından ayırmak",
+     "Bilet fiyatı",
+     "Sansür"
+    ]
+   },
+   {
+    "q": "B'nin çözümü?",
+    "options": [
+     "Eskileri izler, yenilere para vermez",
+     "Hiç izlemez",
+     "Her şeyi izler"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "behaved": "B1",
+   "terribly": "B1",
+   "struggle": "B1",
+   "rewatch": "?"
+  }
+ },
+ {
+  "id": "LIS-OPN-093",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Doğum oranları",
+  "task": "Nedenler neler?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Birth rates are falling almost everywhere. Governments offer money for having children, and it barely works."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Because money isn't really the issue. It's housing, childcare, and the fact that women still do most of the unpaid work."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "So you'd fix the structure rather than pay the bonus."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Precisely. A one-off payment doesn't change the next eighteen years."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Para teşviki işe yarıyor mu?",
+    "options": [
+     "Neredeyse hiç",
+     "Çok",
+     "Bazen"
+    ]
+   },
+   {
+    "q": "B'ye göre asıl nedenler?",
+    "options": [
+     "Konut, çocuk bakımı, ücretsiz iş yükü",
+     "Para",
+     "Kariyer"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "barely": "B1",
+   "childcare": "?",
+   "unpaid": "?",
+   "precisely": "B2",
+   "payment": "B2"
+  }
+ },
+ {
+  "id": "LIS-OPN-094",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Belediye bütçe önceliği",
+  "task": "Hangi gerilim var?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We have enough budget for one of two projects: repairing the roads, or extending the youth centre's hours."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The roads are what residents complain about most."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Loudly, yes. But the police tell us anti-social behaviour drops sharply when the youth centre is open."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "So the question is whether we respond to the loudest complaints, or the most important outcomes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And whether we're brave enough to explain that choice publicly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İki seçenek?",
+    "options": [
+     "Yol onarımı ve gençlik merkezi saatleri",
+     "Park ve okul",
+     "Hastane ve yol"
+    ]
+   },
+   {
+    "q": "Gençlik merkezi açıkken ne düşüyor?",
+    "options": [
+     "Anti-sosyal davranış",
+     "Trafik",
+     "Maliyet"
+    ]
+   },
+   {
+    "q": "B'nin formüle ettiği soru?",
+    "options": [
+     "En yüksek şikâyet mi, en önemli sonuç mu",
+     "Hangisi ucuz",
+     "Hangisi hızlı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "projects": "B2",
+   "extending": "B1",
+   "residents": "B1",
+   "anti-social": "B1",
+   "sharply": "B2",
+   "whether": "B1",
+   "respond": "B1",
+   "loudest": "B1",
+   "outcomes": "B2",
+   "publicly": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-095",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Turizmin otantikliği",
+  "task": "Neyi eleştiriyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "There's something uncomfortable about villages performing their \"traditional\" life for tourists."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is it worse than the village disappearing altogether because the young people leave?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Not necessarily. But when the dances only happen when a tour bus arrives, what exactly are we watching?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "A business. Which isn't the same as a lie. Culture has always adapted to survive."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'yı rahatsız eden?",
+    "options": [
+     "Köylerin turistlere geleneksel hayat oynaması",
+     "Turistlerin kabalığı",
+     "Fiyatlar"
+    ]
+   },
+   {
+    "q": "B'nin karşı argümanı?",
+    "options": [
+     "Alternatif köyün yok olması",
+     "Turizm iyidir",
+     "Gelenek değişmez"
+    ]
+   },
+   {
+    "q": "B'ye göre kültür?",
+    "options": [
+     "Hayatta kalmak için hep uyum sağlamıştır",
+     "Değişmemeli",
+     "Satılmamalı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "altogether": "B1",
+   "necessarily": "B2",
+   "adapted": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-096",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Kişisel veri ve ücretsiz hizmet",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "People say \"I've got nothing to hide\" about data collection. I find that argument fascinating, and wrong."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Why wrong? If you're not doing anything illegal..."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Because privacy isn't about hiding wrongdoing. It's about power. Whoever knows the most about you can influence you the most."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I suppose the real price of \"free\" apps is that we're the product."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And the product rarely gets a say in its own price."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'ya göre mahremiyet ne ile ilgili?",
+    "options": [
+     "Güç",
+     "Suç",
+     "Para"
+    ]
+   },
+   {
+    "q": "B'nin vardığı sonuç?",
+    "options": [
+     "Ücretsiz uygulamada ürün biziz",
+     "Uygulamalar zararsız",
+     "Veriler güvende"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "data": "B2",
+   "privacy": "B1",
+   "wrongdoing": "?",
+   "suppose": "B1",
+   "apps": "?",
+   "rarely": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-097",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Fikir değiştirmek",
+  "task": "Anlatıcı neyi fark etti?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For years, I argued passionately against nuclear power. I marched, I signed petitions, I was absolutely certain."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then I was asked to debate the other side at university, and I had to actually read the research."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What shook me wasn't that I lost the debate. It was realising I'd held such a strong view without ever really examining it."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm not sure where I stand now. But I'm far more suspicious of my own certainty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neye karşıydı?",
+    "options": [
+     "Nükleer enerji",
+     "Rüzgâr enerjisi",
+     "Kömür"
+    ]
+   },
+   {
+    "q": "Onu ne sarstı?",
+    "options": [
+     "Görüşünü hiç incelemeden savunmuş olması",
+     "Tartışmayı kaybetmesi",
+     "Hocası"
+    ]
+   },
+   {
+    "q": "Şimdiki tutumu?",
+    "options": [
+     "Kendi kesinliğinden şüpheleniyor",
+     "Nükleer savunucusu",
+     "Hâlâ karşı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "passionately": "B2",
+   "nuclear": "B1",
+   "petitions": "?",
+   "absolutely": "B1",
+   "shook": "?",
+   "examining": "B1",
+   "suspicious": "B2",
+   "certainty": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-098",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Hayırseverlik etkinliği",
+  "task": "Nasıl bağış yapılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Some philosophers argue you should give to whichever charity saves the most lives per dollar, even if it's on another continent."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Logically, I see it. Emotionally, I want to help the homeless shelter down my street."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is that a bias or a virtue?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Maybe both. Communities hold together because people care about what's close. I'd hate to lose that in the name of efficiency."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Filozofların önerisi?",
+    "options": [
+     "Dolar başına en çok hayat kurtaran kuruma vermek",
+     "Yerel kurumlara",
+     "Hiç vermemek"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Verimlilik adına topluluk bağını kaybetmek",
+     "Dolandırıcılık",
+     "Vergi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "philosophers": "B1",
+   "whichever": "B1",
+   "charity": "B1",
+   "per": "B1",
+   "homeless": "B1",
+   "shelter": "B1",
+   "bias": "?",
+   "virtue": "B2",
+   "efficiency": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-099",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Sınavlar ve öğrenme",
+  "task": "Ne eleştiriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We test children constantly, then wonder why they've learnt to pass tests rather than to think."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Without tests, how do you know what's working?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm not against assessment. I'm against teaching to the test, where the exam becomes the whole curriculum."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That I agree with. The measurement shouldn't become the goal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi eleştiriyor?",
+    "options": [
+     "Sınava göre öğretmeyi",
+     "Her türlü değerlendirmeyi",
+     "Öğretmenleri"
+    ]
+   },
+   {
+    "q": "Anlaştıkları ilke?",
+    "options": [
+     "Ölçüm hedef haline gelmemeli",
+     "Sınav kaldırılmalı",
+     "Daha çok sınav"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "constantly": "B1",
+   "learnt": "?",
+   "working": "B1",
+   "assessment": "B2",
+   "teaching": "B1",
+   "curriculum": "B1",
+   "measurement": "B1"
+  }
+ },
+ {
+  "id": "LIS-OPN-100",
+  "domain": "opinion",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Gazeteye okuyucu yorumu",
+  "task": "Okuyucu ne savunuyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is Margaret Kelly, responding to Saturday's editorial on young people and phones."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Your writer complained that teenagers are addicted to their screens. I'd gently point out that the same adults designed those screens to be addictive, and profit from it."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Perhaps the editorial should have been addressed to the companies rather than the children."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yorumlanan yazı?",
+    "options": [
+     "Gençler ve telefon",
+     "Eğitim",
+     "Siyaset"
+    ]
+   },
+   {
+    "q": "Margaret'in argümanı?",
+    "options": [
+     "Bağımlılık yapacak şekilde tasarlayanlar yetişkinler",
+     "Gençler suçlu",
+     "Telefon yasaklanmalı"
+    ]
+   },
+   {
+    "q": "Kime hitap edilmeliydi?",
+    "options": [
+     "Şirketlere",
+     "Ebeveynlere",
+     "Öğretmenlere"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "responding": "B1",
+   "editorial": "B2",
+   "addicted": "B2",
+   "gently": "B2",
+   "addictive": "?",
+   "profit": "B2"
+  }
  }
 ]
