@@ -780,3 +780,11 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .more-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
 .small-tile { display: grid; justify-items: center; gap: 4px; min-height: 72px; padding: 10px 4px; font-size: 14px; font-weight: 700; line-height: 1.15; border-radius: 16px; background: var(--surface); border: 2px solid var(--line); border-bottom-width: 4px; color: var(--text); }
 .small-tile svg { color: var(--muted); }
+.dir-row { gap: 8px; }
+.voice-chip[aria-pressed='true'] { background: var(--mint); color: #fff; border-color: var(--mint-dark); }
+.voice-answer { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.voice-answer button { flex: none; }
+.said-line { text-align: center; font-size: 18px; font-weight: 700; margin: 0; }
+.said-line.good { color: var(--ok); }
+.said-line.bad { color: var(--bad); }
+.said-line span { color: var(--text); font-weight: 600; }

@@ -9,9 +9,9 @@ const words = new Set(require(path.join(__dirname, '..', 'content', 'words.json'
 const LI = listening.find((x) => Object.keys(x.vocab).filter((k) => !words.has(k.toLowerCase())).length >= 2);
 const day = new Date(Date.now() - 6 * 3600000).toISOString().slice(0, 10);
 (async () => {
-  const b = await chromium.launch();
-  const ctx = await b.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1 });
-  let translateCalls = 0; const spoken = [];
+  const b = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'] });
+  const ctx = await b.newContext({ ...devices['iPhone 13'], deviceScaleFactor: 1, permissions: ['microphone'] });
+  let translateCalls = 0; const spoken = []; let nextSay = ''; let transcribes = 0;
   await ctx.addInitScript(() => { window.__spoken = []; window.speechSynthesis.speak = (u) => { window.__spoken.push(u.text); setTimeout(() => { u.onstart && u.onstart(); u.onend && u.onend(); }, 20); }; });
   await ctx.route(W + '/**', async (route) => {
     const req = route.request(); const url = new URL(req.url());
@@ -22,6 +22,7 @@ const day = new Date(Date.now() - 6 * 3600000).toISOString().slice(0, 10);
       const out = {}; for (const m of prompt.matchAll(/^- (.+?)(?:  \(in:|$)/gm)) out[m[1]] = 'çeviri-' + m[1];
       return route.fulfill({ status: 200, headers: { ...h, 'x-provider': 'gemini-lite' }, body: JSON.stringify({ choices: [{ message: { content: JSON.stringify(out) } }] }) });
     }
+    if (url.pathname === '/api/transcribe') { transcribes++; return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ text: nextSay, noSpeech: 0.01, words: [] }) }); }
     if (url.pathname === '/api/tts') return route.fulfill({ status: 503, headers: h, body: '{}' });
     return route.fulfill({ status: 200, headers: h, body: 'null' });
   });
@@ -92,6 +93,30 @@ const day = new Date(Date.now() - 6 * 3600000).toISOString().slice(0, 10);
   console.log('card1 box/due:', c1.box, c1.due, '| newToday:', JSON.stringify(after.newToday));
   if (c1.box !== 1 || c1.due <= day) fail('grade schedule');
   await p.getByRole('button', { name: 'Tamam' }).click(); await p.waitForTimeout(300);
+
+  // Sesli mod: Türkçe önde, İngilizcesini söyle → otomatik kontrol, kart döner
+  await p.getByRole('button', { name: /Sesli/ }).click();
+  await p.getByRole('button', { name: 'Serbest çalış' }).click(); await p.waitForTimeout(400);
+  const enOf = async () => { const tr = await p.locator('.face.front .face-text').textContent(); return Object.values(after.cards).find((c) => c.tr === tr)?.en; };
+  const press = async () => { const t = p.locator('.talk-btn').first(); const box = await t.boundingBox(); await p.mouse.move(box.x + 20, box.y + 20); await p.mouse.down(); await p.waitForTimeout(900); await p.mouse.up(); await p.waitForSelector('.said-line', { timeout: 8000 }); };
+  const en1 = await enOf();
+  nextSay = 'Um, ' + en1.replace(/…|\.\.\./g, ' something ').replace(/\([^)]*\)/g, ' ') + '.';
+  await press();
+  const s1 = await p.locator('.said-line').getAttribute('class');
+  const flipped1 = await p.locator('.flip.is-flipped').count();
+  console.log('voice 1:', en1, '| said:', nextSay, '|', s1, '| flipped', flipped1);
+  if (!/good/.test(s1) || !flipped1) fail('voice correct');
+  await p.locator('.flip-step').screenshot({ path: require('os').tmpdir() + '/cards-voice.png' });
+  await p.getByRole('button', { name: /Bildim/ }).click(); await p.waitForTimeout(300);
+  nextSay = 'I have no idea';
+  await press();
+  const s2 = await p.locator('.said-line').getAttribute('class');
+  console.log('voice 2:', s2, '| primary:', await p.locator('.answer-row .primary').textContent());
+  if (!/bad/.test(s2)) fail('voice wrong');
+  await p.getByRole('button', { name: /Bilemedim/ }).click(); await p.waitForTimeout(300);
+  await p.getByRole('button', { name: 'Göster' }).click(); await p.waitForTimeout(400);
+  if (!(await p.locator('.flip.is-flipped').count()) || (await p.locator('.said-line').count())) fail('show without speaking');
+  console.log('transcribes', transcribes);
   // Ana ekran rozeti: kalan (kelime) kartlar
   await p.goto('http://localhost:4173/'); await p.waitForTimeout(1200);
   console.log('home badge:', await p.locator('.cards-btn .badge').textContent().catch(() => 'yok'));

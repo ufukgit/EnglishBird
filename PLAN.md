@@ -459,3 +459,9 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - **Kart ekranı** (`#/cards`): dokun → çevir (3B dönüş), arkada Türkçesi + İngilizcesi; 🔊 dinle, 🐢 yavaş, "Örnek" (kelime/kalıp vurgulu, dokununca okunur). Bildim/Bilemedim (çevrilmiş kartı sağa/sola kaydırmak da olur). Kelime/Kalıp filtresi, 🇬🇧→🇹🇷 / 🇹🇷→🇬🇧 yön. Bitince "Serbest çalış".
 - **Ana ekran:** üstte küçük göstergeler; kuş + günün kalıbı; günün dersi (Derin/Hızlı); bildirimler; 4 büyük kutu: Konuş, Dinle, Kartlar (bugünkü kart rozeti), Sahneler; "Daha fazla" altında Taklit, Kulak, Cümle kur, Kelime tekrarı, Kalıp tekrarı, Seviye testi (açık/kapalı hatırlanır).
 - Test: `tests/deck.test.ts`, `tests/e2e-cards.cjs`; ana ekranı kullanan testler yeni düzene göre güncellendi.
+
+## 33. Kartlar: sesli mod (🎤 Sesli)
+- Deste ekranında "🎤 Sesli" açıkken önde Türkçe olur; İngilizcesini mikrofona söylersin (ayarlardaki bas-konuş / dokun-konuş).
+- Kontrol cihazda: söylenen metin kartın İngilizcesinin anahtar kelimelerini sırayla içeriyor mu (`containsTarget`; kalıplarda "…" boşluğu serbest, "um" gibi dolgular sorun değil). Kart kendiliğinden döner, okunur; altında "✓/✗ senin cümlen". Yanlışsa "Bilemedim" öne çıkar; karar yine senin.
+- Söylemeden bakmak için "Göster". Seçim hatırlanır (`eb-cards-voice`).
+- Test: `tests/e2e-cards.cjs` (doğru, yanlış, göster).

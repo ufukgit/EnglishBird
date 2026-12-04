@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Bird from '../components/Bird';
 import Icon from '../components/Icon';
+import TalkButton from '../components/TalkButton';
 import { workerConfigured } from '../lib/api';
 import { getSettings } from '../lib/db';
 import {
@@ -23,7 +24,8 @@ import {
 } from '../lib/deck';
 import { loadListening } from '../lib/listening';
 import { chatJson } from '../lib/llm';
-import { speak, stopSpeaking, type Accent } from '../lib/voice';
+import { containsTarget } from '../lib/match';
+import { speak, stopSpeaking, type Accent, type HeardResult } from '../lib/voice';
 
 type Filter = CardKind | 'all';
 const say = (t: string) => t.replace(/…|\.\.\./g, ' ').replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
@@ -50,6 +52,8 @@ export default function Cards({ onExit }: { onExit: () => void }) {
   const [accent, setAccent] = useState<Accent>('en-US');
   const [filter, setFilter] = useState<Filter>('all');
   const [reverse, setReverse] = useState(false); // önde Türkçe
+  const [voice, setVoice] = useState(false); // Türkçeyi gör, İngilizcesini söyle
+  const [micMode, setMicMode] = useState<'hold' | 'tap'>('hold');
   const [queue, setQueue] = useState<DeckCard[] | null>(null);
   const [practice, setPractice] = useState(false);
   const [i, setI] = useState(0);
@@ -59,8 +63,11 @@ export default function Cards({ onExit }: { onExit: () => void }) {
 
   useEffect(() => {
     void (async () => {
-      setAccent((await getSettings()).accent);
+      const st = await getSettings();
+      setAccent(st.accent);
+      setMicMode(st.micMode);
       setReverse(localStorage.getItem('eb-cards-reverse') === '1');
+      setVoice(localStorage.getItem('eb-cards-voice') === '1');
       // Önce eldekiyle aç; dinleme kataloğuyla eşitleme ve çeviri arkadan
       setDeck(await syncDeck());
       const d = await syncDeck({ listening: await loadListening().catch(() => undefined) });
@@ -133,7 +140,14 @@ export default function Cards({ onExit }: { onExit: () => void }) {
             <div style={{ width: `${(i / queue.length) * 100}%` }} />
           </div>
         </Top>
-        <FlipCard key={`${card.key}-${i}`} card={card} accent={accent} reverse={reverse} onAnswer={(k) => void answer(k)} />
+        <FlipCard
+          key={`${card.key}-${i}`}
+          card={card}
+          accent={accent}
+          reverse={reverse || voice}
+          voice={voice ? micMode : null}
+          onAnswer={(k) => void answer(k)}
+        />
       </main>
     );
   }
@@ -173,20 +187,30 @@ export default function Cards({ onExit }: { onExit: () => void }) {
           ))}
         </div>
 
-        <button
-          className="chip dir-chip"
-          aria-pressed={reverse}
-          onClick={() => {
-            setReverse(!reverse);
-            try {
-              localStorage.setItem('eb-cards-reverse', reverse ? '0' : '1');
-            } catch {
-              /* yok */
-            }
-          }}
-        >
-          {reverse ? '🇹🇷 → 🇬🇧' : '🇬🇧 → 🇹🇷'}
-        </button>
+        <div className="row center dir-row">
+          <button
+            className="chip dir-chip"
+            aria-pressed={reverse || voice}
+            disabled={voice}
+            onClick={() => {
+              setReverse(!reverse);
+              remember('eb-cards-reverse', !reverse);
+            }}
+          >
+            {reverse || voice ? '🇹🇷 → 🇬🇧' : '🇬🇧 → 🇹🇷'}
+          </button>
+          <button
+            className="chip voice-chip"
+            aria-pressed={voice}
+            aria-label="Sesli: İngilizcesini söyle"
+            onClick={() => {
+              setVoice(!voice);
+              remember('eb-cards-voice', !voice);
+            }}
+          >
+            🎤 Sesli
+          </button>
+        </div>
 
         <div className="source-row">
           {bySource.map(([s, n]) => (
@@ -209,6 +233,14 @@ export default function Cards({ onExit }: { onExit: () => void }) {
       </div>
     </main>
   );
+}
+
+function remember(key: string, on: boolean) {
+  try {
+    localStorage.setItem(key, on ? '1' : '0');
+  } catch {
+    /* yok */
+  }
 }
 
 function Top({ onExit, children }: { onExit: () => void; children?: React.ReactNode }) {
@@ -236,8 +268,21 @@ function Highlight({ text, term }: { text: string; term: string }) {
   );
 }
 
-function FlipCard({ card, accent, reverse, onAnswer }: { card: DeckCard; accent: Accent; reverse: boolean; onAnswer: (known: boolean) => void }) {
+function FlipCard({
+  card,
+  accent,
+  reverse,
+  voice,
+  onAnswer,
+}: {
+  card: DeckCard;
+  accent: Accent;
+  reverse: boolean;
+  voice: 'hold' | 'tap' | null; // sesli mod: Türkçeyi gör, İngilizcesini söyle
+  onAnswer: (known: boolean) => void;
+}) {
   const [flipped, setFlipped] = useState(false);
+  const [said, setSaid] = useState<{ text: string; ok: boolean } | null>(null);
   const [example, setExample] = useState(false);
   const [dx, setDx] = useState(0);
   const start = useRef<number | null>(null);
@@ -251,6 +296,13 @@ function FlipCard({ card, accent, reverse, onAnswer }: { card: DeckCard; accent:
   const flip = () => {
     setFlipped(!flipped);
     if (!flipped && reverse) listen();
+  };
+  const heard = (r: HeardResult) => {
+    const text = r.transcript.trim();
+    if (!text) return;
+    setSaid({ text, ok: containsTarget(text, say(card.en)).ok });
+    setFlipped(true);
+    listen();
   };
   const frontText = reverse ? card.tr : card.en;
   const backText = reverse ? card.en : card.tr;
@@ -303,6 +355,11 @@ function FlipCard({ card, accent, reverse, onAnswer }: { card: DeckCard; accent:
           </button>
         )}
       </div>
+      {said && (
+        <p className={`said-line ${said.ok ? 'good' : 'bad'}`}>
+          {said.ok ? '✓' : '✗'} <span>{said.text}</span>
+        </p>
+      )}
       {example && card.ex && (
         <button className="example-line" onClick={() => void speak(card.ex!, { accent })}>
           <Highlight text={card.ex} term={card.en} /> <Icon name="speaker" size={16} />
@@ -312,13 +369,20 @@ function FlipCard({ card, accent, reverse, onAnswer }: { card: DeckCard; accent:
       <div className="footer answer-row">
         {flipped ? (
           <>
-            <button className="secondary again" onClick={() => onAnswer(false)}>
+            <button className={`${said && !said.ok ? 'primary' : 'secondary'} again`} onClick={() => onAnswer(false)}>
               ✗ Bilemedim
             </button>
-            <button className="primary known" onClick={() => onAnswer(true)}>
+            <button className={`${said && !said.ok ? 'secondary' : 'primary'} known`} onClick={() => onAnswer(true)}>
               ✓ Bildim
             </button>
           </>
+        ) : voice ? (
+          <div className="voice-answer">
+            <TalkButton mode={voice} onResult={heard} label="İngilizcesini söyle" />
+            <button className="link" onClick={flip}>
+              Göster
+            </button>
+          </div>
         ) : (
           <button className="secondary" onClick={flip}>
             Çevir
