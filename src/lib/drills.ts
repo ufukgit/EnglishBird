@@ -221,6 +221,8 @@ export async function guessWord(description: string): Promise<string[] | null> {
 
 export interface WriteJudgement extends Judgement {
   spelling: string[];
+  mineTr: string; // yazdığının Türkçesi
+  betterTr: string; // önerinin Türkçesi
 }
 
 export async function judgeWriting(task: string, targets: string[], sentence: string): Promise<WriteJudgement | null> {
@@ -230,9 +232,17 @@ export async function judgeWriting(task: string, targets: string[], sentence: st
     const r = await chatJson<WriteJudgement>(
       [{ role: 'user', content: fill(writeTpl, { cefr: level, task, targets: targets.map((t) => `"${t}"`).join(', '), sentence }) }],
       'content',
-      350,
+      450,
     );
-    return { ok: !!r.ok, usedTarget: !!r.usedTarget, better: r.better ?? '', whyTr: r.whyTr ?? '', spelling: r.spelling ?? [] };
+    return {
+      ok: !!r.ok,
+      usedTarget: !!r.usedTarget,
+      better: r.better ?? '',
+      whyTr: r.whyTr ?? '',
+      spelling: r.spelling ?? [],
+      mineTr: r.mineTr ?? '',
+      betterTr: r.betterTr ?? '',
+    };
   } catch {
     return null;
   }

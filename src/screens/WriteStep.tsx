@@ -126,6 +126,7 @@ export default function WriteStep({ id, id2, mode, variant = 0, accent, onDone }
             title={result.ok ? (tries > 1 ? 'Düzelttin!' : 'Doğru ve doğal!') : !result.local ? 'Kelime eksik' : 'Biraz düzeltelim'}
           >
             <span className="you">Sen: {result.text}</span>
+            {result.j?.mineTr && <span className="tr-line">🇹🇷 {result.j.mineTr}</span>}
           </Feedback>
           {result.j ? (
             <>
@@ -136,6 +137,7 @@ export default function WriteStep({ id, id2, mode, variant = 0, accent, onDone }
                   <button className="round small soft" aria-label="Dinle" onClick={() => void speak(result.j!.better, { accent })}>
                     <Icon name="speaker" size={22} />
                   </button>
+                  {result.j.betterTr && <span className="tr-line">🇹🇷 {result.j.betterTr}</span>}
                 </div>
               )}
               {result.j.whyTr && <p className="muted">{result.j.whyTr}</p>}

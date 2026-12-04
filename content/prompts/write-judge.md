@@ -9,5 +9,7 @@ Judge it like a teacher reading a short written sentence:
 - better: the most natural correct version of THEIR idea (keep their meaning, max 18 words). If already correct and natural, repeat it exactly.
 - whyTr: ONE or two short Turkish sentences: what was wrong and why, or what was good. No grammar jargon.
 - spelling: list of misspelled words as "wrong→right" (empty if none).
+- mineTr: a natural Turkish translation of what the learner ACTUALLY wrote, keeping its mistakes in meaning (so they see what they really said).
+- betterTr: a natural Turkish translation of "better".
 
-Return ONLY JSON: {"ok": true|false, "usedTarget": true|false, "better": "...", "whyTr": "...", "spelling": ["..."]}
+Return ONLY JSON: {"ok": true|false, "usedTarget": true|false, "better": "...", "whyTr": "...", "spelling": ["..."], "mineTr": "...", "betterTr": "..."}

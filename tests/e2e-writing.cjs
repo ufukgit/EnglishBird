@@ -26,7 +26,7 @@ const W = 'https://fake-worker.test';
       if (p.includes('WROTE')) {
         writeCalls++;
         const ok = writeCalls % 2 === 0; // ilk deneme yanlış, düzeltince doğru
-        content = JSON.stringify({ ok, usedTarget: true, better: 'Could we get the bill, please?', whyTr: ok ? 'Güzel.' : 'Rica için "Could we" daha doğal.', spelling: ok ? [] : ['plese→please'] });
+        content = JSON.stringify({ ok, usedTarget: true, better: 'Could we get the bill, please?', whyTr: ok ? 'Güzel.' : 'Rica için "Could we" daha doğal.', spelling: ok ? [] : ['plese→please'], mineTr: 'Bence şimdi hesabı alabiliriz', betterTr: 'Hesabı alabilir miyiz, lütfen?' });
       } else if (p.includes('practice material')) content = JSON.stringify({ items: {} });
       return route.fulfill({ status: 200, headers: h, body: JSON.stringify({ choices: [{ message: { content } }] }) });
     }
@@ -41,9 +41,10 @@ const W = 'https://fake-worker.test';
   // 2) Hızlı oturum (Worker'sız, sahte ses)
   await p.goto('http://localhost:4173/'); await p.waitForTimeout(600);
   await p.getByRole('button', { name: /Hızlı/ }).click();
-  for (let i = 0; i < 120; i++) {
+  for (let i = 0; i < 260; i++) {
     await p.waitForTimeout(100);
     if (await p.locator('.stats').count()) break;
+    const dev0 = p.getByRole('button', { name: 'Devam' }); if (await dev0.count()) { await dev0.click(); continue; }
     const talk = p.locator('.talk-btn:not([disabled])').first();
     if (await talk.count()) { const box = await talk.boundingBox(); await p.mouse.move(box.x + 20, box.y + 20); await p.mouse.down(); await p.waitForTimeout(120); await p.mouse.up(); await p.waitForTimeout(300); continue; }
     const opts = p.locator('.opt:not([disabled])');
