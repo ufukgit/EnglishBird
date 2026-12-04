@@ -6298,5 +6298,1281 @@
    }
   ],
   "source": "project"
+ },
+ {
+  "id": "w-menu",
+  "text": "menu",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "menü",
+  "examples": [
+   "Could we see the menu, please?",
+   "The lunch menu changes every day."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsondan menüyü iste.",
+    "en": "Could we see the menu, please?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-appetizer",
+  "text": "appetizer",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "başlangıç, meze",
+  "examples": [
+   "Let's share a few appetizers.",
+   "Would you like an appetizer first?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına birkaç başlangıç paylaşmayı öner.",
+    "en": "Shall we get a few appetizers to share?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-main-course",
+  "text": "main course",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "ana yemek",
+  "examples": [
+   "What would you like for your main course?",
+   "The main course was a bit too salty."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ana yemek olarak balık istediğini söyle.",
+    "en": "For my main course, I'll have the fish."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-side-dish",
+  "text": "side dish",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "yan yemek, garnitür",
+  "examples": [
+   "It comes with a side dish of rice.",
+   "Can I swap the fries for a different side dish?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Patates yerine başka bir garnitür alıp alamayacağını sor.",
+    "en": "Can I swap the fries for a different side?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-vegetarian",
+  "text": "vegetarian",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "vejetaryen",
+  "examples": [
+   "I've been vegetarian for five years.",
+   "Is the soup vegetarian?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Çorbanın vejetaryen olup olmadığını sor.",
+    "en": "Is the soup vegetarian?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-vegan",
+  "text": "vegan",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "vegan",
+  "examples": [
+   "Do you have anything vegan?",
+   "The cake is vegan, so there's no egg or milk in it."
+  ],
+  "sayIt": [
+   {
+    "tr": "Vegan bir şey olup olmadığını sor.",
+    "en": "Do you have anything vegan?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-gluten-free",
+  "text": "gluten-free",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "glütensiz",
+  "examples": [
+   "Is the bread gluten-free?",
+   "They have a gluten-free menu."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ekmeğin glütensiz olup olmadığını sor.",
+    "en": "Is the bread gluten-free?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ingredient",
+  "text": "ingredient",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "malzeme, içindekiler",
+  "examples": [
+   "What are the main ingredients?",
+   "You only need four ingredients for this."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yemeğin içinde neler olduğunu sor.",
+    "en": "What are the ingredients in this?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-recipe",
+  "text": "recipe",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "tarif",
+  "examples": [
+   "Can you send me the recipe?",
+   "It's my grandmother's recipe."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından kekin tarifini iste.",
+    "en": "Could you send me the recipe for that cake?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-boil",
+  "text": "boil",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "kaynatmak, haşlamak",
+  "examples": [
+   "Boil the pasta for ten minutes.",
+   "The water's boiling."
+  ],
+  "sayIt": [
+   {
+    "tr": "Makarnayı on dakika haşlamasını söyle.",
+    "en": "Boil the pasta for ten minutes."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-fry",
+  "text": "fry",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "kızartmak",
+  "examples": [
+   "I'll fry some eggs.",
+   "Do you fry it in oil or butter?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Yumurta kızartmayı teklif et.",
+    "en": "Shall I fry some eggs?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-bake",
+  "text": "bake",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "fırında pişirmek",
+  "examples": [
+   "I baked a cake for your birthday.",
+   "Bake it for forty minutes."
+  ],
+  "sayIt": [
+   {
+    "tr": "Doğum günü için kek yaptığını söyle.",
+    "en": "I baked you a cake for your birthday."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-grill",
+  "text": "grill",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "ızgara yapmak",
+  "examples": [
+   "We grilled some fish on the beach.",
+   "Is the chicken grilled or fried?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Tavuğun ızgara mı kızartma mı olduğunu sor.",
+    "en": "Is the chicken grilled or fried?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-chop",
+  "text": "chop",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "doğramak",
+  "examples": [
+   "Can you chop the onions?",
+   "Chop the carrots into small pieces."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından soğanları doğramasını iste.",
+    "en": "Could you chop the onions for me?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-raw",
+  "text": "raw",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "çiğ",
+  "examples": [
+   "Don't eat raw chicken.",
+   "Sushi is made with raw fish."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çiğ balık yemediğini söyle.",
+    "en": "I don't eat raw fish."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-rare",
+  "text": "rare",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "az pişmiş (et)",
+  "examples": [
+   "I'd like my steak rare.",
+   "Rare steak is still red inside."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bifteğini az pişmiş istediğini söyle.",
+    "en": "I'd like my steak rare, please."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-well-done",
+  "text": "well done",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "iyi pişmiş (et)",
+  "examples": [
+   "I'll have the steak well done.",
+   "Well done, please, no pink inside."
+  ],
+  "sayIt": [
+   {
+    "tr": "Etinin iyi pişmiş olmasını iste.",
+    "en": "Could I have it well done, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fresh",
+  "text": "fresh",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "taze",
+  "examples": [
+   "Is the fish fresh today?",
+   "Nothing beats fresh bread."
+  ],
+  "sayIt": [
+   {
+    "tr": "Balığın taze olup olmadığını sor.",
+    "en": "Is the fish fresh today?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-stale",
+  "text": "stale",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "bayat",
+  "examples": [
+   "This bread is stale.",
+   "The crisps have gone stale."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ekmeğin bayat olduğunu söyle.",
+    "en": "I think this bread is a bit stale."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-heat-up",
+  "text": "heat up",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "ısıtmak",
+  "examples": [
+   "Can you heat up the soup?",
+   "I'll heat it up in the microwave."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çorbayı mikrodalgada ısıtmayı teklif et.",
+    "en": "Shall I heat up the soup in the microwave?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-delicious",
+  "text": "delicious",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "food"
+  ],
+  "tr": "çok lezzetli",
+  "examples": [
+   "This is absolutely delicious.",
+   "Thanks for dinner, it was delicious."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine yemeğin çok lezzetli olduğunu söyle.",
+    "en": "That was delicious, thank you."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-sour",
+  "text": "sour",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "ekşi",
+  "examples": [
+   "The lemonade is too sour.",
+   "This milk smells sour."
+  ],
+  "sayIt": [
+   {
+    "tr": "Limonatanın çok ekşi olduğunu söyle.",
+    "en": "The lemonade is a bit too sour."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-bitter",
+  "text": "bitter",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "acı (kahve gibi)",
+  "examples": [
+   "Black coffee is too bitter for me.",
+   "The chocolate is slightly bitter."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kahvenin sana fazla acı geldiğini söyle.",
+    "en": "This coffee is too bitter for me."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-salty",
+  "text": "salty",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "tuzlu",
+  "examples": [
+   "The soup is way too salty.",
+   "I love salty snacks."
+  ],
+  "sayIt": [
+   {
+    "tr": "Çorbanın çok tuzlu olduğunu kibarca söyle.",
+    "en": "I think the soup is a little too salty."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-sweet-tooth",
+  "text": "sweet tooth",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "tatlıya düşkünlük",
+  "examples": [
+   "I've got a real sweet tooth.",
+   "My dad has a sweet tooth, so get him chocolate."
+  ],
+  "sayIt": [
+   {
+    "tr": "Tatlıya çok düşkün olduğunu söyle.",
+    "en": "I've got a real sweet tooth."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-snack",
+  "text": "snack",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "atıştırmalık",
+  "examples": [
+   "Do you want a snack?",
+   "I usually have a snack at four."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına atıştırmalık isteyip istemediğini sor.",
+    "en": "Do you want a snack?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-takeaway",
+  "text": "takeaway",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "paket yemek (eve)",
+  "examples": [
+   "Let's just get a takeaway tonight.",
+   "Is this the menu for takeaway?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu akşam dışarıdan yemek söylemeyi öner.",
+    "en": "Shall we just get a takeaway tonight?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-delivery",
+  "text": "delivery",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "teslimat, eve servis",
+  "examples": [
+   "Do you do delivery?",
+   "The delivery fee is three pounds."
+  ],
+  "sayIt": [
+   {
+    "tr": "Restorana eve servis yapıp yapmadıklarını sor.",
+    "en": "Do you do delivery?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-home-made",
+  "text": "home-made",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "ev yapımı",
+  "examples": [
+   "Is the cake home-made?",
+   "Nothing tastes better than home-made bread."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kekin ev yapımı olup olmadığını sor.",
+    "en": "Is the cake home-made?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-tap-water",
+  "text": "tap water",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "musluk suyu",
+  "examples": [
+   "Just tap water, please.",
+   "Is the tap water safe to drink here?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsondan sadece musluk suyu iste.",
+    "en": "Just tap water for me, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sparkling",
+  "text": "sparkling",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "maden suyu gibi gazlı",
+  "examples": [
+   "Still or sparkling?",
+   "A bottle of sparkling water, please."
+  ],
+  "sayIt": [
+   {
+    "tr": "Gazlı su istediğini söyle.",
+    "en": "Sparkling water, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-decaf",
+  "text": "decaf",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "kafeinsiz kahve",
+  "examples": [
+   "A decaf latte, please.",
+   "I only drink decaf after six."
+  ],
+  "sayIt": [
+   {
+    "tr": "Akşam kafeinsiz kahve istediğini söyle.",
+    "en": "Could I have a decaf, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-special",
+  "text": "the special",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "günün yemeği",
+  "examples": [
+   "What's the special today?",
+   "I'll have the special."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona bugünün özel yemeğini sor.",
+    "en": "What's today's special?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-the-side",
+  "text": "on the side",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "ayrı tabakta, yanında",
+  "examples": [
+   "Can I have the sauce on the side?",
+   "Dressing on the side, please."
+  ],
+  "sayIt": [
+   {
+    "tr": "Sosu ayrı istediğini söyle.",
+    "en": "Could I have the sauce on the side?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cutlery",
+  "text": "cutlery",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "çatal bıçak takımı",
+  "examples": [
+   "Could we get some clean cutlery?",
+   "The cutlery is in the top drawer."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsondan temiz çatal bıçak iste.",
+    "en": "Could we have some clean cutlery, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-napkin",
+  "text": "napkin",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "peçete",
+  "examples": [
+   "Can I get a napkin?",
+   "Here, use my napkin."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsondan birkaç peçete iste.",
+    "en": "Could I get a few napkins, please?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-spill",
+  "text": "spill",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "dökmek",
+  "examples": [
+   "Sorry, I spilled my drink.",
+   "Careful, don't spill the coffee."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona içeceğini döktüğünü söyle.",
+    "en": "Sorry, I've spilled my drink."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-dig-in",
+  "text": "dig in",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "yemeye başlamak, buyrun",
+  "examples": [
+   "Dig in before it gets cold.",
+   "Don't wait for me, dig in."
+  ],
+  "sayIt": [
+   {
+    "tr": "Misafirlerine yemeğe başlamalarını söyle.",
+    "en": "Dig in before it gets cold!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pass-the-salt",
+  "text": "pass the salt",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "tuzu uzatmak",
+  "examples": [
+   "Could you pass the salt?",
+   "Can you pass me the bread?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Masada tuzu uzatmasını iste.",
+    "en": "Could you pass the salt, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-second-helping",
+  "text": "second helping",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "ikinci tabak",
+  "examples": [
+   "Would you like a second helping?",
+   "I couldn't resist a second helping."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine bir tabak daha alabilir miyim diye sor.",
+    "en": "Could I have a second helping? It's so good."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-eat-out",
+  "text": "eat out",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "dışarıda yemek",
+  "examples": [
+   "Do you want to eat out tonight?",
+   "We eat out about once a week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu akşam dışarıda yemeyi öner.",
+    "en": "Shall we eat out tonight?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-food-poisoning",
+  "text": "food poisoning",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "gıda zehirlenmesi",
+  "examples": [
+   "I think I've got food poisoning.",
+   "He got food poisoning from the chicken."
+  ],
+  "sayIt": [
+   {
+    "tr": "Gıda zehirlenmesi geçirdiğini düşündüğünü söyle.",
+    "en": "I think I've got food poisoning."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-best-before",
+  "text": "best before",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "son tüketim tarihi",
+  "examples": [
+   "Check the best before date.",
+   "It's past its best before date."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yoğurdun tarihinin geçip geçmediğini sor.",
+    "en": "Has the yoghurt gone past its best before date?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-brunch",
+  "text": "brunch",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "geç kahvaltı",
+  "examples": [
+   "Let's meet for brunch on Sunday.",
+   "They do a great brunch here."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşını pazar geç kahvaltıya davet et.",
+    "en": "Do you want to get brunch on Sunday?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-picky-eater",
+  "text": "picky eater",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "seçici yiyen",
+  "examples": [
+   "My son is a picky eater.",
+   "I'm not a picky eater, I'll eat anything."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yemek konusunda seçici olmadığını söyle.",
+    "en": "I'm not a picky eater. I'll eat anything."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-go-off",
+  "text": "go off",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "bozulmak (yiyecek)",
+  "examples": [
+   "The milk's gone off.",
+   "Meat goes off quickly in this heat."
+  ],
+  "sayIt": [
+   {
+    "tr": "Sütün bozulduğunu söyle.",
+    "en": "I think the milk has gone off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sip",
+  "text": "sip",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "yudum, yudumlamak",
+  "examples": [
+   "Can I have a sip?",
+   "She sipped her tea slowly."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından içeceğinden bir yudum iste.",
+    "en": "Can I have a sip?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-taste",
+  "text": "taste",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "tadına bakmak, tat",
+  "examples": [
+   "Do you want to taste it?",
+   "It tastes like chicken."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sosun tadına bakmasını öner.",
+    "en": "Do you want to taste the sauce?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-crispy",
+  "text": "crispy",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "çıtır",
+  "examples": [
+   "I love crispy bacon.",
+   "The fries aren't very crispy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Patateslerin çıtır olmadığını söyle.",
+    "en": "The fries aren't very crispy."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-juicy",
+  "text": "juicy",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "sulu",
+  "examples": [
+   "This peach is so juicy.",
+   "A juicy burger."
+  ],
+  "sayIt": [
+   {
+    "tr": "Şeftalinin çok sulu olduğunu söyle.",
+    "en": "This peach is so juicy!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-greasy",
+  "text": "greasy",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "yağlı",
+  "examples": [
+   "The pizza is a bit greasy.",
+   "I don't like greasy food."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yağlı yemek sevmediğini söyle.",
+    "en": "I'm not a fan of greasy food."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-filling",
+  "text": "filling",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "doyurucu",
+  "examples": [
+   "Porridge is really filling.",
+   "This salad isn't very filling."
+  ],
+  "sayIt": [
+   {
+    "tr": "Salatanın doyurucu olmadığını söyle.",
+    "en": "This salad isn't very filling."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-a-diet",
+  "text": "on a diet",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "diyette",
+  "examples": [
+   "I'm on a diet, so no dessert for me.",
+   "She's been on a diet for a month."
+  ],
+  "sayIt": [
+   {
+    "tr": "Diyette olduğun için tatlı istemediğini söyle.",
+    "en": "No dessert for me, thanks. I'm on a diet."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cut-down-on",
+  "text": "cut down on",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "azaltmak",
+  "examples": [
+   "I'm trying to cut down on sugar.",
+   "You should cut down on coffee."
+  ],
+  "sayIt": [
+   {
+    "tr": "Şekeri azaltmaya çalıştığını söyle.",
+    "en": "I'm trying to cut down on sugar."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-to-share",
+  "text": "to share",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "paylaşmak üzere",
+  "examples": [
+   "Let's get a pizza to share.",
+   "Two plates to share, please."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona tatlıyı paylaşmak üzere iki kaşık iste.",
+    "en": "Could we get one dessert to share, with two spoons?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-chef",
+  "text": "chef",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "food"
+  ],
+  "tr": "aşçı, şef",
+  "examples": [
+   "Compliments to the chef!",
+   "The chef recommends the lamb."
+  ],
+  "sayIt": [
+   {
+    "tr": "Garsona aşçıya iltifatlarını iletmesini söyle.",
+    "en": "Please give our compliments to the chef."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-flavour",
+  "text": "flavour",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "food"
+  ],
+  "tr": "lezzet, aroma",
+  "examples": [
+   "What flavours do you have?",
+   "It has a really strong flavour."
+  ],
+  "sayIt": [
+   {
+    "tr": "Dondurmacıya hangi aromaları olduğunu sor.",
+    "en": "What flavours do you have?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-make-a-toast",
+  "text": "make a toast",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "food"
+  ],
+  "tr": "kadeh kaldırmak",
+  "examples": [
+   "I'd like to make a toast to the happy couple.",
+   "Let's make a toast."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yemekte arkadaşın için kadeh kaldırmayı öner.",
+    "en": "I'd like to make a toast to Selin!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

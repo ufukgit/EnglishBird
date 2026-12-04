@@ -10198,5 +10198,1977 @@
     "whyTr": "\"Sen bilirsin\" birebir çevrilmez."
    }
   ]
+ },
+ "w-menu": {
+  "sayIt": [
+   {
+    "tr": "Garsondan çocuk menüsü olup olmadığını sor.",
+    "en": "Do you have a kids' menu?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I see the menu?",
+    "bad": "Can I look the menu?",
+    "whyTr": "\"Look\" ile nesne için \"at\" gerekir; doğal olan \"see the menu\"."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What's on the ___ today?",
+    "options": [
+     "menu",
+     "list",
+     "card"
+    ],
+    "answer": "menu",
+    "whyTr": "Bugün menüde ne var: what's on the menu."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you give me the menü?",
+    "right": "Can I have the menu, please?",
+    "whyTr": "İngilizcede \"menu\" ü harfi olmadan; \"have\" daha kibar."
+   }
+  ]
+ },
+ "w-appetizer": {
+  "sayIt": [
+   {
+    "tr": "Garsona başlangıç olarak ne önerdiğini sor.",
+    "en": "What would you recommend as an appetizer?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We'll start with an appetizer.",
+    "bad": "We'll start with a starter food.",
+    "whyTr": "Başlangıç: appetizer (ABD) ya da starter (BrE)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Would you like an ___ first?",
+    "options": [
+     "appetizer",
+     "entry",
+     "opening"
+    ],
+    "answer": "appetizer",
+    "whyTr": "\"Entry\" yemek değil, giriş demek."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want a meze before the food.",
+    "right": "I'd like an appetizer first.",
+    "whyTr": "\"Meze\" İngilizce bilinmez; appetizer."
+   }
+  ]
+ },
+ "w-main-course": {
+  "sayIt": [
+   {
+    "tr": "Ana yemekten önce bir şey istemediğini söyle.",
+    "en": "Nothing to start, just the main course, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "For my main course, I'll have the lamb.",
+    "bad": "For my main food, I'll have the lamb.",
+    "whyTr": "Ana yemek = main course."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What did you have for your ___ course?",
+    "options": [
+     "main",
+     "big",
+     "first"
+    ],
+    "answer": "main",
+    "whyTr": "Main course."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The main dish course was cold.",
+    "right": "The main course was cold.",
+    "whyTr": "\"Dish\" ve \"course\" birlikte kullanılmaz."
+   }
+  ]
+ },
+ "w-side-dish": {
+  "sayIt": [
+   {
+    "tr": "Garsona salatayı yan yemek olarak isteyip isteyemeyeceğini sor.",
+    "en": "Can I get a salad as a side?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It comes with two sides.",
+    "bad": "It comes with two near foods.",
+    "whyTr": "Garnitür = side (dish)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I have the salad on the ___?",
+    "options": [
+     "side",
+     "edge",
+     "near"
+    ],
+    "answer": "side",
+    "whyTr": "Ayrı tabakta: on the side."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I change the potato with rice?",
+    "right": "Can I swap the potatoes for rice?",
+    "whyTr": "Değiştirmek: swap X for Y."
+   }
+  ]
+ },
+ "w-vegetarian": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına et yemediğini, vejetaryen olduğunu söyle.",
+    "en": "I don't eat meat. I'm vegetarian."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Are there any vegetarian dishes?",
+    "bad": "Are there any vegetable eater dishes?",
+    "whyTr": "Vejetaryen = vegetarian."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's been ___ since she was a kid.",
+    "options": [
+     "vegetarian",
+     "vegetable",
+     "veggies"
+    ],
+    "answer": "vegetarian",
+    "whyTr": "Kişi için sıfat: vegetarian."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am a vegetable.",
+    "right": "I'm vegetarian.",
+    "whyTr": "\"Vegetable\" sebze demek!"
+   }
+  ]
+ },
+ "w-vegan": {
+  "sayIt": [
+   {
+    "tr": "Garsona tatlının içinde süt ya da yumurta olup olmadığını sor; vegansın.",
+    "en": "I'm vegan. Is there any milk or egg in the dessert?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is this dish vegan?",
+    "bad": "Is this dish for vegan people only food?",
+    "whyTr": "Kısa ve doğal: Is it vegan?"
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is there a ___ option?",
+    "options": [
+     "vegan",
+     "vegans",
+     "veganism"
+    ],
+    "answer": "vegan",
+    "whyTr": "Sıfat: vegan option."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I don't eat animal things, I'm vegan person.",
+    "right": "I don't eat animal products. I'm vegan.",
+    "whyTr": "\"Animal products\"; \"vegan\" tek başına yeter."
+   }
+  ]
+ },
+ "w-gluten-free": {
+  "sayIt": [
+   {
+    "tr": "Fırıncıya glütensiz ekmekleri olup olmadığını sor.",
+    "en": "Do you have any gluten-free bread?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is the pasta gluten-free?",
+    "bad": "Is the pasta without gluten-free?",
+    "whyTr": "\"Free\" zaten \"-sız\" demek."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They do a ___-free pizza.",
+    "options": [
+     "gluten",
+     "glue",
+     "gluten's"
+    ],
+    "answer": "gluten",
+    "whyTr": "Gluten-free."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I can't eat gluten, I'm gluten-free allergic.",
+    "right": "I can't eat gluten. I'm coeliac.",
+    "whyTr": "Hastalık adı \"coeliac\"; ya da \"I'm gluten intolerant\"."
+   }
+  ]
+ },
+ "w-ingredient": {
+  "sayIt": [
+   {
+    "tr": "Yemekte fındık olup olmadığını, içindekileri sorarak öğren.",
+    "en": "Could you tell me the ingredients? Does it contain nuts?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It only has three ingredients.",
+    "bad": "It only has three materials.",
+    "whyTr": "Yemek malzemesi = ingredient, \"material\" değil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What are the main ___?",
+    "options": [
+     "ingredients",
+     "materials",
+     "items"
+    ],
+    "answer": "ingredients",
+    "whyTr": "Yemek için: ingredients."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Which materials are in this cake?",
+    "right": "What ingredients are in this cake?",
+    "whyTr": "\"Material\" kumaş, inşaat malzemesi."
+   }
+  ]
+ },
+ "w-recipe": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu yemeğin tarifinin nereden olduğunu sor.",
+    "en": "Where did you get the recipe?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I followed the recipe exactly.",
+    "bad": "I followed the recept exactly.",
+    "whyTr": "Tarif = recipe (re-si-pi)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I have the ___ for this soup?",
+    "options": [
+     "recipe",
+     "receipt",
+     "recept"
+    ],
+    "answer": "recipe",
+    "whyTr": "Receipt = fiş; recipe = tarif."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you give me the receipt of this cake?",
+    "right": "Can you give me the recipe for this cake?",
+    "whyTr": "Recipe for + yemek."
+   }
+  ]
+ },
+ "w-boil": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına su kaynayınca makarnayı atmasını söyle.",
+    "en": "When the water boils, put the pasta in."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I boiled some eggs.",
+    "bad": "I cooked eggs in boiling water method.",
+    "whyTr": "Haşlamak = boil."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The kettle's ___.",
+    "options": [
+     "boiling",
+     "cooking",
+     "burning"
+    ],
+    "answer": "boiling",
+    "whyTr": "Su kaynıyor: boiling."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The water is boiled now, add the rice.",
+    "right": "The water's boiling now. Add the rice.",
+    "whyTr": "Şu an kaynıyor: boiling."
+   }
+  ]
+ },
+ "w-fry": {
+  "sayIt": [
+   {
+    "tr": "Patatesleri az yağda kızartacağını söyle.",
+    "en": "I'll fry the potatoes in a little oil."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I fried some onions.",
+    "bad": "I made onions fried.",
+    "whyTr": "Kızartmak = fry."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you ___ it or bake it?",
+    "options": [
+     "fry",
+     "roast",
+     "heat"
+    ],
+    "answer": "fry",
+    "whyTr": "Tavada: fry."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I fryed the fish.",
+    "right": "I fried the fish.",
+    "whyTr": "fry → fried (y → i)."
+   }
+  ]
+ },
+ "w-bake": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine bu ekmeği kendisinin mi yaptığını sor.",
+    "en": "Did you bake this bread yourself?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "She bakes amazing cookies.",
+    "bad": "She cooks amazing cookies in oven.",
+    "whyTr": "Fırında kurabiye, ekmek, kek: bake."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ it for thirty minutes at 180 degrees.",
+    "options": [
+     "Bake",
+     "Boil",
+     "Fry"
+    ],
+    "answer": "Bake",
+    "whyTr": "Fırın: bake."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made baking a cake yesterday.",
+    "right": "I baked a cake yesterday.",
+    "whyTr": "Fiil doğrudan: baked."
+   }
+  ]
+ },
+ "w-grill": {
+  "sayIt": [
+   {
+    "tr": "Garsona sebzeleri ızgara isteyip isteyemeyeceğini sor.",
+    "en": "Can I have the vegetables grilled?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's grill some burgers.",
+    "bad": "Let's make burgers on the fire grill.",
+    "whyTr": "Izgara yapmak = grill (BrE'de barbecue da)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd like the fish ___, not fried.",
+    "options": [
+     "grilled",
+     "grilling",
+     "grill"
+    ],
+    "answer": "grilled",
+    "whyTr": "Sıfat: grilled."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want grill chicken.",
+    "right": "I'd like grilled chicken.",
+    "whyTr": "Sıfat biçimi -ed."
+   }
+  ]
+ },
+ "w-chop": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşından domatesleri küçük doğramasını iste.",
+    "en": "Could you chop the tomatoes really small?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Chop the garlic finely.",
+    "bad": "Cut the garlic very small small.",
+    "whyTr": "İnce doğramak: chop finely."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ the onions into small pieces.",
+    "options": [
+     "Chop",
+     "Break",
+     "Tear"
+    ],
+    "answer": "Chop",
+    "whyTr": "Bıçakla doğramak: chop."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm cutting the onions small pieces.",
+    "right": "I'm chopping the onions into small pieces.",
+    "whyTr": "\"Into\" gerekir."
+   }
+  ]
+ },
+ "w-raw": {
+  "sayIt": [
+   {
+    "tr": "Garsona yumurtanın tam pişmesini, çiğ olmamasını iste.",
+    "en": "Could you make sure the egg isn't raw?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The chicken is still raw inside.",
+    "bad": "The chicken is still alive inside.",
+    "whyTr": "Pişmemiş = raw."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't eat ___ meat.",
+    "options": [
+     "raw",
+     "fresh",
+     "green"
+    ],
+    "answer": "raw",
+    "whyTr": "Çiğ et: raw meat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The fish is uncooked raw.",
+    "right": "The fish is raw.",
+    "whyTr": "Tek kelime yeter."
+   }
+  ]
+ },
+ "w-rare": {
+  "sayIt": [
+   {
+    "tr": "Garsona bifteği ortası pembe kalacak kadar az pişmiş iste.",
+    "en": "I'd like it medium rare, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "How would you like your steak? Rare, please.",
+    "bad": "How would you like your steak? Little cooked, please.",
+    "whyTr": "Et pişme derecesi: rare, medium, well done."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I like my steak ___.",
+    "options": [
+     "rare",
+     "raw",
+     "few"
+    ],
+    "answer": "rare",
+    "whyTr": "Az pişmiş et: rare (raw = hiç pişmemiş)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want my steak raw cooked.",
+    "right": "I'd like my steak rare.",
+    "whyTr": "Az pişmiş = rare."
+   }
+  ]
+ },
+ "w-well-done": {
+  "sayIt": [
+   {
+    "tr": "Burgerin içinin pembe olmamasını, iyi pişmesini iste.",
+    "en": "Could I have the burger well done?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Well done, please.",
+    "bad": "Very cooked, please.",
+    "whyTr": "İyi pişmiş = well done."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll have it ___ done.",
+    "options": [
+     "well",
+     "good",
+     "full"
+    ],
+    "answer": "well",
+    "whyTr": "Well done."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Cook it good, please.",
+    "right": "Could you make it well done, please?",
+    "whyTr": "Pişme derecesi kalıbı."
+   }
+  ]
+ },
+ "w-fresh": {
+  "sayIt": [
+   {
+    "tr": "Pazarcıya çileklerin bugün gelip gelmediğini, taze olup olmadığını sor.",
+    "en": "Are the strawberries fresh today?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The bread is fresh from the oven.",
+    "bad": "The bread is new from the oven.",
+    "whyTr": "Yiyecek için \"new\" değil \"fresh\"."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is the orange juice ___ squeezed?",
+    "options": [
+     "freshly",
+     "fresh",
+     "newly"
+    ],
+    "answer": "freshly",
+    "whyTr": "Taze sıkılmış: freshly squeezed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "These vegetables are very new.",
+    "right": "These vegetables are really fresh.",
+    "whyTr": "Yiyecekte tazelik: fresh."
+   }
+  ]
+ },
+ "w-stale": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına kurabiyelerin bayatladığını söyle.",
+    "en": "These biscuits have gone stale."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The bread's gone stale.",
+    "bad": "The bread is old and hard now.",
+    "whyTr": "Bayat = stale."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The crisps have gone ___.",
+    "options": [
+     "stale",
+     "old",
+     "off"
+    ],
+    "answer": "stale",
+    "whyTr": "Kuru gıda bayatlar: go stale."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This bread is rotten, it's hard.",
+    "right": "This bread is stale.",
+    "whyTr": "\"Rotten\" çürük demek."
+   }
+  ]
+ },
+ "w-heat-up": {
+  "sayIt": [
+   {
+    "tr": "Garsona yemeğinin soğuk geldiğini, ısıtıp ısıtamayacaklarını sor.",
+    "en": "My food's a bit cold. Could you heat it up?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll heat up some leftovers.",
+    "bad": "I'll make hot some leftovers.",
+    "whyTr": "Isıtmak = heat up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you heat it ___ for me?",
+    "options": [
+     "up",
+     "on",
+     "in"
+    ],
+    "answer": "up",
+    "whyTr": "Heat it up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you hot the milk?",
+    "right": "Can you heat up the milk?",
+    "whyTr": "\"Hot\" sıfat; fiil \"heat (up)\"."
+   }
+  ]
+ },
+ "w-delicious": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşının yaptığı yemeğe bayıldığını söyle.",
+    "en": "This is absolutely delicious!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "This is absolutely delicious.",
+    "bad": "This is very delicious.",
+    "whyTr": "\"Delicious\" güçlü sıfat: \"very\" yerine \"absolutely/really\"."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The cake was ___ delicious.",
+    "options": [
+     "absolutely",
+     "very",
+     "much"
+    ],
+    "answer": "absolutely",
+    "whyTr": "Güçlü sıfat + absolutely."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The food was very delicious taste.",
+    "right": "The food was really delicious.",
+    "whyTr": "\"Taste\" gereksiz."
+   }
+  ]
+ },
+ "w-sour": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sütün ekşimiş olduğunu söyle.",
+    "en": "I think the milk has gone sour."
+   }
+  ],
+  "natural": [
+   {
+    "good": "These grapes are sour.",
+    "bad": "These grapes are acid.",
+    "whyTr": "Ekşi tat = sour."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The milk has gone ___.",
+    "options": [
+     "sour",
+     "bitter",
+     "sad"
+    ],
+    "answer": "sour",
+    "whyTr": "Süt ekşir: go sour."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This lemon is very sourly.",
+    "right": "This lemon is really sour.",
+    "whyTr": "Sıfat \"sour\"."
+   }
+  ]
+ },
+ "w-bitter": {
+  "sayIt": [
+   {
+    "tr": "Garsona kahveye süt ekleyip ekleyemeyeceğini, çok acı geldiğini söyleyerek sor.",
+    "en": "It's a bit bitter. Could I get some milk?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Dark chocolate is a bit bitter.",
+    "bad": "Dark chocolate is a bit spicy.",
+    "whyTr": "Kahve, çikolata acısı = bitter; biber acısı = spicy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Grapefruit has a ___ taste.",
+    "options": [
+     "bitter",
+     "spicy",
+     "hot"
+    ],
+    "answer": "bitter",
+    "whyTr": "Bitter = acımsı (kahve, greyfurt)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This coffee is too spicy.",
+    "right": "This coffee is too bitter.",
+    "whyTr": "Kahve \"spicy\" olmaz."
+   }
+  ]
+ },
+ "w-salty": {
+  "sayIt": [
+   {
+    "tr": "Aşçıya yemeğin biraz fazla tuzlu olduğunu nazikçe söyle.",
+    "en": "It's lovely, but maybe a little too salty for me."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The fries are really salty.",
+    "bad": "The fries have too much salty.",
+    "whyTr": "Sıfat: salty; isim: salt."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The soup is too ___.",
+    "options": [
+     "salty",
+     "salt",
+     "salted"
+    ],
+    "answer": "salty",
+    "whyTr": "Tad: salty."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There is too much salty in this.",
+    "right": "There's too much salt in this.",
+    "whyTr": "İsim gerekir: salt."
+   }
+  ]
+ },
+ "w-sweet-tooth": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına neden hep tatlı aldığını açıkla; tatlıya düşkünsün.",
+    "en": "I can't help it. I've got a sweet tooth."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I have a real sweet tooth.",
+    "bad": "I have a sweet mouth.",
+    "whyTr": "Tatlıya düşkünlük = sweet tooth."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's got a real sweet ___.",
+    "options": [
+     "tooth",
+     "mouth",
+     "taste"
+    ],
+    "answer": "tooth",
+    "whyTr": "Deyim: sweet tooth."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am sweet tooth.",
+    "right": "I've got a sweet tooth.",
+    "whyTr": "Fiil \"have got\"."
+   }
+  ]
+ },
+ "w-snack": {
+  "sayIt": [
+   {
+    "tr": "Film için atıştırmalık alıp almayacağınızı sor.",
+    "en": "Should we get some snacks for the film?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm just having a quick snack.",
+    "bad": "I'm just eating a little food between.",
+    "whyTr": "Ara öğün = snack."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you want something to ___ on?",
+    "options": [
+     "snack",
+     "eat",
+     "bite"
+    ],
+    "answer": "snack",
+    "whyTr": "Snack on = atıştırmak."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's eat a snack food.",
+    "right": "Let's have a snack.",
+    "whyTr": "\"Have a snack\"."
+   }
+  ]
+ },
+ "w-takeaway": {
+  "sayIt": [
+   {
+    "tr": "Bu akşam yemek yapmak istemediğini, dışarıdan söylemeyi teklif et.",
+    "en": "I can't be bothered to cook. Shall we get a takeaway?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's order a takeaway.",
+    "bad": "Let's order a package food.",
+    "whyTr": "Paket yemek = takeaway (ABD: takeout)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Shall we get a Chinese ___?",
+    "options": [
+     "takeaway",
+     "package",
+     "carry"
+    ],
+    "answer": "takeaway",
+    "whyTr": "BrE: a Chinese takeaway."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll buy food in a package for home.",
+    "right": "I'll get a takeaway.",
+    "whyTr": "Tek kelime: takeaway."
+   }
+  ]
+ },
+ "w-delivery": {
+  "sayIt": [
+   {
+    "tr": "Telefonda teslimatın ne kadar süreceğini sor.",
+    "en": "How long will the delivery take?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is delivery free?",
+    "bad": "Is bringing to the house free?",
+    "whyTr": "Eve servis = delivery."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a small ___ fee.",
+    "options": [
+     "delivery",
+     "delivering",
+     "deliver"
+    ],
+    "answer": "delivery",
+    "whyTr": "Teslimat ücreti: delivery fee."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have home service?",
+    "right": "Do you deliver?",
+    "whyTr": "Doğal soru: Do you deliver?"
+   }
+  ]
+ },
+ "w-home-made": {
+  "sayIt": [
+   {
+    "tr": "Restoranda limonatanın ev yapımı olup olmadığını sor.",
+    "en": "Is the lemonade home-made?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's all home-made.",
+    "bad": "It's all made in home.",
+    "whyTr": "Ev yapımı = home-made."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The jam is ___-made.",
+    "options": [
+     "home",
+     "house",
+     "self"
+    ],
+    "answer": "home",
+    "whyTr": "Home-made."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is house made bread.",
+    "right": "This is home-made bread.",
+    "whyTr": "\"House-made\" restoranda bazen kullanılsa da genel ifade home-made."
+   }
+  ]
+ },
+ "w-tap-water": {
+  "sayIt": [
+   {
+    "tr": "Garsona şişe su istemediğini, musluk suyunun yeterli olduğunu söyle.",
+    "en": "No bottled water, thanks. Tap water is fine."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I just have tap water?",
+    "bad": "Can I have free water from the tap?",
+    "whyTr": "Musluk suyu = tap water."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is the ___ water safe to drink?",
+    "options": [
+     "tap",
+     "pipe",
+     "sink"
+    ],
+    "answer": "tap",
+    "whyTr": "Tap water."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I have a glass of fountain water?",
+    "right": "Can I have a glass of tap water?",
+    "whyTr": "\"Fountain\" çeşme/fıskiye."
+   }
+  ]
+ },
+ "w-sparkling": {
+  "sayIt": [
+   {
+    "tr": "Garson \"Still or sparkling?\" diye sorduğunda gazlı su iste.",
+    "en": "Sparkling, please."
+   }
+  ],
+  "natural": [
+   {
+    "good": "A bottle of sparkling water.",
+    "bad": "A bottle of gas water.",
+    "whyTr": "Gazlı su = sparkling water (ABD: soda water)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Still or ___?",
+    "options": [
+     "sparkling",
+     "gassy",
+     "mineral"
+    ],
+    "answer": "sparkling",
+    "whyTr": "Su seçimi: still or sparkling."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want soda water with gas.",
+    "right": "I'd like sparkling water.",
+    "whyTr": "Tekrar gereksiz."
+   }
+  ]
+ },
+ "w-decaf": {
+  "sayIt": [
+   {
+    "tr": "Baristaya kahvenin kafeinsiz olarak yapılıp yapılamayacağını sor.",
+    "en": "Can you make it decaf?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "A decaf cappuccino, please.",
+    "bad": "A cappuccino without caffeine inside, please.",
+    "whyTr": "Kısaca: decaf."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you have ___ coffee?",
+    "options": [
+     "decaf",
+     "decafe",
+     "no-caffe"
+    ],
+    "answer": "decaf",
+    "whyTr": "Kafeinsiz: decaf."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want a coffee without caffeine coffee.",
+    "right": "I'd like a decaf coffee.",
+    "whyTr": "Kısa ve doğal: decaf."
+   }
+  ]
+ },
+ "w-the-special": {
+  "sayIt": [
+   {
+    "tr": "Garsona günün yemeğinin ne olduğunu ve fiyatını sor.",
+    "en": "What's the special today, and how much is it?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll have the special.",
+    "bad": "I'll have the special of today food.",
+    "whyTr": "Günün yemeği = the special / today's special."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What are today's ___?",
+    "options": [
+     "specials",
+     "specials food",
+     "special ones"
+    ],
+    "answer": "specials",
+    "whyTr": "Today's specials."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What is the special food of the day today?",
+    "right": "What's today's special?",
+    "whyTr": "Kısa kalıp."
+   }
+  ]
+ },
+ "w-on-the-side": {
+  "sayIt": [
+   {
+    "tr": "Salata sosunun ayrıca gelmesini iste.",
+    "en": "Could I have the dressing on the side?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sauce on the side, please.",
+    "bad": "Sauce at the side place, please.",
+    "whyTr": "Ayrı tabakta = on the side."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I get the dressing ___ the side?",
+    "options": [
+     "on",
+     "at",
+     "by"
+    ],
+    "answer": "on",
+    "whyTr": "On the side."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put the sauce separately side.",
+    "right": "Could I have the sauce on the side?",
+    "whyTr": "Kalıp: on the side."
+   }
+  ]
+ },
+ "w-cutlery": {
+  "sayIt": [
+   {
+    "tr": "Garsona çatalının düştüğünü söyleyip yenisini iste.",
+    "en": "I dropped my fork. Could I get another one?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Where's the cutlery?",
+    "bad": "Where are the eating tools?",
+    "whyTr": "Çatal bıçak = cutlery (ABD: silverware)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ is in the drawer.",
+    "options": [
+     "cutlery",
+     "cutleries",
+     "cutters"
+    ],
+    "answer": "cutlery",
+    "whyTr": "Sayılamaz: cutlery is."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you bring cutleries?",
+    "right": "Can you bring some cutlery?",
+    "whyTr": "\"Cutlery\" çoğul almaz."
+   }
+  ]
+ },
+ "w-napkin": {
+  "sayIt": [
+   {
+    "tr": "Kahve döktüğünü söyleyip peçete iste.",
+    "en": "I've spilled some coffee. Could I get some napkins?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Could I have a napkin?",
+    "bad": "Could I have a tissue paper for table?",
+    "whyTr": "Masa peçetesi = napkin."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I get a few more ___?",
+    "options": [
+     "napkins",
+     "towels",
+     "sheets"
+    ],
+    "answer": "napkins",
+    "whyTr": "Peçete: napkin."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you give me a peçete?",
+    "right": "Could I get a napkin, please?",
+    "whyTr": "Türkçe kelime değil: napkin."
+   }
+  ]
+ },
+ "w-spill": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tişörtüne kahve döktüğünü söyle.",
+    "en": "Oh no, I've spilled coffee on my T-shirt."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I spilled wine on the carpet.",
+    "bad": "I poured wine on the carpet by mistake.",
+    "whyTr": "Kazayla dökmek = spill."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Careful! Don't ___ it.",
+    "options": [
+     "spill",
+     "pour",
+     "drop"
+    ],
+    "answer": "spill",
+    "whyTr": "Kazayla: spill."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I spilled down my juice.",
+    "right": "I spilled my juice.",
+    "whyTr": "\"Down\" gereksiz."
+   }
+  ]
+ },
+ "w-dig-in": {
+  "sayIt": [
+   {
+    "tr": "Yemeği masaya koyunca herkese başlamalarını söyle.",
+    "en": "Food's ready, everyone. Dig in!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Dig in, everyone!",
+    "bad": "Start to eat, everyone, please!",
+    "whyTr": "Samimi \"buyrun\": dig in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't wait for me, ___ in!",
+    "options": [
+     "dig",
+     "get",
+     "jump"
+    ],
+    "answer": "dig",
+    "whyTr": "Deyim: dig in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Please, eat with good appetite.",
+    "right": "Please, dig in! Enjoy!",
+    "whyTr": "\"Afiyet olsun\"un birebir çevirisi yok; dig in / enjoy."
+   }
+  ]
+ },
+ "w-pass-the-salt": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşından ekmeği uzatmasını iste.",
+    "en": "Could you pass me the bread?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Could you pass the salt?",
+    "bad": "Could you give the salt to here?",
+    "whyTr": "Masada uzatmak = pass."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ me the water?",
+    "options": [
+     "pass",
+     "take",
+     "carry"
+    ],
+    "answer": "pass",
+    "whyTr": "Pass me the…"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you take me the salt?",
+    "right": "Can you pass me the salt?",
+    "whyTr": "\"Take\" götürmek demek."
+   }
+  ]
+ },
+ "w-second-helping": {
+  "sayIt": [
+   {
+    "tr": "Ev sahibine bir tabak daha alıp alamayacağını sor; çok beğendin.",
+    "en": "This is so good. Could I have a second helping?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I have seconds?",
+    "bad": "Can I take one more plate?",
+    "whyTr": "Bir tabak daha = seconds / a second helping."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Would anyone like ___?",
+    "options": [
+     "seconds",
+     "twice",
+     "again"
+    ],
+    "answer": "seconds",
+    "whyTr": "Samimi: seconds."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I eat one more time from this?",
+    "right": "Could I have a second helping?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-eat-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu hafta çok dışarıda yediğinizi, artık evde yemek yapmayı öner.",
+    "en": "We've eaten out a lot this week. Let's cook at home."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We usually eat out on Fridays.",
+    "bad": "We usually eat outside on Fridays.",
+    "whyTr": "Restoranda yemek = eat out; \"eat outside\" açık havada."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you want to eat ___ tonight?",
+    "options": [
+     "out",
+     "outside",
+     "away"
+    ],
+    "answer": "out",
+    "whyTr": "Eat out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's eat at outside.",
+    "right": "Let's eat out.",
+    "whyTr": "Edat gereksiz."
+   }
+  ]
+ },
+ "w-food-poisoning": {
+  "sayIt": [
+   {
+    "tr": "İşe gelemediğini, gıda zehirlenmesi yaşadığını söyle.",
+    "en": "I can't come in. I've got food poisoning."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got food poisoning from the prawns.",
+    "bad": "I got poisoned from food from the prawns.",
+    "whyTr": "Kalıp: get food poisoning."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She got food ___ at the wedding.",
+    "options": [
+     "poisoning",
+     "poison",
+     "poisoned"
+    ],
+    "answer": "poisoning",
+    "whyTr": "İsim: poisoning."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I was food poisoned.",
+    "right": "I got food poisoning.",
+    "whyTr": "Doğal: got food poisoning."
+   }
+  ]
+ },
+ "w-best-before": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına peynirin tarihinin geçip geçmediğini sor.",
+    "en": "Is the cheese past its best before date?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's past its best before date.",
+    "bad": "Its last date is finished.",
+    "whyTr": "Son tüketim: best before / use by."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Check the ___ before date.",
+    "options": [
+     "best",
+     "last",
+     "good"
+    ],
+    "answer": "best",
+    "whyTr": "Best before."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The milk's date is passed.",
+    "right": "The milk is past its use-by date.",
+    "whyTr": "Kalıp: past its date."
+   }
+  ]
+ },
+ "w-brunch": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cumartesi geç kahvaltı için yeni kafeyi öner.",
+    "en": "Let's try the new café for brunch on Saturday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's do brunch.",
+    "bad": "Let's do a late breakfast lunch.",
+    "whyTr": "Geç kahvaltı = brunch."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you want to go for ___ on Sunday?",
+    "options": [
+     "brunch",
+     "breakfast late",
+     "lunchfast"
+    ],
+    "answer": "brunch",
+    "whyTr": "Brunch."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We had a big Turkish breakfast brunch meal.",
+    "right": "We had a big Turkish breakfast.",
+    "whyTr": "Gereksiz yığın."
+   }
+  ]
+ },
+ "w-picky-eater": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çocuğunun yemek konusunda çok seçici olduğunu söyle.",
+    "en": "My daughter's a really picky eater."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's a fussy eater.",
+    "bad": "He's a choosing eater.",
+    "whyTr": "Seçici = picky / fussy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm not ___ about food.",
+    "options": [
+     "picky",
+     "choosy food",
+     "careful"
+    ],
+    "answer": "picky",
+    "whyTr": "Picky about food."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am very selective eating person.",
+    "right": "I'm a really picky eater.",
+    "whyTr": "Doğal kalıp."
+   }
+  ]
+ },
+ "w-go-off": {
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına tavuğun koktuğunu, bozulduğunu söyle.",
+    "en": "I think the chicken's gone off. It smells."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The milk's gone off.",
+    "bad": "The milk is broken.",
+    "whyTr": "Bozulmak (gıda) = go off."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The fish has gone ___.",
+    "options": [
+     "off",
+     "bad off",
+     "out"
+    ],
+    "answer": "off",
+    "whyTr": "Go off."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The yoghurt is spoiled off.",
+    "right": "The yoghurt has gone off.",
+    "whyTr": "Ya \"spoiled\" ya \"gone off\"."
+   }
+  ]
+ },
+ "w-sip": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kahvenin çok sıcak olduğunu, yavaş yudumlamasını söyle.",
+    "en": "It's really hot. Just take small sips."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I have a sip of your drink?",
+    "bad": "Can I have one drink from your drink?",
+    "whyTr": "Yudum = sip."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I have a ___?",
+    "options": [
+     "sip",
+     "drop",
+     "bite"
+    ],
+    "answer": "sip",
+    "whyTr": "İçecek: sip; yiyecek: bite."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Give me one swallow from your tea.",
+    "right": "Can I have a sip of your tea?",
+    "whyTr": "Kalıp: a sip of."
+   }
+  ]
+ },
+ "w-taste": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çorbanın tuzunu kontrol etmesi için tadına bakmasını söyle.",
+    "en": "Can you taste the soup? Does it need salt?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It tastes amazing.",
+    "bad": "It has an amazing taste of.",
+    "whyTr": "Tadı ... olmak: tastes + sıfat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "This tastes ___ chicken.",
+    "options": [
+     "like",
+     "as",
+     "similar"
+    ],
+    "answer": "like",
+    "whyTr": "Tastes like + isim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This food is tasting very good.",
+    "right": "This food tastes really good.",
+    "whyTr": "Durum fiili: -ing almaz."
+   }
+  ]
+ },
+ "w-crispy": {
+  "sayIt": [
+   {
+    "tr": "Garsona patatesleri ekstra çıtır isteyip isteyemeyeceğini sor.",
+    "en": "Could I have the fries extra crispy?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The skin is nice and crispy.",
+    "bad": "The skin is nice and crunchy-crunchy.",
+    "whyTr": "Çıtır = crispy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I like my bacon really ___.",
+    "options": [
+     "crispy",
+     "hard",
+     "dry"
+    ],
+    "answer": "crispy",
+    "whyTr": "Çıtır: crispy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The fries are soft, not crisp enough cooked.",
+    "right": "The fries are soggy, not crispy.",
+    "whyTr": "Yumuşamış = soggy."
+   }
+  ]
+ },
+ "w-juicy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına burgerin çok sulu ve lezzetli olduğunu söyle.",
+    "en": "This burger is so juicy!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "These oranges are really juicy.",
+    "bad": "These oranges have much water.",
+    "whyTr": "Sulu meyve, et = juicy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A nice ___ steak.",
+    "options": [
+     "juicy",
+     "watery",
+     "wet"
+    ],
+    "answer": "juicy",
+    "whyTr": "Olumlu: juicy; olumsuz: watery."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The watermelon is very watery and delicious.",
+    "right": "The watermelon is so juicy.",
+    "whyTr": "\"Watery\" olumsuz çağrışım."
+   }
+  ]
+ },
+ "w-greasy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu dükkânın yemeklerinin çok yağlı olduğunu söyle.",
+    "en": "The food here is really greasy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That burger was so greasy.",
+    "bad": "That burger was so oily-full.",
+    "whyTr": "Yağlı (yemek) = greasy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I feel sick after all that ___ food.",
+    "options": [
+     "greasy",
+     "fat",
+     "oil"
+    ],
+    "answer": "greasy",
+    "whyTr": "Sıfat: greasy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This food is too much oil.",
+    "right": "This food is too greasy.",
+    "whyTr": "Sıfat gerekir."
+   }
+  ]
+ },
+ "w-filling": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mercimek çorbasının çok doyurucu olduğunu söyle.",
+    "en": "Lentil soup is really filling."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That was really filling.",
+    "bad": "That made me very full-making.",
+    "whyTr": "Doyurucu = filling."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Pasta is very ___.",
+    "options": [
+     "filling",
+     "full",
+     "fulling"
+    ],
+    "answer": "filling",
+    "whyTr": "Doyurucu: filling."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This salad doesn't make me full enough.",
+    "right": "This salad isn't very filling.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-on-a-diet": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına neden ekmek yemediğini açıkla; diyettesin.",
+    "en": "I'm on a diet, so I'm avoiding bread."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on a diet.",
+    "bad": "I'm making a diet.",
+    "whyTr": "Diyet yapmak = be on a diet."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's ___ a diet again.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On a diet."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I do diet these days.",
+    "right": "I'm on a diet these days.",
+    "whyTr": "Kalıp: on a diet."
+   }
+  ]
+ },
+ "w-cut-down-on": {
+  "sayIt": [
+   {
+    "tr": "Doktora tuzu azaltmaya çalıştığını söyle.",
+    "en": "I'm trying to cut down on salt."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm cutting down on coffee.",
+    "bad": "I'm making coffee less.",
+    "whyTr": "Azaltmak = cut down on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You should cut down ___ sugar.",
+    "options": [
+     "on",
+     "off",
+     "from"
+    ],
+    "answer": "on",
+    "whyTr": "Cut down on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am decreasing eating sugar.",
+    "right": "I'm cutting down on sugar.",
+    "whyTr": "Doğal phrasal verb."
+   }
+  ]
+ },
+ "w-to-share": {
+  "sayIt": [
+   {
+    "tr": "Garsona iki kişi için paylaşmak üzere bir pizza istediğini söyle.",
+    "en": "We'll have one large pizza to share."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's get a few plates to share.",
+    "bad": "Let's get a few plates for sharing together both.",
+    "whyTr": "Paylaşmak üzere = to share."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Shall we get nachos ___ share?",
+    "options": [
+     "to",
+     "for",
+     "and"
+    ],
+    "answer": "to",
+    "whyTr": "To share."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We will eat together this one plate.",
+    "right": "We'll have this one to share.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-chef": {
+  "sayIt": [
+   {
+    "tr": "Garsona aşçıya yemeğin harika olduğunu iletmesini söyle.",
+    "en": "Please tell the chef it was wonderful."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The chef came out to say hello.",
+    "bad": "The cook boss came out to say hello.",
+    "whyTr": "Şef = chef (ş sesiyle)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My compliments to the ___!",
+    "options": [
+     "chef",
+     "chief",
+     "cooker"
+    ],
+    "answer": "chef",
+    "whyTr": "Chief = başkan; cooker = ocak."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My brother is a cooker in a hotel.",
+    "right": "My brother is a chef in a hotel.",
+    "whyTr": "\"Cooker\" ocak demek."
+   }
+  ]
+ },
+ "w-flavour": {
+  "sayIt": [
+   {
+    "tr": "Dondurmacıya en popüler aromanın ne olduğunu sor.",
+    "en": "What's your most popular flavour?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Which flavour do you want?",
+    "bad": "Which taste type do you want?",
+    "whyTr": "Aroma = flavour (ABD: flavor)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It has a strong lemon ___.",
+    "options": [
+     "flavour",
+     "taste of",
+     "smell"
+    ],
+    "answer": "flavour",
+    "whyTr": "Lemon flavour."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This has a lot of flavours inside it taste.",
+    "right": "This is full of flavour.",
+    "whyTr": "Kalıp: full of flavour."
+   }
+  ]
+ },
+ "w-make-a-toast": {
+  "sayIt": [
+   {
+    "tr": "Doğum günü yemeğinde annen için kadeh kaldırmayı öner.",
+    "en": "I'd like to make a toast to Mum."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's raise a glass to Ali.",
+    "bad": "Let's lift up glasses for Ali.",
+    "whyTr": "Kadeh kaldırmak = raise a glass / make a toast."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd like to make a toast ___ the bride and groom.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "whyTr": "Toast to + kişi."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's drink for Ali's health.",
+    "right": "Let's drink to Ali.",
+    "whyTr": "\"Drink to someone\"."
+   }
+  ]
  }
 }

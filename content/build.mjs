@@ -40,34 +40,39 @@ const slug = (s) =>
   s.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 // ---------- Kelimeler ----------
+// Birden çok dosya: words.txt (ilk 300, müfredatın ilk 30 günü) ve words.2.txt, words.3.txt… (genişleme).
+import { readdirSync as listDir } from 'node:fs';
+const wordFiles = ['src/words.txt', ...listDir(join(here, 'src')).filter((f) => /^words\.\d+\.txt$/.test(f)).sort((a, b) => parseInt(a.split('.')[1]) - parseInt(b.split('.')[1])).map((f) => 'src/' + f)];
 function buildWords() {
   const out = [];
   const seen = new Set();
+  for (const file of wordFiles) {
+  const fname = file.slice(4);
   let domain = null;
-  read('src/words.txt')
+  read(file)
     .split('\n')
     .forEach((raw, i) => {
       const line = raw.trim();
       if (!line || line.startsWith('# ')) return;
       if (line.startsWith('## ')) {
         domain = line.slice(3).trim();
-        if (!DOMAINS.includes(domain)) errors.push(`words.txt:${i + 1} bilinmeyen alan ${domain}`);
+        if (!DOMAINS.includes(domain)) errors.push(`${fname}:${i + 1} bilinmeyen alan ${domain}`);
         return;
       }
       const parts = line.split(' | ').map((s) => s.trim());
-      if (parts.length < 4) return errors.push(`words.txt:${i + 1} eksik alan: ${line}`);
+      if (parts.length < 4) return errors.push(`${fname}:${i + 1} eksik alan: ${line}`);
       const [text, tr, examples, sayIt, override] = parts;
       const [sayTr, sayEn] = sayIt.split(' => ').map((s) => s.trim());
-      if (!sayEn) errors.push(`words.txt:${i + 1} "=>" yok`);
+      if (!sayEn) errors.push(`${fname}:${i + 1} "=>" yok`);
       const kind = /\s/.test(text) ? 'chunk' : 'word';
       let level = override?.startsWith('@') ? override.slice(1) : lookupCefr(text);
       if (!level) {
         level = 'B1';
         warn.push(`${text}: CEFR bulunamadı → B1`);
       }
-      if (!CEFR_ORDER.includes(level)) errors.push(`words.txt:${i + 1} geçersiz CEFR ${level}`);
+      if (!CEFR_ORDER.includes(level)) errors.push(`${fname}:${i + 1} geçersiz CEFR ${level}`);
       const id = `w-${slug(text)}`;
-      if (seen.has(id)) errors.push(`words.txt:${i + 1} tekrar: ${text}`);
+      if (seen.has(id)) errors.push(`${fname}:${i + 1} tekrar: ${text}`);
       seen.add(id);
       out.push({
         id,
@@ -79,8 +84,10 @@ function buildWords() {
         examples: examples.split(' / ').map((s) => s.trim()),
         sayIt: [{ tr: sayTr, en: sayEn }],
         source: override?.startsWith('@') || kind === 'chunk' ? 'project' : 'cefr-j',
+        ...(file === 'src/words.txt' ? {} : { batch: 2 }),
       });
     });
+  }
   return out;
 }
 
@@ -185,7 +192,8 @@ console.log('  olay:', Object.fromEntries(TWISTS.map((t) => [t, speaking.filter(
 // Alanlar sırayla döner; her alanın öğeleri kolaydan zora 10'arlı paketlere bölünür.
 // Çalışma anında seçici bu sırayı zayıf yönlere göre değiştirebilir.
 function buildCurriculum() {
-  const sorted = (d) => words.filter((w) => w.domains[0] === d).sort((a, b) => CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr));
+  const base = words.filter((w) => !w.batch);
+  const sorted = (d) => base.filter((w) => w.domains[0] === d).sort((a, b) => CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr));
   const packs = [[], [], []];
   for (const d of DOMAINS) {
     const q = sorted(d);
@@ -199,8 +207,16 @@ function buildCurriculum() {
     const a = packs[2][i], b = packs[2][i + 1];
     merged.push(b ? { domains: [...a.domains, ...b.domains], items: [...a.items, ...b.items] } : a);
   }
+  // Genişleme (31. günden sonra): ilk 30 gün değişmez. Her alanın yeni öğeleri kolaydan zora; alanlar sırayla, günde 10 öğe.
+  const extra = [];
+  const queues = DOMAINS.map((d) => words.filter((w) => w.batch && w.domains[0] === d).sort((a, b) => CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr)));
+  for (let k = 0; queues.some((q) => q.length); k++) {
+    const di = k % DOMAINS.length;
+    if (!queues[di].length) continue;
+    extra.push({ domains: [DOMAINS[di]], items: queues[di].splice(0, 10) });
+  }
   const pats = [...patterns].sort((a, b) => CEFR_ORDER.indexOf(a.cefr) - CEFR_ORDER.indexOf(b.cefr));
-  return [...packs[0], ...packs[1], ...merged].map((p, i) => ({
+  return [...packs[0], ...packs[1], ...merged, ...extra].map((p, i) => ({
     day: i + 1,
     domains: p.domains,
     items: p.items.map((w) => w.id),

@@ -574,5 +574,117 @@
    "w-to-some-extent"
   ],
   "pattern": "p-it-turns-out-that"
+ },
+ {
+  "day": 31,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-delicious",
+   "w-menu",
+   "w-main-course",
+   "w-boil",
+   "w-fry",
+   "w-bake",
+   "w-raw",
+   "w-well-done",
+   "w-fresh",
+   "w-heat-up"
+  ],
+  "pattern": "p-do-you-feel-like"
+ },
+ {
+  "day": 32,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-snack",
+   "w-tap-water",
+   "w-the-special",
+   "w-napkin",
+   "w-spill",
+   "w-pass-the-salt",
+   "w-eat-out",
+   "w-on-a-diet",
+   "w-to-share",
+   "w-chef"
+  ],
+  "pattern": "p-id-rather-than"
+ },
+ {
+  "day": 33,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-appetizer",
+   "w-side-dish",
+   "w-vegetarian",
+   "w-vegan",
+   "w-gluten-free",
+   "w-ingredient",
+   "w-grill",
+   "w-rare",
+   "w-sour",
+   "w-bitter"
+  ],
+  "pattern": "p-if-i-were-you-id"
+ },
+ {
+  "day": 34,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-takeaway",
+   "w-delivery",
+   "w-home-made",
+   "w-sparkling",
+   "w-decaf",
+   "w-on-the-side",
+   "w-cutlery",
+   "w-dig-in",
+   "w-food-poisoning",
+   "w-best-before"
+  ],
+  "pattern": "p-i-could-be-wrong-but"
+ },
+ {
+  "day": 35,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-brunch",
+   "w-picky-eater",
+   "w-sip",
+   "w-taste",
+   "w-crispy",
+   "w-juicy",
+   "w-greasy",
+   "w-cut-down-on",
+   "w-flavour",
+   "w-recipe"
+  ],
+  "pattern": "p-im-used-to"
+ },
+ {
+  "day": 36,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-chop",
+   "w-stale",
+   "w-salty",
+   "w-sweet-tooth",
+   "w-second-helping",
+   "w-go-off",
+   "w-filling",
+   "w-make-a-toast"
+  ],
+  "pattern": "p-its-been-ages-since"
  }
 ]
