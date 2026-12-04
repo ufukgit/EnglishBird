@@ -74,8 +74,10 @@ test('levels', () => {
 test('buildings grow monotonically and decay removes blocks', () => {
   for (const s of ['cottage', 'tower', 'library', 'windmill', 'farm'] as Style[]) {
     assert.ok(blueprintSize(s) > 40, s)
+    const empty = buildModel(s, 0, 0, 1).blocks.filter((b) => b.y > 0)
+    assert.ok(empty.length === 4 && empty.every((b) => b.t === 'fence'), `${s} empty plot is staked out`)
     let prev = -1
-    for (let xp = 0; xp <= MAX_XP; xp++) {
+    for (let xp = 1; xp <= MAX_XP; xp++) {
       const m = buildModel(s, xp / MAX_XP, 0, 1)
       const solid = m.blocks.filter((b) => b.y > 0 && b.t !== 'scaffold').length
       assert.ok(solid >= prev, `${s} xp ${xp}`)
