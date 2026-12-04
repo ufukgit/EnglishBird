@@ -17,6 +17,10 @@
     "GEMINI_LITE_MODEL": "gemini-flash-lite-latest",
     "OPENROUTER_MODEL": "openai/gpt-oss-120b:free",
     "WORKERS_AI_MODEL": "@cf/openai/gpt-oss-120b",
-    "WHISPER_MODEL": "whisper-large-v3-turbo"
+    "WHISPER_MODEL": "whisper-large-v3-turbo",
+    // İnsan sesi: Aura-1 (ücretsiz kotayla günde ~7.300 karakter). Aura-2 daha doğal ama iki kat pahalı:
+    // "@cf/deepgram/aura-2-en" yapılırsa TTS_DAILY_CHARS 2500 olmalı.
+    "TTS_MODEL": "@cf/deepgram/aura-1",
+    "TTS_DAILY_CHARS": "5000"
   }
 }

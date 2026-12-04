@@ -1,6 +1,7 @@
 // EnglishBird Worker — tek kullanıcılı ince ara katman.
 //  POST /api/chat          LLM zinciri (Groq → Gemini → OpenRouter → Workers AI)
 //  POST /api/transcribe    Ses → metin (Groq Whisper, iPhone B planı)
+//  POST /api/tts           Metin → insan sesi MP3 (Workers AI Deepgram Aura; günlük bütçe aşılınca MeloTTS), KV önbellekli
 //  POST /api/clip          YouTube kesiti → transkript + Türkçe sorular (Gemini videoyu doğrudan izler)
 //  GET/PUT /api/backup     Tüm yerel verinin yedeği (KV)
 //  GET  /api/push/key      VAPID genel anahtarı
@@ -24,6 +25,8 @@ export interface Env {
   OPENROUTER_MODEL: string;
   WORKERS_AI_MODEL: string;
   WHISPER_MODEL: string;
+  TTS_MODEL?: string;
+  TTS_DAILY_CHARS?: string;
   VAPID_PUBLIC_KEY?: string;
   VAPID_PRIVATE_JWK?: string;
 }
@@ -63,6 +66,8 @@ export default {
           return withCors(await transcribe(env, request), cors);
         case 'POST /api/pronounce':
           return withCors(await pronounce(env, request), cors);
+        case 'POST /api/tts':
+          return withCors(await tts(env, request), cors);
         case 'POST /api/clip':
           return withCors(await clip(env, request), cors);
         case 'GET /api/backup': {
@@ -430,6 +435,82 @@ function authorized(request: Request, env: Env): boolean {
   return !!env.APP_SECRET && h === `Bearer ${env.APP_SECRET}`;
 }
 
+// ---------------------------------------------------------------------------
+// Seslendirme. Workers AI ücretsiz kotası günde 10.000 nöron (00:00 UTC'de sıfırlanır) ve
+// Whisper/LLM yedekleriyle ortak. Aura-1 ≈ 1,36 nöron/karakter → günlük karakter bütçesi
+// (TTS_DAILY_CHARS, varsayılan 5000) dolunca yalnızca tek sesli istekler (lite) MeloTTS'e düşer
+// (≈ 19 nöron/dakika). Üretilen Aura sesi KV'de saklanır: aynı cümle bir daha kota harcamaz.
+
+const AURA_VOICES = new Set(['angus', 'asteria', 'arcas', 'orion', 'orpheus', 'athena', 'luna', 'zeus', 'perseus', 'helios', 'hera', 'stella']);
+
+interface TtsRequest {
+  text?: string;
+  voice?: string;
+  lite?: boolean; // bütçe dolunca MeloTTS kabul (tek konuşmacılı yerler)
+  store?: boolean; // false: sunucuda saklama (sohbet cevapları gibi tekrar etmeyen metin)
+}
+
+async function tts(env: Env, request: Request): Promise<Response> {
+  const req = (await request.json()) as TtsRequest;
+  const text = (req.text ?? '').replace(/\s+/g, ' ').trim().slice(0, 1200);
+  if (!text) return json({ error: 'empty text' }, 400);
+  const model = env.TTS_MODEL || '@cf/deepgram/aura-1';
+  const voice = req.voice && AURA_VOICES.has(req.voice) ? req.voice : 'asteria';
+  const key = `tts:${model.split('/').pop()}:${voice}:${await sha256(text)}`;
+  const hit = await env.STORE.get(key, 'arrayBuffer');
+  if (hit) return audioResponse(hit, 'cache');
+
+  const errors: string[] = [];
+  const day = new Date().toISOString().slice(0, 10);
+  const usedKey = `tts-chars:${day}`;
+  const used = Number((await env.STORE.get(usedKey)) ?? 0);
+  if (used + text.length <= Number(env.TTS_DAILY_CHARS ?? 5000)) {
+    try {
+      const out = await env.AI.run(model as keyof AiModels, { text, speaker: voice, encoding: 'mp3' } as never);
+      const buf = await audioBytes(out);
+      await env.STORE.put(usedKey, String(used + text.length), { expirationTtl: 60 * 60 * 48 });
+      if (req.store !== false) await env.STORE.put(key, buf);
+      return audioResponse(buf, 'aura');
+    } catch (e) {
+      errors.push(`aura: ${String(e)}`);
+    }
+  } else errors.push('aura: daily budget used');
+
+  if (req.lite) {
+    try {
+      const out = await env.AI.run('@cf/myshell-ai/melotts' as keyof AiModels, { prompt: text, lang: 'en' } as never);
+      return audioResponse(await audioBytes(out), 'melo');
+    } catch (e) {
+      errors.push(`melo: ${String(e)}`);
+    }
+  }
+  return json({ error: 'tts unavailable', errors }, 503);
+}
+
+/** Workers AI ses çıktısı modele göre akış, bayt dizisi, base64 metin ya da {audio} olabilir. */
+async function audioBytes(out: unknown): Promise<ArrayBuffer> {
+  let buf: ArrayBuffer | null = null;
+  if (out instanceof ReadableStream) buf = await new Response(out).arrayBuffer();
+  else if (out instanceof ArrayBuffer) buf = out;
+  else if (ArrayBuffer.isView(out)) buf = out.buffer.slice(out.byteOffset, out.byteOffset + out.byteLength) as ArrayBuffer;
+  else if (out instanceof Response) buf = await out.arrayBuffer();
+  else {
+    const b64 = typeof out === 'string' ? out : (out as { audio?: unknown } | null)?.audio;
+    if (typeof b64 === 'string') buf = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0)).buffer;
+  }
+  if (!buf || buf.byteLength < 200) throw new Error('empty audio');
+  return buf;
+}
+
+function audioResponse(buf: ArrayBuffer, source: string): Response {
+  return new Response(buf, { headers: { 'content-type': 'audio/mpeg', 'x-tts-source': source } });
+}
+
+async function sha256(text: string): Promise<string> {
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
+  return [...new Uint8Array(d)].map((b) => b.toString(16).padStart(2, '0')).join('');
+}
+
 function corsHeaders(env: Env, request: Request): Record<string, string> {
   const origin = request.headers.get('origin') ?? '';
   const allowed = origin === env.APP_ORIGIN || origin.startsWith('http://localhost');
@@ -437,7 +518,7 @@ function corsHeaders(env: Env, request: Request): Record<string, string> {
     'access-control-allow-origin': allowed ? origin : env.APP_ORIGIN,
     'access-control-allow-methods': 'GET, POST, PUT, OPTIONS',
     'access-control-allow-headers': 'authorization, content-type',
-    'access-control-expose-headers': 'x-provider',
+    'access-control-expose-headers': 'x-provider, x-tts-source',
     vary: 'origin',
   };
 }

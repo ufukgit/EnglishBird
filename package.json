@@ -10,7 +10,7 @@
     "typecheck": "tsc -b",
     "content": "node content/build.mjs",
     "e2e": "node tests/e2e-days.cjs",
-    "test": "npx tsx tests/match.test.ts && npx tsx tests/prosody.test.ts && npx tsx tests/clips.test.ts"
+    "test": "npx tsx tests/match.test.ts && npx tsx tests/prosody.test.ts && npx tsx tests/clips.test.ts && npx tsx tests/worker-tts.test.ts"
   },
   "dependencies": {
     "idb": "^8.0.4",

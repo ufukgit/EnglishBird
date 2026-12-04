@@ -92,3 +92,26 @@ export async function testReminder(delay = 10): Promise<string> {
     return `Hata: ${(e as Error).message}`;
   }
 }
+
+// ---------- İnsan sesi (Worker /api/tts) ----------
+
+export interface SpeechAudio {
+  blob: Blob;
+  source: string; // aura | cache | melo
+}
+
+/** Metni Worker'da seslendirir. Bağlı değilse, kota dolduysa ya da 8 sn'de gelmezse null. */
+export async function fetchSpeech(body: { text: string; voice: string; lite: boolean; store: boolean }): Promise<SpeechAudio | null> {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(), 8000);
+  try {
+    const res = await call('/api/tts', { method: 'POST', body: JSON.stringify(body), signal: ctl.signal });
+    if (!res?.ok || !(res.headers.get('content-type') ?? '').startsWith('audio/')) return null;
+    const blob = await res.blob();
+    return blob.size > 100 ? { blob, source: res.headers.get('x-tts-source') ?? 'aura' } : null;
+  } catch {
+    return null;
+  } finally {
+    clearTimeout(timer);
+  }
+}

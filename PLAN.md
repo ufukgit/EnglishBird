@@ -26,7 +26,7 @@ kararların tek kaynaklı özetidir. Doküman ile bu dosya çelişirse **bu dosy
 | Ara katman | Cloudflare Worker (ücretsiz): API anahtarlarını saklar, LLM sağlayıcı zinciri, günlük yedek (KV), bildirim zamanlayıcısı. Tek bir kişisel gizli anahtarla korunur. |
 | Yerel veri | IndexedDB, internet yokken de çalışır. Her oturum sonunda Worker KV'ye yedek. |
 | Ses tanıma | **25.11.2026 güncellemesi: Whisper asıl yöntem.** Uygulamada Safari ses tanıması ilk kullanımdan sonra (uygulama ses çaldıktan sonra) sonuç vermedi. Ses MediaRecorder ile kaydedilip Worker → Groq Whisper (yedek: Workers AI Whisper) ile yazıya dökülür; Safari ayarlardan seçilebilir yedek. Önceki karar: **Karma (iPhone testi sonrası, 24.11.2026):** Sohbet turlarında Safari `webkitSpeechRecognition`, sürekli modda bas-konuş; düğme bırakılınca son sonuç alınır. Telaffuz odaklı egzersizlerde (shadowing, hedef cümle, minimal çiftler) ve Safari hata verdiğinde Groq Whisper (ücretsiz). |
-| Seslendirme | iOS `speechSynthesis`: Samantha (en-US), Daniel (en-GB), Karen (en-AU), Rishi (en-IN), ek olarak Moira (en-IE), Tessa (en-ZA). Eğlence sesleri (Bahh, Bells, Zarvox…) filtrelenir. Kelime sınırı olayları çalışıyor, yani etkileşimli transkript vurgusu mümkün. |
+| Seslendirme | **04.12.2026: insan sesi asıl yöntem (§22)** — Worker → Workers AI Deepgram Aura-1, cihazda önbellekli; yedek iOS `speechSynthesis`: Samantha (en-US), Daniel (en-GB), Karen (en-AU), Rishi (en-IN), ek olarak Moira (en-IE), Tessa (en-ZA). Eğlence sesleri (Bahh, Bells, Zarvox…) filtrelenir. Kelime sınırı olayları çalışıyor, yani etkileşimli transkript vurgusu mümkün. |
 | Ses analizi | Web Audio API: duraksama, perde eğrisi, arka plan sesi, telefon filtresi (300–3400 Hz). |
 | Mikrofon | Varsayılan bas-konuş; otomatik dinleme ayarlardan açılır. |
 | Uygulama adı | EnglishBird |
@@ -352,3 +352,21 @@ doğruluğu %70 altı → "Önce 0.75× izle, sonra normal hızda tekrar". Kesit
 **Oynatıcı:** YouTube IFrame API (`youtube-nocookie.com`, `playsinline`), start/end, hız 0.75/1. Gömme kapalı videolarda
 "Bu video başka sitelerde oynatılamıyor — başka bir yükleme dene" uyarısı.
 Test: `tests/e2e-clips.cjs` (sahte YT oynatıcı + yapıştırılmış transkript, çevrimdışı yol).
+
+## 22. İnsan sesi (04.12.2026, kullanıcı geri bildirimi: "robot sesi")
+
+- **Worker `POST /api/tts`** `{text, voice, lite, store}` → MP3. Model `TTS_MODEL` (varsayılan `@cf/deepgram/aura-1`).
+  Workers AI ücretsiz kotası günde 10.000 nöron (Whisper/LLM yedekleriyle ortak); Aura-1 ≈ 1,36 nöron/karakter →
+  günlük bütçe `TTS_DAILY_CHARS` = 5000 karakter (KV sayacı, UTC gün). Bütçe dolunca yalnızca tek konuşmacılı
+  istekler (`lite`) MeloTTS'e düşer (~19 nöron/dk); diyaloglar iPhone sesine döner (hepsi aynı sesle konuşmasın diye).
+  Üretilen Aura sesi KV'de saklanır (`store:false`: sohbet cevapları saklanmaz).
+- **Uygulama** (`src/lib/tts.ts`): ses önce cihaz önbelleğinden (Cache Storage `eb-tts-v1`), yoksa Worker'dan; aynı
+  cümle için tek istek. Tek `<audio>` öğesi, ilk dokunuşta sessiz sesle açılır (iOS); sessiz düğmesi açıkken de çalar.
+  İstek başarısızsa 10 dk doğrudan iPhone sesi. MeloTTS sesi cihazda saklanmaz.
+- **Sesler:** ABD asteria/orion/luna/arcas/stella/perseus/hera/zeus, İngiliz athena/helios; konuşmacılar sırayla
+  kadın/erkek. Avustralya/Hint aksanının Aura sesi yok: iPhone'da o aksanın Premium/Gelişmiş sesi varsa o, yoksa
+  Avustralya → İngiliz, Hint → ABD insan sesi (dinleme satırlarının %40'ı bu aksanlarda).
+- Dinleme satırları çalmadan önce topluca indirilir; roleplay'de cevap akarken sıradaki cümle önceden indirilir.
+- Ayarlar → Seslendirme: İnsan sesi (varsayılan) / iPhone sesi, "▶ Sesi dene".
+- Testler: `tests/worker-tts.test.ts` (önbellek, bütçe, MeloTTS, yetki), `tests/e2e-tts.cjs` (çalma, cihaz önbelleği,
+  iPhone sesi modu, dinlemede konuşmacı başına ses, hata → iPhone sesi ve bekleme).

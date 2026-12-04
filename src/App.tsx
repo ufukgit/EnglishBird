@@ -16,6 +16,7 @@ import Icon from './components/Icon';
 import { getSettings } from './lib/db';
 import { setSfxEnabled } from './lib/sfx';
 import { setAsrEngine } from './lib/asr';
+import { setHumanVoice } from './lib/tts';
 import { setLivePreview } from './lib/recorder';
 import { setPronunciationCheck } from './lib/pronounce';
 
@@ -43,6 +44,7 @@ export default function App() {
       setPronunciationCheck(st.pron);
       // Whisper Worker gerektirir; bağlı değilse Safari'ye düş.
       setAsrEngine(st.asr === 'whisper' && st.workerUrl && st.secret ? 'whisper' : 'safari');
+      setHumanVoice(st.voice !== 'device' && !!st.workerUrl && !!st.secret);
     });
   }, []);
 

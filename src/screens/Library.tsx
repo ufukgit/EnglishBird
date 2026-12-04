@@ -8,6 +8,7 @@ import { setAsrEngine } from '../lib/asr';
 import { asrLog, setLivePreview } from '../lib/recorder';
 import { setPronunciationCheck } from '../lib/pronounce';
 import { speak, type Accent } from '../lib/voice';
+import { setHumanVoice } from '../lib/tts';
 import { RUNG_NAMES } from '../lib/types';
 import { CUSTOM_MAX } from '../lib/srs';
 
@@ -229,6 +230,7 @@ function SettingsPanel({ initial }: { initial: Settings }) {
     await setMeta('settings', next);
     void logLevels();
     setAsrEngine(next.asr === 'whisper' && next.workerUrl && next.secret ? 'whisper' : 'safari');
+    setHumanVoice(next.voice !== 'device' && !!next.workerUrl && !!next.secret);
   };
 
   const download = async () => {
@@ -342,6 +344,25 @@ function SettingsPanel({ initial }: { initial: Settings }) {
         ))}
       </div>
       <p className="muted small">Ses gelmezse sessiz modu kapat.</p>
+
+      <h2>Seslendirme</h2>
+      <div className="segmented">
+        <button aria-pressed={s.voice !== 'device'} onClick={() => void save({ ...s, voice: 'human' })}>
+          İnsan sesi (önerilen)
+        </button>
+        <button aria-pressed={s.voice === 'device'} onClick={() => void save({ ...s, voice: 'device' })}>
+          iPhone sesi
+        </button>
+      </div>
+      <div className="row">
+        <button className="chip" onClick={() => void speak("Hi! This is how I sound. Let's practise together.", { accent: s.accent })}>▶ Sesi dene</button>
+      </div>
+      <p className="muted small">
+        İnsan sesi Worker'da yapay zekâyla üretilir (ABD ve İngiliz aksanı); her cümle bir kez indirilir, sonra internetsiz çalar.
+        Günlük ücretsiz kota dolarsa ya da internet yoksa iPhone sesine geçer. Avustralya ve Hint aksanının insan sesi yok:
+        iPhone'da o aksanın Premium/Gelişmiş sesi yüklüyse aksan korunur, yoksa İngiliz/ABD insan sesiyle çalar. Sesleri indirmek
+        için: iPhone Ayarlar → Erişilebilirlik → Seslendirilen İçerik → Sesler → İngilizce.
+      </p>
 
       <h2>Yedek</h2>
       <div className="row">

@@ -22,7 +22,8 @@ import {
 } from '../lib/scenario';
 import { trackPractice } from '../lib/placement';
 import { sfx } from '../lib/sfx';
-import { speak, stopSpeaking, type Accent, type HeardResult } from '../lib/voice';
+import { humanVoiceForLine, speak, stopSpeaking, type Accent, type HeardResult } from '../lib/voice';
+import { prefetchSpeech } from '../lib/tts';
 import type { Cefr, ScenarioSkeleton, TurnNotes } from '../lib/types';
 
 export interface ScenarioOutcome {
@@ -70,9 +71,11 @@ function useSpeechQueue(accent: Accent, setTalking: (b: boolean) => void) {
     const chunk = rest.slice(0, cut).trim();
     spoken.current += cut;
     if (!chunk) return;
+    // Önceki cümle çalarken bu cümlenin sesi indirilir (insan sesinde bekleme azalır).
+    void humanVoiceForLine(accent).then((voice) => prefetchSpeech([{ text: chunk, voice, opts: { dynamic: true } }]));
     queue.current = queue.current.then(async () => {
       setTalking(true);
-      await speak(chunk, { accent });
+      await speak(chunk, { accent, dynamic: true });
       setTalking(false);
     });
   };

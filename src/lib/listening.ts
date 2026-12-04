@@ -5,7 +5,8 @@ import { sessionDay } from './day';
 import { normalize } from './match';
 import { neighbourBias } from './placement';
 import { getFocus, trainsReason } from './weakness';
-import { pickVoice, stopSpeaking, speak, type Accent } from './voice';
+import { humanVoiceForLine, pickVoice, stopSpeaking, speak, type Accent } from './voice';
+import { prefetchSpeech } from './tts';
 import type { Cefr, Domain } from './types';
 
 export type ListeningFormat =
@@ -89,10 +90,16 @@ export function playLines(item: ListeningItem, rate: number, opts: { from?: numb
     const voices = await voicesFor(item);
     const from = opts.from ?? 0;
     const to = opts.to ?? item.lines.length - 1;
+    // Konuşmacı sırası: insan sesinde her konuşmacıya ayrı ses. Satırlar önceden indirilir.
+    const order = [...new Set(item.lines.map((l) => l.s))];
+    const speaker = (s: string) => (order.length > 1 ? order.indexOf(s) : undefined);
+    void Promise.all(
+      item.lines.slice(from, to + 1).map(async (l) => ({ text: l.text, voice: await humanVoiceForLine(l.accent, speaker(l.s) ?? 0), opts: { lite: order.length === 1 } })),
+    ).then(prefetchSpeech);
     for (let i = from; i <= to && !stopped; i++) {
       const l = item.lines[i];
       opts.onLine?.(i);
-      await speak(l.text, { accent: l.accent, rate, voice: voices.get(l.s) });
+      await speak(l.text, { accent: l.accent, rate, voice: voices.get(l.s), speaker: speaker(l.s) });
       if (!stopped && i < to) await new Promise((r) => setTimeout(r, item.lines[i + 1]?.s === l.s ? 250 : 450));
     }
     opts.onLine?.(-1);

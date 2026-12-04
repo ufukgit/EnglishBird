@@ -384,7 +384,7 @@ export function PatternSceneStep({ patternId, accent, onDone, distractors }: { p
       const l = p.miniScene[i];
       setSpeaker(l.speaker);
       setShown((n) => Math.max(n, i + 1));
-      await speak(l.line, { accent: l.speaker === 'A' ? accent : accB });
+      await speak(l.line, { accent: l.speaker === 'A' ? accent : accB, speaker: l.speaker === 'A' ? 0 : 1 });
     }
     setSpeaker(null);
   };

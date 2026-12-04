@@ -1,5 +1,6 @@
 // Seslendirme (iOS speechSynthesis) ve ses tanıma (Safari webkitSpeechRecognition).
 import { getRecognitionCtor, loadVoices, type Recognition, type RecognitionEvent } from './speech';
+import { humanVoiceEnabled, humanVoiceFor, playHuman, stopHuman } from './tts';
 
 export type Accent = 'en-US' | 'en-GB' | 'en-AU' | 'en-IN';
 
@@ -22,12 +23,27 @@ export async function englishVoices(): Promise<SpeechSynthesisVoice[]> {
   return voicesCache;
 }
 
+const isQuality = (v: SpeechSynthesisVoice) => /premium|enhanced|gelişmiş/i.test(v.name) || /premium|enhanced/i.test(v.voiceURI);
+
+/**
+ * Bu satırı hangi insan sesi okur (null → iPhone sesi). Avustralya ve Hint aksanının Aura sesi
+ * yok: iPhone'da o aksanın Premium/Gelişmiş sesi yüklüyse aksan korunur, yoksa robot ses yerine
+ * insan sesi (Avustralya → İngiliz, Hint → ABD) çalar.
+ */
+export async function humanVoiceForLine(accent: Accent, speaker = 0): Promise<string | null> {
+  if (!humanVoiceEnabled()) return null;
+  const direct = humanVoiceFor(accent, speaker);
+  if (direct) return direct;
+  const local = (await englishVoices()).find((v) => v.lang.replace('_', '-') === accent && isQuality(v));
+  return local ? null : humanVoiceFor(accent === 'en-AU' ? 'en-GB' : 'en-US', speaker);
+}
+
 /** Aksan için en iyi ses: "Gelişmiş/Premium" sürüm varsa onu seçer. */
 export async function pickVoice(accent: Accent, avoid?: string): Promise<SpeechSynthesisVoice | null> {
   const list = (await englishVoices()).filter((v) => v.lang.replace('_', '-') === accent && v.name !== avoid);
   const score = (v: SpeechSynthesisVoice) => {
     const base = PREFERRED[accent].findIndex((n) => v.name.startsWith(n));
-    const quality = /premium|enhanced|gelişmiş/i.test(v.name) || /premium|enhanced/i.test(v.voiceURI) ? -100 : 0;
+    const quality = isQuality(v) ? -100 : 0;
     return (base === -1 ? 50 : base) + quality;
   };
   return list.sort((a, b) => score(a) - score(b))[0] ?? (await englishVoices())[0] ?? null;
@@ -37,11 +53,19 @@ export interface SpeakOptions {
   accent?: Accent;
   rate?: number;
   voice?: SpeechSynthesisVoice | null;
-  onWord?: (charIndex: number) => void;
+  onWord?: (charIndex: number) => void; // yalnızca iPhone sesinde
+  speaker?: number; // çok konuşmacılı yerlerde konuşmacı sırası (insan sesinde farklı ses)
+  dynamic?: boolean; // tekrar etmeyecek metin (sohbet cevabı): sunucuda saklanmaz
 }
 
 /** Metni seslendirir; bitince çözülür. iOS'ta sessiz düğmesi açıksa ses çıkmaz. */
 export async function speak(text: string, opts: SpeakOptions = {}): Promise<void> {
+  // İnsan sesi (Ayarlar'da açıksa ve aksanın Aura sesi varsa); alınamazsa iPhone sesine düşer.
+  const human = await humanVoiceForLine(opts.accent ?? 'en-US', opts.speaker ?? 0);
+  if (human) {
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    if (await playHuman(text, human, opts.rate ?? 1, { dynamic: opts.dynamic, lite: opts.speaker === undefined })) return;
+  }
   if (!('speechSynthesis' in window)) return;
   const voice = opts.voice ?? (await pickVoice(opts.accent ?? 'en-US'));
   return new Promise((resolve) => {
@@ -67,6 +91,7 @@ export async function speak(text: string, opts: SpeakOptions = {}): Promise<void
 }
 
 export function stopSpeaking() {
+  stopHuman();
   if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
 
