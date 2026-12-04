@@ -17782,5 +17782,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-missed-call",
+  "text": "missed call",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "cevapsız arama",
+  "examples": [
+   "I've got three missed calls.",
+   "Sorry, I saw your missed call."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cevapsız aramasını gördüğünü söyle.",
+    "en": "Sorry, I just saw your missed call."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-give-me-a-ring",
+  "text": "give me a ring",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "beni ara",
+  "examples": [
+   "Give me a ring later.",
+   "Give me a ring when you get there."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına varınca seni aramasını söyle.",
+    "en": "Give me a ring when you get there."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-answer-the-phone",
+  "text": "answer the phone",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "telefonu açmak",
+  "examples": [
+   "Can you answer the phone?",
+   "Why didn't you answer the phone?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına neden telefonu açmadığını sor.",
+    "en": "Why didn't you answer your phone?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-the-lines-busy",
+  "text": "the line's busy",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "hat meşgul",
+  "examples": [
+   "The line's busy.",
+   "I tried, but the line was busy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aradığını ama hattın meşgul olduğunu söyle.",
+    "en": "I tried calling, but the line was busy."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cut-off",
+  "text": "cut off",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "(görüşme) kesilmek",
+  "examples": [
+   "Sorry, we got cut off.",
+   "The call keeps getting cut off."
+  ],
+  "sayIt": [
+   {
+    "tr": "Tekrar aradığında görüşmenin kesildiğini söyle.",
+    "en": "Sorry, we got cut off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-no-signal",
+  "text": "no signal",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "çekmiyor",
+  "examples": [
+   "There's no signal here.",
+   "I had no signal on the train."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına trende telefonun çekmediğini söyle.",
+    "en": "Sorry, I had no signal on the train."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-low-battery",
+  "text": "low battery",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "şarj azaldı",
+  "examples": [
+   "My phone's on low battery.",
+   "Low battery, I'll be quick."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına şarjın az olduğunu, kısa konuşacağını söyle.",
+    "en": "My battery's low, so I'll be quick."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-charge",
+  "text": "charge",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "şarj etmek",
+  "examples": [
+   "I need to charge my phone.",
+   "Can I charge my phone here?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kafede telefonunu şarj edip edemeyeceğini sor.",
+    "en": "Could I charge my phone here?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-power-bank",
+  "text": "power bank",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "taşınabilir şarj cihazı",
+  "examples": [
+   "Have you got a power bank?",
+   "My power bank is empty too."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına powerbank'ı olup olmadığını sor.",
+    "en": "Have you got a power bank?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-silent",
+  "text": "on silent",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sessizde",
+  "examples": [
+   "My phone was on silent.",
+   "Put your phone on silent."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunun sessizde olduğunu söyle.",
+    "en": "Sorry, my phone was on silent."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-vibrate",
+  "text": "vibrate",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "titreşim",
+  "examples": [
+   "Put it on vibrate.",
+   "My phone keeps vibrating."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonu titreşime almasını söyle.",
+    "en": "Can you put your phone on vibrate?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ringtone",
+  "text": "ringtone",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "zil sesi",
+  "examples": [
+   "I love your ringtone.",
+   "Change your ringtone."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına zil sesinin çok yüksek olduğunu söyle.",
+    "en": "Your ringtone is so loud!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-screenshot",
+  "text": "screenshot",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "ekran görüntüsü",
+  "examples": [
+   "Take a screenshot.",
+   "Send me a screenshot."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından ekran görüntüsü göndermesini iste.",
+    "en": "Can you send me a screenshot?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-download",
+  "text": "download",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "indirmek",
+  "examples": [
+   "Download the app.",
+   "It's still downloading."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına uygulamayı indirmesini söyle.",
+    "en": "Just download the app."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-install",
+  "text": "install",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yüklemek (kurmak)",
+  "examples": [
+   "Install the update.",
+   "It won't install."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına güncellemenin yüklenmediğini söyle.",
+    "en": "The update won't install."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-storage",
+  "text": "storage",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "depolama alanı",
+  "examples": [
+   "My storage is full.",
+   "Buy more storage."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunun hafızasının dolduğunu söyle.",
+    "en": "My phone storage is full."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-delete",
+  "text": "delete",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "silmek",
+  "examples": [
+   "I deleted it by mistake.",
+   "Delete those old photos."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesajı yanlışlıkla sildiğini söyle.",
+    "en": "I deleted it by mistake."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-back-up",
+  "text": "back up",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yedeklemek",
+  "examples": [
+   "Back up your photos.",
+   "Did you back up your phone?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fotoğraflarını yedeklemesini söyle.",
+    "en": "Make sure you back up your photos."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-restart",
+  "text": "restart",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yeniden başlatmak",
+  "examples": [
+   "Try restarting it.",
+   "I restarted my phone."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunu yeniden başlatmayı öner.",
+    "en": "Have you tried restarting it?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-settings",
+  "text": "settings",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "ayarlar",
+  "examples": [
+   "Go to settings.",
+   "Check your settings."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ayarlara girmesini söyle.",
+    "en": "Go to settings and turn it off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-username",
+  "text": "username",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kullanıcı adı",
+  "examples": [
+   "What's your username?",
+   "I forgot my username."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kullanıcı adını sor.",
+    "en": "What's your username?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-reset",
+  "text": "reset",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sıfırlamak",
+  "examples": [
+   "I need to reset my password.",
+   "Reset the router."
+  ],
+  "sayIt": [
+   {
+    "tr": "Destek ekibine şifreni sıfırlamak istediğini söyle.",
+    "en": "I need to reset my password."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-verification-code",
+  "text": "verification code",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "doğrulama kodu",
+  "examples": [
+   "I didn't get the verification code.",
+   "Enter the verification code."
+  ],
+  "sayIt": [
+   {
+    "tr": "Destek ekibine doğrulama kodunun gelmediğini söyle.",
+    "en": "I haven't received the verification code."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sign-up",
+  "text": "sign up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kaydolmak",
+  "examples": [
+   "Sign up for free.",
+   "Did you sign up?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına uygulamaya ücretsiz kaydolabileceğini söyle.",
+    "en": "You can sign up for free."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-log-out",
+  "text": "log out",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "çıkış yapmak",
+  "examples": [
+   "Don't forget to log out.",
+   "I logged out by mistake."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ortak bilgisayarda çıkış yapmasını söyle.",
+    "en": "Don't forget to log out."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-group-chat",
+  "text": "group chat",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "grup sohbeti",
+  "examples": [
+   "Add me to the group chat.",
+   "The group chat is so busy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni gruba eklemesini söyle.",
+    "en": "Can you add me to the group chat?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-voice-message",
+  "text": "voice message",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sesli mesaj",
+  "examples": [
+   "I'll send you a voice message.",
+   "Did you listen to my voice message?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sesli mesaj göndereceğini söyle.",
+    "en": "I'll send you a voice message."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-video-call",
+  "text": "video call",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "görüntülü arama",
+  "examples": [
+   "Let's do a video call.",
+   "I video-called my mum."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına görüntülü konuşmayı öner.",
+    "en": "Shall we do a video call?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-link",
+  "text": "link",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "bağlantı",
+  "examples": [
+   "Send me the link.",
+   "The link doesn't work."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bağlantının açılmadığını söyle.",
+    "en": "The link doesn't work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-forward",
+  "text": "forward",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "iletmek",
+  "examples": [
+   "Can you forward me the email?",
+   "I forwarded it to you."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından e-postayı sana iletmesini rica et.",
+    "en": "Could you forward me that email?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-block",
+  "text": "block",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "engellemek",
+  "examples": [
+   "I blocked him.",
+   "How do you block a number?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına o numarayı engellediğini söyle.",
+    "en": "I've blocked that number."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-unread",
+  "text": "unread",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "okunmamış",
+  "examples": [
+   "I've got 200 unread emails.",
+   "Mark it as unread."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yüzlerce okunmamış e-postan olduğunu söyle.",
+    "en": "I've got hundreds of unread emails."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-typo",
+  "text": "typo",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yazım hatası",
+  "examples": [
+   "Sorry, typo!",
+   "There's a typo in the title."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesajındaki yazım hatası için özür dile.",
+    "en": "Sorry, typo! I meant Tuesday."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-autocorrect",
+  "text": "autocorrect",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "otomatik düzeltme",
+  "examples": [
+   "Autocorrect changed it.",
+   "I hate autocorrect."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına otomatik düzeltmenin kelimeyi değiştirdiğini söyle.",
+    "en": "Sorry, that was autocorrect."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-emoji",
+  "text": "emoji",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "emoji",
+  "examples": [
+   "She sent a heart emoji.",
+   "Too many emojis!"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına emojinin ne anlama geldiğini sor.",
+    "en": "What does that emoji mean?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-tap",
+  "text": "tap",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "dokunmak",
+  "examples": [
+   "Tap the icon.",
+   "Tap twice to zoom."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına simgeye dokunmasını söyle.",
+    "en": "Just tap the icon."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-swipe",
+  "text": "swipe",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kaydırmak",
+  "examples": [
+   "Swipe left.",
+   "Swipe up to unlock."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sola kaydırmasını söyle.",
+    "en": "Swipe left to see more."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-zoom-in",
+  "text": "zoom in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yakınlaştırmak",
+  "examples": [
+   "Zoom in on the map.",
+   "Can you zoom in?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına haritayı yakınlaştırmasını söyle.",
+    "en": "Zoom in on the map."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-turn-up",
+  "text": "turn up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sesini açmak",
+  "examples": [
+   "Turn up the volume.",
+   "Can you turn it up?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sesi açmasını rica et.",
+    "en": "Could you turn it up a bit?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-headphones",
+  "text": "headphones",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kulaklık",
+  "examples": [
+   "I forgot my headphones.",
+   "Use your headphones, please."
+  ],
+  "sayIt": [
+   {
+    "tr": "Trende yanındakine kulaklık kullanmasını rica et.",
+    "en": "Could you use your headphones, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bluetooth",
+  "text": "Bluetooth",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "Bluetooth",
+  "examples": [
+   "Turn on Bluetooth.",
+   "It won't connect over Bluetooth."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına Bluetooth'u açmasını söyle.",
+    "en": "Turn on your Bluetooth."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-connect",
+  "text": "connect",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "bağlanmak",
+  "examples": [
+   "I can't connect to the Wi-Fi.",
+   "Connect it to the TV."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona Wi-Fi'ya bağlanamadığını söyle.",
+    "en": "I can't connect to the Wi-Fi."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hotspot",
+  "text": "hotspot",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kişisel erişim noktası",
+  "examples": [
+   "Can I use your hotspot?",
+   "Turn on your hotspot."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşından internetini paylaşmasını rica et.",
+    "en": "Could I use your hotspot for a minute?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-mobile-data",
+  "text": "mobile data",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "mobil veri",
+  "examples": [
+   "I've run out of mobile data.",
+   "Turn off mobile data abroad."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mobil verinin bittiğini söyle.",
+    "en": "I've run out of mobile data."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-roaming",
+  "text": "roaming",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yurt dışı dolaşım",
+  "examples": [
+   "Roaming charges are expensive.",
+   "Is roaming included?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Operatöre yurt dışı dolaşımın pakete dahil olup olmadığını sor.",
+    "en": "Is roaming included in my plan?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sim-card",
+  "text": "SIM card",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "SIM kart",
+  "examples": [
+   "I need a local SIM card.",
+   "Where can I buy a SIM card?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya turistler için SIM kart sor.",
+    "en": "Do you have SIM cards for tourists?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pay-as-you-go",
+  "text": "pay as you go",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "ön ödemeli",
+  "examples": [
+   "I'm on pay as you go.",
+   "A pay-as-you-go SIM."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya ön ödemeli hat istediğini söyle.",
+    "en": "I'd like a pay-as-you-go SIM."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cutting-out",
+  "text": "cutting out",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sesin gidip gelmesi",
+  "examples": [
+   "You're cutting out.",
+   "Your voice keeps cutting out."
+  ],
+  "sayIt": [
+   {
+    "tr": "Telefonda karşındakinin sesinin gidip geldiğini söyle.",
+    "en": "Sorry, you're cutting out."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-echo",
+  "text": "echo",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "yankı",
+  "examples": [
+   "There's an echo on the line.",
+   "I can hear an echo."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görüntülü aramada yankı olduğunu söyle.",
+    "en": "There's a bit of an echo."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-can-you-hear-me",
+  "text": "can you hear me",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "beni duyuyor musun",
+  "examples": [
+   "Can you hear me now?",
+   "Can you hear me okay?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görüntülü aramada karşındakinin seni duyup duymadığını sor.",
+    "en": "Can you hear me okay?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-through",
+  "text": "get through",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "(telefonla) ulaşmak",
+  "examples": [
+   "I couldn't get through.",
+   "I finally got through to them."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına firmaya bir türlü ulaşamadığını söyle.",
+    "en": "I couldn't get through to them."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dial",
+  "text": "dial",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "çevirmek (numara)",
+  "examples": [
+   "Dial 0 first.",
+   "I dialled the wrong number."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önce sıfırı çevirmesini söyle.",
+    "en": "You have to dial zero first."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-area-code",
+  "text": "area code",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "alan kodu",
+  "examples": [
+   "What's the area code for London?",
+   "Don't forget the area code."
+  ],
+  "sayIt": [
+   {
+    "tr": "Birine İstanbul'un alan kodunu sor.",
+    "en": "What's the area code for Istanbul?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-landline",
+  "text": "landline",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "sabit hat",
+  "examples": [
+   "Call me on the landline.",
+   "Nobody uses landlines anymore."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabit hattan araması gerektiğini söyle.",
+    "en": "Call me on the landline."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-screen-time",
+  "text": "screen time",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "ekran süresi",
+  "examples": [
+   "I need to cut my screen time.",
+   "My screen time is six hours!"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ekran süreni azaltmak istediğini söyle.",
+    "en": "I really need to cut down my screen time."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-scam-call",
+  "text": "scam call",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "dolandırıcı araması",
+  "examples": [
+   "I got a scam call.",
+   "Don't give details on a scam call."
+  ],
+  "sayIt": [
+   {
+    "tr": "Annene dolandırıcı aramalarına dikkat etmesini söyle.",
+    "en": "Be careful of scam calls."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-unknown-number",
+  "text": "unknown number",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "phone"
+  ],
+  "tr": "bilinmeyen numara",
+  "examples": [
+   "I don't answer unknown numbers.",
+   "An unknown number called me twice."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bilinmeyen numarayı açmadığını söyle.",
+    "en": "I never answer unknown numbers."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-scroll",
+  "text": "scroll",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "phone"
+  ],
+  "tr": "kaydırmak (aşağı/yukarı)",
+  "examples": [
+   "Scroll down.",
+   "I spent an hour scrolling."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sayfayı aşağı kaydırmasını söyle.",
+    "en": "Scroll down to the bottom."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

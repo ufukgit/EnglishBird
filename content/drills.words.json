@@ -10437,6 +10437,1978 @@
    }
   ]
  },
+ "w-missed-call": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onu birkaç kez aradığını ama açmadığını söyle.",
+    "en": "I gave you a few missed calls. Is everything okay?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got a missed call from you.",
+    "bad": "I've got an unanswered call from you.",
+    "whyTr": "Cevapsız arama = missed call."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I had five ___ calls from my mum.",
+    "options": [
+     "missed",
+     "lost",
+     "passed"
+    ],
+    "answer": "missed",
+    "whyTr": "Missed call."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You have unanswered calling.",
+    "right": "You've got a missed call.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-give-me-a-ring": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına sorun olursa aramasını söyle.",
+    "en": "Give me a ring if there's a problem."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll give you a ring.",
+    "bad": "I'll give you a ringing.",
+    "whyTr": "Aramak = give someone a ring/call."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Give me a ___ tomorrow.",
+    "options": [
+     "ring",
+     "bell",
+     "phone"
+    ],
+    "answer": "ring",
+    "whyTr": "Give a ring."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Ring me a call.",
+    "right": "Give me a ring. / Ring me.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-answer-the-phone": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına banyodayken telefonu açamadığını söyle.",
+    "en": "I was in the shower, so I couldn't answer the phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can you get the phone?",
+    "bad": "Can you open the phone?",
+    "whyTr": "Telefonu açmak = answer (get) the phone."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Nobody's ___ the phone.",
+    "options": [
+     "answering",
+     "opening",
+     "taking"
+    ],
+    "answer": "answering",
+    "whyTr": "Answer."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Why didn't you open the phone?",
+    "right": "Why didn't you answer the phone?",
+    "whyTr": "\"Open\" değil."
+   }
+  ]
+ },
+ "w-the-lines-busy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli meşgul çaldığını söyle.",
+    "en": "I keep getting a busy line."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The line's busy.",
+    "bad": "The line's full.",
+    "whyTr": "Meşgul = busy (BrE engaged)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The line was ___.",
+    "options": [
+     "busy",
+     "full",
+     "closed"
+    ],
+    "answer": "busy",
+    "whyTr": "Busy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The phone is occupied.",
+    "right": "The line's busy.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cut-off": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye görüşmenin kesildiğini, tekrar aradığını söyle.",
+    "en": "Sorry, we got cut off. I'm calling you back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We got cut off.",
+    "bad": "We got cut.",
+    "whyTr": "Kesilmek = get cut off."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The call got cut ___.",
+    "options": [
+     "off",
+     "out",
+     "down"
+    ],
+    "answer": "off",
+    "whyTr": "Cut off."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The phone was cut.",
+    "right": "We got cut off.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-no-signal": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dağda telefonun hiç çekmediğini söyle.",
+    "en": "There was no signal in the mountains."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got no signal.",
+    "bad": "My phone isn't pulling.",
+    "whyTr": "Çekmiyor = no signal."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've got no ___ here.",
+    "options": [
+     "signal",
+     "line",
+     "sign"
+    ],
+    "answer": "signal",
+    "whyTr": "Signal."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My phone doesn't pull here.",
+    "right": "I've got no signal here.",
+    "whyTr": "\"Çekmek\" çevirisi."
+   }
+  ]
+ },
+ "w-low-battery": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına şarjın bitmek üzere olduğunu, sonra yazacağını söyle.",
+    "en": "My battery's about to die. I'll text you later."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My battery's low.",
+    "bad": "My charge is low.",
+    "whyTr": "Şarj = battery."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My ___ is almost dead.",
+    "options": [
+     "battery",
+     "charge",
+     "power"
+    ],
+    "answer": "battery",
+    "whyTr": "Battery."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My charge is finishing.",
+    "right": "My battery's running out.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-charge": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunun şarjda olduğunu söyle.",
+    "en": "My phone's on charge."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's charging.",
+    "bad": "It's charging up itself.",
+    "whyTr": "Şarj oluyor = it's charging."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Leave it to ___ overnight.",
+    "options": [
+     "charge",
+     "charger",
+     "battery"
+    ],
+    "answer": "charge",
+    "whyTr": "Charge (fiil)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I put my phone to charge.",
+    "right": "I put my phone on charge.",
+    "whyTr": "On charge."
+   }
+  ]
+ },
+ "w-power-bank": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seyahatte powerbank taşımanın hayat kurtardığını söyle.",
+    "en": "A power bank is a lifesaver when you travel."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll use my power bank.",
+    "bad": "I'll use my battery box.",
+    "whyTr": "Powerbank = power bank."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I borrow your power ___?",
+    "options": [
+     "bank",
+     "box",
+     "pack battery"
+    ],
+    "answer": "bank",
+    "whyTr": "Power bank."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have external charge?",
+    "right": "Have you got a power bank?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-on-silent": {
+  "sayIt": [
+   {
+    "tr": "Toplantıdan önce herkesin telefonunu sessize almasını rica et.",
+    "en": "Could everyone put their phones on silent?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's on silent.",
+    "bad": "It's in silent.",
+    "whyTr": "Sessizde = on silent."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My phone was ___ silent.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On silent."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My phone was at silence.",
+    "right": "My phone was on silent.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-vibrate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonun titreşimde olduğu için duymadığını söyle.",
+    "en": "It was on vibrate, so I didn't hear it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Put it on vibrate.",
+    "bad": "Put it on vibration mode.",
+    "whyTr": "Titreşim = vibrate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My phone's on ___.",
+    "options": [
+     "vibrate",
+     "vibration",
+     "shake"
+    ],
+    "answer": "vibrate",
+    "whyTr": "On vibrate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My phone was shaking mode.",
+    "right": "My phone was on vibrate.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-ringtone": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına zil sesini değiştirdiğini söyle.",
+    "en": "I've changed my ringtone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's my ringtone.",
+    "bad": "That's my ring sound.",
+    "whyTr": "Zil sesi = ringtone."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Whose ___ is that?",
+    "options": [
+     "ringtone",
+     "ring sound",
+     "bell"
+    ],
+    "answer": "ringtone",
+    "whyTr": "Ringtone."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My call sound is too loud.",
+    "right": "My ringtone's too loud.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-screenshot": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hatanın ekran görüntüsünü aldığını söyle.",
+    "en": "I took a screenshot of the error."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I took a screenshot.",
+    "bad": "I took a screen photo.",
+    "whyTr": "Ekran görüntüsü = screenshot."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll ___ a screenshot.",
+    "options": [
+     "take",
+     "make",
+     "do"
+    ],
+    "answer": "take",
+    "whyTr": "Take a screenshot."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made a screenshot.",
+    "right": "I took a screenshot.",
+    "whyTr": "Take."
+   }
+  ]
+ },
+ "w-download": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına filmi yolculuktan önce indirmesini söyle.",
+    "en": "Download the film before the flight."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's downloading.",
+    "bad": "It's loading down.",
+    "whyTr": "İndirmek = download."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The file is still ___.",
+    "options": [
+     "downloading",
+     "loading down",
+     "uploading"
+    ],
+    "answer": "downloading",
+    "whyTr": "Download."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I loaded the app down.",
+    "right": "I downloaded the app.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-install": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bilgisayarına programı kurmasına yardım etmesini rica et.",
+    "en": "Could you help me install this program?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've installed it.",
+    "bad": "I've set it in.",
+    "whyTr": "Kurmak = install."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The app won't ___.",
+    "options": [
+     "install",
+     "setup",
+     "put"
+    ],
+    "answer": "install",
+    "whyTr": "Install."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I loaded the program to my computer.",
+    "right": "I installed the program.",
+    "whyTr": "Install."
+   }
+  ]
+ },
+ "w-storage": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fotoğraf çekemediğini, hafızanın dolduğunu söyle.",
+    "en": "I can't take any photos. My storage is full."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm out of storage.",
+    "bad": "I'm out of memory place.",
+    "whyTr": "Depolama = storage."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My phone's ___ is full.",
+    "options": [
+     "storage",
+     "store",
+     "memory place"
+    ],
+    "answer": "storage",
+    "whyTr": "Storage."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My phone memory is full place.",
+    "right": "My phone storage is full.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-delete": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yanlış gönderdiğin mesajı herkesten silebileceğini söyle.",
+    "en": "I can delete it for everyone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Delete it.",
+    "bad": "Erase it out.",
+    "whyTr": "Silmek = delete."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I accidentally ___ the file.",
+    "options": [
+     "deleted",
+     "erased off",
+     "removed out"
+    ],
+    "answer": "deleted",
+    "whyTr": "Delete."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I cleaned the message.",
+    "right": "I deleted the message.",
+    "whyTr": "Delete."
+   }
+  ]
+ },
+ "w-back-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunu değiştirmeden önce yedeklemesini söyle.",
+    "en": "Back up your phone before you switch."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is it backed up?",
+    "bad": "Is it back upped?",
+    "whyTr": "Geçmiş: backed up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you ___ up your files?",
+    "options": [
+     "backed",
+     "back",
+     "backing"
+    ],
+    "answer": "backed",
+    "whyTr": "Backed up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made backup of photos.",
+    "right": "I backed up my photos.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-restart": {
+  "sayIt": [
+   {
+    "tr": "Teknik desteğe bilgisayarı yeniden başlattığını ama sorunun devam ettiğini söyle.",
+    "en": "I've restarted it, but it's still not working."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Try restarting it.",
+    "bad": "Try opening and closing it.",
+    "whyTr": "Restart / turn it off and on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you tried ___ it?",
+    "options": [
+     "restarting",
+     "restart",
+     "to restart"
+    ],
+    "answer": "restarting",
+    "whyTr": "Try + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Close and open again.",
+    "right": "Turn it off and on again.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-settings": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bildirimleri ayarlardan kapatabileceğini söyle.",
+    "en": "You can turn notifications off in settings."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Check your settings.",
+    "bad": "Check your adjustments.",
+    "whyTr": "Ayarlar = settings."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Go into ___ and change the language.",
+    "options": [
+     "settings",
+     "setups",
+     "adjusts"
+    ],
+    "answer": "settings",
+    "whyTr": "Settings."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Go to the adjustments.",
+    "right": "Go to settings.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-username": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kullanıcı adının e-posta adresin olduğunu söyle.",
+    "en": "My username is my email address."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Enter your username.",
+    "bad": "Enter your user's name.",
+    "whyTr": "Kullanıcı adı = username."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've forgotten my ___.",
+    "options": [
+     "username",
+     "user",
+     "name user"
+    ],
+    "answer": "username",
+    "whyTr": "Username."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What's your user name word?",
+    "right": "What's your username?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-reset": {
+  "sayIt": [
+   {
+    "tr": "Destek ekibine şifre sıfırlama e-postasının gelmediğini söyle.",
+    "en": "I didn't get the password reset email."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Reset your password.",
+    "bad": "Zero your password.",
+    "whyTr": "Sıfırlamak = reset."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Click here to ___ your password.",
+    "options": [
+     "reset",
+     "restart",
+     "zero"
+    ],
+    "answer": "reset",
+    "whyTr": "Reset."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I zeroed my phone.",
+    "right": "I reset my phone.",
+    "whyTr": "Reset."
+   }
+  ]
+ },
+ "w-verification-code": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına doğrulama kodunu kimseyle paylaşmamasını söyle.",
+    "en": "Never share your verification code with anyone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got a code by text.",
+    "bad": "I got a code with message.",
+    "whyTr": "By text."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Enter the ___ code.",
+    "options": [
+     "verification",
+     "verify",
+     "control"
+    ],
+    "answer": "verification",
+    "whyTr": "Verification code."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The confirm code didn't come.",
+    "right": "I didn't get the verification code.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-sign-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bültene kaydolduğunu söyle.",
+    "en": "I've signed up for the newsletter."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sign up here.",
+    "bad": "Register up here.",
+    "whyTr": "Kaydolmak = sign up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I signed ___ for a free trial.",
+    "options": [
+     "up",
+     "in",
+     "on"
+    ],
+    "answer": "up",
+    "whyTr": "Sign up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I recorded to the app.",
+    "right": "I signed up for the app.",
+    "whyTr": "Sign up for."
+   }
+  ]
+ },
+ "w-log-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hesabından çıkış yaptığını söyle.",
+    "en": "I've logged out of my account."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Log out when you're done.",
+    "bad": "Exit out when you're done.",
+    "whyTr": "Çıkış = log out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Remember to log ___.",
+    "options": [
+     "out",
+     "off out",
+     "away"
+    ],
+    "answer": "out",
+    "whyTr": "Log out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made exit from my account.",
+    "right": "I logged out of my account.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-group-chat": {
+  "sayIt": [
+   {
+    "tr": "Aile grubuna doğum günü planını yazdığını söyle.",
+    "en": "I've posted the birthday plan in the family group chat."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Check the group chat.",
+    "bad": "Check the group message room.",
+    "whyTr": "Grup sohbeti = group chat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll add you to the group ___.",
+    "options": [
+     "chat",
+     "talk",
+     "speak"
+    ],
+    "answer": "chat",
+    "whyTr": "Group chat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Add me to the WhatsApp group talk.",
+    "right": "Add me to the group chat.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-voice-message": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sesli mesajı dinleyemediğini, yazmasını rica et.",
+    "en": "I can't listen to voice messages right now. Can you text?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I sent you a voice message.",
+    "bad": "I sent you a sound message.",
+    "whyTr": "Sesli mesaj = voice message (voice note)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She left me a long ___ message.",
+    "options": [
+     "voice",
+     "sound",
+     "speak"
+    ],
+    "answer": "voice",
+    "whyTr": "Voice message."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I sent you voice.",
+    "right": "I sent you a voice message.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-video-call": {
+  "sayIt": [
+   {
+    "tr": "Ailene akşam görüntülü konuşacağınızı söyle.",
+    "en": "Let's video call tonight."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's video call.",
+    "bad": "Let's make video speaking.",
+    "whyTr": "Görüntülü arama = video call."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We had a ___ call with the team.",
+    "options": [
+     "video",
+     "view",
+     "camera"
+    ],
+    "answer": "video",
+    "whyTr": "Video call."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's do image call.",
+    "right": "Let's do a video call.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-link": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına toplantı bağlantısını sohbete koymasını söyle.",
+    "en": "Can you put the meeting link in the chat?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Click the link.",
+    "bad": "Press the link.",
+    "whyTr": "Tıklamak = click."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll send you the ___.",
+    "options": [
+     "link",
+     "address",
+     "line"
+    ],
+    "answer": "link",
+    "whyTr": "Link."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Send me the connection.",
+    "right": "Send me the link.",
+    "whyTr": "Link."
+   }
+  ]
+ },
+ "w-forward": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onun mesajını yanlışlıkla başkasına ilettiğini söyle.",
+    "en": "I forwarded your message to someone by mistake."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll forward it to you.",
+    "bad": "I'll pass it forward to you.",
+    "whyTr": "İletmek = forward."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ me the invite?",
+    "options": [
+     "forward",
+     "pass",
+     "move"
+    ],
+    "answer": "forward",
+    "whyTr": "Forward."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I sent forward it to you.",
+    "right": "I forwarded it to you.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-block": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni rahatsız eden kişiyi engellemesini söyle.",
+    "en": "Just block him."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She blocked me.",
+    "bad": "She closed me.",
+    "whyTr": "Engellemek = block."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ that account.",
+    "options": [
+     "blocked",
+     "closed",
+     "banned out"
+    ],
+    "answer": "blocked",
+    "whyTr": "Block."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I put him to the block.",
+    "right": "I blocked him.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-unread": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesajını okunmamış olarak işaretlediğini, sonra cevap vereceğini söyle.",
+    "en": "I've marked it as unread so I'll remember to reply."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's still unread.",
+    "bad": "It's still not reading.",
+    "whyTr": "Okunmamış = unread."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I have 50 ___ messages.",
+    "options": [
+     "unread",
+     "not read",
+     "unreading"
+    ],
+    "answer": "unread",
+    "whyTr": "Unread."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have many not-read emails.",
+    "right": "I've got loads of unread emails.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-typo": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye e-postadaki yazım hatası için özür dile.",
+    "en": "Apologies for the typo in my last email."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sorry, typo.",
+    "bad": "Sorry, writing mistake.",
+    "whyTr": "Yazım hatası = typo."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a ___ in your name.",
+    "options": [
+     "typo",
+     "type",
+     "mistype"
+    ],
+    "answer": "typo",
+    "whyTr": "Typo."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made a writing error.",
+    "right": "Sorry, typo.",
+    "whyTr": "Kısa."
+   }
+  ]
+ },
+ "w-autocorrect": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına otomatik düzeltmenin adını garip bir kelimeye çevirdiğini söyle.",
+    "en": "Autocorrect changed your name to something weird."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Blame autocorrect.",
+    "bad": "Blame auto-fixing.",
+    "whyTr": "Otomatik düzeltme = autocorrect."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Turn off ___.",
+    "options": [
+     "autocorrect",
+     "autofix",
+     "correct auto"
+    ],
+    "answer": "autocorrect",
+    "whyTr": "Autocorrect."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The phone corrected automatically wrong.",
+    "right": "Autocorrect changed it.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-emoji": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sadece emojiyle cevap vermesinin kaba göründüğünü söyle.",
+    "en": "Just replying with an emoji feels a bit rude."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She sent a laughing emoji.",
+    "bad": "She sent a laughing face icon.",
+    "whyTr": "Emoji."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Too many ___ in that message!",
+    "options": [
+     "emojis",
+     "emoji's",
+     "emotion"
+    ],
+    "answer": "emojis",
+    "whyTr": "Çoğul."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He sent me a smile icon.",
+    "right": "He sent me a smiley emoji.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-tap": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mesajı silmek için basılı tutması gerektiğini söyle.",
+    "en": "Tap and hold the message to delete it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Tap the screen.",
+    "bad": "Touch on the screen.",
+    "whyTr": "Dokunmak (ekran) = tap."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ here to start.",
+    "options": [
+     "Tap",
+     "Touch on",
+     "Hit on"
+    ],
+    "answer": "Tap",
+    "whyTr": "Tap."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Press on the button with finger.",
+    "right": "Tap the button.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-swipe": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fotoğrafları görmek için sağa kaydırmasını söyle.",
+    "en": "Swipe right to see the photos."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Swipe up.",
+    "bad": "Pull up with finger.",
+    "whyTr": "Kaydırmak = swipe."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ left to delete.",
+    "options": [
+     "Swipe",
+     "Slide on",
+     "Pull"
+    ],
+    "answer": "Swipe",
+    "whyTr": "Swipe."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Slide your finger to left side.",
+    "right": "Swipe left.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-zoom-in": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına fotoğrafı yakınlaştırınca bulanık olduğunu söyle.",
+    "en": "It's blurry when you zoom in."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Zoom in a bit.",
+    "bad": "Make it big a bit.",
+    "whyTr": "Yakınlaştır = zoom in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you zoom ___ on that?",
+    "options": [
+     "in",
+     "up",
+     "out"
+    ],
+    "answer": "in",
+    "whyTr": "Zoom in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Make the map bigger closer.",
+    "right": "Zoom in on the map.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-turn-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sesi biraz kısmasını rica et.",
+    "en": "Could you turn it down a bit?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Turn it up!",
+    "bad": "Make it loud up!",
+    "whyTr": "Sesi açmak = turn up; kısmak = turn down."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you turn the volume ___?",
+    "options": [
+     "up",
+     "high",
+     "on"
+    ],
+    "answer": "up",
+    "whyTr": "Turn up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Open the sound.",
+    "right": "Turn it up.",
+    "whyTr": "\"Open\" değil."
+   }
+  ]
+ },
+ "w-headphones": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kulaklığının tek tarafının çalışmadığını söyle.",
+    "en": "One side of my headphones isn't working."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got my headphones on.",
+    "bad": "I've got my headphones wearing.",
+    "whyTr": "Takmak = have on / put on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put your ___ on.",
+    "options": [
+     "headphones",
+     "headphone",
+     "earphone"
+    ],
+    "answer": "headphones",
+    "whyTr": "Çoğul."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I wore my headphone.",
+    "right": "I put my headphones on.",
+    "whyTr": "Çoğul."
+   }
+  ]
+ },
+ "w-bluetooth": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kulaklığın Bluetooth'la eşleşmediğini söyle.",
+    "en": "My headphones won't pair over Bluetooth."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Connect via Bluetooth.",
+    "bad": "Connect from Bluetooth.",
+    "whyTr": "Via Bluetooth."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is your ___ on?",
+    "options": [
+     "Bluetooth",
+     "blue",
+     "wireless tooth"
+    ],
+    "answer": "Bluetooth",
+    "whyTr": "Bluetooth."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Open your Bluetooth.",
+    "right": "Turn on your Bluetooth.",
+    "whyTr": "Turn on."
+   }
+  ]
+ },
+ "w-connect": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonunu televizyona bağlamayı denediğini söyle.",
+    "en": "I'm trying to connect my phone to the TV."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It won't connect.",
+    "bad": "It doesn't want to connect itself.",
+    "whyTr": "Bağlanmıyor = it won't connect."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I can't ___ to the network.",
+    "options": [
+     "connect",
+     "join in",
+     "plug"
+    ],
+    "answer": "connect",
+    "whyTr": "Connect to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I can't enter the Wi-Fi.",
+    "right": "I can't connect to the Wi-Fi.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hotspot": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kafenin internetinin yavaş olduğunu, kendi hotspot'unu açacağını söyle.",
+    "en": "The café Wi-Fi's slow. I'll turn on my hotspot."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll use my hotspot.",
+    "bad": "I'll share my internet hotspot spot.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you turn on your ___?",
+    "options": [
+     "hotspot",
+     "hot spot place",
+     "share point"
+    ],
+    "answer": "hotspot",
+    "whyTr": "Hotspot."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Share me your internet.",
+    "right": "Could you share your hotspot?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-mobile-data": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yurt dışında mobil veriyi kapatmasını hatırlat.",
+    "en": "Remember to turn off mobile data abroad."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm using mobile data.",
+    "bad": "I'm using mobile internet package.",
+    "whyTr": "Mobil veri = mobile data."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've used all my mobile ___.",
+    "options": [
+     "data",
+     "internet",
+     "gigabytes"
+    ],
+    "answer": "data",
+    "whyTr": "Mobile data."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My internet package finished.",
+    "right": "I've run out of mobile data.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-roaming": {
+  "sayIt": [
+   {
+    "tr": "Operatöre yurt dışında dolaşım ücretinin ne kadar olduğunu sor.",
+    "en": "How much are roaming charges abroad?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Turn off roaming.",
+    "bad": "Close roaming.",
+    "whyTr": "Kapatmak = turn off."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Data ___ is free in the EU.",
+    "options": [
+     "roaming",
+     "roam",
+     "travelling"
+    ],
+    "answer": "roaming",
+    "whyTr": "Roaming."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I opened roaming.",
+    "right": "I turned on roaming.",
+    "whyTr": "Turn on."
+   }
+  ]
+ },
+ "w-sim-card": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya SIM kartı telefona takmasına yardım etmesini rica et.",
+    "en": "Could you help me put the SIM card in?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need a new SIM.",
+    "bad": "I need a new line chip.",
+    "whyTr": "SIM."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I bought a local ___ card.",
+    "options": [
+     "SIM",
+     "phone",
+     "chip"
+    ],
+    "answer": "SIM",
+    "whyTr": "SIM card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bought a new line.",
+    "right": "I bought a new SIM card.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-pay-as-you-go": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya faturalı değil ön ödemeli hat istediğini söyle.",
+    "en": "I don't want a contract. Pay as you go is fine."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on pay as you go.",
+    "bad": "I'm on prepaid go.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I prefer pay ___ you go.",
+    "options": [
+     "as",
+     "when",
+     "if"
+    ],
+    "answer": "as",
+    "whyTr": "Pay as you go."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want prepaid line.",
+    "right": "I'd like a pay-as-you-go SIM.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cutting-out": {
+  "sayIt": [
+   {
+    "tr": "Görüntülü aramada karşındakine sesinin gidip geldiğini, tekrar etmesini rica et.",
+    "en": "You're cutting out. Could you say that again?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "You're breaking up.",
+    "bad": "You're going and coming.",
+    "whyTr": "Ses gidip geliyor = cutting out / breaking up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Your voice keeps cutting ___.",
+    "options": [
+     "out",
+     "off",
+     "down"
+    ],
+    "answer": "out",
+    "whyTr": "Cut out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Your sound is going and coming.",
+    "right": "You're cutting out.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-echo": {
+  "sayIt": [
+   {
+    "tr": "Görüntülü aramada karşındakine hoparlörü kısmasını, yankı olduğunu söyle.",
+    "en": "There's an echo. Could you turn your speaker down?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I can hear an echo.",
+    "bad": "I can hear a repeat sound.",
+    "whyTr": "Yankı = echo."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's an ___ on the line.",
+    "options": [
+     "echo",
+     "eco",
+     "repeat"
+    ],
+    "answer": "echo",
+    "whyTr": "Echo."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My voice comes back to me.",
+    "right": "There's an echo.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-can-you-hear-me": {
+  "sayIt": [
+   {
+    "tr": "Görüntülü toplantıda mikrofonunu açtıktan sonra duyulup duyulmadığını sor.",
+    "en": "Can everyone hear me?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can you hear me?",
+    "bad": "Can you listen me?",
+    "whyTr": "Duymak = hear."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ me okay?",
+    "options": [
+     "hear",
+     "listen",
+     "listen to"
+    ],
+    "answer": "hear",
+    "whyTr": "Hear."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you listen me?",
+    "right": "Can you hear me?",
+    "whyTr": "Hear."
+   }
+  ]
+ },
+ "w-get-through": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bankayı yarım saat aradıktan sonra ulaştığını söyle.",
+    "en": "I finally got through to the bank after half an hour."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I couldn't get through.",
+    "bad": "I couldn't reach through.",
+    "whyTr": "Ulaşmak = get through (to)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I finally got ___ to customer service.",
+    "options": [
+     "through",
+     "in",
+     "on"
+    ],
+    "answer": "through",
+    "whyTr": "Get through."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I couldn't arrive to them by phone.",
+    "right": "I couldn't get through to them.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dial": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yurt dışından ararken başa ülke kodunu çevirmesini söyle.",
+    "en": "Dial the country code first."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Dial 999.",
+    "bad": "Press 999 number.",
+    "whyTr": "Çevirmek = dial."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ the wrong number.",
+    "options": [
+     "dialled",
+     "dial",
+     "dialing"
+    ],
+    "answer": "dialled",
+    "whyTr": "Geçmiş."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I called a wrong number by pressing.",
+    "right": "I dialled the wrong number.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-area-code": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına numaranın başına alan kodunu eklemesini söyle.",
+    "en": "Add the area code at the beginning."
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's the area code?",
+    "bad": "What's the region code?",
+    "whyTr": "Alan kodu = area code."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't forget the ___ code.",
+    "options": [
+     "area",
+     "city",
+     "zone"
+    ],
+    "answer": "area",
+    "whyTr": "Area code."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What's the city code?",
+    "right": "What's the area code?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-landline": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabit hattınızı iptal ettiğinizi söyle.",
+    "en": "We got rid of our landline."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Call the landline.",
+    "bad": "Call the home phone line fixed.",
+    "whyTr": "Sabit hat = landline."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you still have a ___?",
+    "options": [
+     "landline",
+     "fixed line",
+     "ground phone"
+    ],
+    "answer": "landline",
+    "whyTr": "Landline."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Call me from the fixed phone.",
+    "right": "Call me on the landline.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-screen-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çocuğunun ekran süresini sınırladığını söyle.",
+    "en": "I limit my son's screen time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My screen time is too high.",
+    "bad": "My screen hours are too high.",
+    "whyTr": "Ekran süresi = screen time."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm trying to reduce my ___ time.",
+    "options": [
+     "screen",
+     "phone",
+     "look"
+    ],
+    "answer": "screen",
+    "whyTr": "Screen time."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I look at my phone too many hours.",
+    "right": "My screen time is way too high.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-scam-call": {
+  "sayIt": [
+   {
+    "tr": "Annene bankadan aradığını söyleyen kişinin dolandırıcı olabileceğini söyle.",
+    "en": "That might be a scam call. Banks never ask for your PIN."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It was a scam.",
+    "bad": "It was a cheat call.",
+    "whyTr": "Dolandırıcılık = scam."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I got another ___ call today.",
+    "options": [
+     "scam",
+     "scum",
+     "cheat"
+    ],
+    "answer": "scam",
+    "whyTr": "Scam call."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "A fraud man called me.",
+    "right": "I got a scam call.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-unknown-number": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bilinmeyen numaranın onun olduğunu bilmediğini söyle.",
+    "en": "Sorry, I didn't know the unknown number was you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's an unknown number.",
+    "bad": "It's a not-known number.",
+    "whyTr": "Bilinmeyen = unknown."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I got a call from an ___ number.",
+    "options": [
+     "unknown",
+     "unknowing",
+     "not-known"
+    ],
+    "answer": "unknown",
+    "whyTr": "Unknown."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "A strange number called.",
+    "right": "An unknown number called me.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-scroll": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bütün gece telefonda boş boş gezindiğini söyle.",
+    "en": "I spent all night scrolling on my phone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Scroll down.",
+    "bad": "Turn down the page.",
+    "whyTr": "Kaydırmak = scroll."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Keep ___ down.",
+    "options": [
+     "scrolling",
+     "rolling",
+     "sliding"
+    ],
+    "answer": "scrolling",
+    "whyTr": "Scroll."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I was turning the screen down all night.",
+    "right": "I was scrolling all night.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {
