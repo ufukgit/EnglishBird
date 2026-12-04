@@ -6493,6 +6493,1978 @@
    }
   ]
  },
+ "w-job-offer": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iş teklifini kabul edip etmemekte kararsız olduğunu söyle.",
+    "en": "I'm not sure whether to accept the job offer."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I accepted the offer.",
+    "bad": "I took the offer yes.",
+    "whyTr": "Kabul etmek = accept."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She turned ___ the job offer.",
+    "options": [
+     "down",
+     "off",
+     "away"
+    ],
+    "answer": "down",
+    "whyTr": "Reddetmek = turn down."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I refused the job offer politely no.",
+    "right": "I turned down the job offer.",
+    "whyTr": "Turn down."
+   }
+  ]
+ },
+ "w-cv": {
+  "sayIt": [
+   {
+    "tr": "İK'ya özgeçmişini PDF olarak göndereceğini söyle.",
+    "en": "I'll send my CV as a PDF."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've updated my CV.",
+    "bad": "I've renewed my CV.",
+    "whyTr": "Güncellemek = update."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Attach your ___ to the email.",
+    "options": [
+     "CV",
+     "curriculum",
+     "resumé letter"
+    ],
+    "answer": "CV",
+    "whyTr": "CV (AmE résumé)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I prepared my özgeçmiş.",
+    "right": "I've written my CV.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-cover-letter": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ön yazıyı her başvuruya göre değiştirmesini öner.",
+    "en": "Change your cover letter for each application."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I wrote a cover letter.",
+    "bad": "I wrote a front letter.",
+    "whyTr": "Ön yazı = cover letter."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Send your CV and a ___ letter.",
+    "options": [
+     "cover",
+     "front",
+     "pre"
+    ],
+    "answer": "cover",
+    "whyTr": "Cover letter."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I wrote a motivation paper.",
+    "right": "I wrote a cover letter.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hire": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine yeni birini işe almanız gerektiğini söyle.",
+    "en": "We need to hire someone new."
+   }
+  ],
+  "natural": [
+   {
+    "good": "They hired me.",
+    "bad": "They took me to work.",
+    "whyTr": "İşe almak = hire / take on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We're ___ a new designer.",
+    "options": [
+     "hiring",
+     "renting",
+     "taking in"
+    ],
+    "answer": "hiring",
+    "whyTr": "Hire."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "They took me to the job.",
+    "right": "They hired me.",
+    "whyTr": "Hire."
+   }
+  ]
+ },
+ "w-get-fired": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına geç kalırsa kovulabileceğini söyle.",
+    "en": "If you keep being late, you'll get fired."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She got fired.",
+    "bad": "She was kicked from job.",
+    "whyTr": "Kovulmak = get fired / be sacked."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He ___ fired for stealing.",
+    "options": [
+     "got",
+     "did",
+     "became"
+    ],
+    "answer": "got",
+    "whyTr": "Get fired."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My boss kicked me.",
+    "right": "I got fired.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-resign": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine istifa etmeye karar verdiğini söyle.",
+    "en": "I've decided to resign."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's resigned.",
+    "bad": "She's given her resignation in.",
+    "whyTr": "İstifa = resign / hand in your notice."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He ___ from his job last week.",
+    "options": [
+     "resigned",
+     "resign",
+     "quit from"
+    ],
+    "answer": "resigned",
+    "whyTr": "Resign from."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made resignation.",
+    "right": "I resigned.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-quit": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işi bırakmadan önce yeni iş bulmasını öner.",
+    "en": "Find a new job before you quit."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I quit last month.",
+    "bad": "I quitted last month.",
+    "whyTr": "Geçmiş: quit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She ___ her job yesterday.",
+    "options": [
+     "quit",
+     "quitted",
+     "quits"
+    ],
+    "answer": "quit",
+    "whyTr": "Düzensiz."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I left from my job.",
+    "right": "I quit my job. / I left my job.",
+    "whyTr": "\"From\" yok."
+   }
+  ]
+ },
+ "w-promotion": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşını terfisi için tebrik et.",
+    "en": "Congratulations on your promotion!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "She got promoted.",
+    "bad": "She took promotion.",
+    "whyTr": "Terfi etmek = get promoted / get a promotion."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's been ___.",
+    "options": [
+     "promoted",
+     "promotion",
+     "promoting"
+    ],
+    "answer": "promoted",
+    "whyTr": "Be promoted."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took a promotion.",
+    "right": "I got a promotion.",
+    "whyTr": "Get."
+   }
+  ]
+ },
+ "w-salary": {
+  "sayIt": [
+   {
+    "tr": "Mülakatta maaş beklentini söyle.",
+    "en": "I'm looking for a salary of around forty thousand."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The salary's negotiable.",
+    "bad": "The salary's bargainable.",
+    "whyTr": "Pazarlığa açık = negotiable."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What's the starting ___?",
+    "options": [
+     "salary",
+     "celery",
+     "wage pay"
+    ],
+    "answer": "salary",
+    "whyTr": "Salary."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My salary is low money.",
+    "right": "My salary's quite low.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-bonus": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yıl sonu primini tatile harcayacağını söyle.",
+    "en": "I'm spending my bonus on a holiday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We got a bonus.",
+    "bad": "We took a premium.",
+    "whyTr": "Prim = bonus."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's an end-of-year ___.",
+    "options": [
+     "bonus",
+     "premium",
+     "prize"
+    ],
+    "answer": "bonus",
+    "whyTr": "Bonus."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I got a prim.",
+    "right": "I got a bonus.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-annual-leave": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine yıllık izninin bir kısmını gelecek ay kullanmak istediğini söyle.",
+    "en": "I'd like to take some annual leave next month."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on annual leave.",
+    "bad": "I'm in yearly permission.",
+    "whyTr": "Yıllık izin = annual leave."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm taking a week of annual ___.",
+    "options": [
+     "leave",
+     "permission",
+     "holiday off"
+    ],
+    "answer": "leave",
+    "whyTr": "Annual leave."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took yearly permission.",
+    "right": "I took some annual leave.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-manager": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye yöneticinin onayını alman gerektiğini söyle.",
+    "en": "I'll need to get my manager's approval."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll ask my manager.",
+    "bad": "I'll ask my chief.",
+    "whyTr": "Yönetici = manager."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let me check with my ___.",
+    "options": [
+     "manager",
+     "chief",
+     "master"
+    ],
+    "answer": "manager",
+    "whyTr": "Manager."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll ask to my manager.",
+    "right": "I'll ask my manager.",
+    "whyTr": "Ask + kişi."
+   }
+  ]
+ },
+ "w-report-to": {
+  "sayIt": [
+   {
+    "tr": "Yeni çalışana doğrudan sana bağlı çalışacağını söyle.",
+    "en": "You'll report directly to me."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I report to the CEO.",
+    "bad": "I report the CEO.",
+    "whyTr": "Report to."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Who do you ___ to?",
+    "options": [
+     "report",
+     "work",
+     "answer"
+    ],
+    "answer": "report",
+    "whyTr": "Report to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My bound person is the director.",
+    "right": "I report to the director.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-shift": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına bu hafta gece vardiyasında olduğunu söyle.",
+    "en": "I'm on nights this week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on the early shift.",
+    "bad": "I'm in the early shift.",
+    "whyTr": "On a shift."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm ___ the late shift today.",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am in night shift.",
+    "right": "I'm on the night shift.",
+    "whyTr": "On."
+   }
+  ]
+ },
+ "w-part-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına okurken yarı zamanlı çalıştığını söyle.",
+    "en": "I work part-time while I'm studying."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I work part-time.",
+    "bad": "I work half-time.",
+    "whyTr": "Yarı zamanlı = part-time."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She has a ___ job at a café.",
+    "options": [
+     "part-time",
+     "half-time",
+     "part"
+    ],
+    "answer": "part-time",
+    "whyTr": "Part-time."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I work half time.",
+    "right": "I work part-time.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-full-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tam zamanlıya geçtiğini söyle.",
+    "en": "I've gone full-time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a full-time role.",
+    "bad": "It's a full-day role.",
+    "whyTr": "Tam zamanlı = full-time."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm looking for ___ work.",
+    "options": [
+     "full-time",
+     "all-time",
+     "whole-time"
+    ],
+    "answer": "full-time",
+    "whyTr": "Full-time."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I work all day job.",
+    "right": "I work full-time.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-freelance": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına serbest çalışmanın esneklik sağladığını ama düzensiz olduğunu söyle.",
+    "en": "Freelancing is flexible, but the money's irregular."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm a freelancer.",
+    "bad": "I'm a free worker.",
+    "whyTr": "Serbest çalışan = freelancer."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She works ___ from home.",
+    "options": [
+     "freelance",
+     "free",
+     "freely"
+    ],
+    "answer": "freelance",
+    "whyTr": "Freelance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I work free.",
+    "right": "I work freelance.",
+    "whyTr": "\"Free\" = bedava."
+   }
+  ]
+ },
+ "w-trial-period": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına deneme süresini geçtiğini söyle.",
+    "en": "I passed my trial period!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a three-month trial.",
+    "bad": "It's a three-month try time.",
+    "whyTr": "Deneme süresi = trial period (probation)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm still on my ___ period.",
+    "options": [
+     "trial",
+     "test",
+     "try"
+    ],
+    "answer": "trial",
+    "whyTr": "Trial period."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My try period finished.",
+    "right": "My trial period's over.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-training": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine yeni yazılım için eğitim alıp alamayacağını sor.",
+    "en": "Could I get some training on the new software?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm on a training course.",
+    "bad": "I'm on an education course.",
+    "whyTr": "İş eğitimi = training."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "There's a ___ session tomorrow.",
+    "options": [
+     "training",
+     "education",
+     "teaching"
+    ],
+    "answer": "training",
+    "whyTr": "Training."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took education about Excel.",
+    "right": "I had some training on Excel.",
+    "whyTr": "Training."
+   }
+  ]
+ },
+ "w-client": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine müşterinin teslim tarihini değiştirmek istediğini söyle.",
+    "en": "The client wants to change the deadline."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We've got a new client.",
+    "bad": "We've got a new customer firm.",
+    "whyTr": "Kurumsal müşteri = client."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm meeting a ___ at noon.",
+    "options": [
+     "client",
+     "customer",
+     "guest"
+    ],
+    "answer": "client",
+    "whyTr": "Client."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The customer firm called.",
+    "right": "The client called.",
+    "whyTr": "Client."
+   }
+  ]
+ },
+ "w-book-a-meeting-room": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona yarın için toplantı odası ayırtmak istediğini söyle.",
+    "en": "I'd like to book a meeting room for tomorrow morning."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've booked the room.",
+    "bad": "I've reserved the room up.",
+    "whyTr": "Book."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you ___ a meeting room for ten?",
+    "options": [
+     "book",
+     "take",
+     "hold up"
+    ],
+    "answer": "book",
+    "whyTr": "Book."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I reserved meeting room.",
+    "right": "I've booked a meeting room.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-take-notes": {
+  "sayIt": [
+   {
+    "tr": "Toplantıda not almayı unuttuğunu, notlarını paylaşmasını iste.",
+    "en": "I forgot to take notes. Could you share yours?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll take notes.",
+    "bad": "I'll get notes.",
+    "whyTr": "Not almak = take notes."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Who's ___ notes today?",
+    "options": [
+     "taking",
+     "getting",
+     "writing up"
+    ],
+    "answer": "taking",
+    "whyTr": "Take notes."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll keep notes.",
+    "right": "I'll take notes.",
+    "whyTr": "Take."
+   }
+  ]
+ },
+ "w-next-steps": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye e-postada sonraki adımları özetleyeceğini söyle.",
+    "en": "I'll email you a summary of the next steps."
+   }
+  ],
+  "natural": [
+   {
+    "good": "What are the next steps?",
+    "bad": "What are the after steps?",
+    "whyTr": "Sonraki adımlar = next steps."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's agree on the ___ steps.",
+    "options": [
+     "next",
+     "after",
+     "then"
+    ],
+    "answer": "next",
+    "whyTr": "Next steps."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What will we do then steps?",
+    "right": "What are the next steps?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-brainstorm": {
+  "sayIt": [
+   {
+    "tr": "Ekibe beyin fırtınası için on beş dakika ayırmayı öner.",
+    "en": "Let's spend fifteen minutes brainstorming."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's brainstorm.",
+    "bad": "Let's make brain storm.",
+    "whyTr": "Fiil: brainstorm."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ ideas for the campaign.",
+    "options": [
+     "brainstormed",
+     "stormed",
+     "brained"
+    ],
+    "answer": "brainstormed",
+    "whyTr": "Brainstorm."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's do a brain storm.",
+    "right": "Let's brainstorm.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-presentation": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine sunumu yarın yapabileceğini söyle.",
+    "en": "I can give the presentation tomorrow."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm giving a presentation.",
+    "bad": "I'm making a presentation.",
+    "whyTr": "Sunum yapmak = give a presentation."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She ___ a great presentation.",
+    "options": [
+     "gave",
+     "made",
+     "did"
+    ],
+    "answer": "gave",
+    "whyTr": "Give a presentation."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will make presentation.",
+    "right": "I'll give a presentation.",
+    "whyTr": "Give."
+   }
+  ]
+ },
+ "w-slides": {
+  "sayIt": [
+   {
+    "tr": "Sunumda bir sonraki slayta geçtiğini söyle.",
+    "en": "Let's move on to the next slide."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Next slide, please.",
+    "bad": "Next page, please.",
+    "whyTr": "Slayt = slide."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you go back one ___?",
+    "options": [
+     "slide",
+     "page",
+     "paper"
+    ],
+    "answer": "slide",
+    "whyTr": "Slide."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I prepared slights.",
+    "right": "I've prepared the slides.",
+    "whyTr": "Yazım."
+   }
+  ]
+ },
+ "w-sum-up": {
+  "sayIt": [
+   {
+    "tr": "Toplantıyı ana kararları özetleyerek bitir.",
+    "en": "So, to sum up, we've agreed on three things."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let me sum up.",
+    "bad": "Let me make summary up.",
+    "whyTr": "Özetlemek = sum up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "To sum ___, it went well.",
+    "options": [
+     "up",
+     "down",
+     "in"
+    ],
+    "answer": "up",
+    "whyTr": "Sum up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "For summary, it's good.",
+    "right": "To sum up, it's good.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-on-track": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye projenin hâlâ yolunda olduğunu söyle.",
+    "en": "Everything's still on track."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're on track.",
+    "bad": "We're on the road.",
+    "whyTr": "Yolunda = on track."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are we still ___ track for Friday?",
+    "options": [
+     "on",
+     "in",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "On track."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The project goes on its way.",
+    "right": "The project's on track.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-ahead-of-schedule": {
+  "sayIt": [
+   {
+    "tr": "Ekibe planın bir hafta önünde olduğunuzu söyle.",
+    "en": "We're a week ahead of schedule."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're ahead of schedule.",
+    "bad": "We're before the schedule.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We finished ___ of schedule.",
+    "options": [
+     "ahead",
+     "before",
+     "front"
+    ],
+    "answer": "ahead",
+    "whyTr": "Ahead of schedule."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We are early from the plan.",
+    "right": "We're ahead of schedule.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-push-back": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye teslimi bir hafta ileri atmak zorunda olduğunuzu söyle.",
+    "en": "We need to push the delivery back a week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can we push it back?",
+    "bad": "Can we push it forward later?",
+    "whyTr": "Ertelemek = push back."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They pushed the launch ___.",
+    "options": [
+     "back",
+     "forward",
+     "off"
+    ],
+    "answer": "back",
+    "whyTr": "Push back."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's push it to later.",
+    "right": "Let's push it back.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-postpone": {
+  "sayIt": [
+   {
+    "tr": "Ekibe yağmur yüzünden etkinliğin ertelendiğini söyle.",
+    "en": "The event's been postponed because of the rain."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's been postponed.",
+    "bad": "It's been delayed to later date.",
+    "whyTr": "Ertelemek = postpone."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We had to ___ the trip.",
+    "options": [
+     "postpone",
+     "delay off",
+     "move off"
+    ],
+    "answer": "postpone",
+    "whyTr": "Postpone."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We postponed it to later.",
+    "right": "We postponed it.",
+    "whyTr": "\"To later\" gereksiz."
+   }
+  ]
+ },
+ "w-bring-forward": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye toplantıyı bu haftaya çekip çekemeyeceğinizi sor.",
+    "en": "Could we bring the meeting forward to this week?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's bring it forward.",
+    "bad": "Let's take it front.",
+    "whyTr": "Öne çekmek = bring forward."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They brought the deadline ___.",
+    "options": [
+     "forward",
+     "back",
+     "up front"
+    ],
+    "answer": "forward",
+    "whyTr": "Bring forward."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's pull the meeting earlier.",
+    "right": "Let's bring the meeting forward.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-copy-in": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına yöneticini de e-postaya eklemesini söyle.",
+    "en": "Copy our manager in on the email."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I copied you in.",
+    "bad": "I put you in copy.",
+    "whyTr": "E-postaya eklemek = copy in / cc."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you copy me ___?",
+    "options": [
+     "in",
+     "on",
+     "at"
+    ],
+    "answer": "in",
+    "whyTr": "Copy in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Put me in CC please.",
+    "right": "Could you copy me in?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-attachment": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye ekin açılmadığını söyle.",
+    "en": "I can't open the attachment."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Please see the attachment.",
+    "bad": "Please see the attached file thing.",
+    "whyTr": "Ek = attachment."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I've sent it as an ___.",
+    "options": [
+     "attachment",
+     "attach",
+     "attached"
+    ],
+    "answer": "attachment",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I put it in attach.",
+    "right": "I've added it as an attachment.",
+    "whyTr": "İsim."
+   }
+  ]
+ },
+ "w-reply-all": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına herkese yanıtla yerine sadece sana yazmasını söyle.",
+    "en": "Don't reply all. Just reply to me."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't hit reply all.",
+    "bad": "Don't press answer everyone.",
+    "whyTr": "Herkese yanıtla = reply all."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Oops, I hit ___ all.",
+    "options": [
+     "reply",
+     "answer",
+     "send"
+    ],
+    "answer": "reply",
+    "whyTr": "Reply all."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I answered to everybody.",
+    "right": "I replied all.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-out-of-office": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hafta sonuna kadar ofis dışında olduğunu, otomatik yanıt kurduğunu söyle.",
+    "en": "I'm out of office till Friday. I've set an auto-reply."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's out of office.",
+    "bad": "She's outside office.",
+    "whyTr": "Out of office."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll set my out ___ office.",
+    "options": [
+     "of",
+     "from",
+     "off"
+    ],
+    "answer": "of",
+    "whyTr": "Out of office."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm outside the office until Monday.",
+    "right": "I'm out of office until Monday.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-calendar-invite": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına takvim davetini kabul etmesini söyle.",
+    "en": "Can you accept the calendar invite?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've sent an invite.",
+    "bad": "I've sent an invitation calendar.",
+    "whyTr": "Kısaca: invite."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll send you a calendar ___.",
+    "options": [
+     "invite",
+     "call",
+     "date"
+    ],
+    "answer": "invite",
+    "whyTr": "Calendar invite."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I sent you meeting invitation in calendar.",
+    "right": "I sent you a calendar invite.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-touch-base": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye cuma günü kısaca görüşüp durumu konuşmayı öner.",
+    "en": "Let's touch base on Friday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's touch base.",
+    "bad": "Let's touch the base.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll touch ___ with you tomorrow.",
+    "options": [
+     "base",
+     "bass",
+     "point"
+    ],
+    "answer": "base",
+    "whyTr": "Touch base."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's meet shortly about it.",
+    "right": "Let's touch base.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-heads-up": {
+  "sayIt": [
+   {
+    "tr": "Ekibe müşterinin bugün geleceğini önceden haber ver.",
+    "en": "Just a heads-up, the client's coming in today."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Thanks for the heads-up.",
+    "bad": "Thanks for the head up.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Just a ___: the printer's broken.",
+    "options": [
+     "heads-up",
+     "head-on",
+     "up-head"
+    ],
+    "answer": "heads-up",
+    "whyTr": "Heads-up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I give you a pre-news.",
+    "right": "Just a heads-up.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-loop-in": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına finans ekibini de konuya dahil etmesini söyle.",
+    "en": "Can you loop in the finance team?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll loop her in.",
+    "bad": "I'll put her in the loop in.",
+    "whyTr": "Loop in / keep in the loop."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Keep me in the ___.",
+    "options": [
+     "loop",
+     "circle",
+     "round"
+    ],
+    "answer": "loop",
+    "whyTr": "In the loop."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Include me to the topic.",
+    "right": "Keep me in the loop.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-flexible-hours": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına esnek saat sayesinde sabah spora gidebildiğini söyle.",
+    "en": "Thanks to flexible hours, I can go to the gym in the morning."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We have flexible hours.",
+    "bad": "We have flexible times work.",
+    "whyTr": "Esnek saat = flexible hours."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The job offers ___ hours.",
+    "options": [
+     "flexible",
+     "flexibility",
+     "flex"
+    ],
+    "answer": "flexible",
+    "whyTr": "Flexible hours."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Our hours are elastic.",
+    "right": "We have flexible hours.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-work-from-home": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evden çalışmanın bazen yalnız hissettirdiğini söyle.",
+    "en": "Working from home can feel lonely."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm working from home today.",
+    "bad": "I'm working at home from today.",
+    "whyTr": "Work from home."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I work ___ home on Mondays.",
+    "options": [
+     "from",
+     "at",
+     "in"
+    ],
+    "answer": "from",
+    "whyTr": "Work from home."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I work in my home today.",
+    "right": "I'm working from home today.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-team-building": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına takım etkinliğinin beklediğinden eğlenceli geçtiğini söyle.",
+    "en": "The team-building day was more fun than I expected."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a team-building day.",
+    "bad": "It's a team-making day.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We did some ___ activities.",
+    "options": [
+     "team-building",
+     "team-making",
+     "group-doing"
+    ],
+    "answer": "team-building",
+    "whyTr": "Team-building."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made team activity.",
+    "right": "We did some team-building.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-performance-review": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine performans değerlendirmesine hazırlanmak için geri bildirim iste.",
+    "en": "Could you give me some feedback before my performance review?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got my review.",
+    "bad": "I've got my evaluation meeting review.",
+    "whyTr": "Kısaca: review / appraisal."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My performance ___ is on Monday.",
+    "options": [
+     "review",
+     "check",
+     "control"
+    ],
+    "answer": "review",
+    "whyTr": "Performance review."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My performance control is tomorrow.",
+    "right": "My performance review is tomorrow.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-target": {
+  "sayIt": [
+   {
+    "tr": "Ekibe bu çeyrekte hedefi kaçırdığınızı söyle.",
+    "en": "We missed our target this quarter."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We hit our target.",
+    "bad": "We shot our target.",
+    "whyTr": "Hedefe ulaşmak = hit/meet a target."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ our sales target.",
+    "options": [
+     "hit",
+     "did",
+     "took"
+    ],
+    "answer": "hit",
+    "whyTr": "Hit a target."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We reached to our target.",
+    "right": "We reached our target.",
+    "whyTr": "\"To\" yok."
+   }
+  ]
+ },
+ "w-achieve": {
+  "sayIt": [
+   {
+    "tr": "Mülakatta önceki işinde neler başardığını anlatacağını söyle.",
+    "en": "Let me tell you what I achieved in my last job."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We achieved a lot.",
+    "bad": "We succeeded a lot.",
+    "whyTr": "Başarmak (bir şeyi) = achieve."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What do you hope to ___?",
+    "options": [
+     "achieve",
+     "succeed",
+     "success"
+    ],
+    "answer": "achieve",
+    "whyTr": "Achieve + nesne."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I succeeded my goal.",
+    "right": "I achieved my goal.",
+    "whyTr": "Achieve."
+   }
+  ]
+ },
+ "w-responsibility": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni işinde daha fazla sorumluluk olduğunu söyle.",
+    "en": "My new job has a lot more responsibility."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's my responsibility.",
+    "bad": "It's my responsible.",
+    "whyTr": "İsim: responsibility."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She takes ___ for the team.",
+    "options": [
+     "responsibility",
+     "responsible",
+     "respond"
+    ],
+    "answer": "responsibility",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have a lot of responsible.",
+    "right": "I have a lot of responsibility.",
+    "whyTr": "İsim."
+   }
+  ]
+ },
+ "w-delegate": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine bazı görevleri ekibe devretmeyi önerdiğini söyle.",
+    "en": "Maybe I could delegate some tasks to the team."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Learn to delegate.",
+    "bad": "Learn to give jobs away.",
+    "whyTr": "Görev devretmek = delegate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Good managers ___ well.",
+    "options": [
+     "delegate",
+     "give",
+     "share out"
+    ],
+    "answer": "delegate",
+    "whyTr": "Delegate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I gave my tasks to others to do.",
+    "right": "I delegated some tasks.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-multitask": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına telefonla konuşurken e-posta yazamadığını söyle.",
+    "en": "I can't multitask. I can't talk and type at the same time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm good at multitasking.",
+    "bad": "I'm good at many-tasking.",
+    "whyTr": "Multitask."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Mums are great at ___.",
+    "options": [
+     "multitasking",
+     "multi-doing",
+     "multitask"
+    ],
+    "answer": "multitasking",
+    "whyTr": "At + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I do many works same time.",
+    "right": "I'm multitasking.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-overwhelmed": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni işte ilk hafta bunaldığını söyle.",
+    "en": "I felt so overwhelmed in my first week."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm a bit overwhelmed.",
+    "bad": "I'm a bit overwhelming.",
+    "whyTr": "Kişi: overwhelmed; durum: overwhelming."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She felt ___ by all the emails.",
+    "options": [
+     "overwhelmed",
+     "overwhelming",
+     "overwhelm"
+    ],
+    "answer": "overwhelmed",
+    "whyTr": "-ed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm very overwhelming.",
+    "right": "I'm really overwhelmed.",
+    "whyTr": "-ed."
+   }
+  ]
+ },
+ "w-take-on": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine yeni projeyi üstlenmeye hazır olduğunu söyle.",
+    "en": "I'm happy to take on the new project."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've taken on too much.",
+    "bad": "I've taken too much on me.",
+    "whyTr": "Üstlenmek = take on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't ___ on more than you can handle.",
+    "options": [
+     "take",
+     "get",
+     "put"
+    ],
+    "answer": "take",
+    "whyTr": "Take on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll take this project on me.",
+    "right": "I'll take on this project.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-step-in": {
+  "sayIt": [
+   {
+    "tr": "Ekibe hasta olan iş arkadaşının yerine devreye gireceğini söyle.",
+    "en": "I'll step in while Sarah's off sick."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Thanks for stepping in.",
+    "bad": "Thanks for coming inside.",
+    "whyTr": "Devreye girmek = step in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The manager had to step ___.",
+    "options": [
+     "in",
+     "up",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "Step in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'll enter instead of her.",
+    "right": "I'll step in for her.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cover-for": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına onun izinliyken yerine baktığını söyle.",
+    "en": "I covered for you while you were off."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can you cover for me?",
+    "bad": "Can you protect for me?",
+    "whyTr": "Yerine bakmak = cover for."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Could you cover ___ me on Friday?",
+    "options": [
+     "for",
+     "to",
+     "with"
+    ],
+    "answer": "for",
+    "whyTr": "Cover for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you look my place tomorrow?",
+    "right": "Can you cover for me tomorrow?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-in-a-meeting": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına toplantıda olduğunu, sonra arayacağını yaz.",
+    "en": "In a meeting. I'll call you after."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sorry, I'm in a meeting.",
+    "bad": "Sorry, I'm at meeting.",
+    "whyTr": "In a meeting."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's ___ a meeting until three.",
+    "options": [
+     "in",
+     "at",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "In a meeting."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am on meeting now.",
+    "right": "I'm in a meeting.",
+    "whyTr": "In."
+   }
+  ]
+ },
+ "w-swamped": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye bu hafta çok yoğun olduğunu, gelecek hafta dönebileceğini söyle.",
+    "en": "I'm swamped this week. Can I get back to you next week?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm swamped.",
+    "bad": "I'm drowned of work.",
+    "whyTr": "İşe boğulmak = swamped."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We're ___ with orders.",
+    "options": [
+     "swamped",
+     "swimming",
+     "sunk"
+    ],
+    "answer": "swamped",
+    "whyTr": "Swamped with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm drowning in work too busy.",
+    "right": "I'm swamped.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-quick-question": {
+  "sayIt": [
+   {
+    "tr": "Yöneticine kapıdan bakıp kısa bir sorun olduğunu söyle.",
+    "en": "Sorry, quick question. Have you got a sec?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Just a quick question.",
+    "bad": "Just a fast question.",
+    "whyTr": "Kalıp: quick question."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I ask a ___ question?",
+    "options": [
+     "quick",
+     "fast",
+     "speed"
+    ],
+    "answer": "quick",
+    "whyTr": "Quick question."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I have a short question to ask you quickly.",
+    "right": "Quick question.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-approve": {
+  "sayIt": [
+   {
+    "tr": "Müşteriye tasarımı onaylayıp onaylamadığını sor.",
+    "en": "Have you approved the design?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's been approved.",
+    "bad": "It's been accepted on.",
+    "whyTr": "Onaylamak = approve."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The budget was ___.",
+    "options": [
+     "approved",
+     "approval",
+     "proved"
+    ],
+    "answer": "approved",
+    "whyTr": "Approved."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My manager gave approve.",
+    "right": "My manager approved it.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-budget": {
+  "sayIt": [
+   {
+    "tr": "Ekibe bütçeyi aştığınızı söyle.",
+    "en": "We've gone over budget."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're over budget.",
+    "bad": "We're above budget.",
+    "whyTr": "Kalıp: over budget."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We're within ___.",
+    "options": [
+     "budget",
+     "money",
+     "cost"
+    ],
+    "answer": "budget",
+    "whyTr": "Within budget."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We passed the budget.",
+    "right": "We've gone over budget.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {

@@ -15230,5 +15230,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-job-offer",
+  "text": "job offer",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "iş teklifi",
+  "examples": [
+   "I got a job offer!",
+   "Should I accept the job offer?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir iş teklifi aldığını söyle.",
+    "en": "I've got a job offer!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cv",
+  "text": "CV",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "özgeçmiş",
+  "examples": [
+   "Send me your CV.",
+   "I need to update my CV."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına özgeçmişini güncellemesi gerektiğini söyle.",
+    "en": "You should update your CV."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cover-letter",
+  "text": "cover letter",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "ön yazı",
+  "examples": [
+   "Do I need a cover letter?",
+   "Keep the cover letter short."
+  ],
+  "sayIt": [
+   {
+    "tr": "İK'ya ön yazı gerekip gerekmediğini sor.",
+    "en": "Do I need to send a cover letter too?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hire",
+  "text": "hire",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "işe almak",
+  "examples": [
+   "They're hiring.",
+   "We hired two new people."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına şirketinin eleman aldığını söyle.",
+    "en": "My company's hiring at the moment."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-get-fired",
+  "text": "get fired",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "kovulmak",
+  "examples": [
+   "He got fired.",
+   "Don't get fired!"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kuzeninin işten kovulduğunu söyle.",
+    "en": "My cousin got fired last week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-resign",
+  "text": "resign",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "istifa etmek",
+  "examples": [
+   "She resigned yesterday.",
+   "I'm thinking of resigning."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına istifa etmeyi düşündüğünü söyle.",
+    "en": "I'm thinking of resigning."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-quit",
+  "text": "quit",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "bırakmak (iş)",
+  "examples": [
+   "I quit my job.",
+   "Don't quit yet."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işini bıraktığını söyle.",
+    "en": "I quit my job!"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-promotion",
+  "text": "promotion",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "terfi",
+  "examples": [
+   "I got a promotion!",
+   "She's up for promotion."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına terfi aldığını söyle.",
+    "en": "I got a promotion!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-salary",
+  "text": "salary",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "maaş",
+  "examples": [
+   "What's the starting salary?",
+   "The salary is good."
+  ],
+  "sayIt": [
+   {
+    "tr": "İK'ya başlangıç maaşını sor.",
+    "en": "What's the starting salary?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bonus",
+  "text": "bonus",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "prim",
+  "examples": [
+   "We get a bonus at Christmas.",
+   "Is there a performance bonus?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İK'ya performans primi olup olmadığını sor.",
+    "en": "Is there a performance bonus?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-annual-leave",
+  "text": "annual leave",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "yıllık izin",
+  "examples": [
+   "How much annual leave do I get?",
+   "I've got ten days of annual leave left."
+  ],
+  "sayIt": [
+   {
+    "tr": "İK'ya kaç gün yıllık iznin olduğunu sor.",
+    "en": "How much annual leave do I get?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-manager",
+  "text": "manager",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "yönetici",
+  "examples": [
+   "My manager is really supportive.",
+   "Talk to your manager."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına bunu yöneticiye sormayı öner.",
+    "en": "Let's check with our manager."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-report-to",
+  "text": "report to",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "(birine) bağlı çalışmak",
+  "examples": [
+   "Who will I report to?",
+   "I report to the head of sales."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta kime bağlı çalışacağını sor.",
+    "en": "Who would I report to?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-shift",
+  "text": "shift",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "vardiya",
+  "examples": [
+   "I'm on the night shift.",
+   "Can you swap shifts with me?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına vardiya değiştirip değiştiremeyeceğini sor.",
+    "en": "Could we swap shifts on Friday?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-part-time",
+  "text": "part-time",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "yarı zamanlı",
+  "examples": [
+   "I work part-time.",
+   "Is it a part-time job?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta işin yarı zamanlı olup olmadığını sor.",
+    "en": "Is this a part-time position?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-full-time",
+  "text": "full-time",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "tam zamanlı",
+  "examples": [
+   "She works full-time.",
+   "I'm looking for a full-time job."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tam zamanlı iş aradığını söyle.",
+    "en": "I'm looking for a full-time job."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-freelance",
+  "text": "freelance",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "serbest çalışan",
+  "examples": [
+   "I work freelance.",
+   "She's a freelance designer."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni tanıştığın birine serbest çalıştığını söyle.",
+    "en": "I work freelance."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-trial-period",
+  "text": "trial period",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "deneme süresi",
+  "examples": [
+   "There's a three-month trial period.",
+   "I'm still in my trial period."
+  ],
+  "sayIt": [
+   {
+    "tr": "İK'ya deneme süresinin ne kadar olduğunu sor.",
+    "en": "How long is the trial period?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-training",
+  "text": "training",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "eğitim",
+  "examples": [
+   "Is there any training?",
+   "I've got training all day."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta işe başlarken eğitim verilip verilmediğini sor.",
+    "en": "Is there any training when I start?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-client",
+  "text": "client",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "müşteri (kurumsal)",
+  "examples": [
+   "I've got a meeting with a client.",
+   "The client wasn't happy."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına müşteriyle toplantın olduğunu söyle.",
+    "en": "I've got a client meeting at two."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-book-a-meeting-room",
+  "text": "book a meeting room",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "toplantı odası ayırtmak",
+  "examples": [
+   "I'll book a meeting room.",
+   "All the meeting rooms are booked."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantı odasını ayırtacağını söyle.",
+    "en": "I'll book a meeting room for three."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-notes",
+  "text": "take notes",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "not almak",
+  "examples": [
+   "Can you take notes?",
+   "I took notes in the meeting."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşından toplantıda not almasını rica et.",
+    "en": "Could you take notes in the meeting?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-next-steps",
+  "text": "next steps",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "sonraki adımlar",
+  "examples": [
+   "What are the next steps?",
+   "Let's agree on next steps."
+  ],
+  "sayIt": [
+   {
+    "tr": "Toplantının sonunda sonraki adımları sor.",
+    "en": "So, what are the next steps?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-brainstorm",
+  "text": "brainstorm",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "beyin fırtınası yapmak",
+  "examples": [
+   "Let's brainstorm some ideas.",
+   "We had a brainstorm session."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ekibe fikirler için beyin fırtınası yapmayı öner.",
+    "en": "Let's brainstorm some ideas."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-presentation",
+  "text": "presentation",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "sunum",
+  "examples": [
+   "I've got a presentation tomorrow.",
+   "Your presentation was great."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına sunumunun çok iyi olduğunu söyle.",
+    "en": "Your presentation was great."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-slides",
+  "text": "slides",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "slaytlar",
+  "examples": [
+   "Can you send me the slides?",
+   "I've got too many slides."
+  ],
+  "sayIt": [
+   {
+    "tr": "Sunumdan sonra slaytları paylaşıp paylaşamayacağını sor.",
+    "en": "Could you share the slides?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sum-up",
+  "text": "sum up",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "özetlemek",
+  "examples": [
+   "To sum up, it's working.",
+   "Can you sum up the main points?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Toplantının sonunda kısaca özetleyeceğini söyle.",
+    "en": "So, just to sum up…"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-track",
+  "text": "on track",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "yolunda",
+  "examples": [
+   "The project is on track.",
+   "Are we still on track?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine projenin yolunda olduğunu söyle.",
+    "en": "The project's on track."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ahead-of-schedule",
+  "text": "ahead of schedule",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "planlanandan önce",
+  "examples": [
+   "We're ahead of schedule.",
+   "They finished ahead of schedule."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine planın önünde olduğunuzu söyle.",
+    "en": "We're actually ahead of schedule."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-push-back",
+  "text": "push back",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "ertelemek (ileri atmak)",
+  "examples": [
+   "Can we push the meeting back?",
+   "They pushed the launch back a week."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantıyı yarım saat ertelemeyi öner.",
+    "en": "Can we push the meeting back half an hour?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-postpone",
+  "text": "postpone",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "ertelemek",
+  "examples": [
+   "The meeting's been postponed.",
+   "Let's postpone it till next week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ekibe toplantının ertelendiğini söyle.",
+    "en": "The meeting's been postponed."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bring-forward",
+  "text": "bring forward",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "öne çekmek",
+  "examples": [
+   "Can we bring the meeting forward?",
+   "They brought the deadline forward."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye toplantıyı öne çekmeyi öner.",
+    "en": "Could we bring the meeting forward to Monday?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-copy-in",
+  "text": "copy in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "bilgi için eklemek (e-posta)",
+  "examples": [
+   "Copy me in on the email.",
+   "I copied in the manager."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşından e-postada seni de eklemesini rica et.",
+    "en": "Could you copy me in?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-attachment",
+  "text": "attachment",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "ek (dosya)",
+  "examples": [
+   "I forgot the attachment.",
+   "Can you open the attachment?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye eki unuttuğunu ve tekrar göndereceğini söyle.",
+    "en": "Sorry, I forgot the attachment. I'll resend it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-reply-all",
+  "text": "reply all",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "herkese yanıtla",
+  "examples": [
+   "Don't hit reply all.",
+   "I accidentally replied all."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına yanlışlıkla herkese yanıtladığını söyle.",
+    "en": "I accidentally hit reply all."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-out-of-office",
+  "text": "out of office",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "ofis dışında (otomatik yanıt)",
+  "examples": [
+   "I'm out of office until Monday.",
+   "Did you set your out of office?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına izne çıkmadan otomatik yanıtı kurmasını hatırlat.",
+    "en": "Don't forget to set your out of office."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-calendar-invite",
+  "text": "calendar invite",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "takvim daveti",
+  "examples": [
+   "I'll send you a calendar invite.",
+   "Did you get the calendar invite?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına takvim daveti göndereceğini söyle.",
+    "en": "I'll send you a calendar invite."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-touch-base",
+  "text": "touch base",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "work"
+  ],
+  "tr": "kısaca görüşmek",
+  "examples": [
+   "Let's touch base next week.",
+   "I just wanted to touch base."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye gelecek hafta kısaca görüşmeyi öner.",
+    "en": "Shall we touch base next week?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-heads-up",
+  "text": "heads-up",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "önceden haber",
+  "examples": [
+   "Thanks for the heads-up.",
+   "Just a heads-up: the meeting's moved."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantının değiştiğini önceden haber ver.",
+    "en": "Just a heads-up, the meeting's moved to three."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-loop-in",
+  "text": "loop in",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "work"
+  ],
+  "tr": "(konuya) dahil etmek",
+  "examples": [
+   "I'll loop in the design team.",
+   "Can you loop me in?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına tasarım ekibini de konuya dahil edeceğini söyle.",
+    "en": "I'll loop in the design team."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-flexible-hours",
+  "text": "flexible hours",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "esnek çalışma saatleri",
+  "examples": [
+   "We have flexible hours.",
+   "Do you offer flexible hours?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta esnek saat olup olmadığını sor.",
+    "en": "Do you offer flexible hours?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-work-from-home",
+  "text": "work from home",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "evden çalışmak",
+  "examples": [
+   "I work from home on Fridays.",
+   "Can I work from home tomorrow?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine yarın evden çalışıp çalışamayacağını sor.",
+    "en": "Is it okay if I work from home tomorrow?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-team-building",
+  "text": "team-building",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "takım ruhu etkinliği",
+  "examples": [
+   "We've got a team-building day.",
+   "Team-building activities can be awkward."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yarın takım etkinliği olduğunu söyle.",
+    "en": "We've got a team-building day tomorrow."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-performance-review",
+  "text": "performance review",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "performans değerlendirmesi",
+  "examples": [
+   "My performance review is next week.",
+   "The performance review went well."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına performans değerlendirmenin iyi geçtiğini söyle.",
+    "en": "My performance review went really well."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-target",
+  "text": "target",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "hedef",
+  "examples": [
+   "We hit our target.",
+   "The targets are unrealistic."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine hedefe ulaştığınızı söyle.",
+    "en": "We hit our target this month!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-achieve",
+  "text": "achieve",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "başarmak",
+  "examples": [
+   "What do you want to achieve?",
+   "We achieved a lot this year."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta bu yıl ne başarmak istediğini söyle.",
+    "en": "This year, I want to achieve a promotion."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-responsibility",
+  "text": "responsibility",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "sorumluluk",
+  "examples": [
+   "It's my responsibility.",
+   "What are the main responsibilities?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakatta pozisyonun ana sorumluluklarını sor.",
+    "en": "What are the main responsibilities of the role?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-delegate",
+  "text": "delegate",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "work"
+  ],
+  "tr": "görev devretmek",
+  "examples": [
+   "You need to delegate more.",
+   "I'm bad at delegating."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına daha fazla iş devretmesi gerektiğini söyle.",
+    "en": "You need to delegate more."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-multitask",
+  "text": "multitask",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "aynı anda birden çok iş yapmak",
+  "examples": [
+   "I can't multitask.",
+   "The job requires multitasking."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aynı anda çok iş yapamadığını söyle.",
+    "en": "I'm terrible at multitasking."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overwhelmed",
+  "text": "overwhelmed",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "bunalmış",
+  "examples": [
+   "I feel overwhelmed.",
+   "Don't get overwhelmed."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine iş yükünden bunaldığını söyle.",
+    "en": "I'm feeling a bit overwhelmed with everything."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-on",
+  "text": "take on",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "üstlenmek",
+  "examples": [
+   "I can't take on any more work.",
+   "She took on a new project."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yöneticine daha fazla iş üstlenemeyeceğini söyle.",
+    "en": "I can't take on anything else right now."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-step-in",
+  "text": "step in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "devreye girmek",
+  "examples": [
+   "Can you step in for me?",
+   "The manager had to step in."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına toplantıda senin yerine devreye girip giremeyeceğini sor.",
+    "en": "Could you step in for me at the meeting?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cover-for",
+  "text": "cover for",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "yerine bakmak",
+  "examples": [
+   "Can you cover for me tomorrow?",
+   "I covered for her last week."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına yarın senin yerine bakıp bakamayacağını sor.",
+    "en": "Could you cover for me tomorrow?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-in-a-meeting",
+  "text": "in a meeting",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "toplantıda",
+  "examples": [
+   "She's in a meeting.",
+   "Sorry, I'm in a meeting."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arayana müdürün toplantıda olduğunu söyle.",
+    "en": "I'm afraid she's in a meeting."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-swamped",
+  "text": "swamped",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "work"
+  ],
+  "tr": "çok yoğun, işe boğulmuş",
+  "examples": [
+   "I'm swamped this week.",
+   "We're swamped with orders."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına bu hafta işe boğulduğunu söyle.",
+    "en": "I'm absolutely swamped this week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-quick-question",
+  "text": "quick question",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "work"
+  ],
+  "tr": "kısa bir soru",
+  "examples": [
+   "Quick question: is the meeting at two?",
+   "Can I ask a quick question?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına kısa bir soru sormak istediğini söyle.",
+    "en": "Quick question, have you got a minute?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-approve",
+  "text": "approve",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "onaylamak",
+  "examples": [
+   "My manager approved it.",
+   "Has the budget been approved?"
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına iznin onaylandığını söyle.",
+    "en": "My leave's been approved."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-budget",
+  "text": "budget",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "work"
+  ],
+  "tr": "bütçe",
+  "examples": [
+   "We're over budget.",
+   "What's the budget for this?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Müşteriye proje bütçesini sor.",
+    "en": "What's the budget for the project?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]
