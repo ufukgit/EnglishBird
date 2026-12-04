@@ -1,0 +1,865 @@
+# Dinleme metinleri — 9: health (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## health
+@ A1 | dialogue | Baş ağrısı | Ne ağrıyor, ne alıyor? | en-GB | slow | none
+A: I have a headache.
+B: Do you want a painkiller?
+A: Yes, please. And some water.
+B: Here you are. Take one now.
+? Ne ağrıyor? | Başı | Midesi | Dişi
+? Ne istedi? | Ağrı kesici ve su | Çay | Doktor
+! 1
+
+@ A1 | dialogue | Diş ağrısı | Ne zaman randevu? | en-US | slow | none
+A: Hello, I have a toothache. Can I see the dentist today?
+B: Yes. Can you come at four o'clock?
+A: Four o'clock is fine.
+B: What's your name, please?
+? Ne ağrıyor? | Dişi | Kulağı | Sırtı
+? Randevu saat kaçta? | 4 | 2 | 5
+! 1
+
+@ A1 | dialogue | Ateş | Kaç derece? | en-AU | slow | none
+A: You feel hot. Let me check your temperature.
+B: How is it?
+A: Thirty-eight point five. You have a fever.
+B: I feel very tired.
+A: Go to bed. I'll make you some tea.
+? Ateş kaç? | 38,5 | 37,5 | 39,5
+? Ne yapmalı? | Yatmalı | Doktora gitmeli | Yürüyüşe çıkmalı
+! 3
+
+@ A1 | dialogue | Göz damlası | Damla nasıl kullanılır? | en-IN | slow | none
+A: These are your eye drops.
+B: How often do I use them?
+A: Two drops, three times a day.
+B: For how many days?
+A: For one week.
+? Kaç damla? | İki | Üç | Bir
+? Kaç gün? | Bir hafta | Üç gün | İki hafta
+! 4
+
+@ A1 | dialogue | Spor salonu kaydı | Salon kaçta açılıyor? | en-GB | slow | none
+A: I want to join the gym.
+B: Great. It's thirty pounds a month.
+A: What time do you open?
+B: At six in the morning. We close at ten at night.
+? Aylık ücret? | 30 sterlin | 13 sterlin | 20 sterlin
+? Saat kaçta açılıyor? | 6 | 7 | 10
+! 1
+
+@ A1 | dialogue | Kesilen parmak | Ne oldu? | en-US | slow | none
+A: Ouch! I cut my finger.
+B: Let me see. It's not very bad.
+A: Do you have a plaster?
+B: Yes, in the bathroom. Wash it first.
+? Ne oldu? | Parmağını kesti | Düştü | Yandı
+? Ne yapmalı önce? | Yıkamalı | Doktora gitmeli | Krem sürmeli
+! 3
+
+@ A1 | dialogue | Uyku | Kaç saat uyuyor? | en-AU | slow | none
+A: You look tired.
+B: Yes. I only sleep five hours a night.
+A: That's not enough. You need eight.
+B: I know. I work late.
+? Gecede kaç saat uyuyor? | Beş | Sekiz | Altı
+? Neden az uyuyor? | Geç saate kadar çalışıyor | Bebek var | Gürültü
+! 2
+
+@ A1 | dialogue | Eczanede öksürük | Ne alıyor? | en-IN | slow | none
+A: I have a bad cough. What can I take?
+B: This cough syrup is good. Take one spoon at night.
+A: How much is it?
+B: Seven dollars.
+? Ne aldı? | Öksürük şurubu | Hap | Damla
+? Ne zaman içmeli? | Gece | Sabah | Yemekten önce
+! 2
+
+@ A1 | announcement | Hastane danışma | Kan testi nerede? | en-GB | slow | none
+A: Welcome to City Hospital.
+A: Blood tests are on the first floor, room twelve.
+A: Please take a number and wait.
+? Kan testi hangi katta? | Birinci | Zemin | İkinci
+? Hangi oda? | 12 | 20 | 2
+! 2
+
+@ A1 | dialogue | Su içmek | Neden su içmeli? | en-US | slow | street
+A: It's very hot today.
+B: Yes. Drink lots of water.
+A: I have a bottle in my bag.
+B: Good. And wear a hat.
+? Hava nasıl? | Çok sıcak | Soğuk | Yağmurlu
+? Ne tavsiye edildi? | Su içmek ve şapka takmak | Eve gitmek | Yüzmek
+! 2
+
+@ A1 | dialogue | Kayıt formu | Hangi bilgiler soruluyor? | en-AU | slow | office
+A: Please fill in this form.
+B: Okay. Do you need my address?
+A: Yes, and your phone number and date of birth.
+B: Here you go.
+? Formda ne yok? | Meslek | Adres | Doğum tarihi
+! 3
+
+@ A1 | dialogue | Midesi bulanıyor | Ne yemiş? | en-GB | slow | none
+A: I feel sick.
+B: What did you eat?
+A: A big burger and ice cream.
+B: Sit down. Have some water.
+? Ne yemiş? | Burger ve dondurma | Pizza | Balık
+! 3
+
+@ A2 | dialogue | Doktor randevusu almak | Ne zaman randevu var? | en-GB | normal | none
+A: I'd like to make an appointment with Dr Patel, please.
+B: Dr Patel is busy this week. I can offer Dr Green on Thursday at nine fifteen.
+A: Is there anything later in the day?
+B: Friday at five forty, with Dr Green.
+A: Friday, please.
+? Hangi doktor? | Dr Green | Dr Patel | Dr Brown
+? Randevu ne zaman? | Cuma 17:40 | Perşembe 9:15 | Cuma 15:40
+! 3
+
+@ A2 | dialogue | Reçete | İlaç nasıl alınmalı? | en-US | normal | none
+A: These are antibiotics. Take one tablet three times a day with food.
+B: For how long?
+A: Seven days. Finish all of them, even if you feel better.
+B: Can I drink alcohol?
+A: No, not while you're taking these.
+? Günde kaç kez? | Üç | İki | Bir
+? Alkol? | Hayır | Evet | Az miktarda
+! 1
+
+@ A2 | voicemail | Diş hekiminden hatırlatma | Randevu ne zaman? | en-AU | normal | none
+A: Hi, this is Bright Smile Dental with a reminder of your check-up tomorrow at ten thirty.
+A: Please arrive five minutes early.
+A: If you can't come, please call us at least twenty-four hours before. Otherwise there's a thirty-dollar fee.
+? Randevu saat kaçta? | 10:30 | 10:00 | 11:30
+? Gelinmezse ücret? | 30 dolar | 24 dolar | 13 dolar
+! 1
+
+@ A2 | dialogue | Sırt ağrısı | Ne zamandır ağrıyor? | en-IN | normal | none
+A: What's the problem today?
+B: My back hurts. It started three days ago.
+A: Did you lift something heavy?
+B: Yes, I moved a sofa at the weekend.
+A: Okay. Rest, and take ibuprofen for a few days.
+? Ne zamandır? | Üç gün | Bir hafta | Bugün
+? Neden olmuş? | Kanepe taşımış | Düşmüş | Spor yapmış
+! 2
+
+@ A2 | dialogue | Yoga dersi | Ders ne zaman? | en-GB | normal | none
+A: Do you have yoga classes for beginners?
+B: Yes, on Tuesdays and Thursdays at seven.
+A: Do I need my own mat?
+B: No, we have mats. Just bring water and a towel.
+? Dersler hangi günler? | Salı ve perşembe | Pazartesi ve çarşamba | Cumartesi
+? Getirmesi gereken? | Su ve havlu | Mat | Hiçbir şey
+! 1
+
+@ A2 | dialogue | Kolu kırık arkadaş | Ne oldu? | en-US | normal | none
+A: What happened to your arm?
+B: I broke it playing football last Saturday.
+A: Oh no! How long do you have to wear the cast?
+B: Six weeks. I can't even write.
+? Nasıl kırılmış? | Futbol oynarken | Bisikletten düşerken | Merdivende
+? Alçı ne kadar? | Altı hafta | Üç hafta | İki ay
+! 2
+
+@ A2 | announcement | Eczane kapanış | Eczane ne zaman açık? | en-AU | normal | none
+A: Attention, customers. The pharmacy will close in ten minutes.
+A: If you need medicine after hours, the hospital pharmacy is open twenty-four hours.
+A: It's on Victoria Road, next to the emergency department.
+? Eczane ne zaman kapanıyor? | 10 dakika sonra | Yarım saat sonra | Şimdi
+? 24 saat açık eczane nerede? | Hastanede | Markette | Havalimanında
+! 2
+
+@ A2 | dialogue | Göz muayenesi | Ne gerekiyor? | en-IN | normal | none
+A: Can you read the letters on the bottom line?
+B: No, they're not clear.
+A: And this line?
+B: Yes. E, F, P, T, O, Z.
+A: Okay. I think you need glasses for reading.
+? Hangi satırı okuyamadı? | En alttakini | Üsttekini | Ortadakini
+? Neye ihtiyacı var? | Okuma gözlüğü | Lens | Ameliyat
+! 5
+
+@ A2 | dialogue | Alerji | Neye alerjisi var? | en-GB | normal | none
+A: Do you have any allergies?
+B: Yes, I'm allergic to penicillin.
+A: What happens when you take it?
+B: I get a rash all over my body.
+A: Okay, I'll write that on your file.
+? Neye alerjisi var? | Penisilin | Fıstık | Polen
+? Ne oluyor? | Vücudunda döküntü | Nefes darlığı | Baş ağrısı
+! 2
+
+@ A2 | dialogue | Koşuya başlamak | Ne kadar koşuyor? | en-AU | normal | street
+A: I've started running in the mornings.
+B: Good for you! How far do you go?
+A: Only three kilometres at the moment. But I want to do ten by the summer.
+B: Be careful not to do too much too quickly.
+? Şu an ne kadar koşuyor? | 3 km | 10 km | 5 km
+? Hedef ne? | Yaza kadar 10 km | Maraton | 3 km
+! 3
+
+@ A2 | voicemail | Test sonuçları | Sonuçlar nasıl? | en-US | normal | none
+A: Hello, this is the nurse from Dr Lee's office.
+A: Your blood test results are back and everything looks normal.
+A: Your vitamin D is a little low, so the doctor suggests taking a supplement.
+A: You don't need to come in. Have a good day.
+? Sonuçlar? | Normal | Kötü | Belirsiz
+? Ne düşük? | D vitamini | Demir | Şeker
+! 2
+
+@ A2 | dialogue | Hastane ziyareti | Ziyaret saatleri ne zaman? | en-GB | normal | none
+A: Can I visit my grandmother? She's in ward six.
+B: Visiting hours are from two to four and from six to eight.
+A: It's half past four now.
+B: I'm sorry. You'll have to come back at six.
+? Hangi koğuş? | 6 | 4 | 8
+? Ne zaman tekrar gelmeli? | Saat 6'da | Saat 2'de | Yarın
+! 2
+
+@ A2 | dialogue | Diş fırçalamak | Doktor ne öneriyor? | en-IN | normal | none
+A: How often do you brush your teeth?
+B: Once a day, in the morning.
+A: You should brush twice a day, for two minutes each time.
+B: Okay. Anything else?
+A: Yes, try to eat less sugar.
+? Günde kaç kez fırçalamalı? | İki | Bir | Üç
+? Ne kadar süre? | İki dakika | Bir dakika | Beş dakika
+! 3
+
+@ A2 | dialogue | Ağrı kesici dozu | Günde en fazla kaç? | en-US | normal | none
+A: How many of these can I take?
+B: One or two tablets every four to six hours.
+A: Is there a maximum?
+B: Yes, no more than eight tablets in twenty-four hours.
+? Ne sıklıkla? | 4–6 saatte bir | 2 saatte bir | Günde bir
+? 24 saatte en fazla? | 8 tablet | 6 tablet | 4 tablet
+! 1
+
+@ A2 | dialogue | Ofiste ergonomi | Ne değişmeli? | en-AU | normal | office
+A: My neck hurts at the end of every day.
+B: Your screen is too low. You're looking down all the time.
+A: What should I do?
+B: Put some books under it. The top of the screen should be at eye level.
+? Sorun ne? | Ekran çok alçak | Sandalye kötü | Klavye uzak
+? Ekranın üstü nerede olmalı? | Göz hizasında | Göğüs hizasında | Başın üstünde
+! 2
+
+@ A2 | dialogue | Grip aşısı | Aşı kimler için? | en-GB | normal | none
+A: Can I get a flu jab here?
+B: Yes. It's free if you're over sixty-five, or eleven pounds for everyone else.
+A: I'm thirty-two. Do I need an appointment?
+B: No, just come in any time before five.
+? Kimler için ücretsiz? | 65 yaş üstü | Çocuklar | Herkes
+? Ne kadar ödeyecek? | 11 sterlin | Ücretsiz | 65 sterlin
+! 2
+
+@ A2 | dialogue | Bebek kontrolü | Bebek kaç kilo? | en-IN | normal | none
+A: Let's weigh the baby. She's five point two kilos.
+B: Is that okay?
+A: That's perfect for three months. She's growing well.
+B: She doesn't sleep much at night, though.
+A: That's normal at this age. It gets better.
+? Bebek kaç kilo? | 5,2 | 3,2 | 5,7
+? Bebek kaç aylık? | Üç | Beş | İki
+! 3
+
+@ A2 | announcement | Spor merkezi havuzu | Havuz neden kapalı? | en-US | normal | none
+A: Good morning, members. The swimming pool is closed today for cleaning.
+A: It will open again tomorrow at six am.
+A: The gym and the sauna are open as usual.
+? Havuz neden kapalı? | Temizlik | Tamir | Yarışma
+? Ne zaman açılacak? | Yarın 6:00 | Bugün öğlen | Haftaya
+! 1
+
+@ B1 | dialogue | Uzun süren öksürük | Doktor ne öneriyor? | en-GB | normal | none
+A: I've had this cough for nearly a month now. It started with a cold, but it just won't go away.
+B: Is it worse at any particular time of day?
+A: At night, mostly. It keeps me awake.
+B: Do you smoke?
+A: I stopped two years ago.
+B: Okay. I'd like you to have a chest X-ray, just to be safe. It's probably nothing, but after four weeks we should check.
+? Öksürük ne zamandır var? | Yaklaşık bir ay | Bir hafta | İki yıl
+? Doktor ne istiyor? | Göğüs röntgeni | Kan testi | Antibiyotik
+! 6
+
+@ B1 | voicemail | Fizyoterapi randevusu | Ne değişti? | en-US | normal | office
+A: Hi, it's Laura from the physiotherapy clinic. I'm afraid we need to move your Wednesday appointment.
+A: Your physio, Ben, is away on a course. We can offer the same time on Friday with Ben, or Wednesday at the original time with a different physio.
+A: Ben has your notes, so it might be easier to wait until Friday.
+A: Please call us back to confirm.
+? Neden değişiyor? | Fizyoterapist kursta | Klinik kapalı | Hasta
+? Laura neyi öneriyor? | Cuma'yı beklemeyi | Başka fizyoterapisti | İptali
+! 2
+
+@ B1 | dialogue | Kilo verme hedefi | Ne değiştirmiş? | en-AU | normal | none
+A: You look great! Have you lost weight?
+B: About six kilos since January.
+A: How did you do it?
+B: Nothing dramatic. I stopped eating after eight in the evening and started walking to work.
+A: That's it?
+B: That, and much less beer.
+? Kaç kilo vermiş? | Yaklaşık 6 | 16 | 3
+? Değişikliklerden biri? | Akşam 8'den sonra yememek | Spor salonu | Diyet hapları
+! 4
+
+@ B1 | dialogue | Sağlık sigortası | Ne kapsanıyor? | en-IN | normal | office
+A: Does my company health insurance cover dental treatment?
+B(en-US): Check-ups and cleaning, yes. Fillings are covered at fifty percent.
+A: And glasses?
+B(en-US): Up to two hundred dollars every two years.
+? Dolgular ne kadar karşılanıyor? | Yüzde 50 | Tamamen | Hiç
+? Gözlük için limit? | İki yılda 200 dolar | Yılda 200 dolar | Sınırsız
+! 2
+
+@ B1 | dialogue | Acil durum çağrısı | Ne oldu? | en-GB | normal | street
+A: Ambulance service. What's the address of the emergency?
+B: Twenty-two Oak Lane. An elderly man has fallen in the street and he can't get up.
+A: Is he conscious? Is he breathing?
+B: Yes, he's talking, but he says his hip really hurts.
+A: Don't try to move him. Keep him warm, and an ambulance will be with you in about ten minutes.
+? Adres? | 22 Oak Lane | 12 Oak Lane | 22 Park Lane
+? Ne yapmamalı? | Onu hareket ettirmek | Konuşmak | Üstünü örtmek
+! 2
+
+@ B1 | instructions | Eczacıdan uyarı | İlaç nasıl alınmalı? | en-AU | normal | none
+A: Take one tablet every morning, on an empty stomach, with a full glass of water.
+A: Wait at least thirty minutes before you have breakfast or coffee.
+A: Don't lie down for half an hour after taking it, or it can irritate your throat.
+A: If you miss a dose, just skip it. Don't take two the next day.
+? İlaç ne zaman alınmalı? | Sabah aç karnına | Yemekten sonra | Gece
+? Doz kaçırılırsa? | Atla, ertesi gün iki tane alma | İki tane al | Doktora git
+! 2
+
+@ B1 | dialogue | Stres ve iş | Doktor neyi fark ediyor? | en-US | normal | none
+A: I keep getting headaches, and I can't concentrate at work.
+B: How many hours a week are you working?
+A: About sixty, maybe more.
+B: And how are you sleeping?
+A: Badly. I wake up at four and start thinking about emails.
+B: I don't think the headaches are the real problem. I think it's stress. Can we talk about your workload?
+? Haftada kaç saat çalışıyor? | Yaklaşık 60 | 40 | 16
+? Doktorun düşüncesi? | Asıl sorun stres | Göz problemi | Migren
+! 5
+
+@ B1 | dialogue | Kan bağışı | Bağış yapabilir mi? | en-GB | normal | none
+A: I'd like to give blood. Is there anything I need to know?
+B: You need to be over seventeen and weigh more than fifty kilos.
+A: That's fine. Anything else?
+B: Have you had a tattoo in the last four months?
+A: Actually, yes, two months ago.
+B: Then I'm afraid you'll have to wait a little longer.
+? Neden şimdi bağış yapamıyor? | İki ay önce dövme yaptırmış | Çok genç | Hasta
+? Kilo şartı? | 50 kilodan fazla | 60 kilo | Yok
+! 2
+
+@ B1 | overheard | Spor salonunda iki arkadaş | Ne konuşuyorlar? | en-IN | normal | none
+A: Did you go to the new spin class?
+B: I did. Never again. I couldn't walk properly for two days.
+A: Ha! The instructor is crazy. She shouts the whole time.
+B: To be fair, I've never sweated so much in my life.
+? Ders nasıl geçmiş? | Çok yorucu | Kolay | Sıkıcı
+? Eğitmen hakkında? | Sürekli bağırıyor | Çok sakin | Geç geliyor
+! 2
+
+@ B1 | dialogue | Göz lazer ameliyatı | Neyi merak ediyor? | en-AU | normal | office
+A: How long does the laser surgery take?
+B: About fifteen minutes for both eyes. You'll be awake, but we use numbing drops.
+A: When can I go back to work?
+B: Most people go back after two or three days. But no swimming for two weeks.
+? Ameliyat ne kadar? | Yaklaşık 15 dakika | 1 saat | 50 dakika
+? Ne kadar yüzme yok? | İki hafta | İki gün | Bir ay
+! 2
+
+@ B1 | phone-menu | Aile hekimi hattı | Acil durumda ne yapılmalı? | en-GB | normal | none
+A: Thank you for calling Riverside Medical Practice.
+A: If this is a medical emergency, please hang up and dial nine nine nine.
+A: To book an appointment for today, press one. Please note, same-day appointments are released at eight am.
+A: For test results, press two. Results are only given after two pm.
+? Acil durumda? | Kapatıp 999'u aramak | 1'e basmak | Beklemek
+? Test sonuçları ne zaman verilir? | Öğleden sonra 2'den sonra | Sabah 8'de | Her zaman
+! 2
+
+@ B1 | dialogue | Çocukta su çiçeği | Ne yapılmalı? | en-US | normal | none
+A: My daughter has red spots all over her body. She says they itch.
+B: Does she have a temperature?
+A: A little. Thirty-seven point eight.
+B: It sounds like chickenpox. Keep her home from school until all the spots have dried, usually about five days.
+A: Is there anything for the itching?
+B: Calamine lotion helps. And keep her nails short.
+? Muhtemel hastalık? | Su çiçeği | Kızamık | Alerji
+? Okula ne zaman dönebilir? | Lekeler kuruyunca, yaklaşık 5 gün | Yarın | İki hafta sonra
+! 4
+
+@ B1 | dialogue | Beslenme uzmanı | Ne öneriliyor? | en-IN | normal | none
+A: I'm always tired in the afternoon, around three o'clock.
+B: What do you usually have for lunch?
+A: A sandwich and a fizzy drink, mostly.
+B: That's a lot of sugar and white bread. Your energy goes up quickly and then crashes. Try adding protein, like eggs or beans, and swap the fizzy drink for water.
+? Ne zaman yorgun? | Öğleden sonra 3 civarı | Sabah | Gece
+? Önerilen değişiklik? | Protein ekleyip gazlı içecek yerine su | Daha çok kahve | Öğle yemeğini atlamak
+! 4
+
+@ A2 | dialogue | Güneş yanığı | Ne yapmalı? | en-AU | normal | street
+A: Your shoulders are really red!
+B: I fell asleep on the beach. It really hurts.
+A: Put some aloe vera on it. And stay out of the sun tomorrow.
+B: I will. Next time I'll use sun cream.
+? Neden yandı? | Plajda uyuyakaldı | Krem sürmedi ama uyanıktı | Havuzda
+? Ne sürmeli? | Aloe vera | Yağ | Su
+! 3
+
+@ B1 | dialogue | Migren | Tetikleyiciler neler? | en-GB | normal | none
+A: How often do you get these migraines?
+B: About twice a month. They last a whole day.
+A: Have you noticed anything that triggers them?
+B: Red wine, definitely. And when I skip meals.
+A: It might help to keep a diary for a month. Write down what you eat, how you sleep, and when the migraines start.
+? Ne sıklıkla? | Ayda iki kez | Haftada iki | Yılda iki
+? Doktorun önerisi? | Bir ay günlük tutmak | İlaç | Ameliyat
+! 5
+
+@ B1 | voicemail | Hastaneden ameliyat bilgisi | Hasta ne yapmalı? | en-IN | normal | none
+A: Hello, this is the day surgery unit calling about your knee operation on Monday.
+A: Please don't eat anything after midnight on Sunday. You can drink water until six am.
+A: Arrive at seven thirty, and bring someone who can drive you home. You won't be allowed to drive yourself.
+A: If you have a cold or a fever, please call us before coming in.
+? Ne zamana kadar su içilebilir? | Sabah 6 | Gece yarısı | Sabah 7:30
+? Neden biri gelmeli? | Hasta araba kullanamayacak | Kayıt için | Ödeme için
+! 3
+
+@ B1 | dialogue | Sigarayı bırakmak | Hangi yöntem öneriliyor? | en-US | normal | none
+A: I've tried to quit smoking three times and failed every time.
+B: What did you try?
+A: Just stopping, you know, willpower.
+B: That's the hardest way. With nicotine patches and our support group, people are about three times more likely to succeed.
+A: How often does the group meet?
+B: Once a week, for six weeks.
+? Kaç kez denemiş? | Üç | İki | Altı
+? Destek grubu ne kadar? | Haftada bir, altı hafta | Her gün | Ayda bir
+! 4
+
+@ B1 | dialogue | Spor sakatlığı | Ne kadar dinlenmeli? | en-AU | normal | none
+A: I twisted my ankle playing basketball. It's swollen.
+B: Can you put weight on it?
+A: A little, but it hurts.
+B: It's probably a sprain. Ice it for twenty minutes every few hours, keep it raised, and no sport for at least two weeks.
+? Ne olmuş? | Bileğini burkmuş | Kolunu kırmış | Dizini incitmiş
+? Ne kadar spor yok? | En az iki hafta | İki gün | İki ay
+! 4
+
+@ B1 | dialogue | Uyku apnesi şüphesi | Eşi ne fark etmiş? | en-GB | normal | none
+A: My wife says I stop breathing in my sleep sometimes. Then I snore really loudly.
+B: Do you feel tired during the day, even after a full night?
+A: All the time. I nearly fell asleep driving last week.
+B: That's worrying. I'm going to refer you for a sleep study. And please don't drive when you feel drowsy.
+? Eşi ne fark etmiş? | Uykuda nefesinin durduğunu | Uyurgezerliği | Konuşmasını
+? Doktor ne istiyor? | Uyku testi | Kan testi | Röntgen
+! 4
+
+@ B1 | dialogue | Telefonla sağlık danışma | Hemşire ne öneriyor? | en-IN | normal | none
+A: Hi, my son is two and he's had diarrhoea since yesterday.
+B(en-GB): Is he drinking fluids?
+A: Yes, but not much.
+B(en-GB): The main thing is to keep him hydrated. Small sips often. If he hasn't had a wet nappy in twelve hours, or he's very sleepy, take him to a doctor straight away.
+? Çocuk kaç yaşında? | İki | Üç | Bir
+? Ne zaman hemen doktora? | 12 saattir bezi ıslak değilse veya çok uykuluysa | Yarın | Ateşi çıkarsa
+! 4
+
+@ B1 | announcement | Hastane otoparkı | Ne değişti? | en-US | normal | none
+A: Attention, visitors. From Monday, parking for patients and visitors will move to the new multi-storey car park on Elm Street.
+A: The first thirty minutes are free. After that, it's two dollars an hour.
+A: Blue badge holders can park free of charge in the spaces next to the main entrance.
+? Yeni otopark nerede? | Elm Street | Ana girişte | Hastanenin arkasında
+? Saatlik ücret? | 2 dolar | 30 dolar | Ücretsiz
+! 1
+
+@ B1 | dialogue | Kolesterol | Doktor ne öneriyor? | en-GB | normal | none
+A: Your cholesterol is a bit high. Not dangerous yet, but we should keep an eye on it.
+B: Do I need tablets?
+A: Not at this stage. I'd like you to try diet and exercise for three months first. Less red meat and cheese, more fish and oats.
+B: And then?
+A: Then we'll test again and decide.
+? İlaç gerekli mi? | Şimdilik hayır | Evet | Hemen
+? Ne kadar süre diyet? | Üç ay | Bir ay | Altı ay
+! 3
+
+@ B1 | dialogue | Kulak çınlaması | Ne zaman başladı? | en-US | normal | none
+A: I've got a ringing in my ears. It started after a concert on Saturday.
+B: Were you near the speakers?
+A: Right in front of them, for about three hours.
+B: It usually goes away in a few days. But if it lasts longer than a week, come back. And next time, wear earplugs.
+? Ne zaman başlamış? | Cumartesi konserden sonra | Bir hafta önce | Bugün
+? Ne kadar sürerse tekrar gelmeli? | Bir haftadan fazla | İki gün | Bir ay
+! 4
+
+@ B1 | story | İlk maraton | Ne öğrendi? | en-AU | normal | street
+A: I ran my first marathon last year. I'd trained for six months, and I felt ready.
+A: For the first thirty kilometres, I felt amazing. Then my legs just stopped working.
+A: The last twelve kilometres took me almost two hours. I walked most of it.
+A: Next time, I'm starting much slower. You pay for every minute you gain early on.
+? Kaç ay antrenman yapmış? | Altı | Üç | On iki
+? Son 12 km ne kadar sürdü? | Yaklaşık iki saat | Bir saat | 30 dakika
+! 2
+
+@ B1 | dialogue | Kontakt lens | Göz doktoru neyi uyarıyor? | en-IN | normal | none
+A: Can I sleep with my contact lenses in? Sometimes I'm too tired to take them out.
+B: Please don't. It greatly increases the risk of eye infections.
+A: Even for one night?
+B: Even for one night. And never, ever rinse them with tap water.
+? Lensle uyumak? | Yapılmamalı | Bir gece sorun değil | Serbest
+? Lensler neyle yıkanmamalı? | Musluk suyu | Solüsyon | Hiçbir şey
+! 2
+
+@ B1 | dialogue | Kayıt olmak yeni ülkede | Ne yapması gerekiyor? | en-GB | normal | office
+A: I've just moved here. How do I register with a doctor?
+B: Fill in this form, and we'll need proof of address, like a bank letter or a utility bill.
+A: I've only been here a week. I don't have any bills yet.
+B: A tenancy agreement is fine too.
+? Ne gerekli? | Adres belgesi | Pasaport | İş sözleşmesi
+? Fatura yoksa ne kabul edilir? | Kira sözleşmesi | Kimlik | Hiçbir şey
+! 2
+
+@ B2 | dialogue | Tanıya ikinci görüş | Hasta neyi istiyor? | en-GB | normal | none
+A: I appreciate your explanation, but I'd like a second opinion before agreeing to surgery.
+B: That's completely reasonable. It's a big decision.
+A: Will that delay things much?
+B: A few weeks, probably. Your condition isn't urgent, so a short delay won't cause any harm. I can refer you to a colleague at another hospital.
+A: Thank you. I feel better knowing I've checked.
+? Hasta ne istiyor? | İkinci görüş | Hemen ameliyat | İlaç
+? Doktorun tepkisi? | Makul buluyor, sevk edecek | Karşı çıkıyor | Kızıyor
+! 4
+
+@ B2 | dialogue | Sağlık uygulaması | Arkadaş neyi eleştiriyor? | en-US | normal | none
+A: My fitness watch says I only got four hours of deep sleep, so I feel exhausted.
+B: Did you feel exhausted before you looked at the watch?
+A: Hmm. Not really.
+B: There's actually a name for that. People get anxious about sleep data and then sleep worse. Some sleep doctors tell patients to take the watch off.
+? B neyi ima ediyor? | Yorgunluk saati görünce başlamış | Saat bozuk | Daha çok uyumalı
+? Bazı doktorlar ne öneriyor? | Saati çıkarmayı | Daha erken yatmayı | İlaç almayı
+! 4
+
+@ B2 | voicemail | Klinikten ret | Neden reddedildi? | en-AU | normal | office
+A: Hello, this is the fertility clinic returning your call about the treatment funding.
+A: Unfortunately, under the current guidelines, public funding is only available for patients under forty at the start of treatment. As you'll be forty-one next month, you wouldn't qualify.
+A: Private treatment is still an option, and we'd be happy to talk you through the costs and success rates.
+A: Please call back when you're ready. There's no pressure.
+? Neden kamu fonu yok? | 40 yaş sınırını geçecek | Bekleme listesi | Belgeler eksik
+? Alternatif? | Özel tedavi | Başka ülke | Bekleme
+! 2
+
+@ B2 | discussion | Ofis ve hareketsizlik | Ne öneriliyor? | en-GB | normal | office
+A: Apparently sitting for eight hours a day is as bad as smoking.
+B: That's a bit of an exaggeration, but sitting all day is definitely not good.
+A: So should we all get standing desks?
+B: Standing all day isn't great either. The point is to move, change position, take short walks. Even walking meetings help.
+? B neyi abartı buluyor? | Oturmanın sigara kadar kötü olmasını | Ayakta masaları | Yürüyüş toplantılarını
+? Asıl mesaj? | Hareket etmek ve pozisyon değiştirmek | Ayakta çalışmak | Spor salonu
+! 4
+
+@ B2 | dialogue | Yanlış ilaç | Ne fark ediliyor? | en-IN | fast | none
+A: Excuse me, these tablets look different from the ones I normally get.
+B(en-US): Let me check your prescription. Oh, you're right. These are twenty milligrams, and you're on ten.
+A: I could have taken double.
+B(en-US): I'm very sorry. That was our error. I'll replace them now, and I'll report it so it doesn't happen again.
+? Hata ne? | Doz iki katı verilmiş | Yanlış ilaç | Süresi geçmiş
+? Eczacı ne yapacak? | Değiştirip olayı raporlayacak | Özür dileyip bırakacak | Doktoru arayacak
+! 2
+
+@ B2 | dialogue | Terapiye başlamak | Neden tereddütlü? | en-US | normal | none
+A: My doctor suggested I talk to a therapist, but I don't know. I'm not crazy.
+B: Nobody said you were. Going to therapy is like going to a physio for your mind.
+A: But what would I even talk about?
+B: Whatever's been making you feel this way. The first session is usually just getting to know each other.
+? A neden tereddütlü? | Deli olmadığını düşünüyor | Pahalı | Zaman yok
+? B terapiyi neye benzetiyor? | Zihin için fizyoterapi | Tatil | Doktor kontrolü
+! 2
+
+@ B2 | announcement | Salgın uyarısı | Halka ne öneriliyor? | en-GB | normal | none
+A: Health officials are reporting a sharp rise in cases of norovirus, the winter vomiting bug, across the region.
+A: Hospitals are asking anyone with symptoms not to visit patients until forty-eight hours after their symptoms have stopped.
+A: Alcohol hand gels don't kill this virus, so washing hands with soap and water is essential.
+? Ne artıyor? | Norovirüs vakaları | Grip | Kızamık
+? Ne zamana kadar hastane ziyareti yok? | Belirtiler bittikten 48 saat sonrasına kadar | Bir hafta | İyileşene kadar
+? Neden sabun önemli? | Alkollü jel bu virüsü öldürmüyor | Daha ucuz | Daha hızlı
+! 3
+
+@ B2 | dialogue | Kronik ağrı | Doktor neyi açıklıyor? | en-AU | normal | none
+A: The scans don't show anything wrong, but the pain is real. I'm not imagining it.
+B: I absolutely believe you. Chronic pain is complicated. Sometimes the nervous system keeps sending pain signals even after the original injury has healed.
+A: So what can I do?
+B: A combination usually works best: gentle exercise, a pain management programme, and sometimes medication that calms the nerves.
+? Taramalar ne gösteriyor? | Hiçbir sorun | Kırık | İltihap
+? Doktorun açıklaması? | Sinir sistemi ağrı sinyali göndermeye devam ediyor | Hasta hayal ediyor | Yeni sakatlık
+! 2
+
+@ B2 | dialogue | Diş tedavisi maliyeti | Hasta ne seçiyor? | en-GB | normal | none
+A: The tooth can be saved with a root canal and a crown, which would be around eight hundred pounds altogether.
+B: And the alternative?
+A: We take it out. That's ninety pounds. But it leaves a gap, and the teeth around it can move over time.
+B: Eight hundred is a lot right now. Can I pay in instalments?
+A: Yes, we offer twelve months interest-free.
+? Kanal tedavisi ve kron? | Yaklaşık 800 sterlin | 90 sterlin | 1.200 sterlin
+? Çekimin dezavantajı? | Boşluk kalır, dişler kayabilir | Acı verir | Pahalı
+? Ödeme seçeneği? | 12 ay faizsiz taksit | Sigorta | Peşin indirim
+! 1
+
+@ B2 | meeting | Hastane bekleme süreleri | Hangi çözüm öneriliyor? | en-US | normal | office
+A: Emergency waiting times are now averaging five hours. We need to do something before winter.
+B: Thirty percent of the patients we see could be treated at an urgent care clinic or by a pharmacist.
+A: So we redirect them?
+B: Better signage, a nurse at the door to assess people on arrival, and a direct line to the urgent care centre next door.
+? Ortalama bekleme süresi? | 5 saat | 3 saat | 30 dakika
+? Hastaların yüzde kaçı başka yerde tedavi edilebilir? | Yüzde 30 | Yüzde 50 | Yüzde 13
+? Önerilerden biri? | Girişte değerlendirme yapan hemşire | Daha çok doktor | Yeni hastane
+! 2
+
+@ B2 | dialogue | Antibiyotik isteyen hasta | Doktor neden vermiyor? | en-IN | normal | none
+A: I really need antibiotics. I've got a big presentation on Friday.
+B(en-GB): I understand, but this is a viral infection. Antibiotics won't make any difference, and they can cause side effects.
+A: Last time a doctor gave me some and I got better.
+B(en-GB): You probably would have got better anyway. Viral infections clear up on their own, usually in about a week.
+? Hasta neden antibiyotik istiyor? | Cuma sunumu var | Ateşi yüksek | Alışkanlık
+? Doktor neden vermiyor? | Enfeksiyon viral | Stok yok | Alerjisi var
+! 2
+
+@ B2 | dialogue | Yaşlı ebeveyn bakımı | Kardeşler neyi tartışıyor? | en-US | fast | none
+A: Mom fell again last night. That's the third time this month.
+B: I know. I think it's time we talked about a care home.
+A: She'd hate that. She's lived in that house for forty years.
+B: Then what? Neither of us can be there every day.
+A: What about a carer who comes in twice a day, and one of those alarm pendants she can press if she falls?
+B: Okay. Let's try that for a couple of months and see.
+? Bu ay kaçıncı düşme? | Üçüncü | İkinci | Dördüncü
+? Uzlaşma? | Günde iki kez bakıcı ve alarm kolyesi | Bakımevi | Yanlarına taşınmak
+! 1
+
+@ B2 | dialogue | Spor salonu sözleşmesi iptali | Ne oluyor? | en-AU | normal | office
+A: I'd like to cancel my membership. I've broken my leg and I won't be able to use the gym for months.
+B: I'm sorry to hear that. Normally there's a three-month notice period, but with a medical certificate, we can freeze it instead.
+A: Freeze it?
+B: Yes, you don't pay anything while it's frozen, and you can restart when you're ready.
+? Neden iptal etmek istiyor? | Bacağını kırmış | Taşınıyor | Pahalı
+? Önerilen? | Doktor raporuyla üyeliği dondurmak | İndirim | Online ders
+! 2
+
+@ B2 | overheard | Bekleme odasında iki kişi | Hangi sistem eleştiriliyor? | en-GB | normal | none
+A: I rang at eight o'clock on the dot, and I was forty-third in the queue.
+B: That's nothing. Last week I was on hold for an hour and by the time I got through, all the appointments had gone.
+A: It's ridiculous. You have to be ill enough to need a doctor but well enough to spend an hour on the phone.
+? Kaçıncı sıradaymış? | 43 | 34 | 13
+? A'nın ironik yorumu? | Doktora ihtiyaç duyacak kadar hasta, bir saat telefonda bekleyecek kadar sağlıklı olmak | Doktorlar tembel | Telefon bozuk
+! 3
+
+@ B2 | dialogue | Gebelik kontrolü | Doktor ne söylüyor? | en-IN | normal | none
+A: Everything looks good. The baby's growing well, and the heartbeat is strong.
+B: That's such a relief. And the blood pressure?
+A: Slightly higher than last time, so I'd like to see you again in two weeks rather than four. It's just a precaution.
+B: Should I be worried?
+A: Not at this point. But if you get bad headaches or blurred vision, call us straight away.
+? Neden iki hafta sonra? | Tansiyon biraz yüksek | Bebek küçük | Kalp atışı zayıf
+? Hangi belirtide aramalı? | Şiddetli baş ağrısı veya bulanık görme | Mide bulantısı | Yorgunluk
+! 3
+
+@ B2 | dialogue | Ofis sağlık programı | Çalışan neden şüpheli? | en-US | normal | office
+A: Have you signed up for the company wellness programme? You get a discount on insurance if you hit ten thousand steps a day.
+B: I haven't. I'm not sure I want my employer knowing how much I walk, or sleep.
+A: They say the data's anonymous.
+B: They say that. I'd rather pay a bit more and keep my health data to myself.
+? Program neyi ödüllendiriyor? | Günde 10.000 adımı | Spor salonuna gitmeyi | Kilo vermeyi
+? B neden katılmıyor? | Sağlık verisini işverenle paylaşmak istemiyor | Pahalı | Zamanı yok
+! 3
+
+@ B2 | phone-menu | Ruh sağlığı destek hattı | Acil durumda ne yapılmalı? | en-AU | normal | none
+A: You've reached the Mind Health support line. Calls are free and confidential.
+A: If you or someone else is in immediate danger, please hang up and call triple zero.
+A: To speak with a counsellor now, stay on the line. Average waiting time is currently about four minutes.
+A: To book a follow-up appointment, press one. For information for family and friends, press two.
+? Acil tehlikede? | Kapatıp 000'ı aramak | Hatta kalmak | 1'e basmak
+? Bekleme süresi? | Yaklaşık 4 dakika | 14 dakika | 40 dakika
+! 3
+
+@ B2 | story | Kalp krizi belirtileri | Ne öğrendi? | en-GB | normal | none
+A: My mum thought she had indigestion. A pain in her jaw and her arm, feeling sick, very tired.
+A: She waited all evening for it to pass. Luckily my sister came round and called an ambulance.
+A: It was a heart attack. The doctors said women's symptoms are often different from the classic chest pain, so people ignore them.
+A: She's fine now, but I think about how close it was.
+? Annesi ne sanmış? | Hazımsızlık | Grip | Yorgunluk
+? Doktorların söylediği? | Kadınlarda belirtiler genelde farklı | Herkes aynı | Göğüs ağrısı şart
+! 3
+
+@ B2 | dialogue | Ağız sağlığı ve şeker | Diş hekimi neyi fark ediyor? | en-AU | normal | none
+A: You've got three new cavities since last year. Has anything changed in your diet?
+B: Not really. Oh, I've started drinking those energy drinks at work.
+A: How many?
+B: Two, maybe three a day.
+A: That would explain it. It's not just the sugar, it's the acid. If you can't stop, at least drink them with a straw and rinse with water afterwards.
+? Kaç yeni çürük? | Üç | İki | Dört
+? Sebep? | Enerji içecekleri | Tatlılar | Kahve
+! 5
+
+@ C1 | discussion | Sağlıkta yapay zekâ | Konuşmacılar neyi tartışıyor? | en-GB | fast | none
+A: There are studies showing AI reading mammograms as accurately as experienced radiologists. Sometimes more accurately.
+B: In trials, yes. In a real hospital, with different machines, different populations, the performance often drops.
+A: Granted, but even as a second reader, it could catch cancers that would otherwise be missed.
+B: I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much. It becomes the first reader in practice, even if not on paper.
+? Çalışmalar ne gösteriyor? | Yapay zekâ radyologlar kadar doğru okuyabiliyor | Yapay zekâ hatalı | Radyolog gereksiz
+? B'nin endişesi? | İnsan okuyucunun sisteme fazla güvenmesi | Maliyet | Gizlilik
+? "On paper" ifadesi neyi anlatıyor? | Resmî olarak öyle olmasa da pratikte | Kâğıt raporlar | Yasa
+! 4
+
+@ C1 | dialogue | Kötü haber vermek | Doktor nasıl yaklaşıyor? | en-US | normal | none
+A: Before we look at the results, can I ask what you're expecting to hear?
+B: Honestly? I've been reading online. I'm expecting the worst.
+A: I understand. The results do show a tumour, but it's small, and it's been caught early.
+B: So it's cancer.
+A: Yes. But I want to be clear about what "early" means here. With treatment, the outlook is very good. We'll go through all the options together, at your pace.
+? Doktor neden önce soru soruyor? | Hastanın beklentisini anlamak için | Zaman kazanmak | Kural
+? Haberin olumlu yanı? | Erken yakalanmış, tedaviyle iyi | Tümör yok | Ameliyat gerekmez
+! 3
+
+@ C1 | voicemail | Klinik araştırma daveti | Mesajın amacı ve şartları ne? | en-AU | normal | office
+A: Hello, this is Dr Morgan from the university's research unit. Your GP passed on your details, with your consent, regarding our study on a new asthma inhaler.
+A: The study runs for twelve weeks and involves four visits to the clinic. Travel expenses are covered, and there's a small payment for your time.
+A: I should stress that participation is entirely voluntary, and you can withdraw at any point without it affecting your usual care.
+A: If you're interested, I'd be happy to send you the full information sheet before you decide anything.
+? Çalışma ne hakkında? | Yeni astım inhaleri | Alerji ilacı | Uyku
+? Kaç ziyaret? | Dört | On iki | İki
+? Vurgulanan? | Katılım tamamen gönüllü, istediği zaman çekilebilir | Ücret yüksek | Zorunlu
+! 3
+
+@ C1 | discussion | Şeker vergisi | Hangi argümanlar karşılaşıyor? | en-IN | fast | none
+A: The sugar tax worked better than critics predicted. Manufacturers reformulated their drinks to avoid it.
+B: Which is a success of a kind. But obesity rates haven't exactly fallen off a cliff.
+A: That was never going to happen from one policy. It's one lever among many.
+B: Fine, but it's regressive. Poorer households spend a bigger share of their income on these products.
+A: Which is also where the health benefits are greatest. The regressive argument cuts both ways.
+? Vergi nasıl etki etti? | Üreticiler içecekleri yeniden formüle etti | Satışlar sıfırlandı | Fiyatlar düştü
+? B'nin itirazı? | Yoksul haneleri daha çok etkiliyor | Etkisiz | Pahalı
+? A'nın karşılığı? | Sağlık faydası da en çok orada | Vergi düşük | Yoksullar etkilenmez
+! 1
+
+@ C1 | meeting | Hastane etik kurulu | Hangi ikilem tartışılıyor? | en-GB | fast | office
+A: The family is asking us to continue treatment. Clinically, the team's view is that it's no longer in the patient's interest.
+B: Has the patient expressed any wishes previously? An advance directive, anything written?
+A: Nothing formal. But her GP recalls a conversation where she said she wouldn't want to be kept alive on machines.
+B: Recollection of a conversation isn't the same as a directive, but it's not nothing. I'd suggest we bring the family and the GP together before any decision.
+? Aile ne istiyor? | Tedaviye devam | Tedavinin durması | Taburcu
+? Hastanın isteği nasıl biliniyor? | Aile hekiminin hatırladığı bir konuşma | Yazılı vasiyet | Hiç bilinmiyor
+? Öneri? | Aile ve aile hekimini bir araya getirmek | Hemen karar | Mahkemeye gitmek
+! 3
+
+@ C1 | story | Hemşirenin gözlemi | Anlatıcı ne öğrendi? | en-US | normal | none
+A: Early in my nursing career, I looked after a man who refused every meal for three days. The notes said "non-compliant".
+A: On the fourth day, I sat down and just asked him why. He told me he couldn't open the packets. His hands shook too much, and he was too embarrassed to say.
+A: Three days of "non-compliance" was really three days of nobody asking.
+A: I've never written that word in a patient's notes since.
+? Notlarda ne yazıyordu? | Uyumsuz | Hasta | Tehlikeli
+? Asıl sebep? | Elleri titrediği için paketleri açamıyordu | Yemeği sevmiyordu | Aç değildi
+? Ders? | Etiket koymadan önce sormak | Kurallara uymak | Hızlı çalışmak
+! 3
+
+@ C1 | dialogue | Aşı tereddüdü | Doktor nasıl konuşuyor? | en-AU | normal | none
+A: I've read that the vaccine was developed too quickly to be safe.
+B: That's a concern I hear a lot, and it's reasonable to ask. Can I explain why it was fast?
+A: Go on.
+B: The research behind it had been going on for over a decade. What sped things up was funding and running trial phases in parallel rather than one after the other. The safety steps weren't skipped. They overlapped.
+A: I didn't know that.
+B: And of course, it's your decision. I just want it to be an informed one.
+? Hastanın endişesi? | Aşı çok hızlı geliştirildi | Yan etkiler | Fiyat
+? Doktorun açıklaması? | Aşamalar atlanmadı, paralel yürütüldü | Araştırma yeni | Risk yok
+? Doktorun tavrı? | Saygılı, kararı hastaya bırakıyor | Baskıcı | Kayıtsız
+! 4
+
+@ C1 | discussion | Uzun ömür ve kalite | Ana tartışma ne? | en-GB | normal | none
+A: We obsess over life expectancy, but the more interesting number is healthy life expectancy. In some regions, the gap is nearly twenty years.
+B: Twenty years living with illness or disability?
+A: On average. And the gap is much wider in poorer areas. People there don't just die sooner, they're ill for longer before they do.
+B: So the focus on lifespan hides the real inequality.
+A: Exactly. Adding years is easy to measure. Adding good years is harder, and much more important.
+? Hangi sayı daha ilginç? | Sağlıklı yaşam beklentisi | Ortalama yaşam süresi | Doğum oranı
+? Fark ne kadar? | Yaklaşık 20 yıl | 10 yıl | 5 yıl
+? Yoksul bölgelerde? | Hem daha erken ölüyor hem daha uzun hasta kalıyorlar | Daha uzun yaşıyorlar | Fark yok
+! 1
+
+@ C1 | dialogue | Hastaneden taburcu tartışması | Hasta yakını neyi itiraz ediyor? | en-IN | fast | none
+A: You want to discharge my father tomorrow, but he can barely walk to the bathroom.
+B(en-GB): Medically, he's stable, and staying in hospital longer carries its own risks. Infections, losing muscle strength.
+A: I understand that. But who's going to help him at home? I work full-time, and he lives alone.
+B(en-GB): That's a fair concern, and it's not one we should dismiss. Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place.
+? Yakının endişesi? | Evde ona kimse bakamayacak | Ameliyat | Para
+? Hastanede uzun kalmanın riski? | Enfeksiyon ve kas kaybı | Maliyet | Yer yok
+? Doktorun kararı? | Bakım planı olmadan taburcu etmemek | Yarın taburcu | Bir hafta tutmak
+! 4
+
+@ C1 | meeting | Ruh sağlığı hizmetleri bütçesi | Hangi öncelik tartışılıyor? | en-US | fast | office
+A: We've got funding for either more crisis beds or an expansion of the early intervention team. Not both.
+B: Crisis beds are where the pressure is most visible. People are waiting days in emergency rooms.
+A: Visible, yes. But early intervention reduces the number of people who reach crisis in the first place. It's the upstream fix.
+B: Which pays off in three to five years. People in the ER need help now.
+A: Then maybe a phased approach: a smaller number of beds now, and ring-fenced funding for early intervention from next year.
+? Seçenekler neler? | Kriz yatağı veya erken müdahale ekibi | Yeni hastane veya personel | İlaç veya terapi
+? A'nın argümanı? | Erken müdahale krize gelenlerin sayısını azaltır | Yataklar ucuz | Acil boş
+? Uzlaşma? | Şimdi az yatak, gelecek yıl erken müdahaleye ayrılmış fon | Sadece yatak | Sadece ekip
+! 3
+
+@ C1 | discussion | Sosyal reçete | Ne tartışılıyor? | en-AU | normal | none
+A: Some GPs are now prescribing things like gardening clubs or choir instead of, or alongside, medication.
+B: For loneliness, I can see it. Medicine can't fix being isolated.
+A: The early results are promising. Fewer GP visits, better wellbeing scores.
+B: My only question is whether the community groups get any funding. You can't just send people to volunteers and expect them to cope.
+? Doktorlar ne reçete ediyor? | Bahçecilik kulübü, koro gibi etkinlikler | Daha çok ilaç | Tatil
+? B'nin sorusu? | Topluluk gruplarına fon veriliyor mu | Etkili mi | Kimler katılıyor
+! 1
+
+@ C1 | dialogue | Tıp öğrencisine geri bildirim | Eğitmen neyi düzeltiyor? | en-GB | normal | none
+A: Your clinical knowledge was excellent. You asked all the right questions.
+B: Thank you. Was there anything I could improve?
+A: You interrupted her about four times in the first two minutes. She was getting to the important part, and you moved her on.
+B: I was worried about time.
+A: I know. But patients often tell you the real reason for their visit at the very end, if you let them. "Oh, and one more thing" is where diagnoses hide.
+? Eğitmen neyi övüyor? | Klinik bilgisini | Hızını | El yazısını
+? Neyi eleştiriyor? | Hastanın sözünü kesmesini | Bilgi eksikliğini | Geç kalmasını
+? "Oh, and one more thing" neden önemli? | Hastalar asıl sebebi sonda söyleyebilir | Kibar bir ifade | Zaman kazandırır
+! 5
+
+@ C1 | voicemail | Sağlık müfettişinden | Mesaj ne bildiriyor? | en-GB | normal | office
+A: Good morning, this is Helen Price from the care quality inspectorate, following up on our visit to your nursing home last week.
+A: Overall, the inspection was positive, and staff were consistently described by residents as kind and attentive.
+A: There is, however, one area of concern around medication records, where we found gaps on several occasions. We'll need to see an action plan within twenty-eight days.
+A: I'd be happy to discuss this before the report is published.
+? Genel sonuç? | Olumlu | Olumsuz | Belirsiz
+? Endişe nerede? | İlaç kayıtları | Temizlik | Personel sayısı
+? Eylem planı ne zamana kadar? | 28 gün | 14 gün | Bir hafta
+! 2
+
+@ B2 | dialogue | Gece vardiyası ve sağlık | Doktor ne öneriyor? | en-IN | normal | none
+A: I work night shifts at the airport, and I just can't sleep during the day.
+B: How long have you been doing nights?
+A: About eight months. I'm sleeping maybe four hours, in bits.
+B: Blackout curtains help more than people think. And try to keep the same sleep time even on your days off. Switching back and forth is what really disrupts your body clock.
+? Ne zamandır gece çalışıyor? | Yaklaşık 8 ay | 4 ay | 8 yıl
+? En çok ne bozuyor? | İzin günlerinde düzeni değiştirmek | Kahve | Gürültü
+! 4
+
+@ B2 | instructions | Kalp masajı eğitimi | Nasıl yapılır? | en-US | normal | none
+A: If someone collapses and isn't breathing normally, call for an ambulance first, or get someone else to call.
+A: Place the heel of your hand in the centre of their chest, put your other hand on top, and lock your elbows.
+A: Push down hard, about five centimetres, at a rate of a hundred to a hundred and twenty times a minute.
+A: Don't stop until help arrives or the person starts breathing. It's exhausting, so swap with someone every two minutes if you can.
+? İlk ne yapılmalı? | Ambulans çağırmak | Kalp masajı | Su vermek
+? Dakikada kaç bası? | 100–120 | 50–60 | 200
+? Neden iki dakikada bir değişmeli? | Çok yorucu | Kural | Hasta için
+! 3
+
+@ B2 | discussion | Ücretsiz sağlık hizmeti | Konuşmacılar neyi karşılaştırıyor? | en-AU | normal | none
+A: When I lived in the States, I got a bill for three thousand dollars after a night in the ER. And I had insurance.
+B(en-GB): That would never happen at home. Then again, we wait months for some operations.
+A: So which is worse? Paying a fortune, or waiting?
+B(en-GB): Depends what's wrong with you, I suppose. If it's urgent, both systems are actually quite fast.
+? ABD'de fatura ne kadarmış? | 3.000 dolar | 300 dolar | 30.000 dolar
+? B'nin sistemindeki sorun? | Bazı ameliyatlar için aylarca bekleme | Pahalı | Doktor yok
+! 1

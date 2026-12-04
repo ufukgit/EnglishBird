@@ -28270,5 +28270,5560 @@
   ],
   "dictation": 0,
   "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-010",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Baş ağrısı",
+  "task": "Ne ağrıyor, ne alıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I have a headache."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Do you want a painkiller?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, please. And some water."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Here you are. Take one now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne ağrıyor?",
+    "options": [
+     "Başı",
+     "Midesi",
+     "Dişi"
+    ]
+   },
+   {
+    "q": "Ne istedi?",
+    "options": [
+     "Ağrı kesici ve su",
+     "Çay",
+     "Doktor"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "painkiller": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-011",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Diş ağrısı",
+  "task": "Ne zaman randevu?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, I have a toothache. Can I see the dentist today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes. Can you come at four o'clock?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Four o'clock is fine."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What's your name, please?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne ağrıyor?",
+    "options": [
+     "Dişi",
+     "Kulağı",
+     "Sırtı"
+    ]
+   },
+   {
+    "q": "Randevu saat kaçta?",
+    "options": [
+     "4",
+     "2",
+     "5"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-012",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Ateş",
+  "task": "Kaç derece?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You feel hot. Let me check your temperature."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "How is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Thirty-eight point five. You have a fever."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I feel very tired."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Go to bed. I'll make you some tea."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ateş kaç?",
+    "options": [
+     "38,5",
+     "37,5",
+     "39,5"
+    ]
+   },
+   {
+    "q": "Ne yapmalı?",
+    "options": [
+     "Yatmalı",
+     "Doktora gitmeli",
+     "Yürüyüşe çıkmalı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-013",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Göz damlası",
+  "task": "Damla nasıl kullanılır?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "These are your eye drops."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "How often do I use them?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Two drops, three times a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "For how many days?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For one week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç damla?",
+    "options": [
+     "İki",
+     "Üç",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Kaç gün?",
+    "options": [
+     "Bir hafta",
+     "Üç gün",
+     "İki hafta"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-014",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Spor salonu kaydı",
+  "task": "Salon kaçta açılıyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I want to join the gym."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Great. It's thirty pounds a month."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What time do you open?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "At six in the morning. We close at ten at night."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Aylık ücret?",
+    "options": [
+     "30 sterlin",
+     "13 sterlin",
+     "20 sterlin"
+    ]
+   },
+   {
+    "q": "Saat kaçta açılıyor?",
+    "options": [
+     "6",
+     "7",
+     "10"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gym": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-015",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kesilen parmak",
+  "task": "Ne oldu?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Ouch! I cut my finger."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let me see. It's not very bad."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you have a plaster?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, in the bathroom. Wash it first."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne oldu?",
+    "options": [
+     "Parmağını kesti",
+     "Düştü",
+     "Yandı"
+    ]
+   },
+   {
+    "q": "Ne yapmalı önce?",
+    "options": [
+     "Yıkamalı",
+     "Doktora gitmeli",
+     "Krem sürmeli"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "ouch": "?",
+   "finger": "B1",
+   "plaster": "C1"
+  }
+ },
+ {
+  "id": "LIS-HLT-016",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Uyku",
+  "task": "Kaç saat uyuyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You look tired."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. I only sleep five hours a night."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's not enough. You need eight."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I know. I work late."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Gecede kaç saat uyuyor?",
+    "options": [
+     "Beş",
+     "Sekiz",
+     "Altı"
+    ]
+   },
+   {
+    "q": "Neden az uyuyor?",
+    "options": [
+     "Geç saate kadar çalışıyor",
+     "Bebek var",
+     "Gürültü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-017",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Eczanede öksürük",
+  "task": "Ne alıyor?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I have a bad cough. What can I take?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "This cough syrup is good. Take one spoon at night."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Seven dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne aldı?",
+    "options": [
+     "Öksürük şurubu",
+     "Hap",
+     "Damla"
+    ]
+   },
+   {
+    "q": "Ne zaman içmeli?",
+    "options": [
+     "Gece",
+     "Sabah",
+     "Yemekten önce"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cough": "B1",
+   "syrup": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-018",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Hastane danışma",
+  "task": "Kan testi nerede?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Welcome to City Hospital."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Blood tests are on the first floor, room twelve."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please take a number and wait."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kan testi hangi katta?",
+    "options": [
+     "Birinci",
+     "Zemin",
+     "İkinci"
+    ]
+   },
+   {
+    "q": "Hangi oda?",
+    "options": [
+     "12",
+     "20",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-019",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Su içmek",
+  "task": "Neden su içmeli?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's very hot today."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes. Drink lots of water."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I have a bottle in my bag."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Good. And wear a hat."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hava nasıl?",
+    "options": [
+     "Çok sıcak",
+     "Soğuk",
+     "Yağmurlu"
+    ]
+   },
+   {
+    "q": "Ne tavsiye edildi?",
+    "options": [
+     "Su içmek ve şapka takmak",
+     "Eve gitmek",
+     "Yüzmek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-020",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kayıt formu",
+  "task": "Hangi bilgiler soruluyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please fill in this form."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay. Do you need my address?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Yes, and your phone number and date of birth."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Here you go."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Formda ne yok?",
+    "options": [
+     "Meslek",
+     "Adres",
+     "Doğum tarihi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-021",
+  "domain": "health",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Midesi bulanıyor",
+  "task": "Ne yemiş?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I feel sick."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What did you eat?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A big burger and ice cream."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Sit down. Have some water."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yemiş?",
+    "options": [
+     "Burger ve dondurma",
+     "Pizza",
+     "Balık"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-022",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Doktor randevusu almak",
+  "task": "Ne zaman randevu var?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to make an appointment with Dr Patel, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Dr Patel is busy this week. I can offer Dr Green on Thursday at nine fifteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Is there anything later in the day?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Friday at five forty, with Dr Green."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Friday, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi doktor?",
+    "options": [
+     "Dr Green",
+     "Dr Patel",
+     "Dr Brown"
+    ]
+   },
+   {
+    "q": "Randevu ne zaman?",
+    "options": [
+     "Cuma 17:40",
+     "Perşembe 9:15",
+     "Cuma 15:40"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-023",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Reçete",
+  "task": "İlaç nasıl alınmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "These are antibiotics. Take one tablet three times a day with food."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "For how long?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Seven days. Finish all of them, even if you feel better."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Can I drink alcohol?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No, not while you're taking these."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Günde kaç kez?",
+    "options": [
+     "Üç",
+     "İki",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Alkol?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Az miktarda"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "antibiotics": "?",
+   "tablet": "B1",
+   "times": "B2",
+   "alcohol": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-024",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Diş hekiminden hatırlatma",
+  "task": "Randevu ne zaman?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Bright Smile Dental with a reminder of your check-up tomorrow at ten thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please arrive five minutes early."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you can't come, please call us at least twenty-four hours before. Otherwise there's a thirty-dollar fee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Randevu saat kaçta?",
+    "options": [
+     "10:30",
+     "10:00",
+     "11:30"
+    ]
+   },
+   {
+    "q": "Gelinmezse ücret?",
+    "options": [
+     "30 dolar",
+     "24 dolar",
+     "13 dolar"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "reminder": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-025",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sırt ağrısı",
+  "task": "Ne zamandır ağrıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What's the problem today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "My back hurts. It started three days ago."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Did you lift something heavy?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, I moved a sofa at the weekend."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay. Rest, and take ibuprofen for a few days."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır?",
+    "options": [
+     "Üç gün",
+     "Bir hafta",
+     "Bugün"
+    ]
+   },
+   {
+    "q": "Neden olmuş?",
+    "options": [
+     "Kanepe taşımış",
+     "Düşmüş",
+     "Spor yapmış"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lift": "B1",
+   "ibuprofen": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-026",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yoga dersi",
+  "task": "Ders ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do you have yoga classes for beginners?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, on Tuesdays and Thursdays at seven."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do I need my own mat?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "No, we have mats. Just bring water and a towel."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dersler hangi günler?",
+    "options": [
+     "Salı ve perşembe",
+     "Pazartesi ve çarşamba",
+     "Cumartesi"
+    ]
+   },
+   {
+    "q": "Getirmesi gereken?",
+    "options": [
+     "Su ve havlu",
+     "Mat",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "yoga": "B1",
+   "mat": "?",
+   "mats": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-027",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kolu kırık arkadaş",
+  "task": "Ne oldu?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What happened to your arm?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I broke it playing football last Saturday."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh no! How long do you have to wear the cast?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Six weeks. I can't even write."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl kırılmış?",
+    "options": [
+     "Futbol oynarken",
+     "Bisikletten düşerken",
+     "Merdivende"
+    ]
+   },
+   {
+    "q": "Alçı ne kadar?",
+    "options": [
+     "Altı hafta",
+     "Üç hafta",
+     "İki ay"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cast": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-028",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Eczane kapanış",
+  "task": "Eczane ne zaman açık?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Attention, customers. The pharmacy will close in ten minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you need medicine after hours, the hospital pharmacy is open twenty-four hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It's on Victoria Road, next to the emergency department."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eczane ne zaman kapanıyor?",
+    "options": [
+     "10 dakika sonra",
+     "Yarım saat sonra",
+     "Şimdi"
+    ]
+   },
+   {
+    "q": "24 saat açık eczane nerede?",
+    "options": [
+     "Hastanede",
+     "Markette",
+     "Havalimanında"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "pharmacy": "B1",
+   "department": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-029",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Göz muayenesi",
+  "task": "Ne gerekiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can you read the letters on the bottom line?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No, they're not clear."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And this line?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes. E, F, P, T, O, Z."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay. I think you need glasses for reading."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi satırı okuyamadı?",
+    "options": [
+     "En alttakini",
+     "Üsttekini",
+     "Ortadakini"
+    ]
+   },
+   {
+    "q": "Neye ihtiyacı var?",
+    "options": [
+     "Okuma gözlüğü",
+     "Lens",
+     "Ameliyat"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-030",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Alerji",
+  "task": "Neye alerjisi var?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do you have any allergies?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, I'm allergic to penicillin."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "What happens when you take it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I get a rash all over my body."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Okay, I'll write that on your file."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neye alerjisi var?",
+    "options": [
+     "Penisilin",
+     "Fıstık",
+     "Polen"
+    ]
+   },
+   {
+    "q": "Ne oluyor?",
+    "options": [
+     "Vücudunda döküntü",
+     "Nefes darlığı",
+     "Baş ağrısı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "allergies": "?",
+   "allergic": "B1",
+   "penicillin": "B2",
+   "rash": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-031",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Koşuya başlamak",
+  "task": "Ne kadar koşuyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've started running in the mornings."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Good for you! How far do you go?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Only three kilometres at the moment. But I want to do ten by the summer."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Be careful not to do too much too quickly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şu an ne kadar koşuyor?",
+    "options": [
+     "3 km",
+     "10 km",
+     "5 km"
+    ]
+   },
+   {
+    "q": "Hedef ne?",
+    "options": [
+     "Yaza kadar 10 km",
+     "Maraton",
+     "3 km"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-032",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Test sonuçları",
+  "task": "Sonuçlar nasıl?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, this is the nurse from Dr Lee's office."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your blood test results are back and everything looks normal."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your vitamin D is a little low, so the doctor suggests taking a supplement."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You don't need to come in. Have a good day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sonuçlar?",
+    "options": [
+     "Normal",
+     "Kötü",
+     "Belirsiz"
+    ]
+   },
+   {
+    "q": "Ne düşük?",
+    "options": [
+     "D vitamini",
+     "Demir",
+     "Şeker"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "vitamin": "B2",
+   "supplement": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-033",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hastane ziyareti",
+  "task": "Ziyaret saatleri ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can I visit my grandmother? She's in ward six."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Visiting hours are from two to four and from six to eight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's half past four now."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry. You'll have to come back at six."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi koğuş?",
+    "options": [
+     "6",
+     "4",
+     "8"
+    ]
+   },
+   {
+    "q": "Ne zaman tekrar gelmeli?",
+    "options": [
+     "Saat 6'da",
+     "Saat 2'de",
+     "Yarın"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "ward": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-034",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Diş fırçalamak",
+  "task": "Doktor ne öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How often do you brush your teeth?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Once a day, in the morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You should brush twice a day, for two minutes each time."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Okay. Anything else?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, try to eat less sugar."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Günde kaç kez fırçalamalı?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Ne kadar süre?",
+    "options": [
+     "İki dakika",
+     "Bir dakika",
+     "Beş dakika"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-035",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ağrı kesici dozu",
+  "task": "Günde en fazla kaç?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How many of these can I take?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "One or two tablets every four to six hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there a maximum?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, no more than eight tablets in twenty-four hours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sıklıkla?",
+    "options": [
+     "4–6 saatte bir",
+     "2 saatte bir",
+     "Günde bir"
+    ]
+   },
+   {
+    "q": "24 saatte en fazla?",
+    "options": [
+     "8 tablet",
+     "6 tablet",
+     "4 tablet"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "tablets": "B1",
+   "maximum": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-036",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ofiste ergonomi",
+  "task": "Ne değişmeli?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My neck hurts at the end of every day."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Your screen is too low. You're looking down all the time."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What should I do?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Put some books under it. The top of the screen should be at eye level."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Ekran çok alçak",
+     "Sandalye kötü",
+     "Klavye uzak"
+    ]
+   },
+   {
+    "q": "Ekranın üstü nerede olmalı?",
+    "options": [
+     "Göz hizasında",
+     "Göğüs hizasında",
+     "Başın üstünde"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HLT-037",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Grip aşısı",
+  "task": "Aşı kimler için?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can I get a flu jab here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes. It's free if you're over sixty-five, or eleven pounds for everyone else."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm thirty-two. Do I need an appointment?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "No, just come in any time before five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimler için ücretsiz?",
+    "options": [
+     "65 yaş üstü",
+     "Çocuklar",
+     "Herkes"
+    ]
+   },
+   {
+    "q": "Ne kadar ödeyecek?",
+    "options": [
+     "11 sterlin",
+     "Ücretsiz",
+     "65 sterlin"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "flu": "B1",
+   "jab": "?",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-038",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bebek kontrolü",
+  "task": "Bebek kaç kilo?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Let's weigh the baby. She's five point two kilos."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Is that okay?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's perfect for three months. She's growing well."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "She doesn't sleep much at night, though."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's normal at this age. It gets better."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bebek kaç kilo?",
+    "options": [
+     "5,2",
+     "3,2",
+     "5,7"
+    ]
+   },
+   {
+    "q": "Bebek kaç aylık?",
+    "options": [
+     "Üç",
+     "Beş",
+     "İki"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "growing": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-039",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Spor merkezi havuzu",
+  "task": "Havuz neden kapalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Good morning, members. The swimming pool is closed today for cleaning."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It will open again tomorrow at six am."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The gym and the sauna are open as usual."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Havuz neden kapalı?",
+    "options": [
+     "Temizlik",
+     "Tamir",
+     "Yarışma"
+    ]
+   },
+   {
+    "q": "Ne zaman açılacak?",
+    "options": [
+     "Yarın 6:00",
+     "Bugün öğlen",
+     "Haftaya"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gym": "B1",
+   "sauna": "C1"
+  }
+ },
+ {
+  "id": "LIS-HLT-040",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uzun süren öksürük",
+  "task": "Doktor ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've had this cough for nearly a month now. It started with a cold, but it just won't go away."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is it worse at any particular time of day?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At night, mostly. It keeps me awake."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Do you smoke?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I stopped two years ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay. I'd like you to have a chest X-ray, just to be safe. It's probably nothing, but after four weeks we should check."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Öksürük ne zamandır var?",
+    "options": [
+     "Yaklaşık bir ay",
+     "Bir hafta",
+     "İki yıl"
+    ]
+   },
+   {
+    "q": "Doktor ne istiyor?",
+    "options": [
+     "Göğüs röntgeni",
+     "Kan testi",
+     "Antibiyotik"
+    ]
+   }
+  ],
+  "dictation": 5,
+  "vocab": {
+   "cough": "B1",
+   "particular": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-041",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Fizyoterapi randevusu",
+  "task": "Ne değişti?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Laura from the physiotherapy clinic. I'm afraid we need to move your Wednesday appointment."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your physio, Ben, is away on a course. We can offer the same time on Friday with Ben, or Wednesday at the original time with a different physio."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Ben has your notes, so it might be easier to wait until Friday."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please call us back to confirm."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden değişiyor?",
+    "options": [
+     "Fizyoterapist kursta",
+     "Klinik kapalı",
+     "Hasta"
+    ]
+   },
+   {
+    "q": "Laura neyi öneriyor?",
+    "options": [
+     "Cuma'yı beklemeyi",
+     "Başka fizyoterapisti",
+     "İptali"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "physiotherapy": "?",
+   "clinic": "B1",
+   "physio": "?",
+   "ben": "?",
+   "confirm": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-042",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kilo verme hedefi",
+  "task": "Ne değiştirmiş?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You look great! Have you lost weight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "About six kilos since January."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How did you do it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Nothing dramatic. I stopped eating after eight in the evening and started walking to work."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That, and much less beer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kilo vermiş?",
+    "options": [
+     "Yaklaşık 6",
+     "16",
+     "3"
+    ]
+   },
+   {
+    "q": "Değişikliklerden biri?",
+    "options": [
+     "Akşam 8'den sonra yememek",
+     "Spor salonu",
+     "Diyet hapları"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "dramatic": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-043",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Sağlık sigortası",
+  "task": "Ne kapsanıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Does my company health insurance cover dental treatment?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Check-ups and cleaning, yes. Fillings are covered at fifty percent."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And glasses?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Up to two hundred dollars every two years."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Dolgular ne kadar karşılanıyor?",
+    "options": [
+     "Yüzde 50",
+     "Tamamen",
+     "Hiç"
+    ]
+   },
+   {
+    "q": "Gözlük için limit?",
+    "options": [
+     "İki yılda 200 dolar",
+     "Yılda 200 dolar",
+     "Sınırsız"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "insurance": "B1",
+   "dental": "B2",
+   "treatment": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-044",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Acil durum çağrısı",
+  "task": "Ne oldu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Ambulance service. What's the address of the emergency?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Twenty-two Oak Lane. An elderly man has fallen in the street and he can't get up."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Is he conscious? Is he breathing?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, he's talking, but he says his hip really hurts."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Don't try to move him. Keep him warm, and an ambulance will be with you in about ten minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Adres?",
+    "options": [
+     "22 Oak Lane",
+     "12 Oak Lane",
+     "22 Park Lane"
+    ]
+   },
+   {
+    "q": "Ne yapmamalı?",
+    "options": [
+     "Onu hareket ettirmek",
+     "Konuşmak",
+     "Üstünü örtmek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "ambulance": "B1",
+   "service": "B1",
+   "fallen": "B1",
+   "conscious": "B1",
+   "breathing": "B1",
+   "hip": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-045",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Eczacıdan uyarı",
+  "task": "İlaç nasıl alınmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Take one tablet every morning, on an empty stomach, with a full glass of water."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Wait at least thirty minutes before you have breakfast or coffee."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Don't lie down for half an hour after taking it, or it can irritate your throat."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you miss a dose, just skip it. Don't take two the next day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlaç ne zaman alınmalı?",
+    "options": [
+     "Sabah aç karnına",
+     "Yemekten sonra",
+     "Gece"
+    ]
+   },
+   {
+    "q": "Doz kaçırılırsa?",
+    "options": [
+     "Atla, ertesi gün iki tane alma",
+     "İki tane al",
+     "Doktora git"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "tablet": "B1",
+   "irritate": "B1",
+   "throat": "B2",
+   "dose": "B2",
+   "skip": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-046",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Stres ve iş",
+  "task": "Doktor neyi fark ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I keep getting headaches, and I can't concentrate at work."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "How many hours a week are you working?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "About sixty, maybe more."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And how are you sleeping?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Badly. I wake up at four and start thinking about emails."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I don't think the headaches are the real problem. I think it's stress. Can we talk about your workload?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Haftada kaç saat çalışıyor?",
+    "options": [
+     "Yaklaşık 60",
+     "40",
+     "16"
+    ]
+   },
+   {
+    "q": "Doktorun düşüncesi?",
+    "options": [
+     "Asıl sorun stres",
+     "Göz problemi",
+     "Migren"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "working": "B1",
+   "stress": "B1",
+   "workload": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-047",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kan bağışı",
+  "task": "Bağış yapabilir mi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to give blood. Is there anything I need to know?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You need to be over seventeen and weigh more than fifty kilos."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's fine. Anything else?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Have you had a tattoo in the last four months?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Actually, yes, two months ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then I'm afraid you'll have to wait a little longer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden şimdi bağış yapamıyor?",
+    "options": [
+     "İki ay önce dövme yaptırmış",
+     "Çok genç",
+     "Hasta"
+    ]
+   },
+   {
+    "q": "Kilo şartı?",
+    "options": [
+     "50 kilodan fazla",
+     "60 kilo",
+     "Yok"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "tattoo": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-048",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Spor salonunda iki arkadaş",
+  "task": "Ne konuşuyorlar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Did you go to the new spin class?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I did. Never again. I couldn't walk properly for two days."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Ha! The instructor is crazy. She shouts the whole time."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "To be fair, I've never sweated so much in my life."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ders nasıl geçmiş?",
+    "options": [
+     "Çok yorucu",
+     "Kolay",
+     "Sıkıcı"
+    ]
+   },
+   {
+    "q": "Eğitmen hakkında?",
+    "options": [
+     "Sürekli bağırıyor",
+     "Çok sakin",
+     "Geç geliyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "spin": "B2",
+   "properly": "B1",
+   "instructor": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-049",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Göz lazer ameliyatı",
+  "task": "Neyi merak ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How long does the laser surgery take?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "About fifteen minutes for both eyes. You'll be awake, but we use numbing drops."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When can I go back to work?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Most people go back after two or three days. But no swimming for two weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ameliyat ne kadar?",
+    "options": [
+     "Yaklaşık 15 dakika",
+     "1 saat",
+     "50 dakika"
+    ]
+   },
+   {
+    "q": "Ne kadar yüzme yok?",
+    "options": [
+     "İki hafta",
+     "İki gün",
+     "Bir ay"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "laser": "B2",
+   "surgery": "B1",
+   "numbing": "C1"
+  }
+ },
+ {
+  "id": "LIS-HLT-050",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Aile hekimi hattı",
+  "task": "Acil durumda ne yapılmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for calling Riverside Medical Practice."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If this is a medical emergency, please hang up and dial nine nine nine."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To book an appointment for today, press one. Please note, same-day appointments are released at eight am."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For test results, press two. Results are only given after two pm."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Acil durumda?",
+    "options": [
+     "Kapatıp 999'u aramak",
+     "1'e basmak",
+     "Beklemek"
+    ]
+   },
+   {
+    "q": "Test sonuçları ne zaman verilir?",
+    "options": [
+     "Öğleden sonra 2'den sonra",
+     "Sabah 8'de",
+     "Her zaman"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "hang": "B1",
+   "dial": "B1",
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-051",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Çocukta su çiçeği",
+  "task": "Ne yapılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My daughter has red spots all over her body. She says they itch."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Does she have a temperature?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A little. Thirty-seven point eight."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It sounds like chickenpox. Keep her home from school until all the spots have dried, usually about five days."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there anything for the itching?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Calamine lotion helps. And keep her nails short."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Muhtemel hastalık?",
+    "options": [
+     "Su çiçeği",
+     "Kızamık",
+     "Alerji"
+    ]
+   },
+   {
+    "q": "Okula ne zaman dönebilir?",
+    "options": [
+     "Lekeler kuruyunca, yaklaşık 5 gün",
+     "Yarın",
+     "İki hafta sonra"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "itch": "B2",
+   "chickenpox": "?",
+   "itching": "B2",
+   "calamine": "?",
+   "lotion": "?",
+   "nails": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-052",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Beslenme uzmanı",
+  "task": "Ne öneriliyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm always tired in the afternoon, around three o'clock."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What do you usually have for lunch?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "A sandwich and a fizzy drink, mostly."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's a lot of sugar and white bread. Your energy goes up quickly and then crashes. Try adding protein, like eggs or beans, and swap the fizzy drink for water."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman yorgun?",
+    "options": [
+     "Öğleden sonra 3 civarı",
+     "Sabah",
+     "Gece"
+    ]
+   },
+   {
+    "q": "Önerilen değişiklik?",
+    "options": [
+     "Protein ekleyip gazlı içecek yerine su",
+     "Daha çok kahve",
+     "Öğle yemeğini atlamak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "fizzy": "?",
+   "energy": "B2",
+   "crashes": "B1",
+   "protein": "?",
+   "swap": "C1"
+  }
+ },
+ {
+  "id": "LIS-HLT-053",
+  "domain": "health",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Güneş yanığı",
+  "task": "Ne yapmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Your shoulders are really red!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I fell asleep on the beach. It really hurts."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Put some aloe vera on it. And stay out of the sun tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I will. Next time I'll use sun cream."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden yandı?",
+    "options": [
+     "Plajda uyuyakaldı",
+     "Krem sürmedi ama uyanıktı",
+     "Havuzda"
+    ]
+   },
+   {
+    "q": "Ne sürmeli?",
+    "options": [
+     "Aloe vera",
+     "Yağ",
+     "Su"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "aloe": "?",
+   "vera": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-054",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Migren",
+  "task": "Tetikleyiciler neler?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How often do you get these migraines?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "About twice a month. They last a whole day."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you noticed anything that triggers them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Red wine, definitely. And when I skip meals."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It might help to keep a diary for a month. Write down what you eat, how you sleep, and when the migraines start."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sıklıkla?",
+    "options": [
+     "Ayda iki kez",
+     "Haftada iki",
+     "Yılda iki"
+    ]
+   },
+   {
+    "q": "Doktorun önerisi?",
+    "options": [
+     "Bir ay günlük tutmak",
+     "İlaç",
+     "Ameliyat"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "migraines": "?",
+   "triggers": "B1",
+   "definitely": "B1",
+   "skip": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-055",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Hastaneden ameliyat bilgisi",
+  "task": "Hasta ne yapmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is the day surgery unit calling about your knee operation on Monday."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Please don't eat anything after midnight on Sunday. You can drink water until six am."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Arrive at seven thirty, and bring someone who can drive you home. You won't be allowed to drive yourself."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you have a cold or a fever, please call us before coming in."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamana kadar su içilebilir?",
+    "options": [
+     "Sabah 6",
+     "Gece yarısı",
+     "Sabah 7:30"
+    ]
+   },
+   {
+    "q": "Neden biri gelmeli?",
+    "options": [
+     "Hasta araba kullanamayacak",
+     "Kayıt için",
+     "Ödeme için"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "surgery": "B1",
+   "operation": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-056",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Sigarayı bırakmak",
+  "task": "Hangi yöntem öneriliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've tried to quit smoking three times and failed every time."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What did you try?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Just stopping, you know, willpower."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's the hardest way. With nicotine patches and our support group, people are about three times more likely to succeed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How often does the group meet?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Once a week, for six weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kez denemiş?",
+    "options": [
+     "Üç",
+     "İki",
+     "Altı"
+    ]
+   },
+   {
+    "q": "Destek grubu ne kadar?",
+    "options": [
+     "Haftada bir, altı hafta",
+     "Her gün",
+     "Ayda bir"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "times": "B2",
+   "willpower": "?",
+   "nicotine": "?",
+   "patches": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-057",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Spor sakatlığı",
+  "task": "Ne kadar dinlenmeli?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I twisted my ankle playing basketball. It's swollen."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Can you put weight on it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "A little, but it hurts."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's probably a sprain. Ice it for twenty minutes every few hours, keep it raised, and no sport for at least two weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Bileğini burkmuş",
+     "Kolunu kırmış",
+     "Dizini incitmiş"
+    ]
+   },
+   {
+    "q": "Ne kadar spor yok?",
+    "options": [
+     "En az iki hafta",
+     "İki gün",
+     "İki ay"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "twisted": "B2",
+   "swollen": "B1",
+   "sprain": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-058",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uyku apnesi şüphesi",
+  "task": "Eşi ne fark etmiş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My wife says I stop breathing in my sleep sometimes. Then I snore really loudly."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Do you feel tired during the day, even after a full night?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "All the time. I nearly fell asleep driving last week."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's worrying. I'm going to refer you for a sleep study. And please don't drive when you feel drowsy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eşi ne fark etmiş?",
+    "options": [
+     "Uykuda nefesinin durduğunu",
+     "Uyurgezerliği",
+     "Konuşmasını"
+    ]
+   },
+   {
+    "q": "Doktor ne istiyor?",
+    "options": [
+     "Uyku testi",
+     "Kan testi",
+     "Röntgen"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "breathing": "B1",
+   "sometimes": "B1",
+   "snore": "B2",
+   "worrying": "B2",
+   "drowsy": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-059",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefonla sağlık danışma",
+  "task": "Hemşire ne öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, my son is two and he's had diarrhoea since yesterday."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is he drinking fluids?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, but not much."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The main thing is to keep him hydrated. Small sips often. If he hasn't had a wet nappy in twelve hours, or he's very sleepy, take him to a doctor straight away."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çocuk kaç yaşında?",
+    "options": [
+     "İki",
+     "Üç",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Ne zaman hemen doktora?",
+    "options": [
+     "12 saattir bezi ıslak değilse veya çok uykuluysa",
+     "Yarın",
+     "Ateşi çıkarsa"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "diarrhoea": "B2",
+   "fluids": "B2",
+   "main": "B1",
+   "hydrated": "?",
+   "sips": "?",
+   "nappy": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-060",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Hastane otoparkı",
+  "task": "Ne değişti?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Attention, visitors. From Monday, parking for patients and visitors will move to the new multi-storey car park on Elm Street."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The first thirty minutes are free. After that, it's two dollars an hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Blue badge holders can park free of charge in the spaces next to the main entrance."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yeni otopark nerede?",
+    "options": [
+     "Elm Street",
+     "Ana girişte",
+     "Hastanenin arkasında"
+    ]
+   },
+   {
+    "q": "Saatlik ücret?",
+    "options": [
+     "2 dolar",
+     "30 dolar",
+     "Ücretsiz"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "parking": "B1",
+   "multi-storey": "?",
+   "badge": "B2",
+   "holders": "B2",
+   "charge": "B1",
+   "main": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-061",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kolesterol",
+  "task": "Doktor ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your cholesterol is a bit high. Not dangerous yet, but we should keep an eye on it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Do I need tablets?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Not at this stage. I'd like you to try diet and exercise for three months first. Less red meat and cheese, more fish and oats."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And then?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then we'll test again and decide."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlaç gerekli mi?",
+    "options": [
+     "Şimdilik hayır",
+     "Evet",
+     "Hemen"
+    ]
+   },
+   {
+    "q": "Ne kadar süre diyet?",
+    "options": [
+     "Üç ay",
+     "Bir ay",
+     "Altı ay"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cholesterol": "?",
+   "tablets": "B1",
+   "oats": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-062",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kulak çınlaması",
+  "task": "Ne zaman başladı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've got a ringing in my ears. It started after a concert on Saturday."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Were you near the speakers?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Right in front of them, for about three hours."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It usually goes away in a few days. But if it lasts longer than a week, come back. And next time, wear earplugs."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman başlamış?",
+    "options": [
+     "Cumartesi konserden sonra",
+     "Bir hafta önce",
+     "Bugün"
+    ]
+   },
+   {
+    "q": "Ne kadar sürerse tekrar gelmeli?",
+    "options": [
+     "Bir haftadan fazla",
+     "İki gün",
+     "Bir ay"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "earplugs": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-063",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "story",
+  "title": "İlk maraton",
+  "task": "Ne öğrendi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I ran my first marathon last year. I'd trained for six months, and I felt ready."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "For the first thirty kilometres, I felt amazing. Then my legs just stopped working."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The last twelve kilometres took me almost two hours. I walked most of it."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Next time, I'm starting much slower. You pay for every minute you gain early on."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç ay antrenman yapmış?",
+    "options": [
+     "Altı",
+     "Üç",
+     "On iki"
+    ]
+   },
+   {
+    "q": "Son 12 km ne kadar sürdü?",
+    "options": [
+     "Yaklaşık iki saat",
+     "Bir saat",
+     "30 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "marathon": "B2",
+   "amazing": "B1",
+   "working": "B1",
+   "gain": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-064",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kontakt lens",
+  "task": "Göz doktoru neyi uyarıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can I sleep with my contact lenses in? Sometimes I'm too tired to take them out."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Please don't. It greatly increases the risk of eye infections."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Even for one night?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Even for one night. And never, ever rinse them with tap water."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Lensle uyumak?",
+    "options": [
+     "Yapılmamalı",
+     "Bir gece sorun değil",
+     "Serbest"
+    ]
+   },
+   {
+    "q": "Lensler neyle yıkanmamalı?",
+    "options": [
+     "Musluk suyu",
+     "Solüsyon",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lenses": "?",
+   "risk": "B1",
+   "infections": "B1",
+   "rinse": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-065",
+  "domain": "health",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayıt olmak yeni ülkede",
+  "task": "Ne yapması gerekiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've just moved here. How do I register with a doctor?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fill in this form, and we'll need proof of address, like a bank letter or a utility bill."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've only been here a week. I don't have any bills yet."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "A tenancy agreement is fine too."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne gerekli?",
+    "options": [
+     "Adres belgesi",
+     "Pasaport",
+     "İş sözleşmesi"
+    ]
+   },
+   {
+    "q": "Fatura yoksa ne kabul edilir?",
+    "options": [
+     "Kira sözleşmesi",
+     "Kimlik",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "register": "B1",
+   "proof": "B1",
+   "utility": "B2",
+   "tenancy": "?",
+   "agreement": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-066",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tanıya ikinci görüş",
+  "task": "Hasta neyi istiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I appreciate your explanation, but I'd like a second opinion before agreeing to surgery."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's completely reasonable. It's a big decision."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Will that delay things much?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "A few weeks, probably. Your condition isn't urgent, so a short delay won't cause any harm. I can refer you to a colleague at another hospital."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you. I feel better knowing I've checked."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hasta ne istiyor?",
+    "options": [
+     "İkinci görüş",
+     "Hemen ameliyat",
+     "İlaç"
+    ]
+   },
+   {
+    "q": "Doktorun tepkisi?",
+    "options": [
+     "Makul buluyor, sevk edecek",
+     "Karşı çıkıyor",
+     "Kızıyor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "surgery": "B1",
+   "completely": "B1",
+   "reasonable": "B1",
+   "decision": "B1",
+   "urgent": "B1",
+   "colleague": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-067",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Sağlık uygulaması",
+  "task": "Arkadaş neyi eleştiriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My fitness watch says I only got four hours of deep sleep, so I feel exhausted."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Did you feel exhausted before you looked at the watch?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hmm. Not really."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There's actually a name for that. People get anxious about sleep data and then sleep worse. Some sleep doctors tell patients to take the watch off."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neyi ima ediyor?",
+    "options": [
+     "Yorgunluk saati görünce başlamış",
+     "Saat bozuk",
+     "Daha çok uyumalı"
+    ]
+   },
+   {
+    "q": "Bazı doktorlar ne öneriyor?",
+    "options": [
+     "Saati çıkarmayı",
+     "Daha erken yatmayı",
+     "İlaç almayı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "fitness": "B1",
+   "exhausted": "B1",
+   "hmm": "?",
+   "data": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-068",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Klinikten ret",
+  "task": "Neden reddedildi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is the fertility clinic returning your call about the treatment funding."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Unfortunately, under the current guidelines, public funding is only available for patients under forty at the start of treatment. As you'll be forty-one next month, you wouldn't qualify."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Private treatment is still an option, and we'd be happy to talk you through the costs and success rates."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please call back when you're ready. There's no pressure."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden kamu fonu yok?",
+    "options": [
+     "40 yaş sınırını geçecek",
+     "Bekleme listesi",
+     "Belgeler eksik"
+    ]
+   },
+   {
+    "q": "Alternatif?",
+    "options": [
+     "Özel tedavi",
+     "Başka ülke",
+     "Bekleme"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "fertility": "?",
+   "clinic": "B1",
+   "treatment": "B1",
+   "funding": "B1",
+   "current": "B1",
+   "guidelines": "B2",
+   "available": "B1",
+   "qualify": "B1",
+   "option": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-069",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Ofis ve hareketsizlik",
+  "task": "Ne öneriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Apparently sitting for eight hours a day is as bad as smoking."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a bit of an exaggeration, but sitting all day is definitely not good."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So should we all get standing desks?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Standing all day isn't great either. The point is to move, change position, take short walks. Even walking meetings help."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neyi abartı buluyor?",
+    "options": [
+     "Oturmanın sigara kadar kötü olmasını",
+     "Ayakta masaları",
+     "Yürüyüş toplantılarını"
+    ]
+   },
+   {
+    "q": "Asıl mesaj?",
+    "options": [
+     "Hareket etmek ve pozisyon değiştirmek",
+     "Ayakta çalışmak",
+     "Spor salonu"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "exaggeration": "B2",
+   "definitely": "B1",
+   "standing": "C2"
+  }
+ },
+ {
+  "id": "LIS-HLT-070",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yanlış ilaç",
+  "task": "Ne fark ediliyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Excuse me, these tablets look different from the ones I normally get."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let me check your prescription. Oh, you're right. These are twenty milligrams, and you're on ten."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I could have taken double."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm very sorry. That was our error. I'll replace them now, and I'll report it so it doesn't happen again."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hata ne?",
+    "options": [
+     "Doz iki katı verilmiş",
+     "Yanlış ilaç",
+     "Süresi geçmiş"
+    ]
+   },
+   {
+    "q": "Eczacı ne yapacak?",
+    "options": [
+     "Değiştirip olayı raporlayacak",
+     "Özür dileyip bırakacak",
+     "Doktoru arayacak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "tablets": "B1",
+   "normally": "B1",
+   "prescription": "B1",
+   "milligrams": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-071",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Terapiye başlamak",
+  "task": "Neden tereddütlü?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "My doctor suggested I talk to a therapist, but I don't know. I'm not crazy."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Nobody said you were. Going to therapy is like going to a physio for your mind."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "But what would I even talk about?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Whatever's been making you feel this way. The first session is usually just getting to know each other."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden tereddütlü?",
+    "options": [
+     "Deli olmadığını düşünüyor",
+     "Pahalı",
+     "Zaman yok"
+    ]
+   },
+   {
+    "q": "B terapiyi neye benzetiyor?",
+    "options": [
+     "Zihin için fizyoterapi",
+     "Tatil",
+     "Doktor kontrolü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "therapist": "B2",
+   "therapy": "B2",
+   "physio": "?",
+   "session": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-072",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Salgın uyarısı",
+  "task": "Halka ne öneriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Health officials are reporting a sharp rise in cases of norovirus, the winter vomiting bug, across the region."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hospitals are asking anyone with symptoms not to visit patients until forty-eight hours after their symptoms have stopped."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Alcohol hand gels don't kill this virus, so washing hands with soap and water is essential."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne artıyor?",
+    "options": [
+     "Norovirüs vakaları",
+     "Grip",
+     "Kızamık"
+    ]
+   },
+   {
+    "q": "Ne zamana kadar hastane ziyareti yok?",
+    "options": [
+     "Belirtiler bittikten 48 saat sonrasına kadar",
+     "Bir hafta",
+     "İyileşene kadar"
+    ]
+   },
+   {
+    "q": "Neden sabun önemli?",
+    "options": [
+     "Alkollü jel bu virüsü öldürmüyor",
+     "Daha ucuz",
+     "Daha hızlı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "sharp": "B1",
+   "rise": "B1",
+   "norovirus": "?",
+   "vomiting": "B2",
+   "region": "B1",
+   "symptoms": "B1",
+   "alcohol": "B1",
+   "gels": "?",
+   "virus": "B1",
+   "essential": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-073",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kronik ağrı",
+  "task": "Doktor neyi açıklıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The scans don't show anything wrong, but the pain is real. I'm not imagining it."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I absolutely believe you. Chronic pain is complicated. Sometimes the nervous system keeps sending pain signals even after the original injury has healed."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So what can I do?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "A combination usually works best: gentle exercise, a pain management programme, and sometimes medication that calms the nerves."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Taramalar ne gösteriyor?",
+    "options": [
+     "Hiçbir sorun",
+     "Kırık",
+     "İltihap"
+    ]
+   },
+   {
+    "q": "Doktorun açıklaması?",
+    "options": [
+     "Sinir sistemi ağrı sinyali göndermeye devam ediyor",
+     "Hasta hayal ediyor",
+     "Yeni sakatlık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "scans": "B1",
+   "pain": "B1",
+   "absolutely": "B1",
+   "complicated": "B1",
+   "signals": "B1",
+   "injury": "B1",
+   "healed": "B1",
+   "combination": "B1",
+   "management": "B1",
+   "sometimes": "B1",
+   "medication": "B2",
+   "calms": "B1",
+   "nerves": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-074",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Diş tedavisi maliyeti",
+  "task": "Hasta ne seçiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The tooth can be saved with a root canal and a crown, which would be around eight hundred pounds altogether."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And the alternative?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We take it out. That's ninety pounds. But it leaves a gap, and the teeth around it can move over time."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Eight hundred is a lot right now. Can I pay in instalments?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, we offer twelve months interest-free."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kanal tedavisi ve kron?",
+    "options": [
+     "Yaklaşık 800 sterlin",
+     "90 sterlin",
+     "1.200 sterlin"
+    ]
+   },
+   {
+    "q": "Çekimin dezavantajı?",
+    "options": [
+     "Boşluk kalır, dişler kayabilir",
+     "Acı verir",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "Ödeme seçeneği?",
+    "options": [
+     "12 ay faizsiz taksit",
+     "Sigorta",
+     "Peşin indirim"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "canal": "B1",
+   "pounds": "B1",
+   "altogether": "B1",
+   "alternative": "B1",
+   "gap": "B1",
+   "instalments": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-075",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Hastane bekleme süreleri",
+  "task": "Hangi çözüm öneriliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Emergency waiting times are now averaging five hours. We need to do something before winter."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thirty percent of the patients we see could be treated at an urgent care clinic or by a pharmacist."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So we redirect them?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Better signage, a nurse at the door to assess people on arrival, and a direct line to the urgent care centre next door."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ortalama bekleme süresi?",
+    "options": [
+     "5 saat",
+     "3 saat",
+     "30 dakika"
+    ]
+   },
+   {
+    "q": "Hastaların yüzde kaçı başka yerde tedavi edilebilir?",
+    "options": [
+     "Yüzde 30",
+     "Yüzde 50",
+     "Yüzde 13"
+    ]
+   },
+   {
+    "q": "Önerilerden biri?",
+    "options": [
+     "Girişte değerlendirme yapan hemşire",
+     "Daha çok doktor",
+     "Yeni hastane"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "times": "B2",
+   "percent": "B1",
+   "treated": "B1",
+   "urgent": "B1",
+   "clinic": "B1",
+   "pharmacist": "B2",
+   "redirect": "?",
+   "signage": "?",
+   "assess": "B2",
+   "arrival": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-076",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Antibiyotik isteyen hasta",
+  "task": "Doktor neden vermiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I really need antibiotics. I've got a big presentation on Friday."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I understand, but this is a viral infection. Antibiotics won't make any difference, and they can cause side effects."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Last time a doctor gave me some and I got better."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You probably would have got better anyway. Viral infections clear up on their own, usually in about a week."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hasta neden antibiyotik istiyor?",
+    "options": [
+     "Cuma sunumu var",
+     "Ateşi yüksek",
+     "Alışkanlık"
+    ]
+   },
+   {
+    "q": "Doktor neden vermiyor?",
+    "options": [
+     "Enfeksiyon viral",
+     "Stok yok",
+     "Alerjisi var"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "antibiotics": "?",
+   "presentation": "B1",
+   "viral": "?",
+   "infection": "B1",
+   "infections": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-077",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yaşlı ebeveyn bakımı",
+  "task": "Kardeşler neyi tartışıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Mom fell again last night. That's the third time this month."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I know. I think it's time we talked about a care home."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "She'd hate that. She's lived in that house for forty years."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then what? Neither of us can be there every day."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What about a carer who comes in twice a day, and one of those alarm pendants she can press if she falls?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. Let's try that for a couple of months and see."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bu ay kaçıncı düşme?",
+    "options": [
+     "Üçüncü",
+     "İkinci",
+     "Dördüncü"
+    ]
+   },
+   {
+    "q": "Uzlaşma?",
+    "options": [
+     "Günde iki kez bakıcı ve alarm kolyesi",
+     "Bakımevi",
+     "Yanlarına taşınmak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "pendants": "?",
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-078",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Spor salonu sözleşmesi iptali",
+  "task": "Ne oluyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd like to cancel my membership. I've broken my leg and I won't be able to use the gym for months."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry to hear that. Normally there's a three-month notice period, but with a medical certificate, we can freeze it instead."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Freeze it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, you don't pay anything while it's frozen, and you can restart when you're ready."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iptal etmek istiyor?",
+    "options": [
+     "Bacağını kırmış",
+     "Taşınıyor",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "Önerilen?",
+    "options": [
+     "Doktor raporuyla üyeliği dondurmak",
+     "İndirim",
+     "Online ders"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cancel": "B1",
+   "membership": "B1",
+   "able": "B1",
+   "gym": "B1",
+   "certificate": "B2",
+   "frozen": "B1",
+   "restart": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-079",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Bekleme odasında iki kişi",
+  "task": "Hangi sistem eleştiriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I rang at eight o'clock on the dot, and I was forty-third in the queue."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's nothing. Last week I was on hold for an hour and by the time I got through, all the appointments had gone."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's ridiculous. You have to be ill enough to need a doctor but well enough to spend an hour on the phone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaçıncı sıradaymış?",
+    "options": [
+     "43",
+     "34",
+     "13"
+    ]
+   },
+   {
+    "q": "A'nın ironik yorumu?",
+    "options": [
+     "Doktora ihtiyaç duyacak kadar hasta, bir saat telefonda bekleyecek kadar sağlıklı olmak",
+     "Doktorlar tembel",
+     "Telefon bozuk"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "rang": "?",
+   "dot": "B1",
+   "queue": "B1",
+   "ridiculous": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-080",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gebelik kontrolü",
+  "task": "Doktor ne söylüyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Everything looks good. The baby's growing well, and the heartbeat is strong."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's such a relief. And the blood pressure?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Slightly higher than last time, so I'd like to see you again in two weeks rather than four. It's just a precaution."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Should I be worried?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Not at this point. But if you get bad headaches or blurred vision, call us straight away."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iki hafta sonra?",
+    "options": [
+     "Tansiyon biraz yüksek",
+     "Bebek küçük",
+     "Kalp atışı zayıf"
+    ]
+   },
+   {
+    "q": "Hangi belirtide aramalı?",
+    "options": [
+     "Şiddetli baş ağrısı veya bulanık görme",
+     "Mide bulantısı",
+     "Yorgunluk"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "growing": "B2",
+   "heartbeat": "?",
+   "relief": "B2",
+   "slightly": "B1",
+   "precaution": "?",
+   "blurred": "B2",
+   "vision": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-081",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ofis sağlık programı",
+  "task": "Çalışan neden şüpheli?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Have you signed up for the company wellness programme? You get a discount on insurance if you hit ten thousand steps a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I haven't. I'm not sure I want my employer knowing how much I walk, or sleep."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They say the data's anonymous."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "They say that. I'd rather pay a bit more and keep my health data to myself."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Program neyi ödüllendiriyor?",
+    "options": [
+     "Günde 10.000 adımı",
+     "Spor salonuna gitmeyi",
+     "Kilo vermeyi"
+    ]
+   },
+   {
+    "q": "B neden katılmıyor?",
+    "options": [
+     "Sağlık verisini işverenle paylaşmak istemiyor",
+     "Pahalı",
+     "Zamanı yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "wellness": "?",
+   "discount": "B1",
+   "insurance": "B1",
+   "employer": "B2",
+   "data": "B2",
+   "anonymous": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-082",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Ruh sağlığı destek hattı",
+  "task": "Acil durumda ne yapılmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You've reached the Mind Health support line. Calls are free and confidential."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you or someone else is in immediate danger, please hang up and call triple zero."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "To speak with a counsellor now, stay on the line. Average waiting time is currently about four minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "To book a follow-up appointment, press one. For information for family and friends, press two."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Acil tehlikede?",
+    "options": [
+     "Kapatıp 000'ı aramak",
+     "Hatta kalmak",
+     "1'e basmak"
+    ]
+   },
+   {
+    "q": "Bekleme süresi?",
+    "options": [
+     "Yaklaşık 4 dakika",
+     "14 dakika",
+     "40 dakika"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "confidential": "?",
+   "immediate": "B1",
+   "hang": "B1",
+   "triple": "?",
+   "zero": "?",
+   "counsellor": "?",
+   "currently": "B1",
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-083",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Kalp krizi belirtileri",
+  "task": "Ne öğrendi?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My mum thought she had indigestion. A pain in her jaw and her arm, feeling sick, very tired."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "She waited all evening for it to pass. Luckily my sister came round and called an ambulance."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It was a heart attack. The doctors said women's symptoms are often different from the classic chest pain, so people ignore them."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "She's fine now, but I think about how close it was."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Annesi ne sanmış?",
+    "options": [
+     "Hazımsızlık",
+     "Grip",
+     "Yorgunluk"
+    ]
+   },
+   {
+    "q": "Doktorların söylediği?",
+    "options": [
+     "Kadınlarda belirtiler genelde farklı",
+     "Herkes aynı",
+     "Göğüs ağrısı şart"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "indigestion": "?",
+   "pain": "B1",
+   "jaw": "B2",
+   "ambulance": "B1",
+   "symptoms": "B1",
+   "ignore": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-084",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ağız sağlığı ve şeker",
+  "task": "Diş hekimi neyi fark ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You've got three new cavities since last year. Has anything changed in your diet?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Not really. Oh, I've started drinking those energy drinks at work."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How many?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Two, maybe three a day."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That would explain it. It's not just the sugar, it's the acid. If you can't stop, at least drink them with a straw and rinse with water afterwards."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yeni çürük?",
+    "options": [
+     "Üç",
+     "İki",
+     "Dört"
+    ]
+   },
+   {
+    "q": "Sebep?",
+    "options": [
+     "Enerji içecekleri",
+     "Tatlılar",
+     "Kahve"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "cavities": "C1",
+   "energy": "B2",
+   "acid": "B2",
+   "straw": "B1",
+   "rinse": "?",
+   "afterwards": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-085",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Sağlıkta yapay zekâ",
+  "task": "Konuşmacılar neyi tartışıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There are studies showing AI reading mammograms as accurately as experienced radiologists. Sometimes more accurately."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "In trials, yes. In a real hospital, with different machines, different populations, the performance often drops."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Granted, but even as a second reader, it could catch cancers that would otherwise be missed."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much. It becomes the first reader in practice, even if not on paper."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çalışmalar ne gösteriyor?",
+    "options": [
+     "Yapay zekâ radyologlar kadar doğru okuyabiliyor",
+     "Yapay zekâ hatalı",
+     "Radyolog gereksiz"
+    ]
+   },
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "İnsan okuyucunun sisteme fazla güvenmesi",
+     "Maliyet",
+     "Gizlilik"
+    ]
+   },
+   {
+    "q": "\"On paper\" ifadesi neyi anlatıyor?",
+    "options": [
+     "Resmî olarak öyle olmasa da pratikte",
+     "Kâğıt raporlar",
+     "Yasa"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "mammograms": "?",
+   "accurately": "B1",
+   "experienced": "B1",
+   "radiologists": "?",
+   "trials": "B2",
+   "granted": "B1",
+   "cancers": "B1",
+   "otherwise": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-086",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Kötü haber vermek",
+  "task": "Doktor nasıl yaklaşıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Before we look at the results, can I ask what you're expecting to hear?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Honestly? I've been reading online. I'm expecting the worst."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I understand. The results do show a tumour, but it's small, and it's been caught early."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "So it's cancer."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes. But I want to be clear about what \"early\" means here. With treatment, the outlook is very good. We'll go through all the options together, at your pace."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Doktor neden önce soru soruyor?",
+    "options": [
+     "Hastanın beklentisini anlamak için",
+     "Zaman kazanmak",
+     "Kural"
+    ]
+   },
+   {
+    "q": "Haberin olumlu yanı?",
+    "options": [
+     "Erken yakalanmış, tedaviyle iyi",
+     "Tümör yok",
+     "Ameliyat gerekmez"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "honestly": "B1",
+   "tumour": "B2",
+   "cancer": "B1",
+   "means": "B2",
+   "treatment": "B1",
+   "outlook": "B2",
+   "options": "B1",
+   "pace": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-087",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Klinik araştırma daveti",
+  "task": "Mesajın amacı ve şartları ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is Dr Morgan from the university's research unit. Your GP passed on your details, with your consent, regarding our study on a new asthma inhaler."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The study runs for twelve weeks and involves four visits to the clinic. Travel expenses are covered, and there's a small payment for your time."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I should stress that participation is entirely voluntary, and you can withdraw at any point without it affecting your usual care."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you're interested, I'd be happy to send you the full information sheet before you decide anything."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çalışma ne hakkında?",
+    "options": [
+     "Yeni astım inhaleri",
+     "Alerji ilacı",
+     "Uyku"
+    ]
+   },
+   {
+    "q": "Kaç ziyaret?",
+    "options": [
+     "Dört",
+     "On iki",
+     "İki"
+    ]
+   },
+   {
+    "q": "Vurgulanan?",
+    "options": [
+     "Katılım tamamen gönüllü, istediği zaman çekilebilir",
+     "Ücret yüksek",
+     "Zorunlu"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "consent": "B2",
+   "regarding": "B1",
+   "asthma": "?",
+   "inhaler": "B1",
+   "involves": "B1",
+   "clinic": "B1",
+   "expenses": "B1",
+   "payment": "B2",
+   "stress": "B1",
+   "participation": "B2",
+   "entirely": "B1",
+   "voluntary": "C1",
+   "withdraw": "B2",
+   "affecting": "B1",
+   "sheet": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-088",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Şeker vergisi",
+  "task": "Hangi argümanlar karşılaşıyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The sugar tax worked better than critics predicted. Manufacturers reformulated their drinks to avoid it."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Which is a success of a kind. But obesity rates haven't exactly fallen off a cliff."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That was never going to happen from one policy. It's one lever among many."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Fine, but it's regressive. Poorer households spend a bigger share of their income on these products."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Which is also where the health benefits are greatest. The regressive argument cuts both ways."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Vergi nasıl etki etti?",
+    "options": [
+     "Üreticiler içecekleri yeniden formüle etti",
+     "Satışlar sıfırlandı",
+     "Fiyatlar düştü"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Yoksul haneleri daha çok etkiliyor",
+     "Etkisiz",
+     "Pahalı"
+    ]
+   },
+   {
+    "q": "A'nın karşılığı?",
+    "options": [
+     "Sağlık faydası da en çok orada",
+     "Vergi düşük",
+     "Yoksullar etkilenmez"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "tax": "B1",
+   "critics": "B1",
+   "reformulated": "?",
+   "obesity": "?",
+   "fallen": "B1",
+   "cliff": "B1",
+   "policy": "B1",
+   "lever": "?",
+   "regressive": "?",
+   "households": "B1",
+   "bigger": "?",
+   "income": "B1",
+   "benefits": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-089",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Hastane etik kurulu",
+  "task": "Hangi ikilem tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The family is asking us to continue treatment. Clinically, the team's view is that it's no longer in the patient's interest."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Has the patient expressed any wishes previously? An advance directive, anything written?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Nothing formal. But her GP recalls a conversation where she said she wouldn't want to be kept alive on machines."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Recollection of a conversation isn't the same as a directive, but it's not nothing. I'd suggest we bring the family and the GP together before any decision."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Aile ne istiyor?",
+    "options": [
+     "Tedaviye devam",
+     "Tedavinin durması",
+     "Taburcu"
+    ]
+   },
+   {
+    "q": "Hastanın isteği nasıl biliniyor?",
+    "options": [
+     "Aile hekiminin hatırladığı bir konuşma",
+     "Yazılı vasiyet",
+     "Hiç bilinmiyor"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Aile ve aile hekimini bir araya getirmek",
+     "Hemen karar",
+     "Mahkemeye gitmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "treatment": "B1",
+   "previously": "B2",
+   "advance": "B1",
+   "directive": "?",
+   "formal": "B1",
+   "recalls": "B1",
+   "recollection": "B2",
+   "decision": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-090",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Hemşirenin gözlemi",
+  "task": "Anlatıcı ne öğrendi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Early in my nursing career, I looked after a man who refused every meal for three days. The notes said \"non-compliant\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "On the fourth day, I sat down and just asked him why. He told me he couldn't open the packets. His hands shook too much, and he was too embarrassed to say."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Three days of \"non-compliance\" was really three days of nobody asking."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've never written that word in a patient's notes since."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Notlarda ne yazıyordu?",
+    "options": [
+     "Uyumsuz",
+     "Hasta",
+     "Tehlikeli"
+    ]
+   },
+   {
+    "q": "Asıl sebep?",
+    "options": [
+     "Elleri titrediği için paketleri açamıyordu",
+     "Yemeği sevmiyordu",
+     "Aç değildi"
+    ]
+   },
+   {
+    "q": "Ders?",
+    "options": [
+     "Etiket koymadan önce sormak",
+     "Kurallara uymak",
+     "Hızlı çalışmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "career": "B1",
+   "refused": "B1",
+   "non-compliant": "?",
+   "fourth": "?",
+   "packets": "B2",
+   "shook": "?",
+   "embarrassed": "B1",
+   "non-compliance": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-091",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Aşı tereddüdü",
+  "task": "Doktor nasıl konuşuyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've read that the vaccine was developed too quickly to be safe."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's a concern I hear a lot, and it's reasonable to ask. Can I explain why it was fast?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Go on."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The research behind it had been going on for over a decade. What sped things up was funding and running trial phases in parallel rather than one after the other. The safety steps weren't skipped. They overlapped."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I didn't know that."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And of course, it's your decision. I just want it to be an informed one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hastanın endişesi?",
+    "options": [
+     "Aşı çok hızlı geliştirildi",
+     "Yan etkiler",
+     "Fiyat"
+    ]
+   },
+   {
+    "q": "Doktorun açıklaması?",
+    "options": [
+     "Aşamalar atlanmadı, paralel yürütüldü",
+     "Araştırma yeni",
+     "Risk yok"
+    ]
+   },
+   {
+    "q": "Doktorun tavrı?",
+    "options": [
+     "Saygılı, kararı hastaya bırakıyor",
+     "Baskıcı",
+     "Kayıtsız"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "vaccine": "B2",
+   "reasonable": "B1",
+   "decade": "B2",
+   "sped": "?",
+   "funding": "B1",
+   "trial": "B2",
+   "phases": "B2",
+   "parallel": "?",
+   "safety": "B1",
+   "skipped": "B2",
+   "overlapped": "B2",
+   "decision": "B1",
+   "informed": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-092",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Uzun ömür ve kalite",
+  "task": "Ana tartışma ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We obsess over life expectancy, but the more interesting number is healthy life expectancy. In some regions, the gap is nearly twenty years."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Twenty years living with illness or disability?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "On average. And the gap is much wider in poorer areas. People there don't just die sooner, they're ill for longer before they do."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So the focus on lifespan hides the real inequality."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Exactly. Adding years is easy to measure. Adding good years is harder, and much more important."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi sayı daha ilginç?",
+    "options": [
+     "Sağlıklı yaşam beklentisi",
+     "Ortalama yaşam süresi",
+     "Doğum oranı"
+    ]
+   },
+   {
+    "q": "Fark ne kadar?",
+    "options": [
+     "Yaklaşık 20 yıl",
+     "10 yıl",
+     "5 yıl"
+    ]
+   },
+   {
+    "q": "Yoksul bölgelerde?",
+    "options": [
+     "Hem daha erken ölüyor hem daha uzun hasta kalıyorlar",
+     "Daha uzun yaşıyorlar",
+     "Fark yok"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "obsess": "B2",
+   "expectancy": "?",
+   "regions": "B1",
+   "gap": "B1",
+   "illness": "B1",
+   "disability": "B1",
+   "lifespan": "?",
+   "inequality": "?",
+   "measure": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-093",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Hastaneden taburcu tartışması",
+  "task": "Hasta yakını neyi itiraz ediyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You want to discharge my father tomorrow, but he can barely walk to the bathroom."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Medically, he's stable, and staying in hospital longer carries its own risks. Infections, losing muscle strength."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I understand that. But who's going to help him at home? I work full-time, and he lives alone."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a fair concern, and it's not one we should dismiss. Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yakının endişesi?",
+    "options": [
+     "Evde ona kimse bakamayacak",
+     "Ameliyat",
+     "Para"
+    ]
+   },
+   {
+    "q": "Hastanede uzun kalmanın riski?",
+    "options": [
+     "Enfeksiyon ve kas kaybı",
+     "Maliyet",
+     "Yer yok"
+    ]
+   },
+   {
+    "q": "Doktorun kararı?",
+    "options": [
+     "Bakım planı olmadan taburcu etmemek",
+     "Yarın taburcu",
+     "Bir hafta tutmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "discharge": "B2",
+   "barely": "B1",
+   "stable": "B1",
+   "risks": "B1",
+   "muscle": "B1",
+   "dismiss": "B2",
+   "occupational": "C1",
+   "therapist": "B2",
+   "assess": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-094",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Ruh sağlığı hizmetleri bütçesi",
+  "task": "Hangi öncelik tartışılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We've got funding for either more crisis beds or an expansion of the early intervention team. Not both."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Crisis beds are where the pressure is most visible. People are waiting days in emergency rooms."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Visible, yes. But early intervention reduces the number of people who reach crisis in the first place. It's the upstream fix."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Which pays off in three to five years. People in the ER need help now."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then maybe a phased approach: a smaller number of beds now, and ring-fenced funding for early intervention from next year."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seçenekler neler?",
+    "options": [
+     "Kriz yatağı veya erken müdahale ekibi",
+     "Yeni hastane veya personel",
+     "İlaç veya terapi"
+    ]
+   },
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Erken müdahale krize gelenlerin sayısını azaltır",
+     "Yataklar ucuz",
+     "Acil boş"
+    ]
+   },
+   {
+    "q": "Uzlaşma?",
+    "options": [
+     "Şimdi az yatak, gelecek yıl erken müdahaleye ayrılmış fon",
+     "Sadece yatak",
+     "Sadece ekip"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "funding": "B1",
+   "crisis": "B1",
+   "expansion": "B2",
+   "intervention": "?",
+   "visible": "B1",
+   "reduces": "B1",
+   "upstream": "?",
+   "phased": "B2",
+   "approach": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-095",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Sosyal reçete",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Some GPs are now prescribing things like gardening clubs or choir instead of, or alongside, medication."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "For loneliness, I can see it. Medicine can't fix being isolated."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The early results are promising. Fewer GP visits, better wellbeing scores."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "My only question is whether the community groups get any funding. You can't just send people to volunteers and expect them to cope."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Doktorlar ne reçete ediyor?",
+    "options": [
+     "Bahçecilik kulübü, koro gibi etkinlikler",
+     "Daha çok ilaç",
+     "Tatil"
+    ]
+   },
+   {
+    "q": "B'nin sorusu?",
+    "options": [
+     "Topluluk gruplarına fon veriliyor mu",
+     "Etkili mi",
+     "Kimler katılıyor"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "prescribing": "B2",
+   "gardening": "B1",
+   "choir": "B1",
+   "alongside": "B2",
+   "medication": "B2",
+   "loneliness": "B2",
+   "isolated": "C1",
+   "wellbeing": "?",
+   "scores": "B1",
+   "whether": "B1",
+   "community": "B2",
+   "funding": "B1",
+   "volunteers": "B1",
+   "cope": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-096",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Tıp öğrencisine geri bildirim",
+  "task": "Eğitmen neyi düzeltiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your clinical knowledge was excellent. You asked all the right questions."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thank you. Was there anything I could improve?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You interrupted her about four times in the first two minutes. She was getting to the important part, and you moved her on."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I was worried about time."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know. But patients often tell you the real reason for their visit at the very end, if you let them. \"Oh, and one more thing\" is where diagnoses hide."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Eğitmen neyi övüyor?",
+    "options": [
+     "Klinik bilgisini",
+     "Hızını",
+     "El yazısını"
+    ]
+   },
+   {
+    "q": "Neyi eleştiriyor?",
+    "options": [
+     "Hastanın sözünü kesmesini",
+     "Bilgi eksikliğini",
+     "Geç kalmasını"
+    ]
+   },
+   {
+    "q": "\"Oh, and one more thing\" neden önemli?",
+    "options": [
+     "Hastalar asıl sebebi sonda söyleyebilir",
+     "Kibar bir ifade",
+     "Zaman kazandırır"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "clinical": "C1",
+   "interrupted": "B1",
+   "times": "B2",
+   "diagnoses": "?"
+  }
+ },
+ {
+  "id": "LIS-HLT-097",
+  "domain": "health",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Sağlık müfettişinden",
+  "task": "Mesaj ne bildiriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good morning, this is Helen Price from the care quality inspectorate, following up on our visit to your nursing home last week."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Overall, the inspection was positive, and staff were consistently described by residents as kind and attentive."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There is, however, one area of concern around medication records, where we found gaps on several occasions. We'll need to see an action plan within twenty-eight days."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd be happy to discuss this before the report is published."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Genel sonuç?",
+    "options": [
+     "Olumlu",
+     "Olumsuz",
+     "Belirsiz"
+    ]
+   },
+   {
+    "q": "Endişe nerede?",
+    "options": [
+     "İlaç kayıtları",
+     "Temizlik",
+     "Personel sayısı"
+    ]
+   },
+   {
+    "q": "Eylem planı ne zamana kadar?",
+    "options": [
+     "28 gün",
+     "14 gün",
+     "Bir hafta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "inspectorate": "?",
+   "overall": "B2",
+   "inspection": "B1",
+   "positive": "B1",
+   "consistently": "B2",
+   "residents": "B1",
+   "attentive": "B2",
+   "medication": "B2",
+   "gaps": "B1",
+   "occasions": "B1"
+  }
+ },
+ {
+  "id": "LIS-HLT-098",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gece vardiyası ve sağlık",
+  "task": "Doktor ne öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I work night shifts at the airport, and I just can't sleep during the day."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "How long have you been doing nights?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "About eight months. I'm sleeping maybe four hours, in bits."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Blackout curtains help more than people think. And try to keep the same sleep time even on your days off. Switching back and forth is what really disrupts your body clock."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır gece çalışıyor?",
+    "options": [
+     "Yaklaşık 8 ay",
+     "4 ay",
+     "8 yıl"
+    ]
+   },
+   {
+    "q": "En çok ne bozuyor?",
+    "options": [
+     "İzin günlerinde düzeni değiştirmek",
+     "Kahve",
+     "Gürültü"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "shifts": "B1",
+   "blackout": "?",
+   "curtains": "B1",
+   "forth": "B1",
+   "disrupts": "B2"
+  }
+ },
+ {
+  "id": "LIS-HLT-099",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "instructions",
+  "title": "Kalp masajı eğitimi",
+  "task": "Nasıl yapılır?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If someone collapses and isn't breathing normally, call for an ambulance first, or get someone else to call."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Place the heel of your hand in the centre of their chest, put your other hand on top, and lock your elbows."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Push down hard, about five centimetres, at a rate of a hundred to a hundred and twenty times a minute."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Don't stop until help arrives or the person starts breathing. It's exhausting, so swap with someone every two minutes if you can."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk ne yapılmalı?",
+    "options": [
+     "Ambulans çağırmak",
+     "Kalp masajı",
+     "Su vermek"
+    ]
+   },
+   {
+    "q": "Dakikada kaç bası?",
+    "options": [
+     "100–120",
+     "50–60",
+     "200"
+    ]
+   },
+   {
+    "q": "Neden iki dakikada bir değişmeli?",
+    "options": [
+     "Çok yorucu",
+     "Kural",
+     "Hasta için"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "collapses": "B1",
+   "breathing": "B1",
+   "normally": "B1",
+   "ambulance": "B1",
+   "heel": "B1",
+   "elbows": "B1",
+   "times": "B2",
+   "exhausting": "B2",
+   "swap": "C1"
+  }
+ },
+ {
+  "id": "LIS-HLT-100",
+  "domain": "health",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Ücretsiz sağlık hizmeti",
+  "task": "Konuşmacılar neyi karşılaştırıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When I lived in the States, I got a bill for three thousand dollars after a night in the ER. And I had insurance."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That would never happen at home. Then again, we wait months for some operations."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So which is worse? Paying a fortune, or waiting?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Depends what's wrong with you, I suppose. If it's urgent, both systems are actually quite fast."
+   }
+  ],
+  "questions": [
+   {
+    "q": "ABD'de fatura ne kadarmış?",
+    "options": [
+     "3.000 dolar",
+     "300 dolar",
+     "30.000 dolar"
+    ]
+   },
+   {
+    "q": "B'nin sistemindeki sorun?",
+    "options": [
+     "Bazı ameliyatlar için aylarca bekleme",
+     "Pahalı",
+     "Doktor yok"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "insurance": "B1",
+   "operations": "B1",
+   "suppose": "B1",
+   "urgent": "B1"
+  }
  }
 ]
