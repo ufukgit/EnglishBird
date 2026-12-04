@@ -24,7 +24,7 @@ Zamanlanmış görev bu dosyayı izler. Kullanıcıya soru sorulmaz; her çalı�
 | `src/listening.11.txt` | services | ✅ |
 | `src/listening.12.txt` | work | ✅ |
 | `src/listening.13.txt` | social | ✅ |
-| `src/listening.14.txt` | phone | ⏳ |
+| `src/listening.14.txt` | phone | ✅ |
 | `src/listening.15.txt` | conflict | ⏳ |
 | `src/listening.16.txt` | opinion | ⏳ |
 

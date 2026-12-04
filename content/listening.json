@@ -54953,5 +54953,5189 @@
    "worth": "B1",
    "praise": "B1"
   }
+ },
+ {
+  "id": "LIS-PHN-010",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Kuzenden mesaj",
+  "task": "Ne zaman geliyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, it's Sophie. I'm coming to your city on Friday!"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My train arrives at six o'clock."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can you meet me at the station? Call me back. Bye!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi gün geliyor?",
+    "options": [
+     "Cuma",
+     "Perşembe",
+     "Cumartesi"
+    ]
+   },
+   {
+    "q": "Tren saat kaçta?",
+    "options": [
+     "6",
+     "7",
+     "5"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-011",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Pizza siparişi",
+  "task": "Ne sipariş ediyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, Tony's Pizza."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Hi. Can I have a large cheese pizza, please?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Sure. Anything to drink?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Two colas, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's eighteen dollars. Twenty minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sipariş ediyor?",
+    "options": [
+     "Büyük peynirli pizza",
+     "Küçük pizza",
+     "Makarna"
+    ]
+   },
+   {
+    "q": "Ne kadar?",
+    "options": [
+     "18 dolar",
+     "80 dolar",
+     "28 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-012",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Arkadaşı aramak",
+  "task": "Ne yapıyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi Mike! What are you doing?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm cooking dinner. Can I call you back?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Sure. In ten minutes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. Talk soon!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mike ne yapıyor?",
+    "options": [
+     "Yemek pişiriyor",
+     "Uyuyor",
+     "Çalışıyor"
+    ]
+   },
+   {
+    "q": "Ne zaman arayacak?",
+    "options": [
+     "10 dakika sonra",
+     "1 saat sonra",
+     "Yarın"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-013",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Taksi çağırmak",
+  "task": "Taksi nereye gelecek?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "City Taxis, good morning."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Hello. I need a taxi to the airport, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What's your address?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Twenty-five Park Road."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay. The taxi will be there in fifteen minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gidiyor?",
+    "options": [
+     "Havalimanına",
+     "İstasyona",
+     "Otele"
+    ]
+   },
+   {
+    "q": "Adres?",
+    "options": [
+     "Park Road 25",
+     "Park Road 35",
+     "Park Road 52"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-014",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Okuldan arama",
+  "task": "Ne olmuş?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Greenfield School."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your son, Emre, has a headache. He is in the school office."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please call us back on zero-one-two-three, four-five-six-seven-eight-nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kim hasta?",
+    "options": [
+     "Emre",
+     "Kızı",
+     "Öğretmen"
+    ]
+   },
+   {
+    "q": "Neresi ağrıyor?",
+    "options": [
+     "Başı",
+     "Karnı",
+     "Dişi"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "zero-one-two-three": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-015",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kim arıyor?",
+  "task": "Kim kiminle konuşmak istiyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Hi, is Anna there?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No, sorry, she's at work. Who's calling?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It's Tom, her friend. I'll call later."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Anna nerede?",
+    "options": [
+     "İşte",
+     "Evde",
+     "Okulda"
+    ]
+   },
+   {
+    "q": "Arayan kim?",
+    "options": [
+     "Tom",
+     "Tim",
+     "Anna"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-016",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Restoran rezervasyonu",
+  "task": "Kaç kişi, ne zaman?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, Harbour Grill."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Hi. Can I book a table for four people, please?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "For when?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Saturday at seven thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No problem. What's your name?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kişi?",
+    "options": [
+     "4",
+     "2",
+     "6"
+    ]
+   },
+   {
+    "q": "Saat kaçta?",
+    "options": [
+     "7.30",
+     "7.00",
+     "8.30"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-017",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Kargo mesajı",
+  "task": "Paket nerede?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is QuickPost delivery."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We have a parcel for you. You were not at home."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Your parcel is at the post office on King Street. Bye."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden teslim edilmemiş?",
+    "options": [
+     "Evde yokmuş",
+     "Adres yanlış",
+     "Paket bozuk"
+    ]
+   },
+   {
+    "q": "Paket nerede?",
+    "options": [
+     "King Street postanesi",
+     "Komşuda",
+     "Kapıda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "delivery": "B1",
+   "parcel": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-018",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Telefon şarjı",
+  "task": "Sorun ne?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's me. My phone battery is very low."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. Where are you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm at the bus stop. I'm home at nine."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay, see you at nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Telefon şarjı az",
+     "Otobüs gelmedi",
+     "Kaybolmuş"
+    ]
+   },
+   {
+    "q": "Eve ne zaman?",
+    "options": [
+     "9",
+     "5",
+     "10"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-019",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Doğum günü araması",
+  "task": "Ne kutluyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Happy birthday, Grandma!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, thank you, darling! How are you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm fine. Are you having a nice day?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, lovely. Your uncle is here with a big cake."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimi arıyor?",
+    "options": [
+     "Büyükannesini",
+     "Annesini",
+     "Teyzesini"
+    ]
+   },
+   {
+    "q": "Kim orada?",
+    "options": [
+     "Amcası/dayısı",
+     "Annesi",
+     "Kimse"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "darling": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-020",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kayıp telefon",
+  "task": "Telefon nerede?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "cafe",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello? Who is this?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Hi! This is my phone. I left it on the table."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh! I'm at Blue Café, near the window."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thank you! I'm coming now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Telefon nerede?",
+    "options": [
+     "Kafede, pencere yanında",
+     "Otobüste",
+     "Evde"
+    ]
+   },
+   {
+    "q": "Kafenin adı?",
+    "options": [
+     "Blue Café",
+     "Green Café",
+     "Sun Café"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-021",
+  "domain": "phone",
+  "cefr": "A1",
+  "format": "voicemail",
+  "title": "Diş randevusu",
+  "task": "Randevu ne zaman?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Bright Smile Dental."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Your appointment is on Tuesday at ten fifteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please call if you can't come. Thank you!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi gün?",
+    "options": [
+     "Salı",
+     "Perşembe",
+     "Cuma"
+    ]
+   },
+   {
+    "q": "Saat?",
+    "options": [
+     "10.15",
+     "10.50",
+     "11.15"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-022",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kuaför randevusu",
+  "task": "Randevu ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good morning, Style Studio."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Hi, I'd like to book a haircut, please. Do you have anything on Thursday?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We've got two thirty or four fifteen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Four fifteen, please. With Laura, if possible."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi saat seçildi?",
+    "options": [
+     "4.15",
+     "2.30",
+     "4.50"
+    ]
+   },
+   {
+    "q": "Kimle?",
+    "options": [
+     "Laura",
+     "Lisa",
+     "Fark etmez"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-023",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Tesisatçı",
+  "task": "Ne zaman geliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Dave the plumber. Sorry I missed you."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I can come and fix your shower tomorrow morning, between eight and ten."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If that's no good, text me on this number. Cheers."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi tamir edecek?",
+    "options": [
+     "Duş",
+     "Lavabo",
+     "Klozet"
+    ]
+   },
+   {
+    "q": "Ne zaman gelebilir?",
+    "options": [
+     "Yarın sabah 8–10",
+     "Bugün öğleden sonra",
+     "Cuma"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "plumber": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-024",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otel odası sorunu",
+  "task": "Sorun ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, reception."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Hi, this is room three-one-four. The air conditioning isn't working."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I'm sorry about that. I'll send someone up in ten minutes."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thanks. It's really hot in here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Oda numarası?",
+    "options": [
+     "314",
+     "341",
+     "413"
+    ]
+   },
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Klima çalışmıyor",
+     "Sıcak su yok",
+     "Televizyon"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reception": "B1",
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-025",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "phone-menu",
+  "title": "Banka hattı",
+  "task": "Kart kaybı için?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Welcome to First City Bank."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To check your balance, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To report a lost or stolen card, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For all other questions, press zero to speak to an advisor."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kayıp kart için?",
+    "options": [
+     "2",
+     "1",
+     "0"
+    ]
+   },
+   {
+    "q": "Bakiye için?",
+    "options": [
+     "1",
+     "2",
+     "0"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "balance": "B1",
+   "press": "B1",
+   "stolen": "?",
+   "zero": "?",
+   "advisor": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-026",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sinema bileti",
+  "task": "Hangi seans?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, are there any tickets left for the eight o'clock show tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sorry, eight o'clock is sold out. We've got nine fifteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. Two tickets for nine fifteen, then."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's thirty dollars. Can I have your card number?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi seans?",
+    "options": [
+     "9.15",
+     "8.00",
+     "9.50"
+    ]
+   },
+   {
+    "q": "Ücret?",
+    "options": [
+     "30 dolar",
+     "13 dolar",
+     "20 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-027",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Hasta olduğunu bildirmek",
+  "task": "Neden gelemiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, it's Selin. I'm sorry, but I can't come to work today."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh no, what's wrong?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've got a fever and a bad cough."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Stay in bed. Call me tomorrow and tell me how you are."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neyi var?",
+    "options": [
+     "Ateş ve öksürük",
+     "Baş ağrısı",
+     "Mide"
+    ]
+   },
+   {
+    "q": "Ne zaman arayacak?",
+    "options": [
+     "Yarın",
+     "Bugün öğleden sonra",
+     "Pazartesi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cough": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-028",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Kütüphane",
+  "task": "Ne yapmalı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is the City Library. The book you reserved has arrived."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You can collect it from the front desk."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We'll keep it for you for seven days. Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Ayrılan kitap gelmiş",
+     "Kitap gecikmiş",
+     "Kart bitmiş"
+    ]
+   },
+   {
+    "q": "Kaç gün saklanacak?",
+    "options": [
+     "7",
+     "17",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "reserved": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-029",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Gecikmeyi haber vermek",
+  "task": "Ne kadar geç kalacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, I'm so sorry, I'm running late. There's a lot of traffic."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. How long will you be?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "About twenty minutes. Start without me!"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. We'll order you a drink."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç?",
+    "options": [
+     "Trafik",
+     "Uyuyakalmış",
+     "Otobüs"
+    ]
+   },
+   {
+    "q": "Ne kadar?",
+    "options": [
+     "20 dakika",
+     "10 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-030",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Fiyat sormak",
+  "task": "Ne kadar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, Fresh Cleaning Services."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Hi. How much do you charge to clean a two-bedroom flat?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's sixty-five pounds, and it takes about three hours."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Great. Are you free next Monday?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fiyat?",
+    "options": [
+     "65 sterlin",
+     "56 sterlin",
+     "75 sterlin"
+    ]
+   },
+   {
+    "q": "Ne kadar sürer?",
+    "options": [
+     "Yaklaşık 3 saat",
+     "2 saat",
+     "Bir gün"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "charge": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-031",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Yanlış randevu",
+  "task": "Ne değişti?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Kerry from the vet. We need to change Bella's appointment."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The doctor isn't in on Wednesday. Can you come on Thursday at the same time, three o'clock?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Give us a ring back. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimin randevusu?",
+    "options": [
+     "Köpek/kedi Bella",
+     "Çocuk",
+     "Kendisi"
+    ]
+   },
+   {
+    "q": "Yeni gün?",
+    "options": [
+     "Perşembe",
+     "Çarşamba",
+     "Cuma"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "vet": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-032",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Video arama",
+  "task": "Sorun ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Mum, I can't see you. Is your camera on?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I don't know. Which button is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The little camera at the bottom of the screen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh! There you are! Hello, darling!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Annenin kamerası kapalı",
+     "Ses yok",
+     "İnternet yok"
+    ]
+   },
+   {
+    "q": "Düğme nerede?",
+    "options": [
+     "Ekranın altında",
+     "Üstte",
+     "Yanda"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "darling": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-033",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Arkadaşa yol tarifi",
+  "task": "Ev nerede?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm outside the supermarket. Where's your house?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Go straight and turn left at the church. It's the third house on the right. Blue door."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Blue door, third on the right. Got it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede dönecek?",
+    "options": [
+     "Kilisede sola",
+     "Süpermarkette sağa",
+     "Okulda sola"
+    ]
+   },
+   {
+    "q": "Kapı rengi?",
+    "options": [
+     "Mavi",
+     "Kırmızı",
+     "Yeşil"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-034",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "phone-menu",
+  "title": "Sinema bilgi hattı",
+  "task": "Bugünkü seanslar için?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for calling Star Cinemas."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For today's film times, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For tomorrow's film times, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To book tickets, press three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bugünün seansları için?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "q": "Bilet için?",
+    "options": [
+     "3",
+     "1",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "times": "B2",
+   "press": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-035",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kombi arızası",
+  "task": "Ne zaman bakılacak?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, my heating isn't working, and it's really cold."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Is there a red light on the boiler?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Yes, it's flashing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, I'll send an engineer this afternoon, between two and five."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kalorifer çalışmıyor",
+     "Su yok",
+     "Elektrik yok"
+    ]
+   },
+   {
+    "q": "Teknisyen ne zaman?",
+    "options": [
+     "Bu öğleden sonra 2–5",
+     "Yarın",
+     "Akşam"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "working": "B1",
+   "flashing": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-036",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Arkadaştan fotoğraf",
+  "task": "Ne istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hey, it's Jen. Did you take photos at the party on Saturday?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you send me some? I didn't take any, and I want one with everyone."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks! Talk soon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Parti fotoğrafları",
+     "Parti daveti",
+     "Telefon numarası"
+    ]
+   },
+   {
+    "q": "Neden?",
+    "options": [
+     "Kendisi hiç çekmemiş",
+     "Telefonu kaybolmuş",
+     "Doğum günü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-037",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Spor salonu iptali",
+  "task": "Ne istiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, FitLife Gym. How can I help?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Hi, I'd like to cancel my membership, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay. Can I ask why?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm moving to another city next month."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I see. You need to give one month's notice, so your last payment is in June."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iptal?",
+    "options": [
+     "Başka şehre taşınıyor",
+     "Pahalı",
+     "Hasta"
+    ]
+   },
+   {
+    "q": "Son ödeme?",
+    "options": [
+     "Haziran",
+     "Mayıs",
+     "Temmuz"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "cancel": "B1",
+   "membership": "B1",
+   "moving": "B2",
+   "payment": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-038",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Okul toplantısı hatırlatma",
+  "task": "Ne zaman?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, is that Mrs Demir? This is Miss Clark, Ali's teacher."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, hello. Is everything okay?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, fine. I'm just reminding you about parents' evening on Wednesday at five forty."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Thank you. I'll be there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden aradı?",
+    "options": [
+     "Veli toplantısı hatırlatması",
+     "Ali hasta",
+     "Ali kavga etti"
+    ]
+   },
+   {
+    "q": "Saat?",
+    "options": [
+     "5.40",
+     "5.14",
+     "4.50"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-039",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Yanlış numaraya mesaj",
+  "task": "Mesaj kime?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi Dad, it's Rachel. My flight lands at eleven tonight, not nine."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you still pick me up? Terminal two."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Text me if it's a problem. Love you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uçak ne zaman iniyor?",
+    "options": [
+     "11",
+     "9",
+     "7"
+    ]
+   },
+   {
+    "q": "Hangi terminal?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-040",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yemek siparişi sorunu",
+  "task": "Ne eksik?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, I've just got my order from you, but the fries are missing."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry about that. What's your order number?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Four-seven-two."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, I'll refund the fries, or we can send them now."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Send them now, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne eksik?",
+    "options": [
+     "Patates kızartması",
+     "İçecek",
+     "Burger"
+    ]
+   },
+   {
+    "q": "Sipariş numarası?",
+    "options": [
+     "472",
+     "427",
+     "742"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-041",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "İnternet arızası",
+  "task": "Teknisyen ne öneriyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My internet keeps disconnecting every few minutes."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm sorry about that. Have you tried restarting the router?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Twice. It works for a bit, then drops again."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I can see some problems on the line. I'll book an engineer for Thursday morning, and I'll give you a week's credit on your bill."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "İnternet sık sık kopuyor",
+     "Hiç yok",
+     "Yavaş"
+    ]
+   },
+   {
+    "q": "Telafi?",
+    "options": [
+     "Bir haftalık kredi",
+     "İndirim",
+     "Yeni modem"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "disconnecting": "B2",
+   "restarting": "?",
+   "router": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-042",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Mülakat sonucu",
+  "task": "Haber ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Karen from Wilson and Partners, calling about your interview on Tuesday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm pleased to say we'd like to invite you to a second interview with our director."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Could you call me back to arrange a time? I'm in the office until five thirty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Haber ne?",
+    "options": [
+     "İkinci mülakata çağrılmış",
+     "İşi almış",
+     "Reddedilmiş"
+    ]
+   },
+   {
+    "q": "Ofiste ne zamana kadar?",
+    "options": [
+     "5.30",
+     "5.00",
+     "3.30"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "arrange": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-043",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uçuş iptali",
+  "task": "Seçenekler neler?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm afraid your flight to Istanbul tonight has been cancelled because of the storm."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Oh no. What are my options?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I can put you on tomorrow's flight at seven twenty a.m., and we'll pay for a hotel tonight."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Is there anything with another airline tonight?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Let me check. No, sorry, everything's full."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden iptal?",
+    "options": [
+     "Fırtına",
+     "Grev",
+     "Teknik arıza"
+    ]
+   },
+   {
+    "q": "Yeni uçuş?",
+    "options": [
+     "Yarın 7.20",
+     "Bu gece",
+     "Yarın akşam"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cancelled": "B1",
+   "options": "B1",
+   "airline": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-044",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefon faturası",
+  "task": "Neden yüksek?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My bill this month is ninety dollars. It's usually thirty."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let me have a look. It looks like you used data while you were in Bali."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But I had roaming turned off!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The records show it was on for two days. I can offer you a one-time refund of half."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Normal fatura?",
+    "options": [
+     "30 dolar",
+     "90 dolar",
+     "13 dolar"
+    ]
+   },
+   {
+    "q": "Neden yüksek?",
+    "options": [
+     "Bali'de veri kullanımı",
+     "Uzun aramalar",
+     "Hata"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "data": "B2",
+   "roaming": "B2",
+   "refund": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-045",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Annenin sağlığı",
+  "task": "Ne olmuş?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, it's me. Have you spoken to Mum today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, why?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "She fell in the garden this morning. She's fine, but her wrist is swollen."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Is she going to the hospital?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Dad's taking her now. I'll call you when I know more."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Bahçede düşmüş",
+     "Hasta",
+     "Kaza"
+    ]
+   },
+   {
+    "q": "Neresi şişmiş?",
+    "options": [
+     "Bileği",
+     "Dizi",
+     "Ayağı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "wrist": "B1",
+   "swollen": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-046",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Ev sahibinden",
+  "task": "Neden arıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, this is Mr Patel, your landlord. I need to come into the flat next Tuesday to check the smoke alarms."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It'll only take about fifteen minutes. Is ten in the morning okay?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you're not home, I can use my key, but I wanted to ask you first."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden gelecek?",
+    "options": [
+     "Duman dedektörlerini kontrol",
+     "Kira",
+     "Tamir"
+    ]
+   },
+   {
+    "q": "Saat?",
+    "options": [
+     "Sabah 10",
+     "Öğlen",
+     "Akşam 5"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "landlord": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-047",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kredi kartı dolandırıcılığı",
+  "task": "Banka ne soruyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, I'm calling from your bank's fraud team. Did you spend two hundred dollars at an electronics store in Miami today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No! I'm in Chicago."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Okay. I've blocked the card. We'll send a new one in three to five days."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Will I get my money back?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes, the payment will be refunded."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şüpheli harcama nerede?",
+    "options": [
+     "Miami",
+     "Chicago",
+     "İnternette"
+    ]
+   },
+   {
+    "q": "Yeni kart ne zaman?",
+    "options": [
+     "3–5 gün",
+     "Yarın",
+     "2 hafta"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "fraud": "B2",
+   "electronics": "B2",
+   "payment": "B2",
+   "refunded": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-048",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Garantili tamir",
+  "task": "Ne söyleniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My washing machine is leaking. I bought it from you eight months ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's still under warranty, so the repair is free."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Great. When can someone come?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The earliest is next Wednesday. Until then, try not to use it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Makine ne zamandır var?",
+    "options": [
+     "Sekiz ay",
+     "Sekiz yıl",
+     "İki ay"
+    ]
+   },
+   {
+    "q": "Tamir ücreti?",
+    "options": [
+     "Ücretsiz",
+     "50 dolar",
+     "Yarısı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "leaking": "B2",
+   "warranty": "B1",
+   "earliest": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-049",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Hastane randevu hattı",
+  "task": "Ne yapmalı?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You've reached the outpatients appointment line at St Mary's Hospital."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you're calling to cancel or change an appointment, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For results of tests, please contact your GP. We can't give results over the phone."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If this is an emergency, hang up and dial nine-nine-nine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Randevu değişikliği için?",
+    "options": [
+     "1",
+     "2",
+     "9"
+    ]
+   },
+   {
+    "q": "Test sonuçları için?",
+    "options": [
+     "Aile hekimi",
+     "Bu hat",
+     "Acil"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "outpatients": "B2",
+   "cancel": "B1",
+   "press": "B1",
+   "hang": "B1",
+   "dial": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-050",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yanlış kişiye mesaj",
+  "task": "Ne olmuş?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've done something really stupid. I sent a message about my boss to my boss."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh no. What did it say?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That he talks too much in meetings. It was meant for my sister!"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, don't panic. Call him and apologise before he brings it up."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yapmış?",
+    "options": [
+     "Patron hakkındaki mesajı patrona göndermiş",
+     "Patronu aramış",
+     "İşi bırakmış"
+    ]
+   },
+   {
+    "q": "Mesaj kime gidecekti?",
+    "options": [
+     "Kız kardeşine",
+     "Annesine",
+     "Arkadaşına"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "stupid": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-051",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Otelde uyandırma servisi",
+  "task": "Ne isteniyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good evening, reception."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Hi. Could I have a wake-up call tomorrow at five fifteen, please? I've got an early flight."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Of course. Would you also like a taxi booked?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, please, for six. And could I have breakfast to take with me?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We'll prepare a breakfast box for you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uyandırma saati?",
+    "options": [
+     "5.15",
+     "5.50",
+     "6.00"
+    ]
+   },
+   {
+    "q": "Taksi ne zaman?",
+    "options": [
+     "6",
+     "5.15",
+     "6.30"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "reception": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-052",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Eski iş arkadaşı",
+  "task": "Ne öneriyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hey, it's Chris from your old job. I hope you're doing well!"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm calling because there's an opening on my new team that'd be perfect for you."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's a bit more money, and they're flexible about remote work. Call me if you're interested."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden arıyor?",
+    "options": [
+     "Yeni ekibinde bir pozisyon",
+     "Borç",
+     "Parti"
+    ]
+   },
+   {
+    "q": "Avantajları?",
+    "options": [
+     "Biraz daha para ve esnek uzaktan çalışma",
+     "Daha az saat",
+     "Araba"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "opening": "B1",
+   "flexible": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-053",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kargo takibi",
+  "task": "Paket neden gecikti?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I ordered a laptop last week, and the tracking hasn't changed for four days."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Let me check. I'm sorry, it's stuck at our depot in Leeds because the address label was damaged."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So what happens now?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'll confirm your address now and put a new label on it. You should get it on Friday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Paket neden takıldı?",
+    "options": [
+     "Adres etiketi hasarlı",
+     "Grev",
+     "Yanlış ürün"
+    ]
+   },
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "Cuma",
+     "Yarın",
+     "Gelecek hafta"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "laptop": "B2",
+   "stuck": "B1",
+   "depot": "?",
+   "label": "B2",
+   "damaged": "B1",
+   "confirm": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-054",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefonda iş görüşmesi",
+  "task": "Hangi soru soruluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thanks for taking the time to speak with me. Can you tell me why you're interested in this role?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I've been working in customer service for three years, and I'd like to move into training new staff."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What do you enjoy most about your current job?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Solving problems that seem impossible at first. And seeing a customer leave happy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yıllık deneyim?",
+    "options": [
+     "Üç",
+     "Beş",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Ne yapmak istiyor?",
+    "options": [
+     "Yeni personel eğitimi",
+     "Satış",
+     "Yönetim"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "working": "B1",
+   "service": "B1",
+   "current": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-055",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Kayıp bagaj",
+  "task": "Bagaj nerede?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Good afternoon, this is Sydney Airport baggage services. We've found your suitcase."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It went to Melbourne by mistake, and it's arriving here on the six o'clock flight tonight."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We can deliver it to your hotel by ten p.m. Please call us to confirm the address."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bavul nereye gitmiş?",
+    "options": [
+     "Melbourne",
+     "Brisbane",
+     "Perth"
+    ]
+   },
+   {
+    "q": "Otele ne zamana kadar?",
+    "options": [
+     "Gece 10",
+     "Akşam 6",
+     "Yarın"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "baggage": "B1",
+   "services": "B1",
+   "deliver": "B1",
+   "confirm": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-056",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Randevu ertelemek",
+  "task": "Yeni gün ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, I have an appointment with Dr Sharma on Monday, but I need to change it."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No problem. Are mornings or afternoons better for you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Afternoons, please. I work in the mornings."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "She has Wednesday at three forty-five or Friday at two."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Wednesday, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden öğleden sonra?",
+    "options": [
+     "Sabahları çalışıyor",
+     "Doktor öyle istiyor",
+     "Okul"
+    ]
+   },
+   {
+    "q": "Yeni randevu?",
+    "options": [
+     "Çarşamba 3.45",
+     "Cuma 2",
+     "Pazartesi"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-057",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefonla şikâyet",
+  "task": "Ne talep ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I bought a coffee machine online, and it arrived broken. The glass jug is cracked."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry to hear that. Would you like a replacement or a refund?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A replacement, please. But I don't want to wait another two weeks."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll send it by express delivery. It'll be with you by Thursday, and a courier will collect the broken one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kırık?",
+    "options": [
+     "Cam sürahi",
+     "Düğme",
+     "Kapak"
+    ]
+   },
+   {
+    "q": "Ne seçiyor?",
+    "options": [
+     "Yenisi",
+     "Para iadesi",
+     "Tamir"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "jug": "B1",
+   "cracked": "B2",
+   "replacement": "B2",
+   "refund": "B1",
+   "delivery": "B1",
+   "courier": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-058",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefonla anket",
+  "task": "Ne soruluyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, I'm calling from the city council. Have you got two minutes for a short survey about the new bike lanes?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure, go on."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How often do you cycle in the city?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Every day, to work. The new lanes are great, but they end suddenly near the bridge, which is dangerous."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Anket konusu?",
+    "options": [
+     "Yeni bisiklet yolları",
+     "Otobüsler",
+     "Park"
+    ]
+   },
+   {
+    "q": "Şikâyet?",
+    "options": [
+     "Köprü yakınında aniden bitiyor",
+     "Çok dar",
+     "Yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "council": "B1",
+   "cycle": "B1",
+   "suddenly": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-059",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Okul gezisi",
+  "task": "Ne gerekli?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Mrs Evans from Year Five. Just a reminder that the trip to the science museum is on Thursday."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Children need a packed lunch, a raincoat and comfortable shoes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The coach leaves at eight forty-five sharp, so please don't be late."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Gezi nereye?",
+    "options": [
+     "Bilim müzesi",
+     "Hayvanat bahçesi",
+     "Tiyatro"
+    ]
+   },
+   {
+    "q": "Otobüs ne zaman kalkıyor?",
+    "options": [
+     "8.45",
+     "8.15",
+     "9.45"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reminder": "B2",
+   "packed": "B2",
+   "sharp": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-060",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kiralık araba",
+  "task": "Sorun ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, I rented a car from you this morning, and there's a warning light on the dashboard."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What colour is the light?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Orange. It looks like a tyre."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's the tyre pressure. Is there a petrol station nearby? You can add air there. If it comes on again, call us and we'll swap the car."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uyarı ışığı ne?",
+    "options": [
+     "Lastik basıncı",
+     "Yağ",
+     "Motor"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Benzinlikte hava basmak",
+     "Arabayı bırakmak",
+     "Beklemek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "warning": "B1",
+   "dashboard": "?",
+   "tyre": "?",
+   "nearby": "B1",
+   "swap": "C1"
+  }
+ },
+ {
+  "id": "LIS-PHN-061",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Arkadaşın acil durumu",
+  "task": "Ne rica ediyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, sorry to call so early. My car won't start, and I've got an exam at nine."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Where are you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At home. The bus takes an hour."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll pick you up in fifteen minutes. Have your stuff ready."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Arabası çalışmıyor",
+     "Hasta",
+     "Uyuyakalmış"
+    ]
+   },
+   {
+    "q": "Sınav saat kaçta?",
+    "options": [
+     "9",
+     "10",
+     "8"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-062",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Eczane",
+  "task": "Ne söyleniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Coastal Pharmacy. Your prescription is ready to collect."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Just a reminder that one of the medicines needs to be kept in the fridge."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We're open until seven tonight and nine till one on Saturday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bir ilaç nasıl saklanmalı?",
+    "options": [
+     "Buzdolabında",
+     "Karanlıkta",
+     "Oda sıcaklığında"
+    ]
+   },
+   {
+    "q": "Cumartesi saatleri?",
+    "options": [
+     "9–1",
+     "9–7",
+     "Kapalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "prescription": "B1",
+   "reminder": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-063",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Telefonda yön tarifi",
+  "task": "Nerede kaybolmuş?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I think I'm lost. I'm outside a big hospital."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, you've gone too far. Go back past the petrol station and take the second left."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Second left after the petrol station?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, then we're the yellow building at the end."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede?",
+    "options": [
+     "Büyük bir hastanenin önünde",
+     "Benzinlikte",
+     "Okulda"
+    ]
+   },
+   {
+    "q": "Bina rengi?",
+    "options": [
+     "Sarı",
+     "Beyaz",
+     "Kırmızı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-064",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Elektrik şirketi",
+  "task": "Kesinti bildirimi için?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you for calling Bright Power."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you're reporting a power cut, press one. You can also check our map of outages online."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "To give a meter reading, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "For questions about your bill or to change your payment plan, press three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Elektrik kesintisi için?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "q": "Sayaç okuma için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "press": "B1",
+   "outages": "?",
+   "payment": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-065",
+  "domain": "phone",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uzun mesafe ilişki",
+  "task": "Nasıl planlıyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I miss you. These video calls aren't enough."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I know. Only six weeks until I come over."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can't you come earlier?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'll try to move the flight. But work's really busy until the end of the month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar kaldı?",
+    "options": [
+     "Altı hafta",
+     "Altı gün",
+     "Altı ay"
+    ]
+   },
+   {
+    "q": "Neden erken gelemiyor?",
+    "options": [
+     "İş yoğun",
+     "Para",
+     "Bilet yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-066",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Faturalı hat iptali",
+  "task": "Temsilci ne yapıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like to cancel my contract. I've found a cheaper deal elsewhere."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry to hear that. May I ask how much they're offering?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Twenty pounds a month for unlimited data."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I can match that, and I'll add free calls to Europe. Would you like to stay with us on that basis?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can you put that in writing?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rakip teklif?",
+    "options": [
+     "Ayda 20 sterlin",
+     "Ayda 12 sterlin",
+     "Ayda 30 sterlin"
+    ]
+   },
+   {
+    "q": "Temsilci ne yapıyor?",
+    "options": [
+     "Teklifi eşitleyip ekstra veriyor",
+     "İptal ediyor",
+     "Reddediyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cancel": "B1",
+   "contract": "B2",
+   "pounds": "B1",
+   "unlimited": "B2",
+   "data": "B2",
+   "basis": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-067",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Kira dolandırıcılığı uyarısı",
+  "task": "Ne uyarılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Natalie from the letting agency. I wanted to warn you about something."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We've heard that someone's been calling our tenants, pretending to be us, and asking them to pay rent into a new bank account."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We will never change our bank details by phone. If anyone calls, please hang up and ring this office directly."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uyarı ne?",
+    "options": [
+     "Ajans taklidi yapan dolandırıcılar",
+     "Kira artışı",
+     "Tamir"
+    ]
+   },
+   {
+    "q": "Ajans neyi asla yapmaz?",
+    "options": [
+     "Telefonla banka bilgisi değiştirmez",
+     "Mektup göndermez",
+     "Kira istemez"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "warn": "B1",
+   "tenants": "?",
+   "hang": "B1",
+   "directly": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-068",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Sigorta talebi",
+  "task": "Ne sorunu var?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm calling to make a claim. Someone broke into my car last night and took my laptop."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry. Have you reported it to the police?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Yes, I've got a reference number."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Good. I should warn you that laptops left in vehicles are only covered up to five hundred dollars, unless they were out of sight."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It was in the boot, under a blanket."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne çalınmış?",
+    "options": [
+     "Dizüstü bilgisayar",
+     "Araba",
+     "Cüzdan"
+    ]
+   },
+   {
+    "q": "Teminatın şartı?",
+    "options": [
+     "Görünür olmaması",
+     "Polis raporu yok",
+     "Gündüz olması"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "laptop": "B2",
+   "reference": "B2",
+   "warn": "B1",
+   "laptops": "B2",
+   "vehicles": "B1",
+   "unless": "B1",
+   "boot": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-069",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonda yanlış anlaşılma",
+  "task": "Ne karıştı?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "So you'll deliver fifteen boxes on Tuesday."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fifty, you mean?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "No, one-five. Fifteen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ah, sorry, it's a bad line. Fifteen. And it's Tuesday the thirteenth?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Thursday the thirteenth."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç kutu?",
+    "options": [
+     "15",
+     "50",
+     "13"
+    ]
+   },
+   {
+    "q": "Hangi gün?",
+    "options": [
+     "Perşembe 13'ü",
+     "Salı 13'ü",
+     "Perşembe 30'u"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "deliver": "B1",
+   "thirteenth": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-070",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Sahte teknik destek",
+  "task": "Neyi fark ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hello, I'm calling from Microsoft technical support. Your computer has been sending us error messages."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Really? How did you get my number?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's registered to your computer. I need you to install a program so I can fix it remotely."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I don't think Microsoft calls people like this. I'm going to hang up now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Arayan ne istiyor?",
+    "options": [
+     "Uzaktan erişim programı yüklenmesi",
+     "Para",
+     "Şifre"
+    ]
+   },
+   {
+    "q": "B ne yapıyor?",
+    "options": [
+     "Telefonu kapatıyor",
+     "Programı yüklüyor",
+     "Polisi arıyor"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "technical": "B2",
+   "registered": "B1",
+   "install": "B1",
+   "remotely": "C1",
+   "hang": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-071",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yurtdışından aile araması",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Mum, the time difference makes this so hard. When I'm free, you're asleep."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I know, love. What if we set a regular time? Sunday at eight your time, that's six in the evening here."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That works. And if something comes up, just send a message."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Every Sunday at eight. I'll put it on the fridge."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Saat farkı",
+     "Pahalı",
+     "İnternet yok"
+    ]
+   },
+   {
+    "q": "Plan?",
+    "options": [
+     "Her pazar onun saatiyle 8'de",
+     "Her gün",
+     "Ayda bir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-072",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Havayolu müşteri hattı",
+  "task": "Ne seçenekleri var?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Welcome to Northern Air. Please note that call volumes are currently high."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If your flight has been cancelled, you can rebook instantly on our app without waiting."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To speak about an existing booking, press one. For special assistance, including wheelchair requests, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your call may be recorded for training purposes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İptal olan uçuş için öneri?",
+    "options": [
+     "Uygulamadan yeniden rezervasyon",
+     "1'e basmak",
+     "Beklemek"
+    ]
+   },
+   {
+    "q": "Tekerlekli sandalye için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "volumes": "B1",
+   "currently": "B1",
+   "cancelled": "B1",
+   "rebook": "?",
+   "instantly": "B2",
+   "app": "?",
+   "existing": "B2",
+   "booking": "B1",
+   "press": "B1",
+   "assistance": "B1",
+   "including": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-073",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonda kibar reddetme",
+  "task": "Nasıl reddediyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I'm calling from SunPower Solar. Are you the homeowner?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I am, but I'm not interested, thanks."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Can I ask why? Our panels could save you up to forty percent on your bills."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I appreciate that, but I don't make decisions over the phone. If you'd like to send something by email, I'll have a look. Please take my number off your list."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şirket ne satıyor?",
+    "options": [
+     "Güneş paneli",
+     "Sigorta",
+     "İnternet"
+    ]
+   },
+   {
+    "q": "B'nin isteği?",
+    "options": [
+     "Numarasını listeden silmeleri",
+     "Tekrar aramaları",
+     "Ziyaret"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "homeowner": "?",
+   "panels": "B2",
+   "percent": "B1",
+   "decisions": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-074",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Ölçüm sonucu",
+  "task": "Ne isteniyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is the surgery calling for Mr Aydın. There's nothing to worry about."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your blood test results are mostly normal, but the doctor would like to repeat one of the tests in four weeks."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please book a morning appointment, and don't eat anything after midnight the night before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sonuçlar nasıl?",
+    "options": [
+     "Çoğu normal, biri tekrarlanacak",
+     "Hepsi kötü",
+     "Hepsi normal"
+    ]
+   },
+   {
+    "q": "Testten önce?",
+    "options": [
+     "Gece yarısından sonra yemek yok",
+     "Su içmemek",
+     "İlaç almak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "surgery": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-075",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kiracı-ev sahibi tartışması",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The heating's been broken for nine days now. I've called you three times."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I know, I'm sorry. The repair company keeps cancelling."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's not really my problem. I've got a baby in the flat."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "You're right. I'll buy you two electric heaters today, and I'll take a week off this month's rent."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadardır bozuk?",
+    "options": [
+     "Dokuz gün",
+     "Üç gün",
+     "İki hafta"
+    ]
+   },
+   {
+    "q": "Ev sahibinin teklifi?",
+    "options": [
+     "İki ısıtıcı ve bir haftalık kira indirimi",
+     "Taşınmak",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "times": "B2",
+   "cancelling": "B1",
+   "heaters": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-076",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonla doktor görüşmesi",
+  "task": "Doktor ne öneriyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So you've had this cough for three weeks. Any fever?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No fever, but it's worse at night and when I'm outside in the cold."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That sounds like it could be post-viral. I'd like you to come in so I can listen to your chest."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Should I take anything in the meantime?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Honey and lemon, plenty of water, and avoid smoky places."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Öksürük ne zamandır?",
+    "options": [
+     "Üç hafta",
+     "Üç gün",
+     "Bir ay"
+    ]
+   },
+   {
+    "q": "Doktorun isteği?",
+    "options": [
+     "Göğsünü dinlemek için gelmesi",
+     "Antibiyotik",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cough": "B1",
+   "post-viral": "?",
+   "meantime": "?",
+   "smoky": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-077",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonda pazarlık",
+  "task": "Sonuç ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm calling about the sofa you're selling online. Is it still available?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It is. Three hundred pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I saw it's got a small mark on one cushion. Would you take two fifty?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The mark's barely visible. Two eighty, and I'll help you load it."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Deal. Can I come on Saturday morning?"
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk fiyat?",
+    "options": [
+     "300 sterlin",
+     "250 sterlin",
+     "280 sterlin"
+    ]
+   },
+   {
+    "q": "Anlaşma?",
+    "options": [
+     "280 ve yüklemeye yardım",
+     "250",
+     "300"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "available": "B1",
+   "pounds": "B1",
+   "cushion": "B1",
+   "barely": "B1",
+   "visible": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-078",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Telefonda bekletme mesajı",
+  "task": "Ne söyleniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you for holding. You are currently number fourteen in the queue."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Our average wait time is around twenty-five minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you'd prefer, press star and we'll call you back when an agent is available, without losing your place."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sıra numarası?",
+    "options": [
+     "14",
+     "40",
+     "4"
+    ]
+   },
+   {
+    "q": "Seçenek?",
+    "options": [
+     "Yıldıza basıp geri arama istemek",
+     "Kapatıp tekrar aramak",
+     "E-posta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "currently": "B1",
+   "queue": "B1",
+   "press": "B1",
+   "available": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-079",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Aileye kötü haber",
+  "task": "Nasıl veriliyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Dad, are you sitting down? It's nothing terrible, but I need to tell you something."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Go on."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I didn't get into medical school. Again."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh, sweetheart. I'm sorry. How are you feeling?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Disappointed. But I think I want to try something else now, maybe nursing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Haber ne?",
+    "options": [
+     "Tıp fakültesine girememiş",
+     "İşini kaybetmiş",
+     "Taşınıyor"
+    ]
+   },
+   {
+    "q": "Yeni planı?",
+    "options": [
+     "Hemşirelik",
+     "Tekrar denemek",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-080",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gece yarısı telefon",
+  "task": "Neden aradı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sorry, I know it's late. I just landed, and my phone's about to die. Can I stay at yours tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. What happened to your hotel?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "They overbooked. They offered me a room an hour away."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Get a taxi. I'll leave the light on."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden kalacak yer istiyor?",
+    "options": [
+     "Otel fazla rezervasyon almış",
+     "Uçuş iptal",
+     "Anahtar kaybı"
+    ]
+   },
+   {
+    "q": "Otelin teklifi?",
+    "options": [
+     "Bir saat uzakta oda",
+     "Para iadesi",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "overbooked": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-081",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonla abonelik",
+  "task": "Ne fark ediyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've just noticed you've been charging me nine ninety-nine a month for a streaming service I cancelled in March."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Let me check. I can see the cancellation request, but it wasn't completed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Why not?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It looks like a system error on our side. I'll refund all six payments and confirm the cancellation by email right now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Aylık ücret?",
+    "options": [
+     "9.99",
+     "19.99",
+     "99"
+    ]
+   },
+   {
+    "q": "Kaç ödeme iade edilecek?",
+    "options": [
+     "Altı",
+     "Üç",
+     "Biri"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "charging": "B1",
+   "streaming": "B1",
+   "service": "B1",
+   "cancelled": "B1",
+   "cancellation": "?",
+   "refund": "B1",
+   "payments": "B2",
+   "confirm": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-082",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonda acil durum",
+  "task": "Operatör ne soruyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Emergency, which service?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Ambulance. A man has collapsed in the street. He's breathing, but he's not responding."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Where exactly are you?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Outside the post office on Market Street."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Help's on its way. Stay with him, and tell me if his breathing changes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Bir adam yere yığılmış",
+     "Kaza",
+     "Yangın"
+    ]
+   },
+   {
+    "q": "Nerede?",
+    "options": [
+     "Market Street postanesi önü",
+     "Hastane",
+     "İstasyon"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "service": "B1",
+   "ambulance": "B1",
+   "collapsed": "B1",
+   "breathing": "B1",
+   "responding": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-083",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "İşe başlamadan önce",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, just calling ahead of your first day on Monday. Do you have any questions?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. What's the dress code?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Smart casual. No ties, but no flip-flops either."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And where should I go when I arrive?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Come to reception on the fourth floor at nine. I'll meet you there with your laptop."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kıyafet?",
+    "options": [
+     "Şık ama rahat",
+     "Takım elbise",
+     "Fark etmez"
+    ]
+   },
+   {
+    "q": "Kaçıncı kat?",
+    "options": [
+     "4",
+     "9",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "casual": "B1",
+   "flip-flops": "?",
+   "reception": "B1",
+   "fourth": "?",
+   "laptop": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-084",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Yanlışlıkla kaydedilen mesaj",
+  "task": "Ne anlaşılıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi Sarah, it's Jen, just checking about dinner Friday... okay, I think she's not answering."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No, I haven't told her about the surprise yet. Don't say anything."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh! Is this still recording? Sarah, if you hear this, ignore that last bit! Bye!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne olmuş?",
+    "options": [
+     "Sürpriz yanlışlıkla mesaja kaydedilmiş",
+     "Yemek iptal",
+     "Jen kızgın"
+    ]
+   },
+   {
+    "q": "Jen ne istiyor?",
+    "options": [
+     "Son kısmı görmezden gelmesini",
+     "Geri aramasını",
+     "Gelmemesini"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "recording": "B1",
+   "ignore": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-085",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Telefonla sipariş değişikliği",
+  "task": "Ne değişiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I placed an order an hour ago, number eight-eight-one. Can I still change the delivery address?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let me see. It hasn't been packed yet, so yes."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Great. Please send it to my office instead: Unit three, Harbour Business Park."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Done. It'll arrive between nine and one tomorrow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sipariş no?",
+    "options": [
+     "881",
+     "818",
+     "188"
+    ]
+   },
+   {
+    "q": "Teslimat aralığı?",
+    "options": [
+     "9–1",
+     "1–5",
+     "9–5"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "delivery": "B1",
+   "packed": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-086",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Zor müşteri araması",
+  "task": "Temsilci nasıl yönetiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This is the fourth time I've called. Every time I'm told something different, and nothing happens."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I completely understand your frustration, and I'm sorry you've had to repeat yourself. I've read through the notes from your previous calls."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "So you know the refund was promised three weeks ago."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I do. I'm not going to promise anything I can't see through myself. I'm processing it now, while we're on the phone, and I'll stay on the line until you have the confirmation number."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Müşteri kaçıncı kez arıyor?",
+    "options": [
+     "Dördüncü",
+     "Üçüncü",
+     "İkinci"
+    ]
+   },
+   {
+    "q": "Temsilcinin farkı?",
+    "options": [
+     "İşlemi telefondayken bizzat yapıyor",
+     "Yöneticiye aktarıyor",
+     "İndirim veriyor"
+    ]
+   },
+   {
+    "q": "Temsilcinin tutumu?",
+    "options": [
+     "Gerçekçi ve sorumluluk alan",
+     "Savunmacı",
+     "İlgisiz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "fourth": "?",
+   "completely": "B1",
+   "frustration": "B1",
+   "previous": "B1",
+   "refund": "B1",
+   "processing": "B1",
+   "confirmation": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-087",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Telefonla konuşmaktan kaçınma",
+  "task": "Konuşmacılar ne düşünüyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've noticed I'll do almost anything to avoid an actual phone call. I'll write three emails rather than make one call."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "You're not alone. Some surveys say most people under thirty find unexpected calls stressful."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The odd thing is, a call is usually faster and clearer."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "But it's live. You can't edit yourself. With a message, you control the version of you that arrives."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A ne yapıyor?",
+    "options": [
+     "Telefon etmek yerine e-posta yazıyor",
+     "Hiç e-posta yazmıyor",
+     "Sürekli arıyor"
+    ]
+   },
+   {
+    "q": "B'ye göre mesajın avantajı?",
+    "options": [
+     "Kendini düzenleyebilmek",
+     "Daha hızlı",
+     "Daha ucuz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "actual": "B2",
+   "unexpected": "B1",
+   "stressful": "B1",
+   "odd": "B2",
+   "edit": "B2",
+   "version": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-088",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Dolandırıcılık şüphesi",
+  "task": "Ne fark ediliyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is the tax office. You owe three thousand in unpaid tax, and there's a warrant for your arrest unless you pay today."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's alarming. Which tax office are you calling from?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The central office. You can pay with gift cards at any supermarket."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "No government agency accepts gift cards. I'll be reporting this number."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Arayan ne iddia ediyor?",
+    "options": [
+     "Ödenmemiş vergi ve tutuklama",
+     "Kazanılan ödül",
+     "Banka sorunu"
+    ]
+   },
+   {
+    "q": "B'yi ne ikna etti?",
+    "options": [
+     "Devlet hediye kartı kabul etmez",
+     "Arayanın aksanı",
+     "Tutarın küçüklüğü"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "tax": "B1",
+   "owe": "B1",
+   "unpaid": "?",
+   "warrant": "?",
+   "arrest": "B1",
+   "unless": "B1",
+   "central": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-089",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Telefonla müşteri müzakeresi",
+  "task": "Taraflar nerede uzlaşıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've reviewed your proposal, and frankly, the price is about fifteen percent above what we'd budgeted."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I appreciate your candour. Can I ask which parts of the proposal matter most to you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The training and the ongoing support. The custom reporting is nice to have."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then we could drop the custom reporting for now, which brings us within about five percent. And we can revisit it next year."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's a conversation I can take back to my director."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fiyat ne kadar yüksek?",
+    "options": [
+     "Yüzde 15",
+     "Yüzde 5",
+     "Yüzde 50"
+    ]
+   },
+   {
+    "q": "Ne çıkarılıyor?",
+    "options": [
+     "Özel raporlama",
+     "Eğitim",
+     "Destek"
+    ]
+   },
+   {
+    "q": "A'nın son tavrı?",
+    "options": [
+     "Teklifi müdüre götürmeye hazır",
+     "Reddediyor",
+     "Kabul ediyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "proposal": "B1",
+   "frankly": "B2",
+   "percent": "B1",
+   "candour": "?",
+   "ongoing": "?",
+   "revisit": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-090",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Hayır kurumu araması",
+  "task": "Mesajın stratejisi ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good evening, this is James from Clearwater, the clean water charity. You supported us last spring, and I wanted to say thank you."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your donation helped fund a well in a village in northern Ghana, which now serves over four hundred people."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm not calling to ask for anything today. I just thought you'd like to know what your generosity achieved. There's a short video on our website if you'd like to see it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bağış neyi finanse etmiş?",
+    "options": [
+     "Gana'da bir kuyu",
+     "Okul",
+     "Hastane"
+    ]
+   },
+   {
+    "q": "Kaç kişiye hizmet ediyor?",
+    "options": [
+     "400'den fazla",
+     "40",
+     "4.000"
+    ]
+   },
+   {
+    "q": "Mesajın stratejisi?",
+    "options": [
+     "Bağış istemeden teşekkür edip bağ kurmak",
+     "Doğrudan para istemek",
+     "Şikâyet"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "charity": "B1",
+   "donation": "B2",
+   "fund": "B1",
+   "northern": "B1",
+   "generosity": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-091",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Telefonlar ve dikkat",
+  "task": "Hangi araştırmadan söz ediliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "There's research suggesting that just having your phone on the desk, face down and silent, reduces your working memory."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Even if you don't touch it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Even then. Part of your brain is busy not checking it."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's unsettling. I suppose the solution is to put it in another room, not just in a drawer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Araştırmaya göre ne azalıyor?",
+    "options": [
+     "Çalışma belleği",
+     "Uyku",
+     "Göz sağlığı"
+    ]
+   },
+   {
+    "q": "Neden?",
+    "options": [
+     "Beynin bir kısmı kontrol etmemeye uğraşıyor",
+     "Bildirimler",
+     "Işık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "silent": "B1",
+   "reduces": "B1",
+   "working": "B1",
+   "unsettling": "C1",
+   "suppose": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-092",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Aile içi telefon gerilimi",
+  "task": "Ne tartışılıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Mum calls me every single day, and if I miss one, she calls my husband."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That must be exhausting. Have you talked to her about it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've tried. She says she's just worried, and then I feel guilty."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Maybe offer something specific instead of just less. A long call every Sunday, and a quick message each evening. She gets reassurance; you get space."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Annesi her gün arıyor",
+     "Annesi hiç aramıyor",
+     "Kocası arıyor"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Pazar uzun arama, akşam kısa mesaj",
+     "Telefonu kapatmak",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "exhausting": "B2",
+   "guilty": "B1",
+   "reassurance": "C1"
+  }
+ },
+ {
+  "id": "LIS-PHN-093",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Yanlış numaradan dostluk",
+  "task": "Ne anlatılıyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "About ten years ago, I got a text from an unknown number. It said, \"Happy birthday, Dad! Love you.\""
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I wrote back gently that I wasn't her dad, but wished her a lovely day anyway."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "She replied that her dad had passed away that year, and she'd been texting his old number out of habit."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We've messaged on every birthday since. I've never met her, but I'd go to her wedding if she asked."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk mesaj neydi?",
+    "options": [
+     "\"Doğum günün kutlu olsun baba\"",
+     "Yanlış adres",
+     "Reklam"
+    ]
+   },
+   {
+    "q": "Kadın neden o numaraya yazdı?",
+    "options": [
+     "Vefat eden babasının eski numarasıydı",
+     "Yanlışlıkla",
+     "Şaka"
+    ]
+   },
+   {
+    "q": "İlişkinin şimdiki hali?",
+    "options": [
+     "Her doğum gününde mesajlaşıyorlar",
+     "Hiç konuşmuyorlar",
+     "Evlendiler"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "gently": "B2"
+  }
+ },
+ {
+  "id": "LIS-PHN-094",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Arayan kimliği ve nezaket",
+  "task": "Kuşaklar nasıl ayrışıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My grandmother answers every call, even unknown numbers. To her, ignoring a ringing phone is rude."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And to my generation, calling without texting first is almost rude."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's fascinating how the etiquette flipped in about twenty years."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Mostly because of spam. When half your calls are scams, an unexpected ring stops meaning \"someone wants to talk to me\"."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Büyükanne ne yapıyor?",
+    "options": [
+     "Her aramayı açıyor",
+     "Hiç açmıyor",
+     "Sadece tanıdıkları"
+    ]
+   },
+   {
+    "q": "Değişimin ana nedeni (B'ye göre)?",
+    "options": [
+     "Dolandırıcı ve istenmeyen aramalar",
+     "Mesajlaşma uygulamaları",
+     "Pahalı arama"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "ignoring": "B1",
+   "etiquette": "?",
+   "flipped": "B2",
+   "spam": "?",
+   "scams": "?",
+   "unexpected": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-095",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Kriz hattı gönüllüsü",
+  "task": "Gönüllü ne anlatıyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What's the hardest part of volunteering on the helpline?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Resisting the urge to fix things. People don't usually call for solutions. They call to be heard."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So what do you actually say?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Very little, sometimes. Reflect back what they've said, ask open questions, and allow silence. Silence on the phone feels endless, but it often gives people room to say the thing they really called about."
+   }
+  ],
+  "questions": [
+   {
+    "q": "En zor kısım?",
+    "options": [
+     "Sorunu çözme isteğine direnmek",
+     "Gece çalışmak",
+     "Uzun aramalar"
+    ]
+   },
+   {
+    "q": "İnsanlar neden arıyor (B'ye göre)?",
+    "options": [
+     "Duyulmak için",
+     "Çözüm için",
+     "Bilgi için"
+    ]
+   },
+   {
+    "q": "Sessizliğin işlevi?",
+    "options": [
+     "Asıl meseleyi söylemeye alan açar",
+     "Zaman kazandırır",
+     "Rahatsız eder"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "volunteering": "B1",
+   "helpline": "?",
+   "resisting": "B1",
+   "urge": "B1",
+   "sometimes": "B1",
+   "endless": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-096",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "İşte telefon mu, mesaj mı?",
+  "task": "Hangi denge tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My rule at work: if a message thread goes beyond three replies without agreement, someone picks up the phone."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I like that. Written messages strip out tone. People read hostility into a full stop."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Exactly. A two-minute call can save a two-day argument."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The flipside is that calls leave no record. So I'll often follow up with \"as discussed\" in a short email."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın kuralı?",
+    "options": [
+     "Üç cevapta anlaşma yoksa telefon",
+     "Hep telefon",
+     "Hiç telefon"
+    ]
+   },
+   {
+    "q": "B'nin eklediği?",
+    "options": [
+     "Görüşme sonrası kısa özet e-postası",
+     "Toplantı",
+     "Kayıt cihazı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "thread": "B2",
+   "agreement": "B1",
+   "strip": "B1",
+   "hostility": "C1",
+   "flipside": "?"
+  }
+ },
+ {
+  "id": "LIS-PHN-097",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Eski öğrenciye mesaj",
+  "task": "Mesajın duygusu ne?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Mr Briggs. You might not remember me, I taught you maths nearly twenty years ago."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I saw your name in the newspaper this morning, in the article about your engineering award, and I had to find your number."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You used to tell me you were \"rubbish at numbers\". I'm so very glad you were wrong. Congratulations."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mr Briggs kim?",
+    "options": [
+     "Eski matematik öğretmeni",
+     "Gazeteci",
+     "Mühendis"
+    ]
+   },
+   {
+    "q": "Nereden öğrenmiş?",
+    "options": [
+     "Gazeteden",
+     "Okul sitesinden",
+     "Ortak arkadaştan"
+    ]
+   },
+   {
+    "q": "Mesajın duygusu?",
+    "options": [
+     "Gurur ve sıcaklık",
+     "Kıskançlık",
+     "Şaşkınlık ve kızgınlık"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "engineering": "B1",
+   "rubbish": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-098",
+  "domain": "phone",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Telefonda isim kodlama",
+  "task": "İsim nasıl yazılıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I have your surname, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It's Yılmaz. Y-I-L-M-A-Z."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Was that M for Mike or N for November?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "M for Mike."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you, Mr Yılmaz."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Karışan harf?",
+    "options": [
+     "M",
+     "N",
+     "Y"
+    ]
+   },
+   {
+    "q": "Soyadı?",
+    "options": [
+     "Yılmaz",
+     "Yıldız",
+     "Yalçın"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-PHN-099",
+  "domain": "phone",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ev arkadaşı adayı",
+  "task": "Ne soruyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thanks for calling about the room. Can I ask what you do?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm a nurse, so I work some night shifts. Is that a problem?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Not at all, as long as you're quiet coming in. We're a fairly calm house."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That suits me. Are bills included in the rent?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Everything except electricity, which we split four ways."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin işi?",
+    "options": [
+     "Hemşire",
+     "Öğretmen",
+     "Öğrenci"
+    ]
+   },
+   {
+    "q": "Kiraya dahil olmayan?",
+    "options": [
+     "Elektrik",
+     "İnternet",
+     "Su"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "shifts": "B1",
+   "calm": "B1",
+   "electricity": "B1"
+  }
+ },
+ {
+  "id": "LIS-PHN-100",
+  "domain": "phone",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Telefonda kötü haber almak",
+  "task": "Doktor nasıl iletiyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I wanted to call rather than send a letter, because I know you've been anxious about the results."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thank you. Please just tell me."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The scan did show a small growth, but it's at a very early stage, and in cases like this, treatment is usually very successful."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Okay. What happens next?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'd like you to see a specialist next week. And please, call me with any questions in the meantime. Write them down as they come to you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Doktor neden telefon etti?",
+    "options": [
+     "Mektup yerine endişeyi azaltmak için",
+     "Acil olduğu için",
+     "Randevu iptali"
+    ]
+   },
+   {
+    "q": "Haber nasıl?",
+    "options": [
+     "Erken evrede, tedavi genelde başarılı",
+     "Çok ciddi",
+     "Tamamen temiz"
+    ]
+   },
+   {
+    "q": "Doktorun önerisi?",
+    "options": [
+     "Soruları geldikçe yazmak",
+     "Beklemek",
+     "İnternetten araştırmak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "scan": "B1",
+   "growth": "B1",
+   "treatment": "B1",
+   "specialist": "B1",
+   "meantime": "?"
+  }
  }
 ]

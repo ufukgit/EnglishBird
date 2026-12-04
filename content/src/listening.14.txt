@@ -1,0 +1,827 @@
+## phone
+
+@ A1 | voicemail | Kuzenden mesaj | Ne zaman geliyor? | en-GB | slow | none
+A: Hi, it's Sophie. I'm coming to your city on Friday!
+A: My train arrives at six o'clock.
+A: Can you meet me at the station? Call me back. Bye!
+? Hangi gün geliyor? | Cuma | Perşembe | Cumartesi
+? Tren saat kaçta? | 6 | 7 | 5
+! 3
+
+@ A1 | dialogue | Pizza siparişi | Ne sipariş ediyor? | en-US | slow | none
+A: Hello, Tony's Pizza.
+B: Hi. Can I have a large cheese pizza, please?
+A: Sure. Anything to drink?
+B: Two colas, please.
+A: That's eighteen dollars. Twenty minutes.
+? Ne sipariş ediyor? | Büyük peynirli pizza | Küçük pizza | Makarna
+? Ne kadar? | 18 dolar | 80 dolar | 28 dolar
+! 2
+
+@ A1 | dialogue | Arkadaşı aramak | Ne yapıyor? | en-AU | slow | none
+A: Hi Mike! What are you doing?
+B: I'm cooking dinner. Can I call you back?
+A: Sure. In ten minutes?
+B: Yes. Talk soon!
+? Mike ne yapıyor? | Yemek pişiriyor | Uyuyor | Çalışıyor
+? Ne zaman arayacak? | 10 dakika sonra | 1 saat sonra | Yarın
+! 2
+
+@ A1 | dialogue | Taksi çağırmak | Taksi nereye gelecek? | en-IN | slow | street
+A: City Taxis, good morning.
+B: Hello. I need a taxi to the airport, please.
+A: What's your address?
+B: Twenty-five Park Road.
+A: Okay. The taxi will be there in fifteen minutes.
+? Nereye gidiyor? | Havalimanına | İstasyona | Otele
+? Adres? | Park Road 25 | Park Road 35 | Park Road 52
+! 2
+
+@ A1 | voicemail | Okuldan arama | Ne olmuş? | en-GB | slow | none
+A: Hello, this is Greenfield School.
+A: Your son, Emre, has a headache. He is in the school office.
+A: Please call us back on zero-one-two-three, four-five-six-seven-eight-nine.
+? Kim hasta? | Emre | Kızı | Öğretmen
+? Neresi ağrıyor? | Başı | Karnı | Dişi
+! 2
+
+@ A1 | dialogue | Kim arıyor? | Kim kiminle konuşmak istiyor? | en-US | slow | none
+A: Hello?
+B: Hi, is Anna there?
+A: No, sorry, she's at work. Who's calling?
+B: It's Tom, her friend. I'll call later.
+? Anna nerede? | İşte | Evde | Okulda
+? Arayan kim? | Tom | Tim | Anna
+! 3
+
+@ A1 | dialogue | Restoran rezervasyonu | Kaç kişi, ne zaman? | en-AU | slow | none
+A: Hello, Harbour Grill.
+B: Hi. Can I book a table for four people, please?
+A: For when?
+B: Saturday at seven thirty.
+A: No problem. What's your name?
+? Kaç kişi? | 4 | 2 | 6
+? Saat kaçta? | 7.30 | 7.00 | 8.30
+! 2
+
+@ A1 | voicemail | Kargo mesajı | Paket nerede? | en-IN | slow | none
+A: Hello, this is QuickPost delivery.
+A: We have a parcel for you. You were not at home.
+A: Your parcel is at the post office on King Street. Bye.
+? Neden teslim edilmemiş? | Evde yokmuş | Adres yanlış | Paket bozuk
+? Paket nerede? | King Street postanesi | Komşuda | Kapıda
+! 2
+
+@ A1 | dialogue | Telefon şarjı | Sorun ne? | en-US | slow | none
+A: Hi, it's me. My phone battery is very low.
+B: Okay. Where are you?
+A: I'm at the bus stop. I'm home at nine.
+B: Okay, see you at nine.
+? Sorun ne? | Telefon şarjı az | Otobüs gelmedi | Kaybolmuş
+? Eve ne zaman? | 9 | 5 | 10
+! 1
+
+@ A1 | dialogue | Doğum günü araması | Ne kutluyor? | en-GB | slow | none
+A: Happy birthday, Grandma!
+B: Oh, thank you, darling! How are you?
+A: I'm fine. Are you having a nice day?
+B: Yes, lovely. Your uncle is here with a big cake.
+? Kimi arıyor? | Büyükannesini | Annesini | Teyzesini
+? Kim orada? | Amcası/dayısı | Annesi | Kimse
+! 4
+
+@ A1 | dialogue | Kayıp telefon | Telefon nerede? | en-AU | slow | cafe
+A: Hello? Who is this?
+B: Hi! This is my phone. I left it on the table.
+A: Oh! I'm at Blue Café, near the window.
+B: Thank you! I'm coming now.
+? Telefon nerede? | Kafede, pencere yanında | Otobüste | Evde
+? Kafenin adı? | Blue Café | Green Café | Sun Café
+! 3
+
+@ A1 | voicemail | Diş randevusu | Randevu ne zaman? | en-US | slow | none
+A: Hi, this is Bright Smile Dental.
+A: Your appointment is on Tuesday at ten fifteen.
+A: Please call if you can't come. Thank you!
+? Hangi gün? | Salı | Perşembe | Cuma
+? Saat? | 10.15 | 10.50 | 11.15
+! 2
+
+@ A2 | dialogue | Kuaför randevusu | Randevu ne zaman? | en-GB | normal | none
+A: Good morning, Style Studio.
+B: Hi, I'd like to book a haircut, please. Do you have anything on Thursday?
+A: We've got two thirty or four fifteen.
+B: Four fifteen, please. With Laura, if possible.
+? Hangi saat seçildi? | 4.15 | 2.30 | 4.50
+? Kimle? | Laura | Lisa | Fark etmez
+! 2
+
+@ A2 | voicemail | Tesisatçı | Ne zaman geliyor? | en-AU | normal | none
+A: Hi, this is Dave the plumber. Sorry I missed you.
+A: I can come and fix your shower tomorrow morning, between eight and ten.
+A: If that's no good, text me on this number. Cheers.
+? Neyi tamir edecek? | Duş | Lavabo | Klozet
+? Ne zaman gelebilir? | Yarın sabah 8–10 | Bugün öğleden sonra | Cuma
+! 2
+
+@ A2 | dialogue | Otel odası sorunu | Sorun ne? | en-IN | normal | none
+A: Hello, reception.
+B(en-US): Hi, this is room three-one-four. The air conditioning isn't working.
+A: I'm sorry about that. I'll send someone up in ten minutes.
+B(en-US): Thanks. It's really hot in here.
+? Oda numarası? | 314 | 341 | 413
+? Sorun ne? | Klima çalışmıyor | Sıcak su yok | Televizyon
+! 2
+
+@ A2 | phone-menu | Banka hattı | Kart kaybı için? | en-US | normal | none
+A: Welcome to First City Bank.
+A: To check your balance, press one.
+A: To report a lost or stolen card, press two.
+A: For all other questions, press zero to speak to an advisor.
+? Kayıp kart için? | 2 | 1 | 0
+? Bakiye için? | 1 | 2 | 0
+! 3
+
+@ A2 | dialogue | Sinema bileti | Hangi seans? | en-AU | normal | none
+A: Hi, are there any tickets left for the eight o'clock show tonight?
+B: Sorry, eight o'clock is sold out. We've got nine fifteen.
+A: Okay. Two tickets for nine fifteen, then.
+B: That's thirty dollars. Can I have your card number?
+? Hangi seans? | 9.15 | 8.00 | 9.50
+? Ücret? | 30 dolar | 13 dolar | 20 dolar
+! 2
+
+@ A2 | dialogue | Hasta olduğunu bildirmek | Neden gelemiyor? | en-GB | normal | none
+A: Hi, it's Selin. I'm sorry, but I can't come to work today.
+B: Oh no, what's wrong?
+A: I've got a fever and a bad cough.
+B: Stay in bed. Call me tomorrow and tell me how you are.
+? Neyi var? | Ateş ve öksürük | Baş ağrısı | Mide
+? Ne zaman arayacak? | Yarın | Bugün öğleden sonra | Pazartesi
+! 3
+
+@ A2 | voicemail | Kütüphane | Ne yapmalı? | en-IN | normal | none
+A: Hello, this is the City Library. The book you reserved has arrived.
+A: You can collect it from the front desk.
+A: We'll keep it for you for seven days. Thank you.
+? Ne olmuş? | Ayrılan kitap gelmiş | Kitap gecikmiş | Kart bitmiş
+? Kaç gün saklanacak? | 7 | 17 | 3
+! 3
+
+@ A2 | dialogue | Gecikmeyi haber vermek | Ne kadar geç kalacak? | en-US | normal | street
+A: Hi, I'm so sorry, I'm running late. There's a lot of traffic.
+B: No problem. How long will you be?
+A: About twenty minutes. Start without me!
+B: Okay. We'll order you a drink.
+? Neden geç? | Trafik | Uyuyakalmış | Otobüs
+? Ne kadar? | 20 dakika | 10 dakika | 1 saat
+! 2
+
+@ A2 | dialogue | Fiyat sormak | Ne kadar? | en-GB | normal | none
+A: Hello, Fresh Cleaning Services.
+B: Hi. How much do you charge to clean a two-bedroom flat?
+A: It's sixty-five pounds, and it takes about three hours.
+B: Great. Are you free next Monday?
+? Fiyat? | 65 sterlin | 56 sterlin | 75 sterlin
+? Ne kadar sürer? | Yaklaşık 3 saat | 2 saat | Bir gün
+! 2
+
+@ A2 | voicemail | Yanlış randevu | Ne değişti? | en-AU | normal | none
+A: Hi, it's Kerry from the vet. We need to change Bella's appointment.
+A: The doctor isn't in on Wednesday. Can you come on Thursday at the same time, three o'clock?
+A: Give us a ring back. Thanks.
+? Kimin randevusu? | Köpek/kedi Bella | Çocuk | Kendisi
+? Yeni gün? | Perşembe | Çarşamba | Cuma
+! 2
+
+@ A2 | dialogue | Video arama | Sorun ne? | en-IN | normal | none
+A: Mum, I can't see you. Is your camera on?
+B(en-GB): I don't know. Which button is it?
+A: The little camera at the bottom of the screen.
+B(en-GB): Oh! There you are! Hello, darling!
+? Sorun ne? | Annenin kamerası kapalı | Ses yok | İnternet yok
+? Düğme nerede? | Ekranın altında | Üstte | Yanda
+! 3
+
+@ A2 | dialogue | Arkadaşa yol tarifi | Ev nerede? | en-US | normal | street
+A: I'm outside the supermarket. Where's your house?
+B: Go straight and turn left at the church. It's the third house on the right. Blue door.
+A: Blue door, third on the right. Got it.
+? Nerede dönecek? | Kilisede sola | Süpermarkette sağa | Okulda sola
+? Kapı rengi? | Mavi | Kırmızı | Yeşil
+! 2
+
+@ A2 | phone-menu | Sinema bilgi hattı | Bugünkü seanslar için? | en-GB | normal | none
+A: Thank you for calling Star Cinemas.
+A: For today's film times, press one.
+A: For tomorrow's film times, press two.
+A: To book tickets, press three.
+? Bugünün seansları için? | 1 | 2 | 3
+? Bilet için? | 3 | 1 | 2
+! 2
+
+@ A2 | dialogue | Kombi arızası | Ne zaman bakılacak? | en-AU | normal | none
+A: Hi, my heating isn't working, and it's really cold.
+B: Is there a red light on the boiler?
+A: Yes, it's flashing.
+B: Okay, I'll send an engineer this afternoon, between two and five.
+? Sorun ne? | Kalorifer çalışmıyor | Su yok | Elektrik yok
+? Teknisyen ne zaman? | Bu öğleden sonra 2–5 | Yarın | Akşam
+! 4
+
+@ A2 | voicemail | Arkadaştan fotoğraf | Ne istiyor? | en-US | normal | none
+A: Hey, it's Jen. Did you take photos at the party on Saturday?
+A: Can you send me some? I didn't take any, and I want one with everyone.
+A: Thanks! Talk soon.
+? Ne istiyor? | Parti fotoğrafları | Parti daveti | Telefon numarası
+? Neden? | Kendisi hiç çekmemiş | Telefonu kaybolmuş | Doğum günü
+! 2
+
+@ A2 | dialogue | Spor salonu iptali | Ne istiyor? | en-IN | normal | none
+A: Hello, FitLife Gym. How can I help?
+B: Hi, I'd like to cancel my membership, please.
+A: Okay. Can I ask why?
+B: I'm moving to another city next month.
+A: I see. You need to give one month's notice, so your last payment is in June.
+? Neden iptal? | Başka şehre taşınıyor | Pahalı | Hasta
+? Son ödeme? | Haziran | Mayıs | Temmuz
+! 4
+
+@ A2 | dialogue | Okul toplantısı hatırlatma | Ne zaman? | en-GB | normal | none
+A: Hello, is that Mrs Demir? This is Miss Clark, Ali's teacher.
+B: Oh, hello. Is everything okay?
+A: Yes, fine. I'm just reminding you about parents' evening on Wednesday at five forty.
+B: Thank you. I'll be there.
+? Neden aradı? | Veli toplantısı hatırlatması | Ali hasta | Ali kavga etti
+? Saat? | 5.40 | 5.14 | 4.50
+! 3
+
+@ A2 | voicemail | Yanlış numaraya mesaj | Mesaj kime? | en-US | normal | none
+A: Hi Dad, it's Rachel. My flight lands at eleven tonight, not nine.
+A: Can you still pick me up? Terminal two.
+A: Text me if it's a problem. Love you.
+? Uçak ne zaman iniyor? | 11 | 9 | 7
+? Hangi terminal? | 2 | 1 | 3
+! 1
+
+@ A2 | dialogue | Yemek siparişi sorunu | Ne eksik? | en-AU | normal | none
+A: Hi, I've just got my order from you, but the fries are missing.
+B: I'm sorry about that. What's your order number?
+A: Four-seven-two.
+B: Okay, I'll refund the fries, or we can send them now.
+A: Send them now, please.
+? Ne eksik? | Patates kızartması | İçecek | Burger
+? Sipariş numarası? | 472 | 427 | 742
+! 4
+
+@ B1 | dialogue | İnternet arızası | Teknisyen ne öneriyor? | en-IN | normal | none
+A: My internet keeps disconnecting every few minutes.
+B: I'm sorry about that. Have you tried restarting the router?
+A: Twice. It works for a bit, then drops again.
+B: I can see some problems on the line. I'll book an engineer for Thursday morning, and I'll give you a week's credit on your bill.
+? Sorun ne? | İnternet sık sık kopuyor | Hiç yok | Yavaş
+? Telafi? | Bir haftalık kredi | İndirim | Yeni modem
+! 3
+
+@ B1 | voicemail | Mülakat sonucu | Haber ne? | en-GB | normal | none
+A: Hello, this is Karen from Wilson and Partners, calling about your interview on Tuesday.
+A: I'm pleased to say we'd like to invite you to a second interview with our director.
+A: Could you call me back to arrange a time? I'm in the office until five thirty.
+? Haber ne? | İkinci mülakata çağrılmış | İşi almış | Reddedilmiş
+? Ofiste ne zamana kadar? | 5.30 | 5.00 | 3.30
+! 2
+
+@ B1 | dialogue | Uçuş iptali | Seçenekler neler? | en-US | normal | none
+A: I'm afraid your flight to Istanbul tonight has been cancelled because of the storm.
+B(en-IN): Oh no. What are my options?
+A: I can put you on tomorrow's flight at seven twenty a.m., and we'll pay for a hotel tonight.
+B(en-IN): Is there anything with another airline tonight?
+A: Let me check. No, sorry, everything's full.
+? Neden iptal? | Fırtına | Grev | Teknik arıza
+? Yeni uçuş? | Yarın 7.20 | Bu gece | Yarın akşam
+! 3
+
+@ B1 | dialogue | Telefon faturası | Neden yüksek? | en-AU | normal | none
+A: My bill this month is ninety dollars. It's usually thirty.
+B: Let me have a look. It looks like you used data while you were in Bali.
+A: But I had roaming turned off!
+B: The records show it was on for two days. I can offer you a one-time refund of half.
+? Normal fatura? | 30 dolar | 90 dolar | 13 dolar
+? Neden yüksek? | Bali'de veri kullanımı | Uzun aramalar | Hata
+! 1
+
+@ B1 | dialogue | Annenin sağlığı | Ne olmuş? | en-GB | normal | none
+A: Hi, it's me. Have you spoken to Mum today?
+B(en-US): No, why?
+A: She fell in the garden this morning. She's fine, but her wrist is swollen.
+B(en-US): Is she going to the hospital?
+A: Dad's taking her now. I'll call you when I know more.
+? Ne olmuş? | Bahçede düşmüş | Hasta | Kaza
+? Neresi şişmiş? | Bileği | Dizi | Ayağı
+! 3
+
+@ B1 | voicemail | Ev sahibinden | Neden arıyor? | en-IN | normal | none
+A: Hi, this is Mr Patel, your landlord. I need to come into the flat next Tuesday to check the smoke alarms.
+A: It'll only take about fifteen minutes. Is ten in the morning okay?
+A: If you're not home, I can use my key, but I wanted to ask you first.
+? Neden gelecek? | Duman dedektörlerini kontrol | Kira | Tamir
+? Saat? | Sabah 10 | Öğlen | Akşam 5
+! 3
+
+@ B1 | dialogue | Kredi kartı dolandırıcılığı | Banka ne soruyor? | en-US | normal | none
+A: Hello, I'm calling from your bank's fraud team. Did you spend two hundred dollars at an electronics store in Miami today?
+B: No! I'm in Chicago.
+A: Okay. I've blocked the card. We'll send a new one in three to five days.
+B: Will I get my money back?
+A: Yes, the payment will be refunded.
+? Şüpheli harcama nerede? | Miami | Chicago | İnternette
+? Yeni kart ne zaman? | 3–5 gün | Yarın | 2 hafta
+! 4
+
+@ B1 | dialogue | Garantili tamir | Ne söyleniyor? | en-AU | normal | none
+A: My washing machine is leaking. I bought it from you eight months ago.
+B: It's still under warranty, so the repair is free.
+A: Great. When can someone come?
+B: The earliest is next Wednesday. Until then, try not to use it.
+? Makine ne zamandır var? | Sekiz ay | Sekiz yıl | İki ay
+? Tamir ücreti? | Ücretsiz | 50 dolar | Yarısı
+! 2
+
+@ B1 | phone-menu | Hastane randevu hattı | Ne yapmalı? | en-GB | normal | none
+A: You've reached the outpatients appointment line at St Mary's Hospital.
+A: If you're calling to cancel or change an appointment, press one.
+A: For results of tests, please contact your GP. We can't give results over the phone.
+A: If this is an emergency, hang up and dial nine-nine-nine.
+? Randevu değişikliği için? | 1 | 2 | 9
+? Test sonuçları için? | Aile hekimi | Bu hat | Acil
+! 3
+
+@ B1 | dialogue | Yanlış kişiye mesaj | Ne olmuş? | en-IN | normal | none
+A: I've done something really stupid. I sent a message about my boss to my boss.
+B(en-AU): Oh no. What did it say?
+A: That he talks too much in meetings. It was meant for my sister!
+B(en-AU): Okay, don't panic. Call him and apologise before he brings it up.
+? Ne yapmış? | Patron hakkındaki mesajı patrona göndermiş | Patronu aramış | İşi bırakmış
+? Mesaj kime gidecekti? | Kız kardeşine | Annesine | Arkadaşına
+! 1
+
+@ B1 | dialogue | Otelde uyandırma servisi | Ne isteniyor? | en-GB | normal | none
+A: Good evening, reception.
+B: Hi. Could I have a wake-up call tomorrow at five fifteen, please? I've got an early flight.
+A: Of course. Would you also like a taxi booked?
+B: Yes, please, for six. And could I have breakfast to take with me?
+A: We'll prepare a breakfast box for you.
+? Uyandırma saati? | 5.15 | 5.50 | 6.00
+? Taksi ne zaman? | 6 | 5.15 | 6.30
+! 2
+
+@ B1 | voicemail | Eski iş arkadaşı | Ne öneriyor? | en-US | normal | none
+A: Hey, it's Chris from your old job. I hope you're doing well!
+A: I'm calling because there's an opening on my new team that'd be perfect for you.
+A: It's a bit more money, and they're flexible about remote work. Call me if you're interested.
+? Neden arıyor? | Yeni ekibinde bir pozisyon | Borç | Parti
+? Avantajları? | Biraz daha para ve esnek uzaktan çalışma | Daha az saat | Araba
+! 2
+
+@ B1 | dialogue | Kargo takibi | Paket neden gecikti? | en-GB | normal | none
+A: Hi, I ordered a laptop last week, and the tracking hasn't changed for four days.
+B(en-IN): Let me check. I'm sorry, it's stuck at our depot in Leeds because the address label was damaged.
+A: So what happens now?
+B(en-IN): I'll confirm your address now and put a new label on it. You should get it on Friday.
+? Paket neden takıldı? | Adres etiketi hasarlı | Grev | Yanlış ürün
+? Ne zaman gelecek? | Cuma | Yarın | Gelecek hafta
+! 4
+
+@ B1 | dialogue | Telefonda iş görüşmesi | Hangi soru soruluyor? | en-US | normal | none
+A: Thanks for taking the time to speak with me. Can you tell me why you're interested in this role?
+B: I've been working in customer service for three years, and I'd like to move into training new staff.
+A: What do you enjoy most about your current job?
+B: Solving problems that seem impossible at first. And seeing a customer leave happy.
+? Kaç yıllık deneyim? | Üç | Beş | Bir
+? Ne yapmak istiyor? | Yeni personel eğitimi | Satış | Yönetim
+! 2
+
+@ B1 | voicemail | Kayıp bagaj | Bagaj nerede? | en-AU | normal | none
+A: Good afternoon, this is Sydney Airport baggage services. We've found your suitcase.
+A: It went to Melbourne by mistake, and it's arriving here on the six o'clock flight tonight.
+A: We can deliver it to your hotel by ten p.m. Please call us to confirm the address.
+? Bavul nereye gitmiş? | Melbourne | Brisbane | Perth
+? Otele ne zamana kadar? | Gece 10 | Akşam 6 | Yarın
+! 2
+
+@ B1 | dialogue | Randevu ertelemek | Yeni gün ne? | en-IN | normal | none
+A: Hello, I have an appointment with Dr Sharma on Monday, but I need to change it.
+B: No problem. Are mornings or afternoons better for you?
+A: Afternoons, please. I work in the mornings.
+B: She has Wednesday at three forty-five or Friday at two.
+A: Wednesday, please.
+? Neden öğleden sonra? | Sabahları çalışıyor | Doktor öyle istiyor | Okul
+? Yeni randevu? | Çarşamba 3.45 | Cuma 2 | Pazartesi
+! 4
+
+@ B1 | dialogue | Telefonla şikâyet | Ne talep ediyor? | en-US | normal | none
+A: I bought a coffee machine online, and it arrived broken. The glass jug is cracked.
+B(en-GB): I'm sorry to hear that. Would you like a replacement or a refund?
+A: A replacement, please. But I don't want to wait another two weeks.
+B(en-GB): I'll send it by express delivery. It'll be with you by Thursday, and a courier will collect the broken one.
+? Ne kırık? | Cam sürahi | Düğme | Kapak
+? Ne seçiyor? | Yenisi | Para iadesi | Tamir
+! 4
+
+@ B1 | dialogue | Telefonla anket | Ne soruluyor? | en-AU | normal | none
+A: Hi, I'm calling from the city council. Have you got two minutes for a short survey about the new bike lanes?
+B: Sure, go on.
+A: How often do you cycle in the city?
+B: Every day, to work. The new lanes are great, but they end suddenly near the bridge, which is dangerous.
+? Anket konusu? | Yeni bisiklet yolları | Otobüsler | Park
+? Şikâyet? | Köprü yakınında aniden bitiyor | Çok dar | Yok
+! 4
+
+@ B1 | voicemail | Okul gezisi | Ne gerekli? | en-GB | normal | none
+A: Hello, this is Mrs Evans from Year Five. Just a reminder that the trip to the science museum is on Thursday.
+A: Children need a packed lunch, a raincoat and comfortable shoes.
+A: The coach leaves at eight forty-five sharp, so please don't be late.
+? Gezi nereye? | Bilim müzesi | Hayvanat bahçesi | Tiyatro
+? Otobüs ne zaman kalkıyor? | 8.45 | 8.15 | 9.45
+! 2
+
+@ B1 | dialogue | Kiralık araba | Sorun ne? | en-US | normal | street
+A: Hi, I rented a car from you this morning, and there's a warning light on the dashboard.
+B(en-IN): What colour is the light?
+A: Orange. It looks like a tyre.
+B(en-IN): That's the tyre pressure. Is there a petrol station nearby? You can add air there. If it comes on again, call us and we'll swap the car.
+? Uyarı ışığı ne? | Lastik basıncı | Yağ | Motor
+? Öneri? | Benzinlikte hava basmak | Arabayı bırakmak | Beklemek
+! 4
+
+@ B1 | dialogue | Arkadaşın acil durumu | Ne rica ediyor? | en-GB | fast | none
+A: Hi, sorry to call so early. My car won't start, and I've got an exam at nine.
+B: Where are you?
+A: At home. The bus takes an hour.
+B: I'll pick you up in fifteen minutes. Have your stuff ready.
+? Sorun ne? | Arabası çalışmıyor | Hasta | Uyuyakalmış
+? Sınav saat kaçta? | 9 | 10 | 8
+! 4
+
+@ B1 | voicemail | Eczane | Ne söyleniyor? | en-AU | normal | none
+A: Hi, this is Coastal Pharmacy. Your prescription is ready to collect.
+A: Just a reminder that one of the medicines needs to be kept in the fridge.
+A: We're open until seven tonight and nine till one on Saturday.
+? Bir ilaç nasıl saklanmalı? | Buzdolabında | Karanlıkta | Oda sıcaklığında
+? Cumartesi saatleri? | 9–1 | 9–7 | Kapalı
+! 2
+
+@ B1 | dialogue | Telefonda yön tarifi | Nerede kaybolmuş? | en-IN | normal | street
+A: I think I'm lost. I'm outside a big hospital.
+B(en-AU): Okay, you've gone too far. Go back past the petrol station and take the second left.
+A: Second left after the petrol station?
+B(en-AU): Yes, then we're the yellow building at the end.
+? Nerede? | Büyük bir hastanenin önünde | Benzinlikte | Okulda
+? Bina rengi? | Sarı | Beyaz | Kırmızı
+! 2
+
+@ B1 | phone-menu | Elektrik şirketi | Kesinti bildirimi için? | en-US | normal | none
+A: Thank you for calling Bright Power.
+A: If you're reporting a power cut, press one. You can also check our map of outages online.
+A: To give a meter reading, press two.
+A: For questions about your bill or to change your payment plan, press three.
+? Elektrik kesintisi için? | 1 | 2 | 3
+? Sayaç okuma için? | 2 | 1 | 3
+! 3
+
+@ B1 | dialogue | Uzun mesafe ilişki | Nasıl planlıyorlar? | en-GB | normal | none
+A: I miss you. These video calls aren't enough.
+B(en-US): I know. Only six weeks until I come over.
+A: Can't you come earlier?
+B(en-US): I'll try to move the flight. But work's really busy until the end of the month.
+? Ne kadar kaldı? | Altı hafta | Altı gün | Altı ay
+? Neden erken gelemiyor? | İş yoğun | Para | Bilet yok
+! 3
+
+@ B2 | dialogue | Faturalı hat iptali | Temsilci ne yapıyor? | en-GB | normal | none
+A: I'd like to cancel my contract. I've found a cheaper deal elsewhere.
+B: I'm sorry to hear that. May I ask how much they're offering?
+A: Twenty pounds a month for unlimited data.
+B: I can match that, and I'll add free calls to Europe. Would you like to stay with us on that basis?
+A: Can you put that in writing?
+? Rakip teklif? | Ayda 20 sterlin | Ayda 12 sterlin | Ayda 30 sterlin
+? Temsilci ne yapıyor? | Teklifi eşitleyip ekstra veriyor | İptal ediyor | Reddediyor
+! 4
+
+@ B2 | voicemail | Kira dolandırıcılığı uyarısı | Ne uyarılıyor? | en-US | normal | none
+A: Hi, it's Natalie from the letting agency. I wanted to warn you about something.
+A: We've heard that someone's been calling our tenants, pretending to be us, and asking them to pay rent into a new bank account.
+A: We will never change our bank details by phone. If anyone calls, please hang up and ring this office directly.
+? Uyarı ne? | Ajans taklidi yapan dolandırıcılar | Kira artışı | Tamir
+? Ajans neyi asla yapmaz? | Telefonla banka bilgisi değiştirmez | Mektup göndermez | Kira istemez
+! 3
+
+@ B2 | dialogue | Sigorta talebi | Ne sorunu var? | en-AU | normal | none
+A: I'm calling to make a claim. Someone broke into my car last night and took my laptop.
+B: I'm sorry. Have you reported it to the police?
+A: Yes, I've got a reference number.
+B: Good. I should warn you that laptops left in vehicles are only covered up to five hundred dollars, unless they were out of sight.
+A: It was in the boot, under a blanket.
+? Ne çalınmış? | Dizüstü bilgisayar | Araba | Cüzdan
+? Teminatın şartı? | Görünür olmaması | Polis raporu yok | Gündüz olması
+! 4
+
+@ B2 | dialogue | Telefonda yanlış anlaşılma | Ne karıştı? | en-IN | fast | none
+A: So you'll deliver fifteen boxes on Tuesday.
+B(en-GB): Fifty, you mean?
+A: No, one-five. Fifteen.
+B(en-GB): Ah, sorry, it's a bad line. Fifteen. And it's Tuesday the thirteenth?
+A: Thursday the thirteenth.
+? Kaç kutu? | 15 | 50 | 13
+? Hangi gün? | Perşembe 13'ü | Salı 13'ü | Perşembe 30'u
+! 3
+
+@ B2 | dialogue | Sahte teknik destek | Neyi fark ediyor? | en-US | normal | none
+A: Hello, I'm calling from Microsoft technical support. Your computer has been sending us error messages.
+B: Really? How did you get my number?
+A: It's registered to your computer. I need you to install a program so I can fix it remotely.
+B: I don't think Microsoft calls people like this. I'm going to hang up now.
+? Arayan ne istiyor? | Uzaktan erişim programı yüklenmesi | Para | Şifre
+? B ne yapıyor? | Telefonu kapatıyor | Programı yüklüyor | Polisi arıyor
+! 4
+
+@ B2 | dialogue | Yurtdışından aile araması | Ne tartışılıyor? | en-AU | normal | none
+A: Mum, the time difference makes this so hard. When I'm free, you're asleep.
+B: I know, love. What if we set a regular time? Sunday at eight your time, that's six in the evening here.
+A: That works. And if something comes up, just send a message.
+B: Every Sunday at eight. I'll put it on the fridge.
+? Sorun ne? | Saat farkı | Pahalı | İnternet yok
+? Plan? | Her pazar onun saatiyle 8'de | Her gün | Ayda bir
+! 2
+
+@ B2 | phone-menu | Havayolu müşteri hattı | Ne seçenekleri var? | en-GB | fast | none
+A: Welcome to Northern Air. Please note that call volumes are currently high.
+A: If your flight has been cancelled, you can rebook instantly on our app without waiting.
+A: To speak about an existing booking, press one. For special assistance, including wheelchair requests, press two.
+A: Your call may be recorded for training purposes.
+? İptal olan uçuş için öneri? | Uygulamadan yeniden rezervasyon | 1'e basmak | Beklemek
+? Tekerlekli sandalye için? | 2 | 1 | 3
+! 2
+
+@ B2 | dialogue | Telefonda kibar reddetme | Nasıl reddediyor? | en-IN | normal | none
+A: Hi, I'm calling from SunPower Solar. Are you the homeowner?
+B(en-US): I am, but I'm not interested, thanks.
+A: Can I ask why? Our panels could save you up to forty percent on your bills.
+B(en-US): I appreciate that, but I don't make decisions over the phone. If you'd like to send something by email, I'll have a look. Please take my number off your list.
+? Şirket ne satıyor? | Güneş paneli | Sigorta | İnternet
+? B'nin isteği? | Numarasını listeden silmeleri | Tekrar aramaları | Ziyaret
+! 4
+
+@ B2 | voicemail | Ölçüm sonucu | Ne isteniyor? | en-GB | slow | none
+A: Hello, this is the surgery calling for Mr Aydın. There's nothing to worry about.
+A: Your blood test results are mostly normal, but the doctor would like to repeat one of the tests in four weeks.
+A: Please book a morning appointment, and don't eat anything after midnight the night before.
+? Sonuçlar nasıl? | Çoğu normal, biri tekrarlanacak | Hepsi kötü | Hepsi normal
+? Testten önce? | Gece yarısından sonra yemek yok | Su içmemek | İlaç almak
+! 2
+
+@ B2 | dialogue | Kiracı-ev sahibi tartışması | Ne konuşuluyor? | en-US | fast | none
+A: The heating's been broken for nine days now. I've called you three times.
+B: I know, I'm sorry. The repair company keeps cancelling.
+A: That's not really my problem. I've got a baby in the flat.
+B: You're right. I'll buy you two electric heaters today, and I'll take a week off this month's rent.
+? Ne kadardır bozuk? | Dokuz gün | Üç gün | İki hafta
+? Ev sahibinin teklifi? | İki ısıtıcı ve bir haftalık kira indirimi | Taşınmak | Hiçbir şey
+! 4
+
+@ B2 | dialogue | Telefonla doktor görüşmesi | Doktor ne öneriyor? | en-AU | normal | none
+A: So you've had this cough for three weeks. Any fever?
+B(en-IN): No fever, but it's worse at night and when I'm outside in the cold.
+A: That sounds like it could be post-viral. I'd like you to come in so I can listen to your chest.
+B(en-IN): Should I take anything in the meantime?
+A: Honey and lemon, plenty of water, and avoid smoky places.
+? Öksürük ne zamandır? | Üç hafta | Üç gün | Bir ay
+? Doktorun isteği? | Göğsünü dinlemek için gelmesi | Antibiyotik | Hiçbir şey
+! 2
+
+@ B2 | dialogue | Telefonda pazarlık | Sonuç ne? | en-GB | normal | none
+A: I'm calling about the sofa you're selling online. Is it still available?
+B: It is. Three hundred pounds.
+A: I saw it's got a small mark on one cushion. Would you take two fifty?
+B: The mark's barely visible. Two eighty, and I'll help you load it.
+A: Deal. Can I come on Saturday morning?
+? İlk fiyat? | 300 sterlin | 250 sterlin | 280 sterlin
+? Anlaşma? | 280 ve yüklemeye yardım | 250 | 300
+! 4
+
+@ B2 | announcement | Telefonda bekletme mesajı | Ne söyleniyor? | en-US | normal | none
+A: Thank you for holding. You are currently number fourteen in the queue.
+A: Our average wait time is around twenty-five minutes.
+A: If you'd prefer, press star and we'll call you back when an agent is available, without losing your place.
+? Sıra numarası? | 14 | 40 | 4
+? Seçenek? | Yıldıza basıp geri arama istemek | Kapatıp tekrar aramak | E-posta
+! 3
+
+@ B2 | dialogue | Aileye kötü haber | Nasıl veriliyor? | en-AU | slow | none
+A: Dad, are you sitting down? It's nothing terrible, but I need to tell you something.
+B: Go on.
+A: I didn't get into medical school. Again.
+B: Oh, sweetheart. I'm sorry. How are you feeling?
+A: Disappointed. But I think I want to try something else now, maybe nursing.
+? Haber ne? | Tıp fakültesine girememiş | İşini kaybetmiş | Taşınıyor
+? Yeni planı? | Hemşirelik | Tekrar denemek | Hiçbir şey
+! 3
+
+@ B2 | dialogue | Gece yarısı telefon | Neden aradı? | en-IN | normal | none
+A: Sorry, I know it's late. I just landed, and my phone's about to die. Can I stay at yours tonight?
+B(en-GB): Of course. What happened to your hotel?
+A: They overbooked. They offered me a room an hour away.
+B(en-GB): Get a taxi. I'll leave the light on.
+? Neden kalacak yer istiyor? | Otel fazla rezervasyon almış | Uçuş iptal | Anahtar kaybı
+? Otelin teklifi? | Bir saat uzakta oda | Para iadesi | Hiçbir şey
+! 1
+
+@ B2 | dialogue | Telefonla abonelik | Ne fark ediyor? | en-US | normal | none
+A: I've just noticed you've been charging me nine ninety-nine a month for a streaming service I cancelled in March.
+B: Let me check. I can see the cancellation request, but it wasn't completed.
+A: Why not?
+B: It looks like a system error on our side. I'll refund all six payments and confirm the cancellation by email right now.
+? Aylık ücret? | 9.99 | 19.99 | 99
+? Kaç ödeme iade edilecek? | Altı | Üç | Biri
+! 4
+
+@ B2 | dialogue | Telefonda acil durum | Operatör ne soruyor? | en-GB | fast | street
+A: Emergency, which service?
+B: Ambulance. A man has collapsed in the street. He's breathing, but he's not responding.
+A: Where exactly are you?
+B: Outside the post office on Market Street.
+A: Help's on its way. Stay with him, and tell me if his breathing changes.
+? Ne olmuş? | Bir adam yere yığılmış | Kaza | Yangın
+? Nerede? | Market Street postanesi önü | Hastane | İstasyon
+! 2
+
+@ B2 | dialogue | İşe başlamadan önce | Ne konuşuluyor? | en-AU | normal | none
+A: Hi, just calling ahead of your first day on Monday. Do you have any questions?
+B: Yes. What's the dress code?
+A: Smart casual. No ties, but no flip-flops either.
+B: And where should I go when I arrive?
+A: Come to reception on the fourth floor at nine. I'll meet you there with your laptop.
+? Kıyafet? | Şık ama rahat | Takım elbise | Fark etmez
+? Kaçıncı kat? | 4 | 9 | 2
+! 5
+
+@ B2 | voicemail | Yanlışlıkla kaydedilen mesaj | Ne anlaşılıyor? | en-US | fast | none
+A: Hi Sarah, it's Jen, just checking about dinner Friday... okay, I think she's not answering.
+A: No, I haven't told her about the surprise yet. Don't say anything.
+A: Oh! Is this still recording? Sarah, if you hear this, ignore that last bit! Bye!
+? Ne olmuş? | Sürpriz yanlışlıkla mesaja kaydedilmiş | Yemek iptal | Jen kızgın
+? Jen ne istiyor? | Son kısmı görmezden gelmesini | Geri aramasını | Gelmemesini
+! 1
+
+@ B2 | dialogue | Telefonla sipariş değişikliği | Ne değişiyor? | en-IN | normal | none
+A: Hi, I placed an order an hour ago, number eight-eight-one. Can I still change the delivery address?
+B(en-AU): Let me see. It hasn't been packed yet, so yes.
+A: Great. Please send it to my office instead: Unit three, Harbour Business Park.
+B(en-AU): Done. It'll arrive between nine and one tomorrow.
+? Sipariş no? | 881 | 818 | 188
+? Teslimat aralığı? | 9–1 | 1–5 | 9–5
+! 3
+
+@ C1 | dialogue | Zor müşteri araması | Temsilci nasıl yönetiyor? | en-GB | normal | none
+A: This is the fourth time I've called. Every time I'm told something different, and nothing happens.
+B: I completely understand your frustration, and I'm sorry you've had to repeat yourself. I've read through the notes from your previous calls.
+A: So you know the refund was promised three weeks ago.
+B: I do. I'm not going to promise anything I can't see through myself. I'm processing it now, while we're on the phone, and I'll stay on the line until you have the confirmation number.
+? Müşteri kaçıncı kez arıyor? | Dördüncü | Üçüncü | İkinci
+? Temsilcinin farkı? | İşlemi telefondayken bizzat yapıyor | Yöneticiye aktarıyor | İndirim veriyor
+? Temsilcinin tutumu? | Gerçekçi ve sorumluluk alan | Savunmacı | İlgisiz
+! 4
+
+@ C1 | discussion | Telefonla konuşmaktan kaçınma | Konuşmacılar ne düşünüyor? | en-US | normal | none
+A: I've noticed I'll do almost anything to avoid an actual phone call. I'll write three emails rather than make one call.
+B(en-AU): You're not alone. Some surveys say most people under thirty find unexpected calls stressful.
+A: The odd thing is, a call is usually faster and clearer.
+B(en-AU): But it's live. You can't edit yourself. With a message, you control the version of you that arrives.
+? A ne yapıyor? | Telefon etmek yerine e-posta yazıyor | Hiç e-posta yazmıyor | Sürekli arıyor
+? B'ye göre mesajın avantajı? | Kendini düzenleyebilmek | Daha hızlı | Daha ucuz
+! 1
+
+@ C1 | dialogue | Dolandırıcılık şüphesi | Ne fark ediliyor? | en-IN | fast | none
+A: Hello, this is the tax office. You owe three thousand in unpaid tax, and there's a warrant for your arrest unless you pay today.
+B(en-GB): That's alarming. Which tax office are you calling from?
+A: The central office. You can pay with gift cards at any supermarket.
+B(en-GB): No government agency accepts gift cards. I'll be reporting this number.
+? Arayan ne iddia ediyor? | Ödenmemiş vergi ve tutuklama | Kazanılan ödül | Banka sorunu
+? B'yi ne ikna etti? | Devlet hediye kartı kabul etmez | Arayanın aksanı | Tutarın küçüklüğü
+! 4
+
+@ C1 | meeting | Telefonla müşteri müzakeresi | Taraflar nerede uzlaşıyor? | en-AU | normal | office
+A: We've reviewed your proposal, and frankly, the price is about fifteen percent above what we'd budgeted.
+B(en-US): I appreciate your candour. Can I ask which parts of the proposal matter most to you?
+A: The training and the ongoing support. The custom reporting is nice to have.
+B(en-US): Then we could drop the custom reporting for now, which brings us within about five percent. And we can revisit it next year.
+A: That's a conversation I can take back to my director.
+? Fiyat ne kadar yüksek? | Yüzde 15 | Yüzde 5 | Yüzde 50
+? Ne çıkarılıyor? | Özel raporlama | Eğitim | Destek
+? A'nın son tavrı? | Teklifi müdüre götürmeye hazır | Reddediyor | Kabul ediyor
+! 4
+
+@ C1 | voicemail | Hayır kurumu araması | Mesajın stratejisi ne? | en-GB | normal | none
+A: Good evening, this is James from Clearwater, the clean water charity. You supported us last spring, and I wanted to say thank you.
+A: Your donation helped fund a well in a village in northern Ghana, which now serves over four hundred people.
+A: I'm not calling to ask for anything today. I just thought you'd like to know what your generosity achieved. There's a short video on our website if you'd like to see it.
+? Bağış neyi finanse etmiş? | Gana'da bir kuyu | Okul | Hastane
+? Kaç kişiye hizmet ediyor? | 400'den fazla | 40 | 4.000
+? Mesajın stratejisi? | Bağış istemeden teşekkür edip bağ kurmak | Doğrudan para istemek | Şikâyet
+! 2
+
+@ C1 | discussion | Telefonlar ve dikkat | Hangi araştırmadan söz ediliyor? | en-US | normal | none
+A: There's research suggesting that just having your phone on the desk, face down and silent, reduces your working memory.
+B: Even if you don't touch it?
+A: Even then. Part of your brain is busy not checking it.
+B: That's unsettling. I suppose the solution is to put it in another room, not just in a drawer.
+? Araştırmaya göre ne azalıyor? | Çalışma belleği | Uyku | Göz sağlığı
+? Neden? | Beynin bir kısmı kontrol etmemeye uğraşıyor | Bildirimler | Işık
+! 1
+
+@ C1 | dialogue | Aile içi telefon gerilimi | Ne tartışılıyor? | en-IN | normal | none
+A: Mum calls me every single day, and if I miss one, she calls my husband.
+B(en-AU): That must be exhausting. Have you talked to her about it?
+A: I've tried. She says she's just worried, and then I feel guilty.
+B(en-AU): Maybe offer something specific instead of just less. A long call every Sunday, and a quick message each evening. She gets reassurance; you get space.
+? Sorun ne? | Annesi her gün arıyor | Annesi hiç aramıyor | Kocası arıyor
+? Öneri? | Pazar uzun arama, akşam kısa mesaj | Telefonu kapatmak | Taşınmak
+! 4
+
+@ C1 | story | Yanlış numaradan dostluk | Ne anlatılıyor? | en-AU | slow | none
+A: About ten years ago, I got a text from an unknown number. It said, "Happy birthday, Dad! Love you."
+A: I wrote back gently that I wasn't her dad, but wished her a lovely day anyway.
+A: She replied that her dad had passed away that year, and she'd been texting his old number out of habit.
+A: We've messaged on every birthday since. I've never met her, but I'd go to her wedding if she asked.
+? İlk mesaj neydi? | "Doğum günün kutlu olsun baba" | Yanlış adres | Reklam
+? Kadın neden o numaraya yazdı? | Vefat eden babasının eski numarasıydı | Yanlışlıkla | Şaka
+? İlişkinin şimdiki hali? | Her doğum gününde mesajlaşıyorlar | Hiç konuşmuyorlar | Evlendiler
+! 2
+
+@ C1 | discussion | Arayan kimliği ve nezaket | Kuşaklar nasıl ayrışıyor? | en-GB | normal | none
+A: My grandmother answers every call, even unknown numbers. To her, ignoring a ringing phone is rude.
+B(en-US): And to my generation, calling without texting first is almost rude.
+A: It's fascinating how the etiquette flipped in about twenty years.
+B(en-US): Mostly because of spam. When half your calls are scams, an unexpected ring stops meaning "someone wants to talk to me".
+? Büyükanne ne yapıyor? | Her aramayı açıyor | Hiç açmıyor | Sadece tanıdıkları
+? Değişimin ana nedeni (B'ye göre)? | Dolandırıcı ve istenmeyen aramalar | Mesajlaşma uygulamaları | Pahalı arama
+! 1
+
+@ C1 | dialogue | Kriz hattı gönüllüsü | Gönüllü ne anlatıyor? | en-US | slow | none
+A: What's the hardest part of volunteering on the helpline?
+B(en-IN): Resisting the urge to fix things. People don't usually call for solutions. They call to be heard.
+A: So what do you actually say?
+B(en-IN): Very little, sometimes. Reflect back what they've said, ask open questions, and allow silence. Silence on the phone feels endless, but it often gives people room to say the thing they really called about.
+? En zor kısım? | Sorunu çözme isteğine direnmek | Gece çalışmak | Uzun aramalar
+? İnsanlar neden arıyor (B'ye göre)? | Duyulmak için | Çözüm için | Bilgi için
+? Sessizliğin işlevi? | Asıl meseleyi söylemeye alan açar | Zaman kazandırır | Rahatsız eder
+! 2
+
+@ C1 | discussion | İşte telefon mu, mesaj mı? | Hangi denge tartışılıyor? | en-AU | fast | office
+A: My rule at work: if a message thread goes beyond three replies without agreement, someone picks up the phone.
+B: I like that. Written messages strip out tone. People read hostility into a full stop.
+A: Exactly. A two-minute call can save a two-day argument.
+B: The flipside is that calls leave no record. So I'll often follow up with "as discussed" in a short email.
+? A'nın kuralı? | Üç cevapta anlaşma yoksa telefon | Hep telefon | Hiç telefon
+? B'nin eklediği? | Görüşme sonrası kısa özet e-postası | Toplantı | Kayıt cihazı
+! 3
+
+@ C1 | voicemail | Eski öğrenciye mesaj | Mesajın duygusu ne? | en-GB | slow | none
+A: Hello, this is Mr Briggs. You might not remember me, I taught you maths nearly twenty years ago.
+A: I saw your name in the newspaper this morning, in the article about your engineering award, and I had to find your number.
+A: You used to tell me you were "rubbish at numbers". I'm so very glad you were wrong. Congratulations.
+? Mr Briggs kim? | Eski matematik öğretmeni | Gazeteci | Mühendis
+? Nereden öğrenmiş? | Gazeteden | Okul sitesinden | Ortak arkadaştan
+? Mesajın duygusu? | Gurur ve sıcaklık | Kıskançlık | Şaşkınlık ve kızgınlık
+! 2
+
+@ A2 | dialogue | Telefonda isim kodlama | İsim nasıl yazılıyor? | en-US | normal | none
+A: Can I have your surname, please?
+B(en-IN): It's Yılmaz. Y-I-L-M-A-Z.
+A: Was that M for Mike or N for November?
+B(en-IN): M for Mike.
+A: Thank you, Mr Yılmaz.
+? Karışan harf? | M | N | Y
+? Soyadı? | Yılmaz | Yıldız | Yalçın
+! 3
+
+@ B2 | dialogue | Ev arkadaşı adayı | Ne soruyorlar? | en-GB | normal | none
+A: Thanks for calling about the room. Can I ask what you do?
+B(en-AU): I'm a nurse, so I work some night shifts. Is that a problem?
+A: Not at all, as long as you're quiet coming in. We're a fairly calm house.
+B(en-AU): That suits me. Are bills included in the rent?
+A: Everything except electricity, which we split four ways.
+? B'nin işi? | Hemşire | Öğretmen | Öğrenci
+? Kiraya dahil olmayan? | Elektrik | İnternet | Su
+! 4
+
+@ C1 | dialogue | Telefonda kötü haber almak | Doktor nasıl iletiyor? | en-GB | slow | none
+A: I wanted to call rather than send a letter, because I know you've been anxious about the results.
+B(en-US): Thank you. Please just tell me.
+A: The scan did show a small growth, but it's at a very early stage, and in cases like this, treatment is usually very successful.
+B(en-US): Okay. What happens next?
+A: I'd like you to see a specialist next week. And please, call me with any questions in the meantime. Write them down as they come to you.
+? Doktor neden telefon etti? | Mektup yerine endişeyi azaltmak için | Acil olduğu için | Randevu iptali
+? Haber nasıl? | Erken evrede, tedavi genelde başarılı | Çok ciddi | Tamamen temiz
+? Doktorun önerisi? | Soruları geldikçe yazmak | Beklemek | İnternetten araştırmak
+! 5
