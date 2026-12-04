@@ -16114,5 +16114,1977 @@
     "whyTr": "Sıra."
    }
   ]
+ },
+ "w-book-a-room": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona telefonda gelecek cuma için oda ayırtmak istediğini söyle.",
+    "en": "I'd like to book a room for next Friday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've booked a room.",
+    "bad": "I've reserved myself a room place.",
+    "whyTr": "Oda ayırtmak = book a room."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd like to ___ a room for tonight.",
+    "options": [
+     "book",
+     "buy",
+     "rent out"
+    ],
+    "answer": "book",
+    "whyTr": "Book a room."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to make a room reservation buy.",
+    "right": "I'd like to book a room.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-double-room": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona çift kişilik odanın gecelik fiyatını sor.",
+    "en": "How much is a double room per night?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "A double room for two nights.",
+    "bad": "A double-person room for two nights.",
+    "whyTr": "Çift kişilik = double room."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We'd like a ___ room, please.",
+    "options": [
+     "double",
+     "two",
+     "couple"
+    ],
+    "answer": "double",
+    "whyTr": "Double room."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "A room for two person, please.",
+    "right": "A double room, please.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-twin-room": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona çift kişilik yatak yerine iki ayrı yatak istediğinizi söyle.",
+    "en": "Could we change to a twin room? We need two beds."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We booked a twin room.",
+    "bad": "We booked a two-bed twin.",
+    "whyTr": "İki ayrı yatak = twin room."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A ___ room has two single beds.",
+    "options": [
+     "twin",
+     "double",
+     "pair"
+    ],
+    "answer": "twin",
+    "whyTr": "Twin vs double."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We want two separate beds room.",
+    "right": "We'd like a twin room.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-en-suite": {
+  "sayIt": [
+   {
+    "tr": "Pansiyona banyonun odada mı koridorda mı olduğunu sor.",
+    "en": "Is the bathroom en suite or shared?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The room is en suite.",
+    "bad": "The room has inside toilet bath.",
+    "whyTr": "Odada banyo = en suite."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "All rooms are ___ suite.",
+    "options": [
+     "en",
+     "in",
+     "on"
+    ],
+    "answer": "en",
+    "whyTr": "En suite."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is the bathroom in the room inside?",
+    "right": "Is the room en suite?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-breakfast-included": {
+  "sayIt": [
+   {
+    "tr": "Rezervasyonda kahvaltının dahil olmadığını öğrenince ücretini sor.",
+    "en": "Breakfast isn't included? How much is it?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Breakfast is included.",
+    "bad": "Breakfast is inside the price.",
+    "whyTr": "Dahil = included."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is breakfast ___?",
+    "options": [
+     "included",
+     "including",
+     "include"
+    ],
+    "answer": "included",
+    "whyTr": "Be included."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is breakfast inside?",
+    "right": "Is breakfast included?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-room-service": {
+  "sayIt": [
+   {
+    "tr": "Oda servisine iki kahve ve sandviç sipariş et.",
+    "en": "Hi, could I order two coffees and a sandwich to room 214?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll call room service.",
+    "bad": "I'll call the room waiter.",
+    "whyTr": "Oda servisi = room service."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Room ___ is open 24 hours.",
+    "options": [
+     "service",
+     "server",
+     "serve"
+    ],
+    "answer": "service",
+    "whyTr": "Room service."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I order to my room service?",
+    "right": "Can I order room service?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-housekeeping": {
+  "sayIt": [
+   {
+    "tr": "Kat görevlilerinden fazladan havlu iste.",
+    "en": "Could housekeeping bring some extra towels?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Housekeeping comes at ten.",
+    "bad": "The cleaning people of hotel come at ten.",
+    "whyTr": "Kat hizmetleri = housekeeping."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please call ___ for more towels.",
+    "options": [
+     "housekeeping",
+     "housework",
+     "cleaning"
+    ],
+    "answer": "housekeeping",
+    "whyTr": "Housekeeping."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The cleaner team didn't clean.",
+    "right": "Housekeeping didn't clean the room.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-do-not-disturb": {
+  "sayIt": [
+   {
+    "tr": "Kat görevlisine sabah rahatsız edilmek istemediğini söyle.",
+    "en": "Please don't disturb us in the morning."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I left the do not disturb sign on.",
+    "bad": "I left the don't come in sign on.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do not ___.",
+    "options": [
+     "disturb",
+     "bother",
+     "disturbing"
+    ],
+    "answer": "disturb",
+    "whyTr": "Do not disturb."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Don't make disturb, please.",
+    "right": "Please don't disturb.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-late-checkout": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona geç çıkışın ücretli olup olmadığını sor.",
+    "en": "Is there a charge for late checkout?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can we get a late checkout?",
+    "bad": "Can we exit late from hotel?",
+    "whyTr": "Geç çıkış = late checkout."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is late ___ possible?",
+    "options": [
+     "checkout",
+     "exit",
+     "leave"
+    ],
+    "answer": "checkout",
+    "whyTr": "Late checkout."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can we go out late from the room?",
+    "right": "Can we have a late checkout?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-wake-up-call": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona uyandırma servisinin gelmediğini söyle.",
+    "en": "I didn't get my wake-up call."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I asked for a wake-up call.",
+    "bad": "I asked for an awaking phone.",
+    "whyTr": "Uyandırma = wake-up call."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Could I have a ___ call at 7?",
+    "options": [
+     "wake-up",
+     "awake",
+     "waking"
+    ],
+    "answer": "wake-up",
+    "whyTr": "Wake-up call."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Please wake me with telephone at six.",
+    "right": "Could I have a wake-up call at six?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-key-card": {
+  "sayIt": [
+   {
+    "tr": "Resepsiyona oda kartını içeride unuttuğunu söyle.",
+    "en": "I've left my key card in the room."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My key card stopped working.",
+    "bad": "My key card died.",
+    "whyTr": "Oda kartı = key card."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Tap your key ___ on the door.",
+    "options": [
+     "card",
+     "chip",
+     "pass"
+    ],
+    "answer": "card",
+    "whyTr": "Key card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The room card doesn't open.",
+    "right": "My key card isn't working.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-front-desk": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çantaları resepsiyonda bırakabileceğinizi söyle.",
+    "en": "We can leave our bags at the front desk."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Call the front desk.",
+    "bad": "Call the welcome desk.",
+    "whyTr": "Resepsiyon = front desk / reception."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Ask at the front ___.",
+    "options": [
+     "desk",
+     "table",
+     "door"
+    ],
+    "answer": "desk",
+    "whyTr": "Front desk."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Ask to the reception desk.",
+    "right": "Ask at the front desk.",
+    "whyTr": "Ask at."
+   }
+  ]
+ },
+ "w-hostel": {
+  "sayIt": [
+   {
+    "tr": "Hostel resepsiyonuna yatakhanede boş yatak olup olmadığını sor.",
+    "en": "Do you have a free bed in the dorm?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're staying in a hostel.",
+    "bad": "We're staying in a student house.",
+    "whyTr": "Hostel."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ has a shared kitchen.",
+    "options": [
+     "hostel",
+     "hotel room",
+     "host"
+    ],
+    "answer": "hostel",
+    "whyTr": "Hostel."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I stay in hostel every holiday.",
+    "right": "I usually stay in hostels.",
+    "whyTr": "Çoğul/genel."
+   }
+  ]
+ },
+ "w-guesthouse": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına pansiyon sahibinin çok misafirperver olduğunu söyle.",
+    "en": "The guesthouse owner was so welcoming."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a small guesthouse.",
+    "bad": "It's a small pansion.",
+    "whyTr": "Pansiyon = guesthouse (B&B)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We stayed at a family-run ___.",
+    "options": [
+     "guesthouse",
+     "guest home",
+     "pension house"
+    ],
+    "answer": "guesthouse",
+    "whyTr": "Guesthouse."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We stayed in a pansiyon.",
+    "right": "We stayed in a guesthouse.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-fully-booked": {
+  "sayIt": [
+   {
+    "tr": "Otelciye başka bir otel önerip öneremeyeceğini sor; dolu oldukları için.",
+    "en": "You're fully booked? Could you recommend another hotel?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're fully booked.",
+    "bad": "We're completely full booking.",
+    "whyTr": "Tamamen dolu = fully booked."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Sorry, we're ___ booked.",
+    "options": [
+     "fully",
+     "full",
+     "totally full"
+    ],
+    "answer": "fully",
+    "whyTr": "Fully booked."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The hotel is full booked.",
+    "right": "The hotel is fully booked.",
+    "whyTr": "Zarf: fully."
+   }
+  ]
+ },
+ "w-vacancy": {
+  "sayIt": [
+   {
+    "tr": "Pansiyona bu hafta sonu boş odaları olup olmadığını sor.",
+    "en": "Have you got any vacancies this weekend?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Any vacancies?",
+    "bad": "Any empty places?",
+    "whyTr": "Boş oda = vacancy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The sign said \"No ___\".",
+    "options": [
+     "Vacancies",
+     "Empty",
+     "Rooms"
+    ],
+    "answer": "Vacancies",
+    "whyTr": "No vacancies."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have empty room?",
+    "right": "Do you have any vacancies?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-visa": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına vize başvurusunun reddedildiğini söyle.",
+    "en": "My visa application was rejected."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I need to apply for a visa.",
+    "bad": "I need to take a visa.",
+    "whyTr": "Vize başvurusu = apply for a visa."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You need to ___ for a visa.",
+    "options": [
+     "apply",
+     "ask",
+     "request to"
+    ],
+    "answer": "apply",
+    "whyTr": "Apply for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I took my visa.",
+    "right": "I got my visa.",
+    "whyTr": "Get."
+   }
+  ]
+ },
+ "w-passport": {
+  "sayIt": [
+   {
+    "tr": "Görevliye pasaportunu kaybettiğini söyle.",
+    "en": "I've lost my passport."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I see your passport?",
+    "bad": "Can I look your passport?",
+    "whyTr": "See."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Your ___ has expired.",
+    "options": [
+     "passport",
+     "pass",
+     "passing"
+    ],
+    "answer": "passport",
+    "whyTr": "Passport."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I forgot my passport in home.",
+    "right": "I left my passport at home.",
+    "whyTr": "Leave at home."
+   }
+  ]
+ },
+ "w-expire": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kredi kartının süresinin dolduğunu söyle.",
+    "en": "My credit card has expired."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My passport expires next year.",
+    "bad": "My passport finishes next year.",
+    "whyTr": "Süresi dolmak = expire."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ticket ___ at midnight.",
+    "options": [
+     "expires",
+     "ends date",
+     "finishes off"
+    ],
+    "answer": "expires",
+    "whyTr": "Expire."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My visa's time is finished.",
+    "right": "My visa has expired.",
+    "whyTr": "Expire."
+   }
+  ]
+ },
+ "w-customs": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına gümrükte çantanı açtırdıklarını söyle.",
+    "en": "They opened my bag at customs."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We got through customs quickly.",
+    "bad": "We passed customs quick.",
+    "whyTr": "Gümrükten geçmek = get through customs."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You'll have to go through ___.",
+    "options": [
+     "customs",
+     "custom",
+     "costume"
+    ],
+    "answer": "customs",
+    "whyTr": "Customs (-s ile)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The custom took my bag.",
+    "right": "Customs searched my bag.",
+    "whyTr": "Customs."
+   }
+  ]
+ },
+ "w-baggage-claim": {
+  "sayIt": [
+   {
+    "tr": "Görevliye bagaj alım yerinin nerede olduğunu sor.",
+    "en": "Where's baggage claim?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "My bag's not at baggage claim.",
+    "bad": "My bag's not at the luggage take place.",
+    "whyTr": "Bagaj alım yeri = baggage claim."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Collect your bags at baggage ___.",
+    "options": [
+     "claim",
+     "take",
+     "pick"
+    ],
+    "answer": "claim",
+    "whyTr": "Baggage claim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where can I take my bag place?",
+    "right": "Where's baggage claim?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-suitcase": {
+  "sayIt": [
+   {
+    "tr": "Görevliye valizinin hasar gördüğünü söyle.",
+    "en": "My suitcase is damaged."
+   }
+  ],
+  "natural": [
+   {
+    "good": "My suitcase is too heavy.",
+    "bad": "My bavul is too heavy.",
+    "whyTr": "Valiz = suitcase."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I can't close my ___.",
+    "options": [
+     "suitcase",
+     "suit",
+     "case bag"
+    ],
+    "answer": "suitcase",
+    "whyTr": "Suitcase."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My valise is lost.",
+    "right": "My suitcase is lost.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-excess-baggage": {
+  "sayIt": [
+   {
+    "tr": "Görevliye fazla bagaj ödemek yerine bazı eşyaları el çantasına koyabileceğini söyle.",
+    "en": "Instead of paying for excess baggage, can I move some things to my hand luggage?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I paid for excess baggage.",
+    "bad": "I paid for extra kilo luggage money.",
+    "whyTr": "Fazla bagaj = excess baggage."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ baggage fee was huge.",
+    "options": [
+     "excess",
+     "extra over",
+     "exceed"
+    ],
+    "answer": "excess",
+    "whyTr": "Excess baggage."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much is the over kilo money?",
+    "right": "How much is excess baggage?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-overweight": {
+  "sayIt": [
+   {
+    "tr": "Görevliye çantanın sadece bir kilo fazla olduğunu, idare edip edemeyeceğini sor.",
+    "en": "It's only one kilo overweight. Is that okay?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "My bag's overweight.",
+    "bad": "My bag's over kilo.",
+    "whyTr": "Fazla kilolu = overweight."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Your case is three kilos ___.",
+    "options": [
+     "overweight",
+     "heavy",
+     "over"
+    ],
+    "answer": "overweight",
+    "whyTr": "Overweight."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My bag is too much kilo.",
+    "right": "My bag's overweight.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-security-check": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına güvenlik kontrolünde sıvıları çıkarması gerektiğini söyle.",
+    "en": "Take your liquids out at the security check."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We went through security.",
+    "bad": "We passed from security.",
+    "whyTr": "Go through security."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Laptops out at the security ___.",
+    "options": [
+     "check",
+     "control",
+     "look"
+    ],
+    "answer": "check",
+    "whyTr": "Security check."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We waited a lot at the security control.",
+    "right": "We waited ages at security.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-departures": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seni giden yolcu katında bırakacağını söyle.",
+    "en": "I'll drop you off at departures."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Check the departures board.",
+    "bad": "Check the going board.",
+    "whyTr": "Departures."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Go up to ___.",
+    "options": [
+     "departures",
+     "departs",
+     "departing"
+    ],
+    "answer": "departures",
+    "whyTr": "Departures."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Departure hall is where?",
+    "right": "Where's departures?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-arrivals": {
+  "sayIt": [
+   {
+    "tr": "Taksiciye gelen yolcu salonunun önünde beklediğini söyle.",
+    "en": "I'm waiting outside arrivals."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll meet you in arrivals.",
+    "bad": "I'll meet you in the coming hall.",
+    "whyTr": "Arrivals."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ hall is on the ground floor.",
+    "options": [
+     "arrivals",
+     "arrives",
+     "arriving"
+    ],
+    "answer": "arrivals",
+    "whyTr": "Arrivals hall."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm in the coming passengers part.",
+    "right": "I'm in arrivals.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-check-in-desk": {
+  "sayIt": [
+   {
+    "tr": "Görevliye check-in bankosunun ne zaman açıldığını sor.",
+    "en": "What time does the check-in desk open?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Go to check-in desk 12.",
+    "bad": "Go to check-in table 12.",
+    "whyTr": "Banko = desk."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The check-in ___ closes at 9:10.",
+    "options": [
+     "desk",
+     "table",
+     "bank"
+    ],
+    "answer": "desk",
+    "whyTr": "Check-in desk."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where is the check-in bank?",
+    "right": "Where's the check-in desk?",
+    "whyTr": "Desk."
+   }
+  ]
+ },
+ "w-travel-insurance": {
+  "sayIt": [
+   {
+    "tr": "Sigortacıya seyahat sigortasının iptalleri kapsayıp kapsamadığını sor.",
+    "en": "Does the travel insurance cover cancellations?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Does your travel insurance cover that?",
+    "bad": "Does your trip insurance pay that?",
+    "whyTr": "Kapsamak = cover."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Travel insurance ___ medical costs.",
+    "options": [
+     "covers",
+     "pays in",
+     "includes in"
+    ],
+    "answer": "covers",
+    "whyTr": "Cover."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I made travel insurance.",
+    "right": "I got travel insurance.",
+    "whyTr": "Get insurance."
+   }
+  ]
+ },
+ "w-currency": {
+  "sayIt": [
+   {
+    "tr": "Döviz bürosuna hangi para birimlerini kabul ettiklerini sor.",
+    "en": "Which currencies do you take?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's the local currency?",
+    "bad": "What's the local money type?",
+    "whyTr": "Para birimi = currency."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The local ___ is the euro.",
+    "options": [
+     "currency",
+     "money type",
+     "coin"
+    ],
+    "answer": "currency",
+    "whyTr": "Currency."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Which money do they use?",
+    "right": "What currency do they use?",
+    "whyTr": "Doğal soru."
+   }
+  ]
+ },
+ "w-exchange-rate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına havalimanında döviz kurunun çok kötü olduğunu söyle.",
+    "en": "The exchange rate at the airport is awful."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The exchange rate is good today.",
+    "bad": "The change rate is good today.",
+    "whyTr": "Döviz kuru = exchange rate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What's the ___ rate today?",
+    "options": [
+     "exchange",
+     "change",
+     "money"
+    ],
+    "answer": "exchange",
+    "whyTr": "Exchange rate."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much is the dollar course?",
+    "right": "What's the exchange rate for the dollar?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-souvenir": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya küçük hediyelik eşyalar nerede diye sor.",
+    "en": "Where are the little souvenirs?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got a souvenir for my mum.",
+    "bad": "I got a memory gift for my mum.",
+    "whyTr": "Hatıra = souvenir."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "This mug is a ___ from London.",
+    "options": [
+     "souvenir",
+     "memory",
+     "remember"
+    ],
+    "answer": "souvenir",
+    "whyTr": "Souvenir."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bought a memory thing.",
+    "right": "I bought a souvenir.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-tourist-trap": {
+  "sayIt": [
+   {
+    "tr": "Turiste meydandaki restoranların turist tuzağı olduğunu, ara sokaklara gitmesini söyle.",
+    "en": "The restaurants on the square are tourist traps. Try the back streets."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a bit of a tourist trap.",
+    "bad": "It's a bit of a tourist hole.",
+    "whyTr": "Turist tuzağı = tourist trap."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Avoid that café. It's a tourist ___.",
+    "options": [
+     "trap",
+     "trick",
+     "cage"
+    ],
+    "answer": "trap",
+    "whyTr": "Tourist trap."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This place is a tourist cheating.",
+    "right": "This place is a tourist trap.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-off-the-beaten-track": {
+  "sayIt": [
+   {
+    "tr": "Yerel birine turistlerin bilmediği yerler önerip öneremeyeceğini sor.",
+    "en": "Can you recommend anywhere off the beaten track?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's off the beaten track.",
+    "bad": "It's out of the tourist road.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We found a village off the beaten ___.",
+    "options": [
+     "track",
+     "road",
+     "path way"
+    ],
+    "answer": "track",
+    "whyTr": "Off the beaten track."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I like the not known places by tourists.",
+    "right": "I like places off the beaten track.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-guided-tour": {
+  "sayIt": [
+   {
+    "tr": "Müze gişesine rehberli turun İngilizce olup olmadığını sor.",
+    "en": "Is the guided tour in English?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We went on a guided tour.",
+    "bad": "We made a guide tour.",
+    "whyTr": "Go on a guided tour."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The guided ___ starts at 11.",
+    "options": [
+     "tour",
+     "trip way",
+     "travel"
+    ],
+    "answer": "tour",
+    "whyTr": "Guided tour."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We did a tour with guide.",
+    "right": "We went on a guided tour.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-day-trip": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına adaya günübirlik gidebileceğinizi söyle.",
+    "en": "We could do a day trip to the island."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's an easy day trip.",
+    "bad": "It's an easy one-day travel.",
+    "whyTr": "Günübirlik = day trip."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's go on a ___ trip to Bath.",
+    "options": [
+     "day",
+     "daily",
+     "one-day"
+    ],
+    "answer": "day",
+    "whyTr": "Day trip."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made a daily trip.",
+    "right": "We went on a day trip.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-landmark": {
+  "sayIt": [
+   {
+    "tr": "Turiste kaybolursa kuleyi işaret olarak kullanmasını söyle.",
+    "en": "If you get lost, use the tower as a landmark."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a famous landmark.",
+    "bad": "It's a famous symbol building.",
+    "whyTr": "Simge yapı = landmark."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Big Ben is a famous London ___.",
+    "options": [
+     "landmark",
+     "landscape",
+     "mark"
+    ],
+    "answer": "landmark",
+    "whyTr": "Landmark."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's the symbol building of the city.",
+    "right": "It's the city's best-known landmark.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-must-see": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına müzenin mutlaka görülmesi gerektiğini söyle.",
+    "en": "The museum is an absolute must-see."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a must-see.",
+    "bad": "It's a must-look.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The old town is a ___.",
+    "options": [
+     "must-see",
+     "must-look",
+     "should-see"
+    ],
+    "answer": "must-see",
+    "whyTr": "Must-see."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You must to see it.",
+    "right": "It's a must-see. / You have to see it.",
+    "whyTr": "Must + yalın fiil."
+   }
+  ]
+ },
+ "w-pack": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yağmurluk almayı unutmamasını söyle.",
+    "en": "Don't forget to pack a raincoat."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm packing tonight.",
+    "bad": "I'm doing my suitcase tonight.",
+    "whyTr": "Bavul hazırlamak = pack."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Have you ___ your bag yet?",
+    "options": [
+     "packed",
+     "prepared in",
+     "done"
+    ],
+    "answer": "packed",
+    "whyTr": "Pack."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I prepared my suitcase.",
+    "right": "I've packed.",
+    "whyTr": "Pack."
+   }
+  ]
+ },
+ "w-unpack": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bavulunu boşaltmaya üşendiğini söyle.",
+    "en": "I can't be bothered to unpack."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I haven't unpacked yet.",
+    "bad": "I haven't emptied my suitcase out yet.",
+    "whyTr": "Unpack."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let me ___ first.",
+    "options": [
+     "unpack",
+     "depack",
+     "open out"
+    ],
+    "answer": "unpack",
+    "whyTr": "Unpack."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will empty my suitcase.",
+    "right": "I'll unpack.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-travel-light": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu sefer az eşyayla gitmek istediğini söyle.",
+    "en": "I want to travel light this time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I always travel light.",
+    "bad": "I always travel with little things.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's easier to travel ___.",
+    "options": [
+     "light",
+     "lightly",
+     "small"
+    ],
+    "answer": "light",
+    "whyTr": "Travel light."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I travel with less luggage.",
+    "right": "I travel light.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-adaptor": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına İngiltere için farklı priz adaptörüne ihtiyacı olduğunu söyle.",
+    "en": "You'll need a different plug adaptor for the UK."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Have you got an adaptor?",
+    "bad": "Have you got a socket changer?",
+    "whyTr": "Adaptör = (plug) adaptor."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I forgot my plug ___.",
+    "options": [
+     "adaptor",
+     "adapter cable",
+     "converter plug"
+    ],
+    "answer": "adaptor",
+    "whyTr": "Adaptor."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My charger doesn't enter the socket.",
+    "right": "My charger doesn't fit the socket. I need an adaptor.",
+    "whyTr": "Fit."
+   }
+  ]
+ },
+ "w-time-difference": {
+  "sayIt": [
+   {
+    "tr": "Ailene saat farkı yüzünden geç aradığını söyle.",
+    "en": "Sorry for calling so late. I forgot about the time difference."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a two-hour time difference.",
+    "bad": "There's a two-hour clock difference.",
+    "whyTr": "Saat farkı = time difference."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What's the time ___?",
+    "options": [
+     "difference",
+     "different",
+     "gap time"
+    ],
+    "answer": "difference",
+    "whyTr": "Time difference."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The hour difference is three.",
+    "right": "The time difference is three hours.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-abroad": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yurt dışında yaşamayı düşündüğünü söyle.",
+    "en": "I'm thinking of living abroad."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've never been abroad.",
+    "bad": "I've never been to abroad.",
+    "whyTr": "\"To abroad\" denmez."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She works ___.",
+    "options": [
+     "abroad",
+     "to abroad",
+     "in abroad"
+    ],
+    "answer": "abroad",
+    "whyTr": "Edatsız."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to go to abroad.",
+    "right": "I want to go abroad.",
+    "whyTr": "\"To\" yok."
+   }
+  ]
+ },
+ "w-backpacking": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına Güney Amerika'da sırt çantasıyla gezdiğini söyle.",
+    "en": "I went backpacking around South America."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We went backpacking.",
+    "bad": "We made backpack travel.",
+    "whyTr": "Go backpacking."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They went ___ around Europe.",
+    "options": [
+     "backpacking",
+     "backpack",
+     "backpacked"
+    ],
+    "answer": "backpacking",
+    "whyTr": "Go + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I did backpack in Asia.",
+    "right": "I went backpacking in Asia.",
+    "whyTr": "Go backpacking."
+   }
+  ]
+ },
+ "w-sunscreen": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yüzme sonrası tekrar güneş kremi sürmesini söyle.",
+    "en": "Put more sunscreen on after you swim."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Have you got any sunscreen?",
+    "bad": "Have you got any sun cream oil?",
+    "whyTr": "Güneş kremi = sunscreen / sun cream."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't forget to put ___ on.",
+    "options": [
+     "sunscreen",
+     "sunshine",
+     "sunlight"
+    ],
+    "answer": "sunscreen",
+    "whyTr": "Sunscreen."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I put sun protection cream.",
+    "right": "I put sunscreen on.",
+    "whyTr": "Put on."
+   }
+  ]
+ },
+ "w-crowded": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına müzeye sabah erken gitmeyi öner; öğlen kalabalık oluyor.",
+    "en": "Let's go early. It gets crowded at lunchtime."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's really crowded.",
+    "bad": "It's very crowd.",
+    "whyTr": "Kalabalık = crowded (sıfat)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The bus was really ___.",
+    "options": [
+     "crowded",
+     "crowd",
+     "crowding"
+    ],
+    "answer": "crowded",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There is very crowd here.",
+    "right": "It's really crowded here.",
+    "whyTr": "Sıfat."
+   }
+  ]
+ },
+ "w-peak-season": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ağustosun yüksek sezon olduğu için pahalı olduğunu söyle.",
+    "en": "August is peak season, so it's pricey."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's peak season.",
+    "bad": "It's top season.",
+    "whyTr": "Yüksek sezon = peak season (high season)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Hotels are full in ___ season.",
+    "options": [
+     "peak",
+     "top",
+     "hot"
+    ],
+    "answer": "peak",
+    "whyTr": "Peak season."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In the high time prices increase.",
+    "right": "Prices go up in peak season.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-out-of-season": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sezon dışında bazı restoranların kapalı olduğunu söyle.",
+    "en": "Out of season, some restaurants close."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We went out of season.",
+    "bad": "We went outside season.",
+    "whyTr": "Sezon dışı = out of season."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's cheaper ___ of season.",
+    "options": [
+     "out",
+     "off",
+     "outside"
+    ],
+    "answer": "out",
+    "whyTr": "Out of season."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We go in no season.",
+    "right": "We go out of season.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-all-inclusive": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına her şey dahil otellerin seni tembelleştirdiğini söyle.",
+    "en": "All-inclusive hotels make me lazy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's all-inclusive.",
+    "bad": "It's everything included.",
+    "whyTr": "Her şey dahil = all-inclusive."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We booked an ___ resort.",
+    "options": [
+     "all-inclusive",
+     "all-include",
+     "everything-in"
+    ],
+    "answer": "all-inclusive",
+    "whyTr": "All-inclusive."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The hotel is everything inside.",
+    "right": "The hotel is all-inclusive.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-package-holiday": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına paket tatilde uçak ve otelin birlikte olduğunu söyle.",
+    "en": "With a package holiday, the flight and hotel are together."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We booked a package holiday.",
+    "bad": "We booked a packet holiday.",
+    "whyTr": "Paket tatil = package holiday."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "A ___ holiday includes flights.",
+    "options": [
+     "package",
+     "packet",
+     "pack"
+    ],
+    "answer": "package",
+    "whyTr": "Package."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We bought a tour packet.",
+    "right": "We booked a package holiday.",
+    "whyTr": "Package."
+   }
+  ]
+ },
+ "w-in-advance": {
+  "sayIt": [
+   {
+    "tr": "Restorana önceden yer ayırtmak gerekip gerekmediğini sor.",
+    "en": "Do we need to book in advance?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Book in advance.",
+    "bad": "Book in before.",
+    "whyTr": "Önceden = in advance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Pay ___ advance to save money.",
+    "options": [
+     "in",
+     "on",
+     "by"
+    ],
+    "answer": "in",
+    "whyTr": "In advance."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You must book before.",
+    "right": "You need to book in advance.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-around": {
+  "sayIt": [
+   {
+    "tr": "Turiste şehirde bisikletle dolaşmanın kolay olduğunu söyle.",
+    "en": "It's easy to get around by bike."
+   }
+  ],
+  "natural": [
+   {
+    "good": "How do you get around?",
+    "bad": "How do you go around?",
+    "whyTr": "Dolaşmak = get around."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's easy to get ___ on foot.",
+    "options": [
+     "around",
+     "about in",
+     "round to"
+    ],
+    "answer": "around",
+    "whyTr": "Get around."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How can I travel inside the city?",
+    "right": "How can I get around the city?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-whats-worth-seeing": {
+  "sayIt": [
+   {
+    "tr": "Otel çalışanına bir günde görmeye değer ne olduğunu sor.",
+    "en": "If I only have one day, what's worth seeing?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is it worth seeing?",
+    "bad": "Is it worth to see?",
+    "whyTr": "Worth + -ing."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is the castle worth ___?",
+    "options": [
+     "seeing",
+     "to see",
+     "see"
+    ],
+    "answer": "seeing",
+    "whyTr": "Worth + -ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What is worth to see here?",
+    "right": "What's worth seeing here?",
+    "whyTr": "-ing."
+   }
+  ]
+ },
+ "w-accommodation": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konaklamanın bütçenin yarısı olduğunu söyle.",
+    "en": "Accommodation is half the budget."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We need to find accommodation.",
+    "bad": "We need to find accommodations place.",
+    "whyTr": "BrE genelde sayılamaz."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The price includes ___.",
+    "options": [
+     "accommodation",
+     "accommodations room",
+     "stay place"
+    ],
+    "answer": "accommodation",
+    "whyTr": "Accommodation."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I found an accommodation.",
+    "right": "I found somewhere to stay.",
+    "whyTr": "Sayılamaz."
+   }
+  ]
+ },
+ "w-stay": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kaç gece kalacağını sor.",
+    "en": "How many nights are you staying?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're staying at a hotel.",
+    "bad": "We're staying in a hotel at.",
+    "whyTr": "Stay at/in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Where are you ___?",
+    "options": [
+     "staying",
+     "living",
+     "sitting"
+    ],
+    "answer": "staying",
+    "whyTr": "Konaklamak: stay."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where are you sitting in London?",
+    "right": "Where are you staying in London?",
+    "whyTr": "\"Oturmak\" = stay/live."
+   }
+  ]
+ },
+ "w-homesick": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına annenin yemeklerini özlediğini, memleket hasreti çektiğini söyle.",
+    "en": "I miss my mum's cooking. I'm a bit homesick."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm feeling homesick.",
+    "bad": "I'm feeling home missing.",
+    "whyTr": "Memleket hasreti = homesick."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She gets ___ easily.",
+    "options": [
+     "homesick",
+     "home sick",
+     "housesick"
+    ],
+    "answer": "homesick",
+    "whyTr": "Homesick."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I miss my home very sick.",
+    "right": "I'm homesick.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-seaside": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına küçük bir sahil kasabasında büyüdüğünü söyle.",
+    "en": "I grew up in a little seaside town."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's go to the seaside.",
+    "bad": "Let's go to the sea side place.",
+    "whyTr": "Deniz kenarı = the seaside."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We spent the day at the ___.",
+    "options": [
+     "seaside",
+     "sea",
+     "beachside"
+    ],
+    "answer": "seaside",
+    "whyTr": "The seaside."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's go to sea edge.",
+    "right": "Let's go to the seaside.",
+    "whyTr": "Kalıp."
+   }
+  ]
  }
 }

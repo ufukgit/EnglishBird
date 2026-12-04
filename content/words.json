@@ -10126,5 +10126,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-book-a-room",
+  "text": "book a room",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "oda ayırtmak",
+  "examples": [
+   "I'd like to book a room for two nights.",
+   "Did you book a room?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Otele telefonla iki gecelik oda ayırtmak istediğini söyle.",
+    "en": "Hi, I'd like to book a room for two nights."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-double-room",
+  "text": "double room",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "çift kişilik oda",
+  "examples": [
+   "A double room, please.",
+   "Is the double room available?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona çift kişilik oda isteğini söyle.",
+    "en": "We'd like a double room, please."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-twin-room",
+  "text": "twin room",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "iki yataklı oda",
+  "examples": [
+   "Could we have a twin room?",
+   "The twin room has two single beds."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona iki ayrı yataklı oda istediğinizi söyle.",
+    "en": "Could we have a twin room instead?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-en-suite",
+  "text": "en suite",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "odada banyo",
+  "examples": [
+   "Is the room en suite?",
+   "All rooms have en suite bathrooms."
+  ],
+  "sayIt": [
+   {
+    "tr": "Otelciye odanın kendi banyosu olup olmadığını sor.",
+    "en": "Is the room en suite?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-breakfast-included",
+  "text": "breakfast included",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "kahvaltı dahil",
+  "examples": [
+   "Is breakfast included?",
+   "The price includes breakfast."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona kahvaltının fiyata dahil olup olmadığını sor.",
+    "en": "Is breakfast included in the price?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-room-service",
+  "text": "room service",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "oda servisi",
+  "examples": [
+   "Let's just order room service.",
+   "Room service is available all night."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dışarı çıkmak yerine oda servisi istemeyi öner.",
+    "en": "Let's just get room service."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-housekeeping",
+  "text": "housekeeping",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "kat hizmetleri",
+  "examples": [
+   "Housekeeping hasn't cleaned the room.",
+   "Can you ask housekeeping for towels?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona kat görevlisinin odayı temizlemediğini söyle.",
+    "en": "Housekeeping hasn't cleaned our room yet."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-do-not-disturb",
+  "text": "do not disturb",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "rahatsız etmeyin",
+  "examples": [
+   "Put the do not disturb sign on.",
+   "Sorry, the sign said do not disturb."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kapıya rahatsız etmeyin kartını asmasını söyle.",
+    "en": "Put the do not disturb sign on the door."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-late-checkout",
+  "text": "late checkout",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "geç çıkış",
+  "examples": [
+   "Can we have a late checkout?",
+   "Late checkout costs extra."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona saat birde çıkış yapıp yapamayacağını sor.",
+    "en": "Could we have a late checkout, around one?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-wake-up-call",
+  "text": "wake-up call",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "uyandırma servisi",
+  "examples": [
+   "Can I have a wake-up call at six?",
+   "I didn't get my wake-up call."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyondan saat altıda uyandırılmayı iste.",
+    "en": "Could I get a wake-up call at six, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-key-card",
+  "text": "key card",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "oda kartı",
+  "examples": [
+   "My key card isn't working.",
+   "You need the key card for the lift."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona oda kartının çalışmadığını söyle.",
+    "en": "My key card isn't working."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-front-desk",
+  "text": "front desk",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "resepsiyon",
+  "examples": [
+   "Ask at the front desk.",
+   "Leave your key at the front desk."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına resepsiyona sormasını söyle.",
+    "en": "Let's ask at the front desk."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hostel",
+  "text": "hostel",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "hostel",
+  "examples": [
+   "We stayed in a hostel.",
+   "Hostels are great for meeting people."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ucuz kalmak için hostel önerini söyle.",
+    "en": "Why don't we stay in a hostel? It's much cheaper."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-guesthouse",
+  "text": "guesthouse",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "pansiyon",
+  "examples": [
+   "We stayed at a lovely guesthouse.",
+   "The guesthouse is run by a family."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aile işletmesi bir pansiyonda kaldığınızı söyle.",
+    "en": "We stayed at a little family guesthouse."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fully-booked",
+  "text": "fully booked",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "tamamen dolu",
+  "examples": [
+   "Sorry, we're fully booked.",
+   "Every hotel was fully booked."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tüm otellerin dolu olduğunu söyle.",
+    "en": "Every hotel in town is fully booked."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-vacancy",
+  "text": "vacancy",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "boş oda",
+  "examples": [
+   "Do you have any vacancies?",
+   "The sign says no vacancies."
+  ],
+  "sayIt": [
+   {
+    "tr": "Pansiyona boş odaları olup olmadığını sor.",
+    "en": "Do you have any vacancies tonight?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-visa",
+  "text": "visa",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "vize",
+  "examples": [
+   "Do I need a visa?",
+   "My visa runs out next month."
+  ],
+  "sayIt": [
+   {
+    "tr": "Konsolosluğa vize gerekip gerekmediğini sor.",
+    "en": "Do Turkish citizens need a visa?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-passport",
+  "text": "passport",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "pasaport",
+  "examples": [
+   "Don't forget your passport.",
+   "My passport is about to expire."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına pasaportunu unutmamasını söyle.",
+    "en": "Don't forget your passport!"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-expire",
+  "text": "expire",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "süresi dolmak",
+  "examples": [
+   "My passport expires in May.",
+   "The offer has expired."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye pasaportunun üç ay içinde dolacağını söyle.",
+    "en": "My passport expires in three months. Is that a problem?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-customs",
+  "text": "customs",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "gümrük",
+  "examples": [
+   "We went through customs.",
+   "Customs took ages."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına gümrükte çok beklediğini söyle.",
+    "en": "It took ages to get through customs."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-baggage-claim",
+  "text": "baggage claim",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "bagaj alım yeri",
+  "examples": [
+   "Meet me at baggage claim.",
+   "Our bags never came out at baggage claim."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bagaj alım yerinde buluşmayı öner.",
+    "en": "Let's meet at baggage claim."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-suitcase",
+  "text": "suitcase",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "valiz",
+  "examples": [
+   "My suitcase is too heavy.",
+   "Whose suitcase is this?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye valizinin gelmediğini söyle.",
+    "en": "My suitcase hasn't come out."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-excess-baggage",
+  "text": "excess baggage",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "fazla bagaj",
+  "examples": [
+   "I had to pay for excess baggage.",
+   "How much is excess baggage?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye fazla bagaj ücretini sor.",
+    "en": "How much do you charge for excess baggage?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overweight",
+  "text": "overweight",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "fazla kilolu (bagaj)",
+  "examples": [
+   "Your bag is overweight.",
+   "It's two kilos overweight."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye çantanın ne kadar fazla geldiğini sor.",
+    "en": "How much is it overweight?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-security-check",
+  "text": "security check",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "güvenlik kontrolü",
+  "examples": [
+   "The security check was quick.",
+   "Take your laptop out at the security check."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına güvenlik kontrolünde sıranın uzun olduğunu söyle.",
+    "en": "The queue for the security check is huge."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-departures",
+  "text": "departures",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "giden yolcu (salonu)",
+  "examples": [
+   "Departures is upstairs.",
+   "Check the departures board."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına giden yolcu salonunun üst katta olduğunu söyle.",
+    "en": "Departures is upstairs."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-arrivals",
+  "text": "arrivals",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "gelen yolcu (salonu)",
+  "examples": [
+   "I'll wait for you in arrivals.",
+   "The arrivals hall is crowded."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına gelen yolcu salonunda beklediğini söyle.",
+    "en": "I'm waiting for you in arrivals."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-check-in-desk",
+  "text": "check-in desk",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "check-in bankosu",
+  "examples": [
+   "Which check-in desk is it?",
+   "The check-in desk closes an hour before."
+  ],
+  "sayIt": [
+   {
+    "tr": "Görevliye hangi check-in bankosuna gideceğini sor.",
+    "en": "Which check-in desk is it for Istanbul?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-travel-insurance",
+  "text": "travel insurance",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "seyahat sigortası",
+  "examples": [
+   "Have you got travel insurance?",
+   "Travel insurance covered the hospital."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına seyahat sigortası yaptırmasını söyle.",
+    "en": "Make sure you get travel insurance."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-currency",
+  "text": "currency",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "para birimi",
+  "examples": [
+   "What's the local currency?",
+   "Do they take foreign currency?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına oranın para birimini sor.",
+    "en": "What's the currency there?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-exchange-rate",
+  "text": "exchange rate",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "döviz kuru",
+  "examples": [
+   "The exchange rate is terrible here.",
+   "What's today's exchange rate?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Döviz bürosuna bugünkü kuru sor.",
+    "en": "What's the exchange rate today?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-souvenir",
+  "text": "souvenir",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "hatıra eşya",
+  "examples": [
+   "I bought some souvenirs.",
+   "This is a souvenir from Rome."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ona küçük bir hediyelik eşya aldığını söyle.",
+    "en": "I got you a little souvenir."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-tourist-trap",
+  "text": "tourist trap",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "turist tuzağı",
+  "examples": [
+   "That restaurant is a tourist trap.",
+   "Avoid the tourist traps near the square."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına meydanın yanındaki kafelerin turist tuzağı olduğunu söyle.",
+    "en": "The cafés on the square are total tourist traps."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-off-the-beaten-track",
+  "text": "off the beaten track",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "turistik olmayan, sapa",
+  "examples": [
+   "We like going off the beaten track.",
+   "The village is a bit off the beaten track."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına turistik olmayan yerleri gezmeyi sevdiğini söyle.",
+    "en": "I prefer places off the beaten track."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-guided-tour",
+  "text": "guided tour",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "rehberli tur",
+  "examples": [
+   "Let's book a guided tour.",
+   "The guided tour lasts two hours."
+  ],
+  "sayIt": [
+   {
+    "tr": "Müze görevlisine rehberli tur olup olmadığını sor.",
+    "en": "Do you do guided tours?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-day-trip",
+  "text": "day trip",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "günübirlik gezi",
+  "examples": [
+   "We went on a day trip to the coast.",
+   "It's a nice day trip from London."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sahile günübirlik gitmeyi öner.",
+    "en": "Shall we go on a day trip to the coast?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-landmark",
+  "text": "landmark",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "simge yapı",
+  "examples": [
+   "The tower is a famous landmark.",
+   "Use the church as a landmark."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kulenin en ünlü simge olduğunu söyle.",
+    "en": "The tower is the city's most famous landmark."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-must-see",
+  "text": "must-see",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "mutlaka görülmeli",
+  "examples": [
+   "The castle is a must-see.",
+   "What are the must-sees here?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona şehirde mutlaka görülmesi gereken yerleri sor.",
+    "en": "What are the must-sees in town?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pack",
+  "text": "pack",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "bavul hazırlamak",
+  "examples": [
+   "Have you packed yet?",
+   "Pack light."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına daha bavulunu hazırlamadığını söyle.",
+    "en": "I haven't packed yet!"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-unpack",
+  "text": "unpack",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "bavul boşaltmak",
+  "examples": [
+   "Let me unpack first.",
+   "I never unpack on short trips."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına önce eşyalarını yerleştireceğini söyle.",
+    "en": "Let me unpack first, then we can go out."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-travel-light",
+  "text": "travel light",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "az eşyayla seyahat etmek",
+  "examples": [
+   "I always travel light.",
+   "Travel light; you can buy things there."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sadece el bagajıyla gideceğini söyle.",
+    "en": "I'm travelling light, just hand luggage."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-adaptor",
+  "text": "adaptor",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "priz adaptörü",
+  "examples": [
+   "I need a plug adaptor.",
+   "Did you bring the adaptor?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona priz adaptörü ödünç isteyip isteyemeyeceğini sor.",
+    "en": "Could I borrow a plug adaptor?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-time-difference",
+  "text": "time difference",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "saat farkı",
+  "examples": [
+   "What's the time difference?",
+   "The time difference is three hours."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına aradaki saat farkını sor.",
+    "en": "What's the time difference between here and there?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-abroad",
+  "text": "abroad",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "yurt dışı(nda)",
+  "examples": [
+   "Have you ever lived abroad?",
+   "I'm going abroad next month."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ilk defa yurt dışına çıktığını söyle.",
+    "en": "It's my first time abroad."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-backpacking",
+  "text": "backpacking",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "sırt çantasıyla gezmek",
+  "examples": [
+   "We went backpacking in Asia.",
+   "Backpacking is cheaper."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına üniversiteden sonra sırt çantasıyla gezdiğini söyle.",
+    "en": "I went backpacking after university."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sunscreen",
+  "text": "sunscreen",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "güneş kremi",
+  "examples": [
+   "Don't forget sunscreen.",
+   "Put some sunscreen on."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına güneş kremi sürmesini söyle.",
+    "en": "Put some sunscreen on. You'll burn."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-crowded",
+  "text": "crowded",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "kalabalık",
+  "examples": [
+   "The beach was really crowded.",
+   "It gets crowded in summer."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına plajın çok kalabalık olduğunu söyle.",
+    "en": "The beach is way too crowded."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-peak-season",
+  "text": "peak season",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "yüksek sezon",
+  "examples": [
+   "Prices go up in peak season.",
+   "Avoid travelling in peak season."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yüksek sezonda fiyatların çok arttığını söyle.",
+    "en": "Prices double in peak season."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-out-of-season",
+  "text": "out of season",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "sezon dışı",
+  "examples": [
+   "It's quieter out of season.",
+   "Many places close out of season."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sezon dışında gitmenin daha sakin olduğunu söyle.",
+    "en": "It's much quieter out of season."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-all-inclusive",
+  "text": "all-inclusive",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "travel"
+  ],
+  "tr": "her şey dahil",
+  "examples": [
+   "We booked an all-inclusive hotel.",
+   "Are drinks included in all-inclusive?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına her şey dahil otel ayarladığını söyle.",
+    "en": "I've booked an all-inclusive hotel."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-package-holiday",
+  "text": "package holiday",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "paket tur tatili",
+  "examples": [
+   "We went on a package holiday.",
+   "Package holidays are easy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına paket tatilin daha kolay olduğunu söyle.",
+    "en": "A package holiday is so much easier."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-in-advance",
+  "text": "in advance",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "önceden",
+  "examples": [
+   "Book in advance.",
+   "Thanks in advance."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına biletleri önceden almasını söyle.",
+    "en": "You should book the tickets in advance."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-around",
+  "text": "get around",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "gezip dolaşmak",
+  "examples": [
+   "What's the best way to get around?",
+   "It's easy to get around by bike."
+  ],
+  "sayIt": [
+   {
+    "tr": "Resepsiyona şehirde dolaşmanın en iyi yolunu sor.",
+    "en": "What's the best way to get around the city?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-whats-worth-seeing",
+  "text": "what's worth seeing",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "görmeye değer ne var",
+  "examples": [
+   "What's worth seeing around here?",
+   "Is the old town worth seeing?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Yerel birine buralarda görmeye değer ne olduğunu sor.",
+    "en": "What's worth seeing around here?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-accommodation",
+  "text": "accommodation",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "konaklama",
+  "examples": [
+   "Accommodation is expensive here.",
+   "Have you found accommodation?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konaklamayı ayarladığını söyle.",
+    "en": "I've sorted out the accommodation."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stay",
+  "text": "stay",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "kalmak (konaklamak)",
+  "examples": [
+   "Where are you staying?",
+   "We stayed for a week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni tanıştığın turiste nerede kaldığını sor.",
+    "en": "Where are you staying?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-homesick",
+  "text": "homesick",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "memleket hasreti çeken",
+  "examples": [
+   "I get homesick sometimes.",
+   "Are you homesick?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bazen memleketini özlediğini söyle.",
+    "en": "I get a bit homesick sometimes."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-seaside",
+  "text": "seaside",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "travel"
+  ],
+  "tr": "deniz kenarı",
+  "examples": [
+   "We spent a week at the seaside.",
+   "A little seaside town."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hafta sonu deniz kenarına gitmeyi öner.",
+    "en": "Let's go to the seaside this weekend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

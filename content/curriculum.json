@@ -635,6 +635,25 @@
  {
   "day": 34,
   "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-stay",
+   "w-book-a-room",
+   "w-double-room",
+   "w-breakfast-included",
+   "w-suitcase",
+   "w-pack",
+   "w-abroad",
+   "w-sunscreen",
+   "w-crowded",
+   "w-twin-room"
+  ],
+  "pattern": "p-i-could-be-wrong-but"
+ },
+ {
+  "day": 35,
+  "domains": [
    "food"
   ],
   "items": [
@@ -649,10 +668,10 @@
    "w-on-a-diet",
    "w-to-share"
   ],
-  "pattern": "p-i-could-be-wrong-but"
+  "pattern": "p-im-used-to"
  },
  {
-  "day": 35,
+  "day": 36,
   "domains": [
    "shopping"
   ],
@@ -668,10 +687,10 @@
    "w-waste-money",
    "w-price-tag"
   ],
-  "pattern": "p-im-used-to"
+  "pattern": "p-its-been-ages-since"
  },
  {
-  "day": 36,
+  "day": 37,
   "domains": [
    "transport"
   ],
@@ -687,10 +706,29 @@
    "w-meter",
    "w-slow-down"
   ],
-  "pattern": "p-its-been-ages-since"
+  "pattern": "p-do-you-mind-if-i"
  },
  {
-  "day": 37,
+  "day": 38,
+  "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-room-service",
+   "w-do-not-disturb",
+   "w-late-checkout",
+   "w-wake-up-call",
+   "w-key-card",
+   "w-front-desk",
+   "w-hostel",
+   "w-guesthouse",
+   "w-fully-booked",
+   "w-visa"
+  ],
+  "pattern": "p-sorry-i-didnt-catch-that"
+ },
+ {
+  "day": 39,
   "domains": [
    "food"
   ],
@@ -706,10 +744,10 @@
    "w-rare",
    "w-sour"
   ],
-  "pattern": "p-do-you-mind-if-i"
+  "pattern": "p-what-do-you-mean-by"
  },
  {
-  "day": 38,
+  "day": 40,
   "domains": [
    "shopping"
   ],
@@ -725,10 +763,10 @@
    "w-loyalty-card",
    "w-voucher"
   ],
-  "pattern": "p-sorry-i-didnt-catch-that"
+  "pattern": "p-so-what-youre-saying-is"
  },
  {
-  "day": 39,
+  "day": 41,
   "domains": [
    "transport"
   ],
@@ -744,10 +782,29 @@
    "w-strike",
    "w-in-time"
   ],
-  "pattern": "p-what-do-you-mean-by"
+  "pattern": "p-just-to-be-clear"
  },
  {
-  "day": 40,
+  "day": 42,
+  "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-passport",
+   "w-customs",
+   "w-baggage-claim",
+   "w-security-check",
+   "w-departures",
+   "w-arrivals",
+   "w-check-in-desk",
+   "w-travel-insurance",
+   "w-currency",
+   "w-exchange-rate"
+  ],
+  "pattern": "p-thanks-but-im-good"
+ },
+ {
+  "day": 43,
   "domains": [
    "food"
   ],
@@ -763,10 +820,10 @@
    "w-dig-in",
    "w-food-poisoning"
   ],
-  "pattern": "p-so-what-youre-saying-is"
+  "pattern": "p-what-i-mean-is"
  },
  {
-  "day": 41,
+  "day": 44,
   "domains": [
    "shopping"
   ],
@@ -782,10 +839,10 @@
    "w-reasonable",
    "w-suits-you"
   ],
-  "pattern": "p-just-to-be-clear"
+  "pattern": "p-as-far-as-i-know"
  },
  {
-  "day": 42,
+  "day": 45,
   "domains": [
    "transport"
   ],
@@ -801,10 +858,29 @@
    "w-walking-distance",
    "w-taxi-rank"
   ],
-  "pattern": "p-thanks-but-im-good"
+  "pattern": "p-i-wish-i-could"
  },
  {
-  "day": 43,
+  "day": 46,
+  "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-souvenir",
+   "w-guided-tour",
+   "w-day-trip",
+   "w-unpack",
+   "w-time-difference",
+   "w-backpacking",
+   "w-package-holiday",
+   "w-in-advance",
+   "w-get-around",
+   "w-whats-worth-seeing"
+  ],
+  "pattern": "p-i-should-have"
+ },
+ {
+  "day": 47,
   "domains": [
    "food"
   ],
@@ -820,10 +896,10 @@
    "w-recipe",
    "w-chop"
   ],
-  "pattern": "p-what-i-mean-is"
+  "pattern": "p-its-up-to-you"
  },
  {
-  "day": 44,
+  "day": 48,
   "domains": [
    "shopping"
   ],
@@ -839,10 +915,10 @@
    "w-shipping",
    "w-store-credit"
   ],
-  "pattern": "p-as-far-as-i-know"
+  "pattern": "p-what-have-you-been-up-to"
  },
  {
-  "day": 45,
+  "day": 49,
   "domains": [
    "transport"
   ],
@@ -858,10 +934,29 @@
    "w-pull-over",
    "w-tow"
   ],
-  "pattern": "p-i-wish-i-could"
+  "pattern": "p-i-cant-believe"
  },
  {
-  "day": 46,
+  "day": 50,
+  "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-accommodation",
+   "w-homesick",
+   "w-seaside",
+   "w-en-suite",
+   "w-housekeeping",
+   "w-vacancy",
+   "w-expire",
+   "w-excess-baggage",
+   "w-overweight",
+   "w-tourist-trap"
+  ],
+  "pattern": "p-speaking-of"
+ },
+ {
+  "day": 51,
   "domains": [
    "food"
   ],
@@ -875,10 +970,10 @@
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-i-should-have"
+  "pattern": "p-would-it-be-possible-to"
  },
  {
-  "day": 47,
+  "day": 52,
   "domains": [
    "shopping"
   ],
@@ -892,10 +987,10 @@
    "w-stock-up-on",
    "w-genuine"
   ],
-  "pattern": "p-its-up-to-you"
+  "pattern": "p-im-not-really-into"
  },
  {
-  "day": 48,
+  "day": 53,
   "domains": [
    "transport"
   ],
@@ -909,6 +1004,23 @@
    "w-reverse",
    "w-dent"
   ],
-  "pattern": "p-what-have-you-been-up-to"
+  "pattern": "p-the-good-thing-is"
+ },
+ {
+  "day": 54,
+  "domains": [
+   "travel"
+  ],
+  "items": [
+   "w-landmark",
+   "w-must-see",
+   "w-travel-light",
+   "w-adaptor",
+   "w-peak-season",
+   "w-out-of-season",
+   "w-all-inclusive",
+   "w-off-the-beaten-track"
+  ],
+  "pattern": "p-its-no-big-deal"
  }
 ]
