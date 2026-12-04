@@ -58,7 +58,7 @@ export default function Home({ start }: { start: (kind: StartKind) => void }) {
       setD({
         usable: items.filter((i) => i.rung >= 5).length,
         pattern: p?.text ?? '',
-        patternFn: p?.function ?? '',
+        patternFn: p?.tr ?? '',
         doneToday: done.includes(sessionDay()),
         remainingNew: plan.newIds.filter((id) => !plan.introduced.includes(id)).length,
         due: (await dueItems()).length,

@@ -813,3 +813,12 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .voice-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .vc-col { display: grid; gap: 4px; justify-items: center; text-align: center; }
 .vc-col b { font-size: 20px; }
+.face-mistake { display: grid; gap: 2px; font-size: 14px; line-height: 1.3; padding: 8px 10px; border-radius: 12px; background: var(--surface); border: 1px dashed var(--line); max-width: 100%; }
+.face-mistake s { color: var(--bad); }
+.face-mistake b { color: var(--ok); }
+.face-mistake::before { content: '⚠️ Sık yapılan hata'; font-size: 11px; font-weight: 800; color: var(--muted); }
+.face-mistake { display: grid; gap: 2px; font-size: 14px; line-height: 1.3; padding: 8px 10px; border-radius: 12px; background: var(--surface); border: 1px dashed var(--line); max-width: 100%; }
+.face-mistake s { color: var(--bad); }
+.face-mistake b { color: var(--ok); }
+.face-mistake::before { content: '⚠️ Sık yapılan hata'; font-size: 11px; font-weight: 800; color: var(--muted); }
+.face.back { justify-content: safe center; overflow-y: auto; }

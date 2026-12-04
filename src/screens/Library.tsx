@@ -91,7 +91,7 @@ function ItemList({ states, accent, type }: { states: Map<string, ItemState>; ac
     const base =
       type === 'word'
         ? WORDS.map((w) => ({ id: w.id, text: w.text, sub: w.tr, group: DOMAIN_TR[w.domains[0]] ?? '' }))
-        : PATTERNS.map((p) => ({ id: p.id, text: p.text, sub: p.function, group: p.cefr }));
+        : PATTERNS.map((p) => ({ id: p.id, text: p.text, sub: `${p.tr} · ${p.function}`, group: p.cefr }));
     return base.map((r) => ({ ...r, st: states.get(r.id) }));
   }, [type, states]);
   const isLearned = (r: (typeof rows)[number]) => !!r.st && (!!r.st.card || r.st.attempts.length > 0);

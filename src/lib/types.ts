@@ -63,6 +63,7 @@ export interface PatternEntry {
   id: string;
   text: string; // "I was wondering if…"
   function: string; // "kibar rica"
+  tr: string; // gerçek Türkçe karşılığı: "…-sem olur mu?"
   register: 'casual' | 'neutral' | 'formal';
   cefr: Cefr;
   variations: string[]; // 3 varyasyon

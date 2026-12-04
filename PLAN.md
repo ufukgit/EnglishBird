@@ -481,3 +481,9 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Haftalık rapor: "Sesin: ilk gün ve şimdi" — ilk kayıt ile o haftanın sonuna kadarki son kayıt yan yana (kelime, hız, dinle).
 - Ses yalnızca Whisper ses tanımada kaydedilir (Safari tanımasında kayıt dosyası yok).
 - Test: `tests/e2e-diary.cjs`.
+
+## 36. Kalıpların gerçek Türkçe karşılığı
+- 150 kalıbın her birine günlük Türkçede söylenen karşılığı yazıldı (`content/src/patterns.tr.txt` → `patterns.json` `tr`): ör. `Is it okay if I…?` = "…-sem olur mu?", `I was wondering if…` = "Acaba … -ebilir miyim? / … merak ediyordum". Derleme eksik ya da fazla satırı hata sayar.
+- Kart arkası: büyük yazı Türkçe karşılık, altında İngilizcesi, küçük işlev ("kibar rica") ve "⚠️ Sık yapılan hata" (yanlış → doğru). 🇹🇷→🇬🇧 ve 🎤 Sesli modda önde artık bu Türkçe karşılık var.
+- Destede eski kalıp kartları (arkasında işlev yazan) açılışta kendiliğinden güncellenir; kutu/takvim korunur.
+- Günün kalıbı (ana ekran ve ders kartı) ve Kütüphane listesi de Türkçe karşılığı gösterir.

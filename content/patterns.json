@@ -29,7 +29,8 @@
     "speaker": "B",
     "line": "Of course. I'll give you a tag."
    }
-  ]
+  ],
+  "tr": "Acaba … -ebilir miyim? / … merak ediyordum"
  },
  {
   "id": "p-would-you-mind",
@@ -61,7 +62,8 @@
     "speaker": "B",
     "line": "Not at all. Go ahead."
    }
-  ]
+  ],
+  "tr": "… -er misiniz acaba? / …-mekte sakınca var mı?"
  },
  {
   "id": "p-do-you-happen-to-know",
@@ -93,7 +95,8 @@
     "speaker": "B",
     "line": "Yeah, there's one just around the corner."
    }
-  ]
+  ],
+  "tr": "… biliyor musunuz acaba?"
  },
  {
   "id": "p-is-it-okay-if-i",
@@ -125,7 +128,8 @@
     "speaker": "B",
     "line": "Sure, the socket's under the table."
    }
-  ]
+  ],
+  "tr": "…-sem olur mu?"
  },
  {
   "id": "p-could-you-possibly",
@@ -157,7 +161,8 @@
     "speaker": "B",
     "line": "Let me check. Yes, there's a slot at nine."
    }
-  ]
+  ],
+  "tr": "Mümkünse … -ebilir misiniz?"
  },
  {
   "id": "p-id-like-to",
@@ -189,7 +194,8 @@
     "speaker": "B",
     "line": "Sure. Do you have the receipt?"
    }
-  ]
+  ],
+  "tr": "…-mek istiyorum"
  },
  {
   "id": "p-is-there-any-way",
@@ -221,7 +227,8 @@
     "speaker": "B",
     "line": "Let me see what I can do."
    }
-  ]
+  ],
+  "tr": "…-menin bir yolu var mı?"
  },
  {
   "id": "p-its-not-that-its-just-that",
@@ -253,7 +260,8 @@
     "speaker": "B",
     "line": "It's not that I don't like it, it's just that we don't have the budget."
    }
-  ]
+  ],
+  "tr": "… değil de, sadece …"
  },
  {
   "id": "p-i-see-what-you-mean-but",
@@ -285,7 +293,8 @@
     "speaker": "B",
     "line": "I see what you mean, but I think we need more testing first."
    }
-  ]
+  ],
+  "tr": "Ne demek istediğini anlıyorum ama…"
  },
  {
   "id": "p-im-not-sure-thats",
@@ -317,7 +326,8 @@
     "speaker": "B",
     "line": "I'm not sure that's a good idea. It's a six-hour drive."
    }
-  ]
+  ],
+  "tr": "Bunun … olduğundan emin değilim"
  },
  {
   "id": "p-thats-a-good-point-but",
@@ -349,7 +359,8 @@
     "speaker": "B",
     "line": "That's a good point, but it's twice the price."
    }
-  ]
+  ],
+  "tr": "Haklısın, ama…"
  },
  {
   "id": "p-to-be-fair",
@@ -381,7 +392,8 @@
     "speaker": "B",
     "line": "To be fair, he lives really far away."
    }
-  ]
+  ],
+  "tr": "Hakkını vermek lazım, …"
  },
  {
   "id": "p-no-wonder",
@@ -413,7 +425,8 @@
     "speaker": "B",
     "line": "No wonder you look exhausted."
    }
-  ]
+  ],
+  "tr": "Tabii ya, ondan … / …-mesine şaşmamalı"
  },
  {
   "id": "p-i-was-going-to-but",
@@ -445,7 +458,8 @@
     "speaker": "B",
     "line": "I was going to, but the system crashed."
    }
-  ]
+  ],
+  "tr": "…-ecektim ama…"
  },
  {
   "id": "p-ive-been-meaning-to",
@@ -477,7 +491,8 @@
     "speaker": "B",
     "line": "I know! I've been meaning to call you for weeks."
    }
-  ]
+  ],
+  "tr": "Ne zamandır …-mek istiyordum"
  },
  {
   "id": "p-i-ended-up",
@@ -509,7 +524,8 @@
     "speaker": "B",
     "line": "I ended up staying until two."
    }
-  ]
+  ],
+  "tr": "Sonunda …-dim (hiç planlamadan)"
  },
  {
   "id": "p-it-turns-out-that",
@@ -541,7 +557,8 @@
     "speaker": "B",
     "line": "Yeah, it turns out they were in my jacket the whole time."
    }
-  ]
+  ],
+  "tr": "Meğer…"
  },
  {
   "id": "p-im-thinking-of",
@@ -573,7 +590,8 @@
     "speaker": "B",
     "line": "I'm thinking of going to Portugal."
    }
-  ]
+  ],
+  "tr": "…-meyi düşünüyorum"
  },
  {
   "id": "p-are-you-up-for",
@@ -605,7 +623,8 @@
     "speaker": "B",
     "line": "Sure, why not?"
    }
-  ]
+  ],
+  "tr": "… var mısın?"
  },
  {
   "id": "p-how-about",
@@ -637,7 +656,8 @@
     "speaker": "B",
     "line": "How about Thursday at six?"
    }
-  ]
+  ],
+  "tr": "… ne dersin?"
  },
  {
   "id": "p-why-dont-we",
@@ -669,7 +689,8 @@
     "speaker": "B",
     "line": "Why don't we go to the cinema?"
    }
-  ]
+  ],
+  "tr": "Hadi …-elim / Neden …-miyoruz?"
  },
  {
   "id": "p-do-you-feel-like",
@@ -701,7 +722,8 @@
     "speaker": "B",
     "line": "Honestly, I don't feel like doing anything."
    }
-  ]
+  ],
+  "tr": "Canın … ister mi?"
  },
  {
   "id": "p-id-rather-than",
@@ -733,7 +755,8 @@
     "speaker": "B",
     "line": "I'd rather walk than sit in traffic."
    }
-  ]
+  ],
+  "tr": "…-mektense …-meyi tercih ederim"
  },
  {
   "id": "p-if-i-were-you-id",
@@ -765,7 +788,8 @@
     "speaker": "B",
     "line": "If I were you, I'd ask for more money first."
    }
-  ]
+  ],
+  "tr": "Senin yerinde olsam …-irdim"
  },
  {
   "id": "p-you-might-want-to",
@@ -797,7 +821,8 @@
     "speaker": "B",
     "line": "You might want to go early. It gets really busy."
    }
-  ]
+  ],
+  "tr": "…-sen iyi olabilir"
  },
  {
   "id": "p-i-could-be-wrong-but",
@@ -829,7 +854,8 @@
     "speaker": "B",
     "line": "I could be wrong, but I think it was moved to four."
    }
-  ]
+  ],
+  "tr": "Yanılıyor olabilirim ama…"
  },
  {
   "id": "p-it-looks-like",
@@ -861,7 +887,8 @@
     "speaker": "B",
     "line": "It looks like it's going to rain. Let's stay in."
    }
-  ]
+  ],
+  "tr": "Galiba… / Görünüşe göre…"
  },
  {
   "id": "p-i-cant-help",
@@ -893,7 +920,8 @@
     "speaker": "B",
     "line": "Sorry, I can't help worrying about the results."
    }
-  ]
+  ],
+  "tr": "…-meden edemiyorum"
  },
  {
   "id": "p-im-used-to",
@@ -925,7 +953,8 @@
     "speaker": "B",
     "line": "Good, but I'm still getting used to the early mornings."
    }
-  ]
+  ],
+  "tr": "…-e alışkınım"
  },
  {
   "id": "p-its-been-ages-since",
@@ -957,7 +986,8 @@
     "speaker": "B",
     "line": "I know! I haven't seen you since university."
    }
-  ]
+  ],
+  "tr": "…-meyeli çok oldu"
  },
  {
   "id": "p-do-you-mind-if-i",
@@ -989,7 +1019,8 @@
     "speaker": "B",
     "line": "No, go ahead."
    }
-  ]
+  ],
+  "tr": "…-sem sorun olur mu?"
  },
  {
   "id": "p-sorry-to-bother-you-but",
@@ -1021,7 +1052,8 @@
     "speaker": "B",
     "line": "Oh no, thank you so much!"
    }
-  ]
+  ],
+  "tr": "Rahatsız ediyorum ama…"
  },
  {
   "id": "p-sorry-i-didnt-catch-that",
@@ -1053,7 +1085,8 @@
     "speaker": "B",
     "line": "Sorry, I didn't catch that. Could you spell it again?"
    }
-  ]
+  ],
+  "tr": "Pardon, tam anlayamadım."
  },
  {
   "id": "p-what-do-you-mean-by",
@@ -1085,7 +1118,8 @@
     "speaker": "B",
     "line": "What do you mean by soon? Today or next week?"
    }
-  ]
+  ],
+  "tr": "… derken neyi kastediyorsun?"
  },
  {
   "id": "p-so-what-youre-saying-is",
@@ -1117,7 +1151,8 @@
     "speaker": "B",
     "line": "So what you're saying is I won't get my money this month?"
    }
-  ]
+  ],
+  "tr": "Yani diyorsun ki…"
  },
  {
   "id": "p-let-me-get-this-straight",
@@ -1149,7 +1184,8 @@
     "speaker": "B",
     "line": "Let me get this straight. The heater broke on its own, and I have to pay?"
    }
-  ]
+  ],
+  "tr": "Dur, doğru anlamış mıyım: …"
  },
  {
   "id": "p-just-to-be-clear",
@@ -1181,7 +1217,8 @@
     "speaker": "B",
     "line": "Just to be clear, tomorrow morning or tomorrow evening?"
    }
-  ]
+  ],
+  "tr": "Netleştirelim: …"
  },
  {
   "id": "p-im-afraid",
@@ -1213,7 +1250,8 @@
     "speaker": "B",
     "line": "I'm afraid I can't. I'm working all weekend."
    }
-  ]
+  ],
+  "tr": "Maalesef…"
  },
  {
   "id": "p-the-problem-is",
@@ -1245,7 +1283,8 @@
     "speaker": "B",
     "line": "The problem is, there's no train after ten."
    }
-  ]
+  ],
+  "tr": "Sorun şu ki…"
  },
  {
   "id": "p-id-love-to-but",
@@ -1277,7 +1316,8 @@
     "speaker": "B",
     "line": "I'd love to, but I'm away that weekend."
    }
-  ]
+  ],
+  "tr": "Çok isterdim ama…"
  },
  {
   "id": "p-i-think-ill-pass",
@@ -1309,7 +1349,8 @@
     "speaker": "B",
     "line": "I think I'll pass, thanks."
    }
-  ]
+  ],
+  "tr": "Ben bu sefer pas geçeyim."
  },
  {
   "id": "p-thanks-but-im-good",
@@ -1341,7 +1382,8 @@
     "speaker": "B",
     "line": "Thanks, but I'm good."
    }
-  ]
+  ],
+  "tr": "Sağ ol, kalsın."
  },
  {
   "id": "p-let-me-think-about-it",
@@ -1373,7 +1415,8 @@
     "speaker": "B",
     "line": "Let me think about it. I'll call you tomorrow."
    }
-  ]
+  ],
+  "tr": "Bir düşüneyim."
  },
  {
   "id": "p-can-i-get-back-to-you-on-that",
@@ -1405,7 +1448,8 @@
     "speaker": "B",
     "line": "I'm not sure yet. Can I get back to you on that?"
    }
-  ]
+  ],
+  "tr": "Bu konuda sana sonra dönebilir miyim?"
  },
  {
   "id": "p-is-it-just-me-or",
@@ -1437,7 +1481,8 @@
     "speaker": "B",
     "line": "It's not just you."
    }
-  ]
+  ],
+  "tr": "Bana mı öyle geliyor, yoksa…?"
  },
  {
   "id": "p-dont-get-me-wrong",
@@ -1469,7 +1514,8 @@
     "speaker": "B",
     "line": "Don't get me wrong, I love my team. It's just the hours."
    }
-  ]
+  ],
+  "tr": "Yanlış anlama ama…"
  },
  {
   "id": "p-what-i-mean-is",
@@ -1501,7 +1547,8 @@
     "speaker": "B",
     "line": "No, what I mean is, it needs more time."
    }
-  ]
+  ],
+  "tr": "Demek istediğim şu: …"
  },
  {
   "id": "p-not-to-mention",
@@ -1533,7 +1580,8 @@
     "speaker": "B",
     "line": "It's far from everything, not to mention really noisy."
    }
-  ]
+  ],
+  "tr": "… da cabası"
  },
  {
   "id": "p-as-far-as-i-know",
@@ -1565,7 +1613,8 @@
     "speaker": "B",
     "line": "As far as I know, yes, until six."
    }
-  ]
+  ],
+  "tr": "Bildiğim kadarıyla…"
  },
  {
   "id": "p-i-have-no-idea",
@@ -1597,7 +1646,8 @@
     "speaker": "B",
     "line": "I have no idea. He was here a minute ago."
    }
-  ]
+  ],
+  "tr": "… hiçbir fikrim yok"
  },
  {
   "id": "p-i-wish-i-could",
@@ -1629,7 +1679,8 @@
     "speaker": "B",
     "line": "I wish I could, but I have to work."
    }
-  ]
+  ],
+  "tr": "Keşke …-ebilsem"
  },
  {
   "id": "p-i-should-have",
@@ -1661,7 +1712,8 @@
     "speaker": "B",
     "line": "Ugh, I should have booked a table."
    }
-  ]
+  ],
+  "tr": "…-meliydim"
  },
  {
   "id": "p-its-up-to-you",
@@ -1693,7 +1745,8 @@
     "speaker": "B",
     "line": "It's up to you. I'm happy with either."
    }
-  ]
+  ],
+  "tr": "Sen bilirsin."
  },
  {
   "id": "p-how-did-go",
@@ -1725,7 +1778,8 @@
     "speaker": "B",
     "line": "Pretty well, I think. They're calling me next week."
    }
-  ]
+  ],
+  "tr": "… nasıl geçti?"
  },
  {
   "id": "p-what-have-you-been-up-to",
@@ -1757,7 +1811,8 @@
     "speaker": "B",
     "line": "Not much. Just working a lot. You?"
    }
-  ]
+  ],
+  "tr": "Neler yapıyorsun, ne var ne yok?"
  },
  {
   "id": "p-i-cant-believe",
@@ -1789,7 +1844,8 @@
     "speaker": "B",
     "line": "I can't believe it! Can they even do that?"
    }
-  ]
+  ],
+  "tr": "…-e inanamıyorum"
  },
  {
   "id": "p-speaking-of",
@@ -1821,7 +1877,8 @@
     "speaker": "B",
     "line": "Speaking of food, have you tried the new Thai place?"
    }
-  ]
+  ],
+  "tr": "… demişken, …"
  },
  {
   "id": "p-that-sounds",
@@ -1853,7 +1910,8 @@
     "speaker": "B",
     "line": "Sounds like a plan."
    }
-  ]
+  ],
+  "tr": "Kulağa … geliyor"
  },
  {
   "id": "p-im-calling-about",
@@ -1885,7 +1943,8 @@
     "speaker": "B",
     "line": "Hi, I'm calling about my appointment on Friday."
    }
-  ]
+  ],
+  "tr": "… için arıyorum"
  },
  {
   "id": "p-would-it-be-possible-to",
@@ -1917,7 +1976,8 @@
     "speaker": "B",
     "line": "Let me check if your room is ready."
    }
-  ]
+  ],
+  "tr": "…-mek mümkün mü acaba?"
  },
  {
   "id": "p-im-on-my-way",
@@ -1949,7 +2009,8 @@
     "speaker": "B",
     "line": "I'm on my way. I'll be there in ten minutes."
    }
-  ]
+  ],
+  "tr": "Yoldayım, geliyorum."
  },
  {
   "id": "p-whats-the-best-way-to",
@@ -1981,7 +2042,8 @@
     "speaker": "B",
     "line": "Take the express train. It's only twenty minutes."
    }
-  ]
+  ],
+  "tr": "…-menin en iyi yolu ne?"
  },
  {
   "id": "p-dont-worry-about-it",
@@ -2013,7 +2075,8 @@
     "speaker": "B",
     "line": "Don't worry about it. We just got here too."
    }
-  ]
+  ],
+  "tr": "Dert etme, boş ver."
  },
  {
   "id": "p-im-not-really-into",
@@ -2045,7 +2108,8 @@
     "speaker": "B",
     "line": "I'm not really into football, to be honest."
    }
-  ]
+  ],
+  "tr": "… pek bana göre değil"
  },
  {
   "id": "p-the-good-thing-is",
@@ -2077,7 +2141,8 @@
     "speaker": "B",
     "line": "The good thing is, they gave us food vouchers."
    }
-  ]
+  ],
+  "tr": "İşin iyi tarafı: …"
  },
  {
   "id": "p-would-you-like-me-to",
@@ -2109,7 +2174,8 @@
     "speaker": "B",
     "line": "Would you like me to carry one?"
    }
-  ]
+  ],
+  "tr": "…-memi ister misin?"
  },
  {
   "id": "p-its-no-big-deal",
@@ -2141,7 +2207,8 @@
     "speaker": "B",
     "line": "It's no big deal. Happy to help."
    }
-  ]
+  ],
+  "tr": "Büyütecek bir şey değil."
  },
  {
   "id": "p-could-i-get",
@@ -2178,7 +2245,8 @@
     "line": "Sure, anything else?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… alabilir miyim?"
  },
  {
   "id": "p-do-you-have-any",
@@ -2211,7 +2279,8 @@
     "line": "Yes, it's on the bottom shelf, next to the rice cakes."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Hiç … var mı?"
  },
  {
   "id": "p-im-looking-for",
@@ -2248,7 +2317,8 @@
     "line": "They're just over there, by the till."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… arıyorum"
  },
  {
   "id": "p-how-much-does-it-cost-to",
@@ -2281,7 +2351,8 @@
     "line": "By standard post, it's about fifteen pounds."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mek ne kadar tutar?"
  },
  {
   "id": "p-is-there-a-near-here",
@@ -2314,7 +2385,8 @@
     "line": "Yes, there's one outside the bank on the corner."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Buralarda … var mı?"
  },
  {
   "id": "p-how-long-does-it-take-to",
@@ -2347,7 +2419,8 @@
     "line": "About forty minutes by train, longer in a taxi at rush hour."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mek ne kadar sürer?"
  },
  {
   "id": "p-what-time-does",
@@ -2380,7 +2453,8 @@
     "line": "From seven till ten, in the restaurant on the ground floor."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… saat kaçta?"
  },
  {
   "id": "p-ive-just",
@@ -2413,7 +2487,8 @@
     "line": "I've just landed. I'll call you once I'm through passport control."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Az önce …-dim"
  },
  {
   "id": "p-i-havent-yet",
@@ -2446,7 +2521,8 @@
     "line": "No, I haven't watched it yet. No spoilers, please!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Henüz …-medim."
  },
  {
   "id": "p-have-you-ever",
@@ -2479,7 +2555,8 @@
     "line": "Not yet, but I'd love to go. Is Istanbul a good place to start?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Hiç …-dın mı?"
  },
  {
   "id": "p-i-used-to",
@@ -2512,7 +2589,8 @@
     "line": "Not now, but I used to play basketball every weekend."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Eskiden …-ırdım"
  },
  {
   "id": "p-im-going-to",
@@ -2545,7 +2623,8 @@
     "line": "I'm going to visit my parents. It's my dad's birthday."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-eceğim (planım bu)"
  },
  {
   "id": "p-im-supposed-to",
@@ -2578,7 +2657,8 @@
     "line": "I'd love to, but I'm supposed to be finishing a report tonight."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mem gerekiyor (benden bekleniyor)"
  },
  {
   "id": "p-im-about-to",
@@ -2611,7 +2691,8 @@
     "line": "Only for a minute. I'm about to get on the train."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Tam …-mek üzereyim"
  },
  {
   "id": "p-ive-got-to",
@@ -2644,7 +2725,8 @@
     "line": "I'd love one, but I've got to pick up my son from school."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mem lazım"
  },
  {
   "id": "p-you-dont-have-to",
@@ -2677,7 +2759,8 @@
     "line": "Oh, you don't have to bring anything. Just come!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mene gerek yok"
  },
  {
   "id": "p-youd-better",
@@ -2710,7 +2793,8 @@
     "line": "Really? I'd better go, or I'll miss the bus."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-sen iyi olur (yoksa…)"
  },
  {
   "id": "p-make-sure-you",
@@ -2747,7 +2831,8 @@
     "line": "It's right here."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Sakın …-meyi unutma"
  },
  {
   "id": "p-dont-forget-to",
@@ -2784,7 +2869,8 @@
     "line": "I won't."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-meyi unutma"
  },
  {
   "id": "p-let-me-know-if",
@@ -2817,7 +2903,8 @@
     "line": "No problem. Let me know if you need anything else."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… olursa haber ver"
  },
  {
   "id": "p-feel-free-to",
@@ -2850,7 +2937,8 @@
     "line": "Of course. Feel free to use anything you need."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Çekinmeden …-ebilirsin"
  },
  {
   "id": "p-sorry-for-ing",
@@ -2883,7 +2971,8 @@
     "line": "Don't worry, I've only just got here myself."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-diğim için kusura bakma"
  },
  {
   "id": "p-thanks-for-ing",
@@ -2916,7 +3005,8 @@
     "line": "Thanks for coming! Get home safe."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-diğin için teşekkürler"
  },
  {
   "id": "p-i-really-appreciate",
@@ -2949,7 +3039,8 @@
     "line": "Thank you so much. I really appreciate you taking the time."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… için çok minnettarım"
  },
  {
   "id": "p-it-was-really-nice-of-you-to",
@@ -2982,7 +3073,8 @@
     "line": "Oh, it was really nice of you to think of me."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-men çok incelikliydi"
  },
  {
   "id": "p-im-really-looking-forward-to",
@@ -3015,7 +3107,8 @@
     "line": "Yes, and I'm really looking forward to meeting the team."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-i dört gözle bekliyorum"
  },
  {
   "id": "p-i-cant-wait-to",
@@ -3048,7 +3141,8 @@
     "line": "I know! I can't wait to lie on the beach and do nothing."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mek için sabırsızlanıyorum"
  },
  {
   "id": "p-im-a-bit-worried-about",
@@ -3085,7 +3179,8 @@
     "line": "You'll be fine."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… konusunda biraz endişeliyim"
  },
  {
   "id": "p-what-if",
@@ -3122,7 +3217,8 @@
     "line": "Then we'll move inside."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Ya …-se?"
  },
  {
   "id": "p-whats-it-like",
@@ -3159,7 +3255,8 @@
     "line": "Rainy, but I love it."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… nasıl bir şey?"
  },
  {
   "id": "p-what-do-you-think-of",
@@ -3192,7 +3289,8 @@
     "line": "It's bright, but the chairs are terrible."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… hakkında ne düşünüyorsun?"
  },
  {
   "id": "p-have-you-tried",
@@ -3229,7 +3327,8 @@
     "line": "Three times!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-meyi denedin mi?"
  },
  {
   "id": "p-it-might-be-worth-ing",
@@ -3262,7 +3361,8 @@
     "line": "It might be worth calling the box office. They sometimes have returns."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-meye değebilir"
  },
  {
   "id": "p-theres-no-point-in-ing",
@@ -3295,7 +3395,8 @@
     "line": "There's no point. It's quicker to walk."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-menin anlamı yok"
  },
  {
   "id": "p-its-worth-ing",
@@ -3328,7 +3429,8 @@
     "line": "Definitely. The view from the top is amazing."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-meye değer"
  },
  {
   "id": "p-it-depends-on",
@@ -3361,7 +3463,8 @@
     "line": "It depends on the weather. If it's sunny, yes."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-e bağlı"
  },
  {
   "id": "p-as-long-as",
@@ -3394,7 +3497,8 @@
     "line": "Sure, as long as you bring it back by six."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… sürece"
  },
  {
   "id": "p-unless",
@@ -3431,7 +3535,8 @@
     "line": "No, walking's fine."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-medikçe"
  },
  {
   "id": "p-in-case",
@@ -3464,7 +3569,8 @@
     "line": "Just in case it gets cold later."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… ihtimaline karşı"
  },
  {
   "id": "p-by-the-time",
@@ -3497,7 +3603,8 @@
     "line": "No, by the time I got home, they'd already scored twice."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-ene kadar (çoktan)"
  },
  {
   "id": "p-as-soon-as",
@@ -3530,7 +3637,8 @@
     "line": "I'll text you as soon as I get in."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-ir …-mez"
  },
  {
   "id": "p-once-you",
@@ -3563,7 +3671,8 @@
     "line": "Once you get used to it, it's really quick."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Bir kere …-dın mı, …"
  },
  {
   "id": "p-the-more-the-more",
@@ -3596,7 +3705,8 @@
     "line": "The more you speak, the easier it gets. Trust me."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Ne kadar …, o kadar …"
  },
  {
   "id": "p-its-not-as-as",
@@ -3629,7 +3739,8 @@
     "line": "Nice, but it wasn't as close to the beach as the website said."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… kadar … değil"
  },
  {
   "id": "p-id-prefer-to",
@@ -3662,7 +3773,8 @@
     "line": "I'd prefer to sit inside, actually. It's a bit cold."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-meyi tercih ederim"
  },
  {
   "id": "p-id-rather-you-didnt",
@@ -3695,7 +3807,8 @@
     "line": "I'd rather you didn't. The baby's got a cold."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mesen daha iyi olur"
  },
  {
   "id": "p-its-too-to",
@@ -3728,7 +3841,8 @@
     "line": "It's too hot to run now. Let's go this evening."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-emeyecek kadar …"
  },
  {
   "id": "p-it-was-so-that",
@@ -3761,7 +3875,8 @@
     "line": "It was so loud that my ears are still ringing."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "O kadar …-di ki…"
  },
  {
   "id": "p-im-not-sure-whether",
@@ -3794,7 +3909,8 @@
     "line": "I'm not sure whether I can. I might have to work."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-ip …-mediğinden emin değilim"
  },
  {
   "id": "p-have-you-got-a-sec",
@@ -3831,7 +3947,8 @@
     "line": "I just wanted to ask about the rota."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Bir saniyen var mı?"
  },
  {
   "id": "p-can-i-ask-you-something",
@@ -3868,7 +3985,8 @@
     "line": "Where did you learn to cook like this?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Sana bir şey sorabilir miyim?"
  },
  {
   "id": "p-you-wont-believe",
@@ -3905,7 +4023,8 @@
     "line": "My old maths teacher!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "İnanmayacaksın: …"
  },
  {
   "id": "p-its-a-shame-that",
@@ -3938,7 +4057,8 @@
     "line": "Oh, that's a shame. Maybe next time?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mesi çok yazık"
  },
  {
   "id": "p-im-glad-that",
@@ -3971,7 +4091,8 @@
     "line": "Oh, I'm so glad. You must be relieved."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-diğine sevindim"
  },
  {
   "id": "p-im-not-too-keen-on",
@@ -4004,7 +4125,8 @@
     "line": "I'm not too keen on raw fish. How about Thai?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… pek hoşuma gitmiyor"
  },
  {
   "id": "p-im-a-big-fan-of",
@@ -4037,7 +4159,8 @@
     "line": "Not yet, but I'm a big fan of her work."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-e bayılırım"
  },
  {
   "id": "p-could-you-do-me-a-favour",
@@ -4074,7 +4197,8 @@
     "line": "Could you water my plants while I'm away?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Bana bir iyilik yapar mısın?"
  },
  {
   "id": "p-would-it-help-if-i",
@@ -4111,7 +4235,8 @@
     "line": "That would be amazing."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-sem işine yarar mı?"
  },
  {
   "id": "p-shall-i",
@@ -4148,7 +4273,8 @@
     "line": "Yes, please."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-eyim mi?"
  },
  {
   "id": "p-i-didnt-realise",
@@ -4181,7 +4307,8 @@
     "line": "Really? I didn't realise it was so late. I'd better go."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-diğini fark etmemişim"
  },
  {
   "id": "p-i-thought-you-said",
@@ -4218,7 +4345,8 @@
     "line": "No, seven!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… dediğini sanıyordum"
  },
  {
   "id": "p-correct-me-if-im-wrong-but",
@@ -4251,7 +4379,8 @@
     "line": "Correct me if I'm wrong, but I thought it was the 10th."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Yanılıyorsam düzelt ama…"
  },
  {
   "id": "p-im-with-you-on",
@@ -4284,7 +4413,8 @@
     "line": "I'm with you on that."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… konusunda sana katılıyorum"
  },
  {
   "id": "p-theres-something-wrong-with",
@@ -4317,7 +4447,8 @@
     "line": "Hi, there's something wrong with the shower in room 305."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-de bir sorun var"
  },
  {
   "id": "p-it-keeps-ing",
@@ -4350,7 +4481,8 @@
     "line": "Not great. It keeps freezing when I open emails."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Sürekli …-iyor."
  },
  {
   "id": "p-i-was-told-that",
@@ -4383,7 +4515,8 @@
     "line": "Oh, I was told the parking was free for guests."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Bana … dediler"
  },
  {
   "id": "p-ive-heard-that",
@@ -4416,7 +4549,8 @@
     "line": "I've heard the new Thai place is really good."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-diğini duydum"
  },
  {
   "id": "p-its-about-time",
@@ -4449,7 +4583,8 @@
     "line": "It's about time! It's been broken for a month."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-menin vakti çoktan geldi"
  },
  {
   "id": "p-if-id-known-i-would-have",
@@ -4482,7 +4617,8 @@
     "line": "Really? If I'd known, I would have come!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… bilseydim, …-irdim"
  },
  {
   "id": "p-theres-a-chance-that",
@@ -4515,7 +4651,8 @@
     "line": "Yes, but there's a chance it'll rain, so bring a jacket."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-me ihtimali var"
  },
  {
   "id": "p-would-you-be-able-to",
@@ -4548,7 +4685,8 @@
     "line": "Let me check… Yes, Friday should be fine."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-ebilir misiniz?"
  },
  {
   "id": "p-i-hope-you-dont-mind-but",
@@ -4585,7 +4723,8 @@
     "line": "Not at all!"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Umarım sakıncası yoktur ama…"
  },
  {
   "id": "p-on-second-thoughts",
@@ -4618,7 +4757,8 @@
     "line": "Yes, please. Actually, on second thoughts, I'll have a tea."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Yok, bir daha düşündüm de…"
  },
  {
   "id": "p-before-i-forget",
@@ -4651,7 +4791,8 @@
     "line": "Oh, before I forget, here's the book you lent me."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Unutmadan söyleyeyim, …"
  },
  {
   "id": "p-to-cut-a-long-story-short",
@@ -4684,7 +4825,8 @@
     "line": "Well, to cut a long story short, we spent the night at the airport."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Uzun lafın kısası…"
  },
  {
   "id": "p-im-in-the-middle-of",
@@ -4717,7 +4859,8 @@
     "line": "Not really, I'm in the middle of a meeting. Can I call you back?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Şu an …-in tam ortasındayım"
  },
  {
   "id": "p-its-the-first-time-ive",
@@ -4750,7 +4893,8 @@
     "line": "No, it's the first time I've been to Scotland. It's beautiful."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "İlk defa …-iyorum"
  },
  {
   "id": "p-not-only-but-also",
@@ -4783,7 +4927,8 @@
     "line": "Not only is it cheaper, but it also lasts twice as long."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "Sadece … değil, … da"
  },
  {
   "id": "p-even-though",
@@ -4816,7 +4961,8 @@
     "line": "I know. Even though it was cold, it felt great."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mesine rağmen"
  },
  {
   "id": "p-despite",
@@ -4849,7 +4995,8 @@
     "line": "Lovely, despite the weather. We danced all night."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-e rağmen"
  },
  {
   "id": "p-instead-of-ing",
@@ -4882,7 +5029,8 @@
     "line": "Instead of ordering, why don't we cook something together?"
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-mek yerine"
  },
  {
   "id": "p-id-appreciate-it-if-you-could",
@@ -4915,7 +5063,8 @@
     "line": "Yes, I'd appreciate it if you could send me a copy of the contract."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "…-ebilirseniz memnun olurum"
  },
  {
   "id": "p-id-like-to-make-a-complaint-about",
@@ -4948,6 +5097,7 @@
     "line": "Hi, I'd like to make a complaint about a delivery. It's two weeks late."
    }
   ],
-  "batch": 2
+  "batch": 2,
+  "tr": "… hakkında şikâyette bulunmak istiyorum"
  }
 ]

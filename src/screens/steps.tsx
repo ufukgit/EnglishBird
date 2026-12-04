@@ -433,6 +433,7 @@ export function PatternCardStep({ patternId, accent, onDone }: { patternId: stri
           {p.function} · {reg}
         </div>
         <div className="text">{p.text}</div>
+        <div className="fn">{p.tr}</div>
       </div>
       <div className="options">
         {p.variations.map((v) => (

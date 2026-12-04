@@ -90,7 +90,7 @@ function getMatchers(): Matcher[] {
   matchers = [];
   for (const p of PATTERNS) {
     const re = patternRegex(p.text);
-    if (re) matchers.push({ kind: 'pattern', en: p.text, tr: p.function, note: p.function, re });
+    if (re) matchers.push({ kind: 'pattern', en: p.text, tr: p.tr, note: p.function, re });
   }
   // Öbekler (figure out, run out of…) ve B1+ kelimeler
   for (const w of WORDS) {
@@ -152,6 +152,16 @@ export async function syncDeck(opts: { listening?: { id: string; lines: { text: 
     if (put(deck, c, today)) changed = true;
   };
 
+  // Eski kalıp kartları (arkasında işlevi yazan) gerçek Türkçe karşılığını alır
+  for (const p of PATTERNS) {
+    const c = deck.cards[cardKey(p.text)];
+    if (c && c.tr !== p.tr && (!c.tr || c.tr === p.function)) {
+      c.tr = p.tr;
+      c.note = p.function;
+      changed = true;
+    }
+  }
+
   // ders + kendi: tekrar sistemindeki öğeler
   for (const it of await allItems()) {
     if (it.type === 'word' && (it.card || it.attempts.length)) {
@@ -159,7 +169,7 @@ export async function syncDeck(opts: { listening?: { id: string; lines: { text: 
       if (w) add({ kind: w.kind === 'chunk' ? 'pattern' : 'word', en: w.text, tr: w.tr, ex: w.examples[0], src: 'ders' });
     } else if (it.type === 'pattern' && (it.card || it.attempts.length)) {
       const p = getPattern(it.id);
-      if (p) add({ kind: 'pattern', en: p.text, tr: p.function, note: p.function, ex: p.miniScene[0]?.line ?? p.variations[0], src: 'ders' });
+      if (p) add({ kind: 'pattern', en: p.text, tr: p.tr, note: p.function, ex: p.miniScene[0]?.line ?? p.variations[0], src: 'ders' });
     } else if (it.error?.kind === 'vocab') {
       add({ kind: it.error.better.includes(' ') ? 'pattern' : 'word', en: it.error.better, tr: it.error.quote, ex: it.error.whyTr || undefined, src: 'kendi' });
     }
@@ -195,13 +205,19 @@ export async function syncDeck(opts: { listening?: { id: string; lines: { text: 
     const words = WORDS.filter((w) => !have.has(cardKey(w.text))).sort((a, b) => LEVELS.indexOf(a.cefr) - LEVELS.indexOf(b.cefr));
     const pats = PATTERNS.filter((p) => !have.has(cardKey(p.text))).sort((a, b) => LEVELS.indexOf(a.cefr) - LEVELS.indexOf(b.cefr));
     for (const w of words.slice(0, POOL_WORDS_PER_DAY)) add({ kind: w.kind === 'chunk' ? 'pattern' : 'word', en: w.text, tr: w.tr, ex: w.examples[0], src: 'havuz' });
-    for (const p of pats.slice(0, POOL_PATTERNS_PER_DAY)) add({ kind: 'pattern', en: p.text, tr: p.function, note: p.function, ex: p.miniScene[0]?.line ?? p.variations[0], src: 'havuz' });
+    for (const p of pats.slice(0, POOL_PATTERNS_PER_DAY)) add({ kind: 'pattern', en: p.text, tr: p.tr, note: p.function, ex: p.miniScene[0]?.line ?? p.variations[0], src: 'havuz' });
     deck.poolDay = today;
     changed = true;
   }
 
   if (changed) await setMeta('deck', deck);
   return deck;
+}
+
+/** Kart müfredattaki bir kalıpsa onun bilgisi (Türk hatası için) */
+export function patternOf(card: Pick<DeckCard, 'key' | 'kind'>) {
+  if (card.kind !== 'pattern') return undefined;
+  return PATTERNS.find((p) => cardKey(p.text) === card.key);
 }
 
 /** Türkçesi bekleyen kartlar (en fazla n) */

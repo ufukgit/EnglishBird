@@ -10,6 +10,7 @@ import {
   counts,
   getDeck,
   grade,
+  patternOf,
   practiceCards,
   saveTranslations,
   SOURCE_ICON,
@@ -304,6 +305,7 @@ function FlipCard({
     setFlipped(true);
     listen();
   };
+  const mistake = patternOf(card)?.turkishMistake;
   const frontText = reverse ? card.tr : card.en;
   const backText = reverse ? card.en : card.tr;
   const canHear = !reverse || flipped;
@@ -338,6 +340,12 @@ function FlipCard({
             <span className={`face-text${backText.length > 28 ? ' long' : ''}`}>{backText}</span>
             <span className="face-sub">{frontText}</span>
             {card.note && card.note !== card.tr && <span className="face-note">{card.note}</span>}
+            {mistake && (
+              <span className="face-mistake">
+                <s>{mistake.wrong}</s>
+                <b>{mistake.right}</b>
+              </span>
+            )}
           </div>
         </div>
       </div>

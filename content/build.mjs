@@ -130,6 +130,12 @@ function buildPatterns() {
   return out;
 }
 const patterns = buildPatterns();
+// Gerçek Türkçe karşılıklar (ayrı dosya: kalıp = Türkçesi)
+{
+  const trMap = new Map(read('src/patterns.tr.txt').split('\n').filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const i = l.indexOf(' = '); return [l.slice(0, i).trim(), l.slice(i + 3).trim()]; }));
+  for (const p of patterns) { const tr = trMap.get(p.text); if (!tr) errors.push(`kalıp Türkçesi yok: ${p.text}`); else p.tr = tr; trMap.delete(p.text); }
+  for (const k of trMap.keys()) errors.push(`Türkçesi var, kalıp yok: ${k}`);
+}
 write('patterns.json', patterns);
 console.log(`kalıp: ${patterns.length}`, Object.fromEntries(CEFR_ORDER.map((l) => [l, patterns.filter((p) => p.cefr === l).length])));
 
