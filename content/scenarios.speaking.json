@@ -21445,5 +21445,2144 @@
    "accent": "en-AU"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-005-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Restoranı arayıp çalışma saatini sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Restoran çalışanı",
+  "goal": "Restoranın pazar günü açık olup olmadığını ve kapanış saatini öğren",
+  "functions": [
+   "soru sorma",
+   "saat",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; çalışan saatleri söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-005-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Restoranı arayıp çalışma saatini sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Restoran çalışanı",
+  "goal": "Restoranın pazar günü açık olup olmadığını ve kapanış saatini öğren",
+  "functions": [
+   "soru sorma",
+   "saat",
+   "teşekkür"
+  ],
+  "twist": "Çalışan \"half nine\" der; saatin kaç olduğunu netleştirmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-005-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Restoranı arayıp çalışma saatini sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Restoran çalışanı",
+  "goal": "Restoranın pazar günü açık olup olmadığını ve kapanış saatini öğren",
+  "functions": [
+   "soru sorma",
+   "saat",
+   "teşekkür"
+  ],
+  "twist": "Çalışan mutfaktan çağrılır ve seni beklemeye alır, sonra başka biri açar",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "telaşlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-006-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla taksi çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Taksi şirketi operatörü",
+  "goal": "Bulunduğun adresten havalimanına taksi çağır",
+  "functions": [
+   "adres verme",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; operatör beş dakika der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-006-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla taksi çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Taksi şirketi operatörü",
+  "goal": "Bulunduğun adresten havalimanına taksi çağır",
+  "functions": [
+   "adres verme",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Operatör sokak adını yanlış anlar; harf harf söylemen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-006-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla taksi çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Taksi şirketi operatörü",
+  "goal": "Bulunduğun adresten havalimanına taksi çağır",
+  "functions": [
+   "adres verme",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Şu an boş araç yok; operatör 40 dakika bekleme süresi söyler",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-007-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşı arayıp buluşma yerini değiştirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Buluşma yerini kafeden parka değiştir ve yeni saati söyle",
+  "functions": [
+   "bilgi verme",
+   "plan değişikliği",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; arkadaş tamam der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-007-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşı arayıp buluşma yerini değiştirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Buluşma yerini kafeden parka değiştir ve yeni saati söyle",
+  "functions": [
+   "bilgi verme",
+   "plan değişikliği",
+   "netleştirme"
+  ],
+  "twist": "Arkadaş metroda ve ses kesik kesik geliyor",
+  "twistType": "interruption",
+  "cefr": "A2",
+  "persona": {
+   "speed": "fast",
+   "mood": "telaşlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-007-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşı arayıp buluşma yerini değiştirmek",
+  "userRole": "Arkadaş",
+  "aiRole": "Arkadaş",
+  "goal": "Buluşma yerini kafeden parka değiştir ve yeni saati söyle",
+  "functions": [
+   "bilgi verme",
+   "plan değişikliği",
+   "netleştirme"
+  ],
+  "twist": "Arkadaş zaten kafeye varmış ve biraz sinirlenir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kırgın",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-008-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otelden uyandırma servisi istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Sabah 6'da uyandırma servisi ve kahvaltı paketi iste",
+  "functions": [
+   "rica",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; görevli kaydeder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-008-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otelden uyandırma servisi istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Sabah 6'da uyandırma servisi ve kahvaltı paketi iste",
+  "functions": [
+   "rica",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Görevli \"six\" yerine \"seven\" yazar; tekrar etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-008-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otelden uyandırma servisi istemek",
+  "userRole": "Otel misafiri",
+  "aiRole": "Resepsiyon görevlisi",
+  "goal": "Sabah 6'da uyandırma servisi ve kahvaltı paketi iste",
+  "functions": [
+   "rica",
+   "saat",
+   "netleştirme"
+  ],
+  "twist": "Kahvaltı paketi sadece 7'den sonra hazırlanabiliyor",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-009-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Doktor randevusunu telefonla iptal etmek",
+  "userRole": "Hasta",
+  "aiRole": "Muayenehane resepsiyonisti",
+  "goal": "Yarınki randevunu iptal et ve yeni bir tarih al",
+  "functions": [
+   "rica",
+   "tarih",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; resepsiyonist yeni tarih önerir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "nazik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-009-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Doktor randevusunu telefonla iptal etmek",
+  "userRole": "Hasta",
+  "aiRole": "Muayenehane resepsiyonisti",
+  "goal": "Yarınki randevunu iptal et ve yeni bir tarih al",
+  "functions": [
+   "rica",
+   "tarih",
+   "netleştirme"
+  ],
+  "twist": "Resepsiyonist kimlik doğrulama için doğum tarihini ve posta kodunu sorar",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-009-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Doktor randevusunu telefonla iptal etmek",
+  "userRole": "Hasta",
+  "aiRole": "Muayenehane resepsiyonisti",
+  "goal": "Yarınki randevunu iptal et ve yeni bir tarih al",
+  "functions": [
+   "rica",
+   "tarih",
+   "netleştirme"
+  ],
+  "twist": "24 saatten az kaldığı için iptal ücreti alınabilir; resepsiyonist \"this time\" affedebileceğini ima eder",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-010-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kuaföre telefonla randevu almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför salonu çalışanı",
+  "goal": "Cumartesi için saç kesimi randevusu al",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; çalışan saat verir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-010-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kuaföre telefonla randevu almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför salonu çalışanı",
+  "goal": "Cumartesi için saç kesimi randevusu al",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Cumartesi dolu; sadece pazartesi sabahı var",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-010-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kuaföre telefonla randevu almak",
+  "userRole": "Müşteri",
+  "aiRole": "Kuaför salonu çalışanı",
+  "goal": "Cumartesi için saç kesimi randevusu al",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Çalışan randevuyu tutmak için kart bilgisi ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-011-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla pizza siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı telefon çalışanı",
+  "goal": "İki pizza sipariş et, adresini ver ve ödeme şeklini söyle",
+  "functions": [
+   "sipariş",
+   "adres verme",
+   "ödeme"
+  ],
+  "twist": "Olay yok; çalışan siparişi tekrar eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rutin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-011-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla pizza siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı telefon çalışanı",
+  "goal": "İki pizza sipariş et, adresini ver ve ödeme şeklini söyle",
+  "functions": [
+   "sipariş",
+   "adres verme",
+   "ödeme"
+  ],
+  "twist": "Çalışan \"medium\" yerine \"large\" yazar ve fiyat beklediğinden yüksek çıkar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-011-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla pizza siparişi",
+  "userRole": "Müşteri",
+  "aiRole": "Pizzacı telefon çalışanı",
+  "goal": "İki pizza sipariş et, adresini ver ve ödeme şeklini söyle",
+  "functions": [
+   "sipariş",
+   "adres verme",
+   "ödeme"
+  ],
+  "twist": "Teslim süresini sorduğunda \"It's a busy night\" der; dakika olarak öğrenmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-012-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kargo şirketini arayıp adres düzeltmek",
+  "userRole": "Alıcı",
+  "aiRole": "Kargo şirketi çağrı merkezi",
+  "goal": "Paketin teslimat adresindeki hatayı düzelt",
+  "functions": [
+   "açıklama",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Görevli takip numarasını tekrar ettirir",
+  "twistType": "misunderstanding",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sabırlı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-012-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kargo şirketini arayıp adres düzeltmek",
+  "userRole": "Alıcı",
+  "aiRole": "Kargo şirketi çağrı merkezi",
+  "goal": "Paketin teslimat adresindeki hatayı düzelt",
+  "functions": [
+   "açıklama",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Görevli adres değişikliğinin sadece gönderici tarafından yapılabileceğini söyler",
+  "twistType": "saying-no",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-012-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kargo şirketini arayıp adres düzeltmek",
+  "userRole": "Alıcı",
+  "aiRole": "Kargo şirketi çağrı merkezi",
+  "goal": "Paketin teslimat adresindeki hatayı düzelt",
+  "functions": [
+   "açıklama",
+   "harf kodlama",
+   "netleştirme"
+  ],
+  "twist": "Görevli adresi değiştirmek için ek ücret ve kimlik doğrulama ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-013-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşın annesine mesaj bırakmak",
+  "userRole": "Arayan arkadaş",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşın evde yok; annesine mesaj bırak",
+  "functions": [
+   "mesaj bırakma",
+   "kendini tanıtma",
+   "rica"
+  ],
+  "twist": "Olay yok; anne mesajı not alır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-013-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşın annesine mesaj bırakmak",
+  "userRole": "Arayan arkadaş",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşın evde yok; annesine mesaj bırak",
+  "functions": [
+   "mesaj bırakma",
+   "kendini tanıtma",
+   "rica"
+  ],
+  "twist": "Anne adını yanlış anlar ve başka bir arkadaşla karıştırır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "slow",
+   "mood": "dalgın",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-013-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Arkadaşın annesine mesaj bırakmak",
+  "userRole": "Arayan arkadaş",
+  "aiRole": "Arkadaşının annesi",
+  "goal": "Arkadaşın evde yok; annesine mesaj bırak",
+  "functions": [
+   "mesaj bırakma",
+   "kendini tanıtma",
+   "rica"
+  ],
+  "twist": "Anne seninle sohbet etmeye başlar ve oğlunun okul hayatını sorar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "konuşkan",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-014-A1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Sinemayı arayıp kayıp eşya sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sinema çalışanı",
+  "goal": "Dün akşam koltukta unuttuğun atkıyı sor",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; çalışan atkıyı bulur",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-014-A2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Sinemayı arayıp kayıp eşya sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sinema çalışanı",
+  "goal": "Dün akşam koltukta unuttuğun atkıyı sor",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Çalışan \"There's a box of scarves\" der ama seninkini tarif etmeni ister",
+  "twistType": "vague-answer",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-014-B1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Sinemayı arayıp kayıp eşya sormak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sinema çalışanı",
+  "goal": "Dün akşam koltukta unuttuğun atkıyı sor",
+  "functions": [
+   "tarif etme",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Kayıp eşyalar perşembeleri ana depoya gönderiliyor; oraya gitmen gerekiyor",
+  "twistType": "plan-breaks",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-015-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otomatik çağrı menüsünde yol bulmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sesli yanıt sistemi ve ardından gelen görevli",
+  "goal": "Menüden doğru seçeneği bul ve gerçek bir görevliye ulaş",
+  "functions": [
+   "dinleme",
+   "talimat izleme",
+   "rica"
+  ],
+  "twist": "Sistem \"press the hash key\" der; hangi tuş olduğunu anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "robotik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-015-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otomatik çağrı menüsünde yol bulmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sesli yanıt sistemi ve ardından gelen görevli",
+  "goal": "Menüden doğru seçeneği bul ve gerçek bir görevliye ulaş",
+  "functions": [
+   "dinleme",
+   "talimat izleme",
+   "rica"
+  ],
+  "twist": "Görevliye bağlanınca hat düşer ve tekrar sırada beklemen gerekir",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "robotik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-015-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otomatik çağrı menüsünde yol bulmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Sesli yanıt sistemi ve ardından gelen görevli",
+  "goal": "Menüden doğru seçeneği bul ve gerçek bir görevliye ulaş",
+  "functions": [
+   "dinleme",
+   "talimat izleme",
+   "rica"
+  ],
+  "twist": "Görevli seni başka bir departmana yönlendirmek istiyor ama hangisi olduğunu söylemiyor",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-016-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla iş ilanı hakkında bilgi almak",
+  "userRole": "Aday",
+  "aiRole": "Şirketin işe alım asistanı",
+  "goal": "İlandaki pozisyonun çalışma saatleri ve başvuru süreci hakkında bilgi al",
+  "functions": [
+   "soru sorma",
+   "kendini tanıtma",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; asistan bilgileri verir",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-016-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla iş ilanı hakkında bilgi almak",
+  "userRole": "Aday",
+  "aiRole": "Şirketin işe alım asistanı",
+  "goal": "İlandaki pozisyonun çalışma saatleri ve başvuru süreci hakkında bilgi al",
+  "functions": [
+   "soru sorma",
+   "kendini tanıtma",
+   "netleştirme"
+  ],
+  "twist": "Asistan telefonda kısa bir ön görüşme yapmak ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hızlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-016-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla iş ilanı hakkında bilgi almak",
+  "userRole": "Aday",
+  "aiRole": "Şirketin işe alım asistanı",
+  "goal": "İlandaki pozisyonun çalışma saatleri ve başvuru süreci hakkında bilgi al",
+  "functions": [
+   "soru sorma",
+   "kendini tanıtma",
+   "netleştirme"
+  ],
+  "twist": "Asistan maaş aralığını sorduğunda \"competitive\" der; daha net bilgi almaya çalışman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-017-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankayı arayıp yeni kartı aktive etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka müşteri hizmetleri temsilcisi",
+  "goal": "Yeni banka kartını telefonla aktive et",
+  "functions": [
+   "kimlik doğrulama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; temsilci kartı aktive eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-017-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankayı arayıp yeni kartı aktive etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka müşteri hizmetleri temsilcisi",
+  "goal": "Yeni banka kartını telefonla aktive et",
+  "functions": [
+   "kimlik doğrulama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Temsilci kartın son dört hanesi yerine güvenlik kodunu sorar; karışıklığı çözmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-017-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankayı arayıp yeni kartı aktive etmek",
+  "userRole": "Müşteri",
+  "aiRole": "Banka müşteri hizmetleri temsilcisi",
+  "goal": "Yeni banka kartını telefonla aktive et",
+  "functions": [
+   "kimlik doğrulama",
+   "sayı",
+   "netleştirme"
+  ],
+  "twist": "Temsilci aktive ederken kredi kartı limit artışı teklif eder",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "satıcı ağızlı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-018-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Tele-satış aramasını reddetmek",
+  "userRole": "Aranan kişi",
+  "aiRole": "Tele-satış temsilcisi",
+  "goal": "Ürünle ilgilenmediğini nazikçe ama net söyle ve listeden çıkarılmayı iste",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "rica"
+  ],
+  "twist": "Olay yok; temsilci teşekkür edip kapatır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kibar",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-018-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Tele-satış aramasını reddetmek",
+  "userRole": "Aranan kişi",
+  "aiRole": "Tele-satış temsilcisi",
+  "goal": "Ürünle ilgilenmediğini nazikçe ama net söyle ve listeden çıkarılmayı iste",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "rica"
+  ],
+  "twist": "Temsilci her reddinde başka bir avantaj sayar",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "ısrarcı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-018-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Tele-satış aramasını reddetmek",
+  "userRole": "Aranan kişi",
+  "aiRole": "Tele-satış temsilcisi",
+  "goal": "Ürünle ilgilenmediğini nazikçe ama net söyle ve listeden çıkarılmayı iste",
+  "functions": [
+   "reddetme",
+   "kararlılık",
+   "rica"
+  ],
+  "twist": "Temsilci \"You've already agreed to the offer\" der; böyle bir şey olmadığını kesin olarak söylemen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "saldırgan",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-019-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ev sahibini gece acil durumda aramak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Gece patlayan su borusunu bildir ve acil yardım iste",
+  "functions": [
+   "acil durum",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Olay yok; ev sahibi tesisatçı göndereceğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "uykulu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-019-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ev sahibini gece acil durumda aramak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Gece patlayan su borusunu bildir ve acil yardım iste",
+  "functions": [
+   "acil durum",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Ev sahibi \"Can it wait until morning?\" diye sorar",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "uykulu",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-019-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ev sahibini gece acil durumda aramak",
+  "userRole": "Kiracı",
+  "aiRole": "Ev sahibi",
+  "goal": "Gece patlayan su borusunu bildir ve acil yardım iste",
+  "functions": [
+   "acil durum",
+   "açıklama",
+   "ısrar"
+  ],
+  "twist": "Ev sahibi ana vanayı kendin kapatmanı ve nasıl yapılacağını telefonda tarif eder",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "stresli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-020-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Görüntülü aramada arkadaşına evini gezdirmek",
+  "userRole": "Yeni taşınan kişi",
+  "aiRole": "Türkiye'deki İngilizce konuşan arkadaş",
+  "goal": "Görüntülü aramada yeni evini oda oda tanıt",
+  "functions": [
+   "tarif etme",
+   "küçük sohbet",
+   "soru cevaplama"
+  ],
+  "twist": "Olay yok; arkadaş merakla izler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "heyecanlı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-020-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Görüntülü aramada arkadaşına evini gezdirmek",
+  "userRole": "Yeni taşınan kişi",
+  "aiRole": "Türkiye'deki İngilizce konuşan arkadaş",
+  "goal": "Görüntülü aramada yeni evini oda oda tanıt",
+  "functions": [
+   "tarif etme",
+   "küçük sohbet",
+   "soru cevaplama"
+  ],
+  "twist": "Görüntü donuyor ve arkadaş \"You're frozen!\" der; ne kaçırdığını özetlemen gerekir",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-020-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Görüntülü aramada arkadaşına evini gezdirmek",
+  "userRole": "Yeni taşınan kişi",
+  "aiRole": "Türkiye'deki İngilizce konuşan arkadaş",
+  "goal": "Görüntülü aramada yeni evini oda oda tanıt",
+  "functions": [
+   "tarif etme",
+   "küçük sohbet",
+   "soru cevaplama"
+  ],
+  "twist": "Arkadaş seni çok özlediğini ve yalnız kaldığını söyler",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "hüzünlü",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-021-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Çok kişili telefon konferansı",
+  "userRole": "Katılımcı",
+  "aiRole": "Toplantıyı yöneten kişi",
+  "goal": "Kalabalık bir konferans aramasında söz al ve fikrini söyle",
+  "functions": [
+   "söz alma",
+   "fikir bildirme",
+   "netleştirme"
+  ],
+  "twist": "Herkes aynı anda konuşuyor ve kimse seni duymuyor",
+  "twistType": "interruption",
+  "cefr": "A2",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-021-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Çok kişili telefon konferansı",
+  "userRole": "Katılımcı",
+  "aiRole": "Toplantıyı yöneten kişi",
+  "goal": "Kalabalık bir konferans aramasında söz al ve fikrini söyle",
+  "functions": [
+   "söz alma",
+   "fikir bildirme",
+   "netleştirme"
+  ],
+  "twist": "Yönetici seni başka bir katılımcıyla karıştırır ve senin söylemediğin bir şeyi sana atfeder",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-021-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Çok kişili telefon konferansı",
+  "userRole": "Katılımcı",
+  "aiRole": "Toplantıyı yöneten kişi",
+  "goal": "Kalabalık bir konferans aramasında söz al ve fikrini söyle",
+  "functions": [
+   "söz alma",
+   "fikir bildirme",
+   "netleştirme"
+  ],
+  "twist": "Toplantı sonunda kimin ne yapacağı belirsiz kalır; görevleri netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "dalgın",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-022-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otel rezervasyonunu telefonla değiştirmek",
+  "userRole": "Misafir",
+  "aiRole": "Otel rezervasyon görevlisi",
+  "goal": "Rezervasyonunu bir gün kısalt ve fiyat farkını öğren",
+  "functions": [
+   "rica",
+   "tarih",
+   "pazarlık"
+  ],
+  "twist": "Olay yok; görevli değişikliği yapar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-022-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otel rezervasyonunu telefonla değiştirmek",
+  "userRole": "Misafir",
+  "aiRole": "Otel rezervasyon görevlisi",
+  "goal": "Rezervasyonunu bir gün kısalt ve fiyat farkını öğren",
+  "functions": [
+   "rica",
+   "tarih",
+   "pazarlık"
+  ],
+  "twist": "Rezervasyon iade edilemez tarifeden; değişiklik yapılamıyor",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-022-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Otel rezervasyonunu telefonla değiştirmek",
+  "userRole": "Misafir",
+  "aiRole": "Otel rezervasyon görevlisi",
+  "goal": "Rezervasyonunu bir gün kısalt ve fiyat farkını öğren",
+  "functions": [
+   "rica",
+   "tarih",
+   "pazarlık"
+  ],
+  "twist": "Görevli iade yerine aynı tutarda oda yükseltmesi önerir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-023-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ambulans çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Acil çağrı operatörü",
+  "goal": "Sokakta düşen yaşlı bir adam için ambulans çağır ve konumu tarif et",
+  "functions": [
+   "acil durum",
+   "konum tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Operatör sokak adını anlamaz; çevredeki dükkânları tarif etmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-023-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ambulans çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Acil çağrı operatörü",
+  "goal": "Sokakta düşen yaşlı bir adam için ambulans çağır ve konumu tarif et",
+  "functions": [
+   "acil durum",
+   "konum tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Operatör adamın nefes alıp almadığını kontrol etmeni ve talimat vermeye başlar",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "net",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-023-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Ambulans çağırmak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Acil çağrı operatörü",
+  "goal": "Sokakta düşen yaşlı bir adam için ambulans çağır ve konumu tarif et",
+  "functions": [
+   "acil durum",
+   "konum tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Paniğe kapılmışsın; operatör seni sakinleştirip bilgi almaya çalışıyor",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "sakinleştirici",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-024-A2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kayıp kedi ilanını arayan kişiyle konuşmak",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Kediyi gördüğünü söyleyen kişi",
+  "goal": "Kedini nerede gördüğünü öğren ve buluşma ayarla",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "plan yapma"
+  ],
+  "twist": "Olay yok; kişi adresi söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-024-B1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kayıp kedi ilanını arayan kişiyle konuşmak",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Kediyi gördüğünü söyleyen kişi",
+  "goal": "Kedini nerede gördüğünü öğren ve buluşma ayarla",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "plan yapma"
+  ],
+  "twist": "Kişi kedinin \"kind of\" aynı renkte olduğunu söyler; emin olmak için sorular sorman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-024-B2-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kayıp kedi ilanını arayan kişiyle konuşmak",
+  "userRole": "Kedi sahibi",
+  "aiRole": "Kediyi gördüğünü söyleyen kişi",
+  "goal": "Kedini nerede gördüğünü öğren ve buluşma ayarla",
+  "functions": [
+   "soru sorma",
+   "netleştirme",
+   "plan yapma"
+  ],
+  "twist": "Kişi ödül parasını önceden göndermeni ister; dolandırıcılık olabilir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "şüpheli derecede ısrarcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-025-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankadan arıyormuş gibi yapan dolandırıcı",
+  "userRole": "Aranan kişi",
+  "aiRole": "Banka görevlisi gibi davranan kişi",
+  "goal": "Şüpheli aramayı fark et ve hiçbir bilgi vermeden kapat",
+  "functions": [
+   "şüphe dile getirme",
+   "reddetme",
+   "kararlılık"
+  ],
+  "twist": "Arayan hesabında şüpheli işlem olduğunu ve \"for your security\" kart numarasını doğrulaman gerektiğini söyler",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel görünümlü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-025-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankadan arıyormuş gibi yapan dolandırıcı",
+  "userRole": "Aranan kişi",
+  "aiRole": "Banka görevlisi gibi davranan kişi",
+  "goal": "Şüpheli aramayı fark et ve hiçbir bilgi vermeden kapat",
+  "functions": [
+   "şüphe dile getirme",
+   "reddetme",
+   "kararlılık"
+  ],
+  "twist": "Arayan bilgi vermezsen hesabının bugün kapatılacağını söyler",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-025-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Bankadan arıyormuş gibi yapan dolandırıcı",
+  "userRole": "Aranan kişi",
+  "aiRole": "Banka görevlisi gibi davranan kişi",
+  "goal": "Şüpheli aramayı fark et ve hiçbir bilgi vermeden kapat",
+  "functions": [
+   "şüphe dile getirme",
+   "reddetme",
+   "kararlılık"
+  ],
+  "twist": "Arayan senin adını ve son alışverişini biliyor; gerçek olup olmadığını kibarca test etmen gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-026-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla ön eleme mülakatı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım uzmanı",
+  "goal": "Kısa bir telefon görüşmesinde deneyimini ve beklentilerini anlat",
+  "functions": [
+   "kendini tanıtma",
+   "soru cevaplama",
+   "soru sorma"
+  ],
+  "twist": "Uzman \"notice period\" sorar; ne anlama geldiğini anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hızlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-026-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla ön eleme mülakatı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım uzmanı",
+  "goal": "Kısa bir telefon görüşmesinde deneyimini ve beklentilerini anlat",
+  "functions": [
+   "kendini tanıtma",
+   "soru cevaplama",
+   "soru sorma"
+  ],
+  "twist": "Uzman maaş beklentini rakam olarak hemen söylemeni ister",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "doğrudan",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-026-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonla ön eleme mülakatı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım uzmanı",
+  "goal": "Kısa bir telefon görüşmesinde deneyimini ve beklentilerini anlat",
+  "functions": [
+   "kendini tanıtma",
+   "soru cevaplama",
+   "soru sorma"
+  ],
+  "twist": "Görüşme sırasında evde kapı çalar ve köpek havlar; profesyonelliğini koruyarak durumu idare etmen gerekir",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-027-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "İnternet sağlayıcısı teknik destek",
+  "userRole": "Abone",
+  "aiRole": "Teknik destek uzmanı",
+  "goal": "Bir haftadır kesilen internetin sorununu çöz veya teknisyen randevusu al",
+  "functions": [
+   "sorun bildirme",
+   "talimat izleme",
+   "ısrar"
+  ],
+  "twist": "Uzman modemi yeniden başlatmanı ister; zaten üç kez yaptığını söylemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ezberden konuşan",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-027-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "İnternet sağlayıcısı teknik destek",
+  "userRole": "Abone",
+  "aiRole": "Teknik destek uzmanı",
+  "goal": "Bir haftadır kesilen internetin sorununu çöz veya teknisyen randevusu al",
+  "functions": [
+   "sorun bildirme",
+   "talimat izleme",
+   "ısrar"
+  ],
+  "twist": "Teknisyen randevusu en erken on gün sonra; evden çalışıyorsun",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "özür dileyen",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-027-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "İnternet sağlayıcısı teknik destek",
+  "userRole": "Abone",
+  "aiRole": "Teknik destek uzmanı",
+  "goal": "Bir haftadır kesilen internetin sorununu çöz veya teknisyen randevusu al",
+  "functions": [
+   "sorun bildirme",
+   "talimat izleme",
+   "ısrar"
+  ],
+  "twist": "Uzman sorunun senin evindeki kablolamadan kaynaklandığını ve ücretli olduğunu söyler; kanıt istemen gerekir",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-028-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kötü bir aile haberi almak",
+  "userRole": "Aile üyesi",
+  "aiRole": "Kardeş",
+  "goal": "Kardeşinden babanın hastaneye kaldırıldığını öğren ve ne yapılacağını konuş",
+  "functions": [
+   "dinleme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Kardeş ağlıyor ve net bilgi veremiyor; sakin sorular sorman gerekir",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "panik içinde",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-028-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kötü bir aile haberi almak",
+  "userRole": "Aile üyesi",
+  "aiRole": "Kardeş",
+  "goal": "Kardeşinden babanın hastaneye kaldırıldığını öğren ve ne yapılacağını konuş",
+  "functions": [
+   "dinleme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Hemen uçak bulman gerek ama kardeş durumun ciddi olmadığını söyleyip gelmemeni ister",
+  "twistType": "plan-breaks",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kararsız",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-028-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kötü bir aile haberi almak",
+  "userRole": "Aile üyesi",
+  "aiRole": "Kardeş",
+  "goal": "Kardeşinden babanın hastaneye kaldırıldığını öğren ve ne yapılacağını konuş",
+  "functions": [
+   "dinleme",
+   "soru sorma",
+   "karar verme"
+  ],
+  "twist": "Kardeş doktorların söylediklerini senden saklıyormuş gibi davranıyor; gerçeği öğrenmek için nazik ama ısrarcı olman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-029-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda müşteriyle fiyat pazarlığı",
+  "userRole": "Satıcı firma çalışanı",
+  "aiRole": "Uzun süreli müşteri",
+  "goal": "Fiyat artışını müşteriye açıkla ve müşteriyi kaybetmeden uzlaş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "ikna"
+  ],
+  "twist": "Müşteri fiyat artışını duyunca rakip firmadan teklif aldığını söyler",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sinirli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-029-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda müşteriyle fiyat pazarlığı",
+  "userRole": "Satıcı firma çalışanı",
+  "aiRole": "Uzun süreli müşteri",
+  "goal": "Fiyat artışını müşteriye açıkla ve müşteriyi kaybetmeden uzlaş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "ikna"
+  ],
+  "twist": "Müşteri indirim karşılığında daha uzun vadeli ödeme ister",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-029-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda müşteriyle fiyat pazarlığı",
+  "userRole": "Satıcı firma çalışanı",
+  "aiRole": "Uzun süreli müşteri",
+  "goal": "Fiyat artışını müşteriye açıkla ve müşteriyi kaybetmeden uzlaş",
+  "functions": [
+   "açıklama",
+   "pazarlık",
+   "ikna"
+  ],
+  "twist": "Müşterinin yanında finans müdürü de hatta katılır ve sert sorular sorar",
+  "twistType": "interruption",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "sorgulayıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-030-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kimliğini doğrulayamamak",
+  "userRole": "Hesap sahibi",
+  "aiRole": "Sigorta şirketi temsilcisi",
+  "goal": "Güvenlik sorularını hatırlamadığın için alternatif doğrulama yolu bul",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ısrar"
+  ],
+  "twist": "Kayıtlı telefon numarasının eski numaran olduğunu fark edersin",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurallara bağlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-030-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kimliğini doğrulayamamak",
+  "userRole": "Hesap sahibi",
+  "aiRole": "Sigorta şirketi temsilcisi",
+  "goal": "Güvenlik sorularını hatırlamadığın için alternatif doğrulama yolu bul",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ısrar"
+  ],
+  "twist": "Temsilci doğrulama olmadan hiçbir bilgi veremeyeceğini söyler",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "katı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-030-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Telefonda kimliğini doğrulayamamak",
+  "userRole": "Hesap sahibi",
+  "aiRole": "Sigorta şirketi temsilcisi",
+  "goal": "Güvenlik sorularını hatırlamadığın için alternatif doğrulama yolu bul",
+  "functions": [
+   "açıklama",
+   "rica",
+   "ısrar"
+  ],
+  "twist": "Temsilci postayla kod göndereceğini ama ne kadar süreceğini bilmediğini söyler; acil bir ödeme için çözüm bulman gerekir",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-031-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yanlış kişiye giden sesli mesajı açıklamak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Mesajı yanlışlıkla alan iş bağlantısı",
+  "goal": "Yanlış kişiye bıraktığın kişisel sesli mesajı açıkla ve silmesini rica et",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Mesajda patronun hakkında şikâyet ediyordun ve mesaj patronunun müşterisine gitmiş",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şaşkın",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-031-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yanlış kişiye giden sesli mesajı açıklamak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Mesajı yanlışlıkla alan iş bağlantısı",
+  "goal": "Yanlış kişiye bıraktığın kişisel sesli mesajı açıkla ve silmesini rica et",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Mesajı alan kişi gülüyor ama sen çok utanıyorsun",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "eğlenen",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-031-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yanlış kişiye giden sesli mesajı açıklamak",
+  "userRole": "Arayan kişi",
+  "aiRole": "Mesajı yanlışlıkla alan iş bağlantısı",
+  "goal": "Yanlış kişiye bıraktığın kişisel sesli mesajı açıkla ve silmesini rica et",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Kişi mesajı patronuna iletip iletmeyeceği konusunda belirsiz konuşuyor",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "imalı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-032-B1-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yönetici tatildeyken iş krizi",
+  "userRole": "Çalışan",
+  "aiRole": "Tatildeki yönetici",
+  "goal": "Acil bir müşteri krizini kısa ve net anlat, karar al",
+  "functions": [
+   "özetleme",
+   "aciliyet",
+   "öneri"
+  ],
+  "twist": "Yöneticinin çocukları arka planda bağırıyor ve sürekli sözün kesiliyor",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-PHN-032-B2-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yönetici tatildeyken iş krizi",
+  "userRole": "Çalışan",
+  "aiRole": "Tatildeki yönetici",
+  "goal": "Acil bir müşteri krizini kısa ve net anlat, karar al",
+  "functions": [
+   "özetleme",
+   "aciliyet",
+   "öneri"
+  ],
+  "twist": "Yönetici \"Use your judgement\" der ama sorumluluk almak istemiyorsun",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yorgun",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-032-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Yönetici tatildeyken iş krizi",
+  "userRole": "Çalışan",
+  "aiRole": "Tatildeki yönetici",
+  "goal": "Acil bir müşteri krizini kısa ve net anlat, karar al",
+  "functions": [
+   "özetleme",
+   "aciliyet",
+   "öneri"
+  ],
+  "twist": "Yönetici tatilinin bölündüğü için sinirli ve krizi senin önleyebileceğini ima ediyor",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "sinirli",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-033-B2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Müşteriye telefonda kötü haber vermek",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın direktörü",
+  "goal": "Projenin üç hafta gecikeceğini açıkla ve telafi planını sun",
+  "functions": [
+   "kötü haber verme",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Direktör sözünü keserek cezai şartları hatırlatır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-033-C1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Müşteriye telefonda kötü haber vermek",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın direktörü",
+  "goal": "Projenin üç hafta gecikeceğini açıkla ve telafi planını sun",
+  "functions": [
+   "kötü haber verme",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Direktör gecikmeyi kabul eder ama kendi yöneticisine bunu \"unforeseen technical issues\" diye sunmanı ister",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hesapçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-033-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Müşteriye telefonda kötü haber vermek",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın direktörü",
+  "goal": "Projenin üç hafta gecikeceğini açıkla ve telafi planını sun",
+  "functions": [
+   "kötü haber verme",
+   "açıklama",
+   "çözüm önerme"
+  ],
+  "twist": "Direktör bu proje yüzünden kendi işinin risk altında olduğunu söyler",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "çaresiz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-034-B2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Şikâyeti telefonda üst yöneticiye taşımak",
+  "userRole": "Müşteri",
+  "aiRole": "Çağrı merkezi kıdemli yöneticisi",
+  "goal": "Defalarca çözülmeyen sorunun için somut bir taahhüt al",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Yönetici özür diler ama çözüm için tarih vermez",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-034-C1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Şikâyeti telefonda üst yöneticiye taşımak",
+  "userRole": "Müşteri",
+  "aiRole": "Çağrı merkezi kıdemli yöneticisi",
+  "goal": "Defalarca çözülmeyen sorunun için somut bir taahhüt al",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Yönetici tazminat talebini reddeder ve \"goodwill gesture\" olarak küçük bir indirim önerir",
+  "twistType": "saying-no",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "diplomatik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-034-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Şikâyeti telefonda üst yöneticiye taşımak",
+  "userRole": "Müşteri",
+  "aiRole": "Çağrı merkezi kıdemli yöneticisi",
+  "goal": "Defalarca çözülmeyen sorunun için somut bir taahhüt al",
+  "functions": [
+   "şikâyet",
+   "haklarını savunma",
+   "kararlılık"
+  ],
+  "twist": "Yönetici önceki görüşmelerin kayıtlarında senin şikâyetinin olmadığını söyler",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "savunmacı",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-035-B2-a",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kriz hattından arkadaş için yardım istemek",
+  "userRole": "Arayan kişi",
+  "aiRole": "Destek hattı danışmanı",
+  "goal": "Kötü durumda olan arkadaşın için ne yapman gerektiğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "talimat izleme"
+  ],
+  "twist": "Danışman sakin ama sen çok endişelisin; dinleyip doğru bilgiyi vermen gerekir",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-035-C1-b",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kriz hattından arkadaş için yardım istemek",
+  "userRole": "Arayan kişi",
+  "aiRole": "Destek hattı danışmanı",
+  "goal": "Kötü durumda olan arkadaşın için ne yapman gerektiğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "talimat izleme"
+  ],
+  "twist": "Danışman arkadaşınla doğrudan konuşmak ister ve telefonu ona vermeni önerir",
+  "twistType": "unexpected-request",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "şefkatli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-PHN-035-C1-c",
+  "modality": "speaking",
+  "domain": "phone",
+  "situation": "Kriz hattından arkadaş için yardım istemek",
+  "userRole": "Arayan kişi",
+  "aiRole": "Destek hattı danışmanı",
+  "goal": "Kötü durumda olan arkadaşın için ne yapman gerektiğini öğren",
+  "functions": [
+   "açıklama",
+   "soru sorma",
+   "talimat izleme"
+  ],
+  "twist": "Arkadaşın kimseye söylememeni istemişti; danışman ailesine haber vermenin önemli olduğunu söyler",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "net",
+   "accent": "en-AU"
+  },
+  "length": "deep"
  }
 ]

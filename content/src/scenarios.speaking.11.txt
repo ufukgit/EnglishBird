@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 11: phone
+# Biçim için content/EXPANSION.md
+
+## phone
+= Restoranı arayıp çalışma saatini sormak | Arayan kişi | Restoran çalışanı | Restoranın pazar günü açık olup olmadığını ve kapanış saatini öğren | soru sorma, saat, teşekkür
+- none | A1 | quick | Olay yok; çalışan saatleri söyler | slow | nazik | en-GB
+- misunderstanding | A2 | quick | Çalışan "half nine" der; saatin kaç olduğunu netleştirmen gerekir | normal | rahat | en-GB
+- interruption | B1 | quick | Çalışan mutfaktan çağrılır ve seni beklemeye alır, sonra başka biri açar | fast | telaşlı | en-AU
+= Telefonla taksi çağırmak | Arayan kişi | Taksi şirketi operatörü | Bulunduğun adresten havalimanına taksi çağır | adres verme, saat, netleştirme
+- none | A1 | quick | Olay yok; operatör beş dakika der | slow | rutin | en-GB
+- misunderstanding | A2 | quick | Operatör sokak adını yanlış anlar; harf harf söylemen gerekir | normal | aceleci | en-IN
+- plan-breaks | B1 | quick | Şu an boş araç yok; operatör 40 dakika bekleme süresi söyler | normal | özür dileyen | en-GB
+= Arkadaşı arayıp buluşma yerini değiştirmek | Arkadaş | Arkadaş | Buluşma yerini kafeden parka değiştir ve yeni saati söyle | bilgi verme, plan değişikliği, netleştirme
+- none | A1 | quick | Olay yok; arkadaş tamam der | slow | neşeli | en-US
+- interruption | A2 | quick | Arkadaş metroda ve ses kesik kesik geliyor | fast | telaşlı | en-US
+- emotion | B1 | quick | Arkadaş zaten kafeye varmış ve biraz sinirlenir | normal | kırgın | en-AU
+= Otelden uyandırma servisi istemek | Otel misafiri | Resepsiyon görevlisi | Sabah 6'da uyandırma servisi ve kahvaltı paketi iste | rica, saat, netleştirme
+- none | A1 | quick | Olay yok; görevli kaydeder | slow | profesyonel | en-US
+- misunderstanding | A2 | quick | Görevli "six" yerine "seven" yazar; tekrar etmen gerekir | normal | yorgun | en-GB
+- saying-no | B1 | quick | Kahvaltı paketi sadece 7'den sonra hazırlanabiliyor | normal | kurallara bağlı | en-AU
+= Doktor randevusunu telefonla iptal etmek | Hasta | Muayenehane resepsiyonisti | Yarınki randevunu iptal et ve yeni bir tarih al | rica, tarih, netleştirme
+- none | A1 | quick | Olay yok; resepsiyonist yeni tarih önerir | slow | nazik | en-GB
+- unexpected-request | A2 | quick | Resepsiyonist kimlik doğrulama için doğum tarihini ve posta kodunu sorar | normal | rutin | en-GB
+- grey-area | B1 | quick | 24 saatten az kaldığı için iptal ücreti alınabilir; resepsiyonist "this time" affedebileceğini ima eder | normal | anlayışlı | en-US
+= Kuaföre telefonla randevu almak | Müşteri | Kuaför salonu çalışanı | Cumartesi için saç kesimi randevusu al | rica, tarih ve saat, netleştirme
+- none | A1 | quick | Olay yok; çalışan saat verir | slow | neşeli | en-AU
+- plan-breaks | A2 | quick | Cumartesi dolu; sadece pazartesi sabahı var | normal | yardımsever | en-AU
+- unexpected-request | B1 | quick | Çalışan randevuyu tutmak için kart bilgisi ister | normal | kurallara bağlı | en-US
+= Telefonla pizza siparişi | Müşteri | Pizzacı telefon çalışanı | İki pizza sipariş et, adresini ver ve ödeme şeklini söyle | sipariş, adres verme, ödeme
+- none | A1 | quick | Olay yok; çalışan siparişi tekrar eder | slow | rutin | en-US
+- misunderstanding | A2 | quick | Çalışan "medium" yerine "large" yazar ve fiyat beklediğinden yüksek çıkar | normal | aceleci | en-US
+- vague-answer | B1 | quick | Teslim süresini sorduğunda "It's a busy night" der; dakika olarak öğrenmen gerekir | normal | yorgun | en-US
+= Kargo şirketini arayıp adres düzeltmek | Alıcı | Kargo şirketi çağrı merkezi | Paketin teslimat adresindeki hatayı düzelt | açıklama, harf kodlama, netleştirme
+- misunderstanding | A1 | quick | Görevli takip numarasını tekrar ettirir | slow | sabırlı | en-IN
+- saying-no | A2 | quick | Görevli adres değişikliğinin sadece gönderici tarafından yapılabileceğini söyler | normal | kurallara bağlı | en-IN
+- unexpected-request | B1 | quick | Görevli adresi değiştirmek için ek ücret ve kimlik doğrulama ister | normal | bürokratik | en-GB
+= Arkadaşın annesine mesaj bırakmak | Arayan arkadaş | Arkadaşının annesi | Arkadaşın evde yok; annesine mesaj bırak | mesaj bırakma, kendini tanıtma, rica
+- none | A1 | quick | Olay yok; anne mesajı not alır | slow | sıcak | en-GB
+- misunderstanding | A2 | quick | Anne adını yanlış anlar ve başka bir arkadaşla karıştırır | slow | dalgın | en-GB
+- topic-drift | B1 | quick | Anne seninle sohbet etmeye başlar ve oğlunun okul hayatını sorar | normal | konuşkan | en-AU
+= Sinemayı arayıp kayıp eşya sormak | Arayan kişi | Sinema çalışanı | Dün akşam koltukta unuttuğun atkıyı sor | tarif etme, soru sorma, teşekkür
+- none | A1 | quick | Olay yok; çalışan atkıyı bulur | slow | yardımsever | en-US
+- vague-answer | A2 | quick | Çalışan "There's a box of scarves" der ama seninkini tarif etmeni ister | normal | ilgisiz | en-US
+- plan-breaks | B1 | quick | Kayıp eşyalar perşembeleri ana depoya gönderiliyor; oraya gitmen gerekiyor | normal | bürokratik | en-GB
+= Otomatik çağrı menüsünde yol bulmak | Arayan kişi | Sesli yanıt sistemi ve ardından gelen görevli | Menüden doğru seçeneği bul ve gerçek bir görevliye ulaş | dinleme, talimat izleme, rica
+- misunderstanding | A2 | quick | Sistem "press the hash key" der; hangi tuş olduğunu anlaman gerekir | normal | robotik | en-GB
+- interruption | B1 | quick | Görevliye bağlanınca hat düşer ve tekrar sırada beklemen gerekir | fast | robotik | en-US
+- vague-answer | B2 | deep | Görevli seni başka bir departmana yönlendirmek istiyor ama hangisi olduğunu söylemiyor | normal | ezberden konuşan | en-IN
+= Telefonla iş ilanı hakkında bilgi almak | Aday | Şirketin işe alım asistanı | İlandaki pozisyonun çalışma saatleri ve başvuru süreci hakkında bilgi al | soru sorma, kendini tanıtma, netleştirme
+- none | A2 | quick | Olay yok; asistan bilgileri verir | normal | profesyonel | en-GB
+- unexpected-request | B1 | quick | Asistan telefonda kısa bir ön görüşme yapmak ister | normal | hızlı | en-US
+- vague-answer | B2 | deep | Asistan maaş aralığını sorduğunda "competitive" der; daha net bilgi almaya çalışman gerekir | normal | kaçamak | en-US
+= Bankayı arayıp yeni kartı aktive etmek | Müşteri | Banka müşteri hizmetleri temsilcisi | Yeni banka kartını telefonla aktive et | kimlik doğrulama, sayı, netleştirme
+- none | A2 | quick | Olay yok; temsilci kartı aktive eder | normal | rutin | en-GB
+- misunderstanding | B1 | quick | Temsilci kartın son dört hanesi yerine güvenlik kodunu sorar; karışıklığı çözmen gerekir | normal | sabırlı | en-GB
+- grey-area | B2 | deep | Temsilci aktive ederken kredi kartı limit artışı teklif eder | normal | satıcı ağızlı | en-US
+= Tele-satış aramasını reddetmek | Aranan kişi | Tele-satış temsilcisi | Ürünle ilgilenmediğini nazikçe ama net söyle ve listeden çıkarılmayı iste | reddetme, kararlılık, rica
+- none | A2 | quick | Olay yok; temsilci teşekkür edip kapatır | normal | kibar | en-IN
+- saying-no | B1 | quick | Temsilci her reddinde başka bir avantaj sayar | fast | ısrarcı | en-IN
+- difficult-person | B2 | quick | Temsilci "You've already agreed to the offer" der; böyle bir şey olmadığını kesin olarak söylemen gerekir | fast | saldırgan | en-US
+= Ev sahibini gece acil durumda aramak | Kiracı | Ev sahibi | Gece patlayan su borusunu bildir ve acil yardım iste | acil durum, açıklama, ısrar
+- none | A2 | quick | Olay yok; ev sahibi tesisatçı göndereceğini söyler | normal | uykulu | en-GB
+- vague-answer | B1 | quick | Ev sahibi "Can it wait until morning?" diye sorar | normal | uykulu | en-GB
+- unexpected-request | B2 | deep | Ev sahibi ana vanayı kendin kapatmanı ve nasıl yapılacağını telefonda tarif eder | fast | stresli | en-AU
+= Görüntülü aramada arkadaşına evini gezdirmek | Yeni taşınan kişi | Türkiye'deki İngilizce konuşan arkadaş | Görüntülü aramada yeni evini oda oda tanıt | tarif etme, küçük sohbet, soru cevaplama
+- none | A2 | quick | Olay yok; arkadaş merakla izler | normal | heyecanlı | en-AU
+- interruption | B1 | quick | Görüntü donuyor ve arkadaş "You're frozen!" der; ne kaçırdığını özetlemen gerekir | normal | şakacı | en-AU
+- emotion | B2 | deep | Arkadaş seni çok özlediğini ve yalnız kaldığını söyler | slow | hüzünlü | en-GB
+= Çok kişili telefon konferansı | Katılımcı | Toplantıyı yöneten kişi | Kalabalık bir konferans aramasında söz al ve fikrini söyle | söz alma, fikir bildirme, netleştirme
+- interruption | A2 | quick | Herkes aynı anda konuşuyor ve kimse seni duymuyor | fast | dağınık | en-US
+- misunderstanding | B1 | quick | Yönetici seni başka bir katılımcıyla karıştırır ve senin söylemediğin bir şeyi sana atfeder | normal | aceleci | en-GB
+- vague-answer | B2 | deep | Toplantı sonunda kimin ne yapacağı belirsiz kalır; görevleri netleştirmen gerekir | normal | dalgın | en-AU
+= Otel rezervasyonunu telefonla değiştirmek | Misafir | Otel rezervasyon görevlisi | Rezervasyonunu bir gün kısalt ve fiyat farkını öğren | rica, tarih, pazarlık
+- none | A2 | quick | Olay yok; görevli değişikliği yapar | normal | profesyonel | en-GB
+- saying-no | B1 | quick | Rezervasyon iade edilemez tarifeden; değişiklik yapılamıyor | normal | kurallara bağlı | en-GB
+- grey-area | B2 | deep | Görevli iade yerine aynı tutarda oda yükseltmesi önerir | normal | pazarlıkçı | en-US
+= Ambulans çağırmak | Arayan kişi | Acil çağrı operatörü | Sokakta düşen yaşlı bir adam için ambulans çağır ve konumu tarif et | acil durum, konum tarif etme, talimat izleme
+- misunderstanding | A2 | quick | Operatör sokak adını anlamaz; çevredeki dükkânları tarif etmen gerekir | normal | sakin | en-GB
+- unexpected-request | B1 | deep | Operatör adamın nefes alıp almadığını kontrol etmeni ve talimat vermeye başlar | fast | net | en-US
+- emotion | B2 | deep | Paniğe kapılmışsın; operatör seni sakinleştirip bilgi almaya çalışıyor | fast | sakinleştirici | en-AU
+= Kayıp kedi ilanını arayan kişiyle konuşmak | Kedi sahibi | Kediyi gördüğünü söyleyen kişi | Kedini nerede gördüğünü öğren ve buluşma ayarla | soru sorma, netleştirme, plan yapma
+- none | A2 | quick | Olay yok; kişi adresi söyler | normal | yardımsever | en-GB
+- vague-answer | B1 | deep | Kişi kedinin "kind of" aynı renkte olduğunu söyler; emin olmak için sorular sorman gerekir | normal | belirsiz | en-US
+- grey-area | B2 | deep | Kişi ödül parasını önceden göndermeni ister; dolandırıcılık olabilir | normal | şüpheli derecede ısrarcı | en-US
+= Bankadan arıyormuş gibi yapan dolandırıcı | Aranan kişi | Banka görevlisi gibi davranan kişi | Şüpheli aramayı fark et ve hiçbir bilgi vermeden kapat | şüphe dile getirme, reddetme, kararlılık
+- cultural-trap | B1 | quick | Arayan hesabında şüpheli işlem olduğunu ve "for your security" kart numarasını doğrulaman gerektiğini söyler | normal | profesyonel görünümlü | en-GB
+- difficult-person | B2 | quick | Arayan bilgi vermezsen hesabının bugün kapatılacağını söyler | fast | baskıcı | en-US
+- grey-area | C1 | deep | Arayan senin adını ve son alışverişini biliyor; gerçek olup olmadığını kibarca test etmen gerekir | normal | ikna edici | en-IN
+= Telefonla ön eleme mülakatı | Aday | İşe alım uzmanı | Kısa bir telefon görüşmesinde deneyimini ve beklentilerini anlat | kendini tanıtma, soru cevaplama, soru sorma
+- misunderstanding | B1 | quick | Uzman "notice period" sorar; ne anlama geldiğini anlaman gerekir | normal | hızlı | en-GB
+- unexpected-request | B2 | deep | Uzman maaş beklentini rakam olarak hemen söylemeni ister | fast | doğrudan | en-US
+- interruption | C1 | deep | Görüşme sırasında evde kapı çalar ve köpek havlar; profesyonelliğini koruyarak durumu idare etmen gerekir | normal | profesyonel | en-US
+= İnternet sağlayıcısı teknik destek | Abone | Teknik destek uzmanı | Bir haftadır kesilen internetin sorununu çöz veya teknisyen randevusu al | sorun bildirme, talimat izleme, ısrar
+- vague-answer | B1 | deep | Uzman modemi yeniden başlatmanı ister; zaten üç kez yaptığını söylemen gerekir | normal | ezberden konuşan | en-IN
+- plan-breaks | B2 | deep | Teknisyen randevusu en erken on gün sonra; evden çalışıyorsun | normal | özür dileyen | en-IN
+- difficult-person | C1 | deep | Uzman sorunun senin evindeki kablolamadan kaynaklandığını ve ücretli olduğunu söyler; kanıt istemen gerekir | fast | savunmacı | en-GB
+= Telefonda kötü bir aile haberi almak | Aile üyesi | Kardeş | Kardeşinden babanın hastaneye kaldırıldığını öğren ve ne yapılacağını konuş | dinleme, soru sorma, karar verme
+- emotion | B1 | deep | Kardeş ağlıyor ve net bilgi veremiyor; sakin sorular sorman gerekir | slow | panik içinde | en-GB
+- plan-breaks | B2 | deep | Hemen uçak bulman gerek ama kardeş durumun ciddi olmadığını söyleyip gelmemeni ister | normal | kararsız | en-GB
+- grey-area | C1 | deep | Kardeş doktorların söylediklerini senden saklıyormuş gibi davranıyor; gerçeği öğrenmek için nazik ama ısrarcı olman gerekir | normal | kaçamak | en-AU
+= Telefonda müşteriyle fiyat pazarlığı | Satıcı firma çalışanı | Uzun süreli müşteri | Fiyat artışını müşteriye açıkla ve müşteriyi kaybetmeden uzlaş | açıklama, pazarlık, ikna
+- difficult-person | B1 | deep | Müşteri fiyat artışını duyunca rakip firmadan teklif aldığını söyler | normal | sinirli | en-US
+- grey-area | B2 | deep | Müşteri indirim karşılığında daha uzun vadeli ödeme ister | normal | pazarlıkçı | en-GB
+- interruption | C1 | deep | Müşterinin yanında finans müdürü de hatta katılır ve sert sorular sorar | fast | sorgulayıcı | en-US
+= Telefonda kimliğini doğrulayamamak | Hesap sahibi | Sigorta şirketi temsilcisi | Güvenlik sorularını hatırlamadığın için alternatif doğrulama yolu bul | açıklama, rica, ısrar
+- your-mistake | B1 | quick | Kayıtlı telefon numarasının eski numaran olduğunu fark edersin | normal | kurallara bağlı | en-GB
+- saying-no | B2 | deep | Temsilci doğrulama olmadan hiçbir bilgi veremeyeceğini söyler | normal | katı | en-GB
+- vague-answer | C1 | deep | Temsilci postayla kod göndereceğini ama ne kadar süreceğini bilmediğini söyler; acil bir ödeme için çözüm bulman gerekir | normal | bürokratik | en-AU
+= Yanlış kişiye giden sesli mesajı açıklamak | Arayan kişi | Mesajı yanlışlıkla alan iş bağlantısı | Yanlış kişiye bıraktığın kişisel sesli mesajı açıkla ve silmesini rica et | açıklama, özür, rica
+- your-mistake | B1 | quick | Mesajda patronun hakkında şikâyet ediyordun ve mesaj patronunun müşterisine gitmiş | normal | şaşkın | en-US
+- emotion | B2 | deep | Mesajı alan kişi gülüyor ama sen çok utanıyorsun | normal | eğlenen | en-AU
+- grey-area | C1 | deep | Kişi mesajı patronuna iletip iletmeyeceği konusunda belirsiz konuşuyor | normal | imalı | en-GB
+= Yönetici tatildeyken iş krizi | Çalışan | Tatildeki yönetici | Acil bir müşteri krizini kısa ve net anlat, karar al | özetleme, aciliyet, öneri
+- interruption | B1 | quick | Yöneticinin çocukları arka planda bağırıyor ve sürekli sözün kesiliyor | fast | dağınık | en-US
+- vague-answer | B2 | deep | Yönetici "Use your judgement" der ama sorumluluk almak istemiyorsun | normal | yorgun | en-GB
+- difficult-person | C1 | deep | Yönetici tatilinin bölündüğü için sinirli ve krizi senin önleyebileceğini ima ediyor | fast | sinirli | en-AU
+= Müşteriye telefonda kötü haber vermek | Proje yöneticisi | Müşteri firmanın direktörü | Projenin üç hafta gecikeceğini açıkla ve telafi planını sun | kötü haber verme, açıklama, çözüm önerme
+- difficult-person | B2 | deep | Direktör sözünü keserek cezai şartları hatırlatır | fast | öfkeli | en-US
+- grey-area | C1 | deep | Direktör gecikmeyi kabul eder ama kendi yöneticisine bunu "unforeseen technical issues" diye sunmanı ister | normal | hesapçı | en-GB
+- emotion | C1 | deep | Direktör bu proje yüzünden kendi işinin risk altında olduğunu söyler | slow | çaresiz | en-AU
+= Şikâyeti telefonda üst yöneticiye taşımak | Müşteri | Çağrı merkezi kıdemli yöneticisi | Defalarca çözülmeyen sorunun için somut bir taahhüt al | şikâyet, haklarını savunma, kararlılık
+- vague-answer | B2 | deep | Yönetici özür diler ama çözüm için tarih vermez | normal | kurumsal | en-GB
+- saying-no | C1 | deep | Yönetici tazminat talebini reddeder ve "goodwill gesture" olarak küçük bir indirim önerir | normal | diplomatik | en-US
+- difficult-person | C1 | deep | Yönetici önceki görüşmelerin kayıtlarında senin şikâyetinin olmadığını söyler | fast | savunmacı | en-IN
+= Kriz hattından arkadaş için yardım istemek | Arayan kişi | Destek hattı danışmanı | Kötü durumda olan arkadaşın için ne yapman gerektiğini öğren | açıklama, soru sorma, talimat izleme
+- emotion | B2 | deep | Danışman sakin ama sen çok endişelisin; dinleyip doğru bilgiyi vermen gerekir | slow | sakin | en-GB
+- unexpected-request | C1 | deep | Danışman arkadaşınla doğrudan konuşmak ister ve telefonu ona vermeni önerir | slow | şefkatli | en-US
+- grey-area | C1 | deep | Arkadaşın kimseye söylememeni istemişti; danışman ailesine haber vermenin önemli olduğunu söyler | normal | net | en-AU
