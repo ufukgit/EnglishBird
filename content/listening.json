@@ -17393,5 +17393,5436 @@
    "standing": "C2",
    "stick": "B1"
   }
+ },
+ {
+  "id": "LIS-TRN-010",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Otobüs bileti",
+  "task": "Nereye, ne kadar?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A ticket to the city centre, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Single or return?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Single, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's two pounds fifty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gidiyor?",
+    "options": [
+     "Şehir merkezine",
+     "İstasyona",
+     "Havalimanına"
+    ]
+   },
+   {
+    "q": "Ne kadar?",
+    "options": [
+     "2,50 sterlin",
+     "2,15 sterlin",
+     "5 sterlin"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-011",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Hangi otobüs",
+  "task": "Hangi otobüs müzeye gidiyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, which bus goes to the museum?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The number fourteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Where is the bus stop?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Over there, next to the bank."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi otobüs?",
+    "options": [
+     "14",
+     "40",
+     "4"
+    ]
+   },
+   {
+    "q": "Durak nerede?",
+    "options": [
+     "Bankanın yanında",
+     "Okulun önünde",
+     "Parkta"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-012",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Metro anonsu",
+  "task": "Sonraki durak ne?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The next station is Green Park."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Change here for the Victoria line."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please mind the gap between the train and the platform."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sonraki istasyon?",
+    "options": [
+     "Green Park",
+     "Victoria",
+     "Oxford Circus"
+    ]
+   },
+   {
+    "q": "Ne konusunda dikkat?",
+    "options": [
+     "Tren ile peron arasındaki boşluk",
+     "Kapılar",
+     "Merdivenler"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gap": "B1",
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-013",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Taksi adresi",
+  "task": "Nereye gidiyor?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi. Where to?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The Grand Hotel, please."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "On King Street?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, that's right. How long does it take?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "About fifteen minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye?",
+    "options": [
+     "Grand Hotel",
+     "İstasyon",
+     "King Park"
+    ]
+   },
+   {
+    "q": "Ne kadar sürer?",
+    "options": [
+     "15 dakika",
+     "50 dakika",
+     "5 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-014",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Tren saati",
+  "task": "Tren saat kaçta?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What time is the next train to Boston?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "At ten twenty."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Which platform?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Platform three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tren saat kaçta?",
+    "options": [
+     "10:20",
+     "10:02",
+     "12:20"
+    ]
+   },
+   {
+    "q": "Hangi peron?",
+    "options": [
+     "3",
+     "2",
+     "10"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-015",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Bisiklet kiralama",
+  "task": "Kaç saat, ne kadar?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I want to rent a bike, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "For how long?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Two hours."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Okay. That's six dollars. Here is your helmet."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç saat?",
+    "options": [
+     "İki",
+     "Bir",
+     "Altı"
+    ]
+   },
+   {
+    "q": "Ne verdi?",
+    "options": [
+     "Kask",
+     "Harita",
+     "Kilit"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "helmet": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-016",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Otobüste yer",
+  "task": "Neden yer veriyor?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Would you like to sit down?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, thank you. That's very kind."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No problem. I'm getting off soon."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne teklif etti?",
+    "options": [
+     "Oturmasını",
+     "Bilet",
+     "Yardım"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-017",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Havalimanı yolu",
+  "task": "Havalimanına nasıl gidilir?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How do I get to the airport?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Take the train. It's fast."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "How long is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Twenty-five minutes. The trains go every ten minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nasıl gidilir?",
+    "options": [
+     "Trenle",
+     "Otobüsle",
+     "Taksiyle"
+    ]
+   },
+   {
+    "q": "Trenler ne sıklıkla?",
+    "options": [
+     "Her 10 dakikada",
+     "Her 25 dakikada",
+     "Saatte bir"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-018",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kayıp bilet",
+  "task": "Ne kayboldu?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Tickets, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh no. I can't find my ticket."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you have it on your phone?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes! Here it is."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bilet nerede çıktı?",
+    "options": [
+     "Telefonda",
+     "Cebinde",
+     "Çantada"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-019",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Otobüs durağı",
+  "task": "Otobüs neden geç?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Attention, passengers. The number nine bus is late today."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It will come in twenty minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We are sorry for the delay."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi otobüs geç?",
+    "options": [
+     "9",
+     "19",
+     "20"
+    ]
+   },
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "20 dakika sonra",
+     "9 dakika sonra",
+     "Gelmeyecek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-020",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Park yeri",
+  "task": "Nereye park etmeli?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, can I park here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "No, sorry. Only for buses."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Where can I park?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's a car park behind the supermarket."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden park edemez?",
+    "options": [
+     "Sadece otobüsler için",
+     "Ücretli",
+     "Dolu"
+    ]
+   },
+   {
+    "q": "Otopark nerede?",
+    "options": [
+     "Süpermarketin arkasında",
+     "Bankanın önünde",
+     "Okulun yanında"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-021",
+  "domain": "transport",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kaçıncı durak",
+  "task": "Kaç durak sonra inmeli?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Does this bus go to Central Park?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, it does."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How many stops?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Five stops. I'll tell you when."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç durak?",
+    "options": [
+     "Beş",
+     "Dört",
+     "Dokuz"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-022",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tren aktarması",
+  "task": "Nerede aktarma yapacak?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I need to get to Oxford. Is there a direct train?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Not at this time. You'll need to change at Reading."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How long do I have to wait in Reading?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "About twelve minutes. The connecting train leaves from platform seven."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede aktarma?",
+    "options": [
+     "Reading",
+     "Oxford",
+     "Londra"
+    ]
+   },
+   {
+    "q": "Reading'de ne kadar bekleyecek?",
+    "options": [
+     "Yaklaşık 12 dakika",
+     "20 dakika",
+     "7 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "connecting": "B1",
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-023",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Uçak biniş",
+  "task": "Kimler önce biniyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Good afternoon. We're now ready to begin boarding flight two-six-one to Chicago."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We'd like to invite passengers with small children, or anyone needing extra time, to board first."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "After that, we'll board by group number, starting with group one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uçuş nereye?",
+    "options": [
+     "Chicago",
+     "Boston",
+     "New York"
+    ]
+   },
+   {
+    "q": "Önce kimler biniyor?",
+    "options": [
+     "Küçük çocuklu ve ek zamana ihtiyacı olanlar",
+     "Grup 1",
+     "Business yolcular"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-024",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Araba benzin",
+  "task": "Ne kadar benzin?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, pump number six, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's fifty-two dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can I also get a bottle of water?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sure. Fifty-four fifty all together."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi pompa?",
+    "options": [
+     "6",
+     "5",
+     "2"
+    ]
+   },
+   {
+    "q": "Toplam ne kadar?",
+    "options": [
+     "54,50 dolar",
+     "52 dolar",
+     "45,50 dolar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "pump": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-025",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Taksi ücreti",
+  "task": "Ne kadar tuttu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Here we are. That's twenty-three dollars."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Can I pay by card?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sorry, the machine isn't working today. Cash only."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Oh. Is there an ATM near here?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, there's one at the corner."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden nakit?",
+    "options": [
+     "Kart makinesi çalışmıyor",
+     "Kart kabul etmiyor",
+     "Küçük tutar"
+    ]
+   },
+   {
+    "q": "ATM nerede?",
+    "options": [
+     "Köşede",
+     "İstasyonda",
+     "Hiç yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-026",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Havalimanı transferi",
+  "task": "Şoför nerede bekleyecek?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hello, this is Airport Cars. Your driver tomorrow is called David."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "He'll meet you in the arrivals hall at seven fifteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "He'll be holding a sign with your name on it."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If your flight is late, don't worry. We check the flight times."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şoförün adı?",
+    "options": [
+     "David",
+     "Daniel",
+     "Dave"
+    ]
+   },
+   {
+    "q": "Nerede bekleyecek?",
+    "options": [
+     "Varış salonunda",
+     "Otoparkta",
+     "Çıkış kapısında"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "arrivals": "B1",
+   "times": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-027",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Feribot bileti",
+  "task": "Araba ile mi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Two tickets for the ferry, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "With a car or just foot passengers?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "With a car."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's eighty-five dollars. The ferry leaves at half past four. Please be here thirty minutes before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Feribot saat kaçta?",
+    "options": [
+     "16:30",
+     "16:00",
+     "14:30"
+    ]
+   },
+   {
+    "q": "Ne zaman orada olmalılar?",
+    "options": [
+     "30 dakika önce",
+     "1 saat önce",
+     "15 dakika önce"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "ferry": "B1",
+   "foot": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-028",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otobüste kart",
+  "task": "Ödeme nasıl?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I pay with cash?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, sorry. Only cards or the travel app."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can I use a normal bank card?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, just tap it here on the reader."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nakit kabul ediliyor mu?",
+    "options": [
+     "Hayır",
+     "Evet",
+     "Sadece bozuk para"
+    ]
+   },
+   {
+    "q": "Nasıl ödüyor?",
+    "options": [
+     "Banka kartını okuyucuya dokundurarak",
+     "Uygulama ile",
+     "Şoföre vererek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "app": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-029",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Tren peronu değişikliği",
+  "task": "Tren hangi perondan?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This is a platform change."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The eleven forty train to Manchester will now leave from platform nine, not platform four."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Platform nine is at the far end of the station."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tren nereye?",
+    "options": [
+     "Manchester",
+     "Leeds",
+     "Liverpool"
+    ]
+   },
+   {
+    "q": "Yeni peron?",
+    "options": [
+     "9",
+     "4",
+     "11"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-030",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Araba kiralama ofisi",
+  "task": "Ne lazım?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I have a booking for a small car for three days."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Can I see your driving licence and a credit card, please?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Here you are."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Thank you. The car is in bay twelve. Please return it with a full tank."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç gün?",
+    "options": [
+     "Üç",
+     "İki",
+     "On iki"
+    ]
+   },
+   {
+    "q": "Araba nasıl iade edilmeli?",
+    "options": [
+     "Deposu dolu",
+     "Temiz",
+     "Akşam"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "booking": "B1",
+   "tank": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-031",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yol sormak",
+  "task": "Nasıl gidilir?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Excuse me, how do I get to the beach from here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Walk down this road and turn left at the traffic lights."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is it far?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, about ten minutes on foot."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede sola dönmeli?",
+    "options": [
+     "Trafik ışıklarında",
+     "Köprüde",
+     "Kafede"
+    ]
+   },
+   {
+    "q": "Ne kadar sürer?",
+    "options": [
+     "Yürüyerek 10 dakika",
+     "20 dakika",
+     "5 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "foot": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-032",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Uçuşta koltuk",
+  "task": "Nerede oturmak istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Would you like a window or an aisle seat?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "An aisle seat, please. I have long legs."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I have one in row twelve."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Perfect. Thank you."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden koridor?",
+    "options": [
+     "Bacakları uzun",
+     "Tuvalete yakın",
+     "Manzara istemiyor"
+    ]
+   },
+   {
+    "q": "Hangi sıra?",
+    "options": [
+     "12",
+     "20",
+     "2"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-033",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bavul ağırlığı",
+  "task": "Bavul kaç kilo?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please put your suitcase on the scale."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is it okay?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's twenty-four kilos. The limit is twenty-three."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh. Can I take some things out?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, you can put them in your hand luggage."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bavul kaç kilo?",
+    "options": [
+     "24",
+     "23",
+     "34"
+    ]
+   },
+   {
+    "q": "Çözüm ne?",
+    "options": [
+     "Bazı eşyaları el bagajına koymak",
+     "Para ödemek",
+     "Bavulu bırakmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "limit": "B1",
+   "luggage": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-034",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Okul servisi",
+  "task": "Ne değişti?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Mary from the school bus service."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Tomorrow the bus will come ten minutes early, at seven thirty-five."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's road work on Beach Road, so we're taking a different way."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otobüs yarın ne zaman?",
+    "options": [
+     "7:35",
+     "7:45",
+     "7:25"
+    ]
+   },
+   {
+    "q": "Neden değişti?",
+    "options": [
+     "Beach Road'da yol çalışması",
+     "Kar",
+     "Şoför hasta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "service": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-035",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Metroda harita",
+  "task": "Hangi hat?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Sorry, how do I get to the zoo?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Take the blue line to Riverside, then change to the yellow line."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How many stops on the yellow line?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Just two. The zoo is right outside the station."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk hangi hat?",
+    "options": [
+     "Mavi",
+     "Sarı",
+     "Kırmızı"
+    ]
+   },
+   {
+    "q": "Sarı hatta kaç durak?",
+    "options": [
+     "İki",
+     "Üç",
+     "Bir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-036",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Gece otobüsü",
+  "task": "Gece otobüsü ne zaman?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there a bus home after midnight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes, the night bus N3 runs every thirty minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Where does it stop?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Right here, outside the cinema."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otobüs ne sıklıkla?",
+    "options": [
+     "30 dakikada bir",
+     "13 dakikada bir",
+     "Saatte bir"
+    ]
+   },
+   {
+    "q": "Durak nerede?",
+    "options": [
+     "Sinemanın önünde",
+     "Barın önünde",
+     "İstasyonda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-037",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bisiklet yolu",
+  "task": "Bisiklet nereye bağlanır?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can I leave my bike here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Not here, sorry. The bike racks are around the corner."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Are they safe?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, there's a camera. But use a good lock."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bisiklet nerede bağlanmalı?",
+    "options": [
+     "Köşedeki park yerine",
+     "Kapının önüne",
+     "İçeriye"
+    ]
+   },
+   {
+    "q": "Ne tavsiye ediliyor?",
+    "options": [
+     "İyi bir kilit",
+     "Kask",
+     "Sigorta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "racks": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-038",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Tren gecikti, bağlantı kaçtı",
+  "task": "Ne yapılacak?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My train was late and I missed my connection to Sydney."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Don't worry. Your ticket is valid on the next train."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When is the next one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "In forty-five minutes, from platform two."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bilet geçerli mi?",
+    "options": [
+     "Evet, sonraki trende",
+     "Hayır",
+     "Ek ücretle"
+    ]
+   },
+   {
+    "q": "Sonraki tren ne zaman?",
+    "options": [
+     "45 dakika sonra",
+     "15 dakika sonra",
+     "1 saat sonra"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "connection": "B1",
+   "valid": "B2",
+   "platform": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-039",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Otoyol bilgisi",
+  "task": "Hangi yol kapalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Traffic news now. The I-90 is closed between exits fourteen and sixteen because of an accident."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please use Route 20 instead."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Expect delays of about thirty minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi çıkışlar arası kapalı?",
+    "options": [
+     "14 ile 16",
+     "4 ile 6",
+     "16 ile 20"
+    ]
+   },
+   {
+    "q": "Gecikme ne kadar?",
+    "options": [
+     "Yaklaşık 30 dakika",
+     "14 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "exits": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-040",
+  "domain": "transport",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Otobüste yanlış yön",
+  "task": "Ne yanlış oldu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Excuse me, is this the bus to the university?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No, sorry. This one goes the other way."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Oh no! What should I do?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Get off at the next stop and cross the road. The bus on the other side goes to the university."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Ters yöne giden otobüse binmiş",
+     "Otobüs bozuk",
+     "Bileti yok"
+    ]
+   },
+   {
+    "q": "Ne yapmalı?",
+    "options": [
+     "Sonraki durakta inip karşıya geçmeli",
+     "Son durağa kadar gitmeli",
+     "Taksi tutmalı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-041",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uçuş iptali",
+  "task": "Havayolu ne teklif ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've just seen that my flight to Rome has been cancelled. What are my options?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry about that. I can put you on the first flight tomorrow at six forty, or this evening via Munich."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Via Munich? What time would I arrive?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Just after eleven tonight. The connection is quite short, though, only fifty minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'll take the morning flight. I don't want to risk it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seçenekler neler?",
+    "options": [
+     "Yarın sabah veya Münih aktarmalı bu akşam",
+     "Para iadesi",
+     "Tren"
+    ]
+   },
+   {
+    "q": "Neden sabah uçuşunu seçti?",
+    "options": [
+     "Aktarma süresi kısa, risk almak istemiyor",
+     "Ucuz",
+     "Daha hızlı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cancelled": "B1",
+   "options": "B1",
+   "via": "B1",
+   "connection": "B1",
+   "risk": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-042",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Servisteki araba",
+  "task": "Araba ne zaman hazır?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Steve at Main Street Auto calling about your car."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We did the oil change, and we noticed the front brake pads are quite worn."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's not urgent, but I'd recommend changing them in the next month or so. It'd be about a hundred and eighty dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The car's ready to pick up anytime before six."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne fark edilmiş?",
+    "options": [
+     "Ön balatalar aşınmış",
+     "Lastik inik",
+     "Yağ sızıntısı"
+    ]
+   },
+   {
+    "q": "Ne kadar tutar?",
+    "options": [
+     "180 dolar",
+     "80 dolar",
+     "118 dolar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "pads": "B2",
+   "urgent": "B1",
+   "recommend": "B1",
+   "anytime": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-043",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Tren biletinde indirim",
+  "task": "Hangi bilet daha ucuz?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "How much is a return to Bristol, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Today, the anytime return is ninety-four pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's a lot. Is there anything cheaper?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "If you travel after half past nine and come back after seven, an off-peak return is forty-one pounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I can do that. One off-peak, please."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Off-peak bilet ne kadar?",
+    "options": [
+     "41 sterlin",
+     "94 sterlin",
+     "49 sterlin"
+    ]
+   },
+   {
+    "q": "Şartı ne?",
+    "options": [
+     "9:30'dan sonra gidip 19:00'dan sonra dönmek",
+     "Hafta sonu",
+     "Öğrenci kartı"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "anytime": "?",
+   "pounds": "B1",
+   "off-peak": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-044",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayıp bavul",
+  "task": "Bavul nerede?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My suitcase didn't come off the belt. I flew in from Singapore."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Can I see your baggage tag? Ah, it looks like it's still in Singapore. It missed the connection."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So when will I get it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It'll be on tomorrow's flight. We can deliver it to your hotel by the evening."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. Can I claim for some clothes until then?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, keep the receipts and we'll reimburse up to a hundred dollars."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bavul nerede?",
+    "options": [
+     "Hâlâ Singapur'da",
+     "Yanlış şehirde",
+     "Kayıp"
+    ]
+   },
+   {
+    "q": "Ne kadar masraf karşılanacak?",
+    "options": [
+     "100 dolara kadar",
+     "200 dolar",
+     "Hiç"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "flew": "?",
+   "baggage": "B1",
+   "tag": "B2",
+   "connection": "B1",
+   "deliver": "B1",
+   "reimburse": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-045",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yol çalışması ve sapma",
+  "task": "Nasıl gidecekler?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The GPS wants us to go through the centre, but there's a sign saying the bridge is closed."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Then we'll have to take the ring road. It's longer, but it's usually quicker at this time."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much longer?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Maybe ten minutes. We'll still be there before the meeting starts."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kapalı?",
+    "options": [
+     "Köprü",
+     "Çevre yolu",
+     "Tünel"
+    ]
+   },
+   {
+    "q": "Hangi yoldan gidecekler?",
+    "options": [
+     "Çevre yolu",
+     "Şehir merkezi",
+     "Otoyol"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-TRN-046",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Grev duyurusu",
+  "task": "Hangi günler etkileniyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Customers are advised that, due to strike action, there will be a reduced service on Tuesday and Thursday next week."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Trains will run between eight am and six pm only, and many routes will have no service at all."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Tickets for those days can be used the day before or the day after, or refunded without a fee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi günler etkileniyor?",
+    "options": [
+     "Salı ve perşembe",
+     "Pazartesi ve çarşamba",
+     "Tüm hafta"
+    ]
+   },
+   {
+    "q": "Bilet sahipleri ne yapabilir?",
+    "options": [
+     "Bir gün önce/sonra kullanmak veya ücretsiz iade",
+     "Hiçbir şey",
+     "Ücretli değişim"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "reduced": "B1",
+   "service": "B1",
+   "routes": "B2",
+   "refunded": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-047",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ehliyet sınavı",
+  "task": "Sınav nasıl geçti?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So? Did you pass?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No. I failed on the parallel parking."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh no. Was everything else okay?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yeah, the examiner said my driving was good, just that one thing. I can book another test in two weeks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden kaldı?",
+    "options": [
+     "Paralel park",
+     "Hız",
+     "Kırmızı ışık"
+    ]
+   },
+   {
+    "q": "Yeni sınav ne zaman?",
+    "options": [
+     "İki hafta sonra",
+     "Yarın",
+     "Bir ay sonra"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "parallel": "?",
+   "parking": "B1",
+   "examiner": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-048",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Otelde araç",
+  "task": "Otel nasıl yardım ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, we need to get to the airport tomorrow morning. Our flight is at eight."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The hotel shuttle leaves every hour from five thirty. I'd recommend the five thirty one."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Isn't that a bit early?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The traffic can be bad, and international check-in closes an hour before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uçuş saat kaçta?",
+    "options": [
+     "8:00",
+     "5:30",
+     "7:00"
+    ]
+   },
+   {
+    "q": "Neden erken servis öneriliyor?",
+    "options": [
+     "Trafik ve check-in bir saat önce kapanıyor",
+     "Servis az",
+     "Otel kuralı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "shuttle": "?",
+   "recommend": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-049",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Paylaşımlı araba",
+  "task": "Neden geç kalıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, I'm your driver. Sorry, I'm a few minutes late."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's okay. The app said you were very close."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The app sent me the wrong way round. There's a one-way street."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No problem. We're going to the train station, right?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes. We should be there in about twelve minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden geç kaldı?",
+    "options": [
+     "Uygulama yanlış yönlendirdi",
+     "Trafik",
+     "Benzin aldı"
+    ]
+   },
+   {
+    "q": "Nereye gidiyorlar?",
+    "options": [
+     "Tren istasyonu",
+     "Havalimanı",
+     "Otel"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "app": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-050",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "overheard",
+  "title": "Trende iki yolcu",
+  "task": "Neden şikâyet ediyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "This is the third time this week the train's been cancelled."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Tell me about it. I've been late for work every day."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you claimed your money back? You can get compensation if it's more than fifteen minutes late."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Really? I didn't know that."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bu hafta kaçıncı iptal?",
+    "options": [
+     "Üçüncü",
+     "İkinci",
+     "Dördüncü"
+    ]
+   },
+   {
+    "q": "Kaç dakikadan fazla gecikmede tazminat var?",
+    "options": [
+     "15",
+     "50",
+     "30"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cancelled": "B1",
+   "compensation": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-051",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Gümrük kontrolü",
+  "task": "Görevli ne soruyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What's the purpose of your visit?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'm here for a conference, for five days."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Where are you staying?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "At the Marriott downtown."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Do you have anything to declare? Food, plants, large amounts of cash?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, nothing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ziyaretin amacı?",
+    "options": [
+     "Konferans",
+     "Tatil",
+     "Aile ziyareti"
+    ]
+   },
+   {
+    "q": "Kaç gün kalacak?",
+    "options": [
+     "Beş",
+     "On beş",
+     "Üç"
+    ]
+   }
+  ],
+  "dictation": 4,
+  "vocab": {
+   "conference": "B2",
+   "declare": "B1",
+   "amounts": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-052",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Elektrikli scooter",
+  "task": "Kurallar ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can I ride these scooters on the footpath?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No, only on the road or in bike lanes. And you have to wear a helmet."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is there a speed limit?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Twenty-five kilometres an hour. And no riding after drinking, the fines are huge."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nerede sürülebilir?",
+    "options": [
+     "Yol veya bisiklet şeridi",
+     "Kaldırım",
+     "Park"
+    ]
+   },
+   {
+    "q": "Hız sınırı?",
+    "options": [
+     "25 km/s",
+     "15 km/s",
+     "50 km/s"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "scooters": "B2",
+   "footpath": "?",
+   "helmet": "B1",
+   "limit": "B1",
+   "riding": "B1",
+   "huge": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-053",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Havayolu müşteri hattı",
+  "task": "Bagaj sorunu için?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Welcome to Sky India Airlines. For new bookings, press one."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "To change or cancel an existing booking, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For delayed or damaged baggage, press three. Please have your file reference ready."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For all other enquiries, visit our website."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rezervasyon değişikliği için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   },
+   {
+    "q": "Bagaj sorunu için ne hazır olmalı?",
+    "options": [
+     "Dosya referansı",
+     "Pasaport",
+     "Bilet"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "bookings": "B1",
+   "press": "B1",
+   "cancel": "B1",
+   "existing": "B2",
+   "booking": "B1",
+   "damaged": "B1",
+   "baggage": "B1",
+   "reference": "B2",
+   "enquiries": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-054",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Araba kiralamada sigorta",
+  "task": "Ne teklif ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Would you like to add our full insurance? It's twelve pounds a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What does the basic insurance cover?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It covers damage, but there's an excess of a thousand pounds. With full cover, the excess is zero."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll take the full one. I don't want to worry about it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tam sigorta günlük ne kadar?",
+    "options": [
+     "12 sterlin",
+     "1.000 sterlin",
+     "20 sterlin"
+    ]
+   },
+   {
+    "q": "Temel sigortada muafiyet ne kadar?",
+    "options": [
+     "1.000 sterlin",
+     "0",
+     "12 sterlin"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "insurance": "B1",
+   "pounds": "B1",
+   "damage": "B1",
+   "excess": "B1",
+   "zero": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-055",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Vapur rötarı",
+  "task": "Neden gecikme?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is the ferry running today?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "It's delayed. The wind is too strong at the moment."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Any idea how long?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "They're checking again at two. If the wind drops, it should leave around half past."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden gecikme?",
+    "options": [
+     "Rüzgâr çok kuvvetli",
+     "Grev",
+     "Arıza"
+    ]
+   },
+   {
+    "q": "Ne zaman kontrol edilecek?",
+    "options": [
+     "Saat 2'de",
+     "Saat 2:30'da",
+     "Yarın"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "ferry": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-056",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Bilet uygulaması",
+  "task": "Bilet nasıl alınır?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "First, download the app and create an account with your email address."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Choose your journey and the type of ticket. Day tickets are cheaper if you travel more than twice."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Pay with a card, and the ticket will appear under \"My tickets\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Remember to activate it before you get on the bus. It's valid for ninety minutes after activation."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Günlük bilet ne zaman daha ucuz?",
+    "options": [
+     "İkiden fazla yolculukta",
+     "Hafta sonu",
+     "Sabah"
+    ]
+   },
+   {
+    "q": "Bilet aktifleştirildikten sonra ne kadar geçerli?",
+    "options": [
+     "90 dakika",
+     "19 dakika",
+     "Tüm gün"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "app": "?",
+   "activate": "?",
+   "valid": "B2",
+   "activation": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-057",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Arkadaştan yol tarifi",
+  "task": "Nerede buluşacaklar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hey, it's Tom. So, when you get off the train, don't go out the main exit. It's chaos with the roadworks."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Take the side exit near the coffee stand, the one marked \"Station Street\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'll be parked right there in a blue Honda. If I'm not there, I'm going round the block, just wait a minute."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi çıkışı kullanmalı?",
+    "options": [
+     "Kahve standı yanındaki yan çıkış",
+     "Ana çıkış",
+     "Arka çıkış"
+    ]
+   },
+   {
+    "q": "Tom'un arabası?",
+    "options": [
+     "Mavi Honda",
+     "Beyaz Honda",
+     "Mavi Toyota"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "main": "B1",
+   "exit": "B1",
+   "chaos": "B1",
+   "roadworks": "?",
+   "marked": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-058",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uzun yol otobüsü",
+  "task": "Kaç saat sürüyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How long does the bus to Montreal take?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "About eight hours, with two stops for food."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is there wifi on board?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There is, but it's not very reliable. I'd download anything you want to watch before you go."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yolculuk ne kadar?",
+    "options": [
+     "Yaklaşık 8 saat",
+     "18 saat",
+     "6 saat"
+    ]
+   },
+   {
+    "q": "Wifi hakkında ne söyleniyor?",
+    "options": [
+     "Pek güvenilir değil",
+     "Yok",
+     "Çok hızlı"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "wifi": "?",
+   "reliable": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-059",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Park cezası",
+  "task": "Ne oldu?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I can't believe it. A sixty-dollar parking ticket."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Didn't you pay at the machine?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I did, but only for an hour. I was in the dentist for an hour and a half."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You can appeal, you know. Some people say the dentist will give you a letter."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ceza ne kadar?",
+    "options": [
+     "60 dolar",
+     "16 dolar",
+     "90 dolar"
+    ]
+   },
+   {
+    "q": "Neden ceza yedi?",
+    "options": [
+     "Ödediği süreyi aştı",
+     "Hiç ödemedi",
+     "Yanlış yere park etti"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "parking": "B1",
+   "appeal": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-060",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Bisikletle işe gitmek",
+  "task": "Neden bisikleti seçti?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You came in by bike? In this weather?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I've been doing it since spring. It's actually quicker than the bus, and I save about eighty pounds a month."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Don't you arrive all sweaty?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's a shower in the basement. Most people don't know about it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ayda ne kadar tasarruf ediyor?",
+    "options": [
+     "Yaklaşık 80 sterlin",
+     "18 sterlin",
+     "8 sterlin"
+    ]
+   },
+   {
+    "q": "Terleme sorununu nasıl çözüyor?",
+    "options": [
+     "Bodrumdaki duşla",
+     "Yavaş sürerek",
+     "Yedek kıyafetle"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "pounds": "B1",
+   "sweaty": "?",
+   "basement": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-061",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Uçakta türbülans",
+  "task": "Yolcular ne yapmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Ladies and gentlemen, this is your captain speaking."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We're expecting some turbulence for the next twenty minutes or so, so I've switched on the seat belt sign."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Please return to your seats and keep your seat belts fastened. Cabin service will resume once we're through it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Türbülans ne kadar sürecek?",
+    "options": [
+     "Yaklaşık 20 dakika",
+     "2 dakika",
+     "1 saat"
+    ]
+   },
+   {
+    "q": "Kabin servisi ne zaman devam edecek?",
+    "options": [
+     "Türbülans geçince",
+     "Hemen",
+     "İnişten sonra"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "gentlemen": "?",
+   "turbulence": "B1",
+   "switched": "B1",
+   "fastened": "B1",
+   "service": "B1",
+   "resume": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-062",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Tren kartı yenileme",
+  "task": "Hangi indirim kartı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My student travel card has expired. Can I renew it here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "You can, but you'll need a letter from the university confirming you're still enrolled."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've only got my student ID."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Sorry, the ID isn't enough on its own. You can download the letter from the student portal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne gerekli?",
+    "options": [
+     "Üniversiteden kayıt yazısı",
+     "Sadece öğrenci kimliği",
+     "Pasaport"
+    ]
+   },
+   {
+    "q": "Yazı nereden alınır?",
+    "options": [
+     "Öğrenci portalından",
+     "İstasyondan",
+     "Postayla"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "expired": "C1",
+   "renew": "B1",
+   "confirming": "B1",
+   "enrolled": "B2",
+   "portal": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-063",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Otostop yapan turist",
+  "task": "Nereye gidiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi! Are you going towards the coast?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yeah, as far as Byron Bay. Where are you headed?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Byron Bay is perfect. I'm meeting friends there."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Hop in. It's about two hours, so I hope you like music."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Nereye gidiyor?",
+    "options": [
+     "Byron Bay",
+     "Sidney",
+     "Brisbane"
+    ]
+   },
+   {
+    "q": "Yolculuk ne kadar?",
+    "options": [
+     "Yaklaşık iki saat",
+     "Yarım saat",
+     "Dört saat"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "byron": "?",
+   "hop": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-064",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Uçak rötarı ve yemek",
+  "task": "Yolculara ne veriliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, our flight's been delayed three hours. Is there anything we can get?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, you're entitled to meal vouchers. Here you go, fifteen pounds each."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Can we use them anywhere?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "In any café or restaurant after security, but not in the shops."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rötar ne kadar?",
+    "options": [
+     "Üç saat",
+     "Bir saat",
+     "Beş saat"
+    ]
+   },
+   {
+    "q": "Kupon kişi başı ne kadar?",
+    "options": [
+     "15 sterlin",
+     "50 sterlin",
+     "5 sterlin"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "entitled": "B2",
+   "vouchers": "?",
+   "pounds": "B1",
+   "caf": "?",
+   "security": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-065",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Toplu taşıma kartı kaybı",
+  "task": "Bakiye kurtarılabilir mi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I lost my transit card yesterday, and it had about forty dollars on it."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Was it registered online?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes, I think so."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then we can cancel it and move the balance to a new card. There's a five-dollar fee for the new card."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kartta ne kadar vardı?",
+    "options": [
+     "Yaklaşık 40 dolar",
+     "14 dolar",
+     "5 dolar"
+    ]
+   },
+   {
+    "q": "Yeni kart ücreti?",
+    "options": [
+     "5 dolar",
+     "Ücretsiz",
+     "40 dolar"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "transit": "C1",
+   "registered": "B1",
+   "cancel": "B1",
+   "balance": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-066",
+  "domain": "transport",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Yanlış tren",
+  "task": "Ne oldu?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "On my first trip to Japan, I got on what I thought was the train to Kyoto."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "After about twenty minutes, I realised all the station names were wrong. I was going in completely the opposite direction."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "A very kind old man saw my face, took my map, and got off with me at the next station to show me the right platform."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "He didn't speak English, and I didn't speak Japanese, but somehow it worked."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne fark etti?",
+    "options": [
+     "Ters yöne gidiyordu",
+     "Bileti yoktu",
+     "Tren bozuktu"
+    ]
+   },
+   {
+    "q": "Kim yardım etti?",
+    "options": [
+     "Yaşlı bir adam",
+     "Kondüktör",
+     "Bir turist"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "completely": "B1",
+   "platform": "B1",
+   "somehow": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-067",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Uçuş overbooking",
+  "task": "Havayolu ne teklif ediyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Ladies and gentlemen, this flight is overbooked. We're looking for two volunteers to take a later flight."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What's the compensation?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A four-hundred-dollar travel voucher, plus a hotel tonight and a seat on the first flight tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Could I get it as cash rather than a voucher?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'm afraid it's voucher only, but it's valid for a year on any route."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Fine. I'm not in a rush. I'll do it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç gönüllü aranıyor?",
+    "options": [
+     "İki",
+     "Dört",
+     "Bir"
+    ]
+   },
+   {
+    "q": "Tazminat?",
+    "options": [
+     "400 dolarlık seyahat kuponu, otel ve sabah uçuşu",
+     "Nakit 400 dolar",
+     "Sadece otel"
+    ]
+   },
+   {
+    "q": "Kupon ne kadar geçerli?",
+    "options": [
+     "Bir yıl",
+     "Altı ay",
+     "Sadece yarın"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "gentlemen": "?",
+   "overbooked": "B2",
+   "volunteers": "B1",
+   "compensation": "B2",
+   "voucher": "?",
+   "valid": "B2",
+   "route": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-068",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Araba kazası sonrası",
+  "task": "Taraflar ne yapıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Are you alright? I'm so sorry, I didn't see you braking."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm fine, just a bit shaken. Your bumper's hit my back light."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Let's swap insurance details. And I'll take some photos of both cars."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Should we call the police?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Nobody's hurt and the road isn't blocked, so I don't think we need to. But I'll admit it was my fault."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hasar ne?",
+    "options": [
+     "Arka lamba",
+     "Kapı",
+     "Ön cam"
+    ]
+   },
+   {
+    "q": "Neden polis çağırmıyorlar?",
+    "options": [
+     "Yaralı yok ve yol kapalı değil",
+     "Polis gelmez",
+     "Acele ediyorlar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "shaken": "B2",
+   "bumper": "B2",
+   "swap": "C1",
+   "insurance": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-069",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Havalimanı güvenlik",
+  "task": "Yolcular ne yapmalı?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Attention all passengers. New security screening equipment is now in use at Terminal One."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You no longer need to remove laptops or liquids from your bags. However, the hundred-millilitre limit for liquids still applies."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please remove coats, belts and any metal items, and place them in the trays provided."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Artık ne çıkarılmıyor?",
+    "options": [
+     "Laptop ve sıvılar",
+     "Montlar",
+     "Kemerler"
+    ]
+   },
+   {
+    "q": "Hâlâ geçerli kural?",
+    "options": [
+     "Sıvılar için 100 ml sınırı",
+     "Laptop çıkarma",
+     "Ayakkabı çıkarma"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "security": "B1",
+   "equipment": "B1",
+   "remove": "B1",
+   "laptops": "B2",
+   "liquids": "B1",
+   "hundred-millilitre": "?",
+   "limit": "B1",
+   "trays": "B2",
+   "provided": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-070",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Toplu taşıma ücretsiz olmalı mı",
+  "task": "Konuşmacıların görüşü ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Some cities have made public transport completely free. I think it's a brilliant idea."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "It sounds great, but somebody pays for it. Usually through taxes."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Of course. But fewer cars means less pollution and less money spent on roads."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The research is mixed, though. In some places, the new passengers were people who used to walk or cycle, not drive."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden destekliyor?",
+    "options": [
+     "Daha az araba, kirlilik ve yol masrafı",
+     "Ucuz",
+     "Hızlı"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Yeni yolcular yürüyen/bisikletliler olabiliyor",
+     "Vergi düşük",
+     "Otobüsler dolu"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "transport": "B1",
+   "completely": "B1",
+   "taxes": "B1",
+   "means": "B2",
+   "cycle": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-071",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Taksi ücret anlaşmazlığı",
+  "task": "Yolcu neden itiraz ediyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's sixty-two dollars."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sixty-two? The app estimated thirty-five for this trip."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "There was a lot of traffic, and I had to take the bridge, which has a toll."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The toll is six dollars. That still doesn't explain it. You went the long way round, I watched it on my map."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Okay, okay. Let's call it forty."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uygulamanın tahmini?",
+    "options": [
+     "35 dolar",
+     "62 dolar",
+     "40 dolar"
+    ]
+   },
+   {
+    "q": "Yolcu neyi fark etmiş?",
+    "options": [
+     "Şoför uzun yoldan gitmiş",
+     "Köprü ücreti yok",
+     "Sayaç bozuk"
+    ]
+   },
+   {
+    "q": "Sonunda ne kadar?",
+    "options": [
+     "40 dolar",
+     "35 dolar",
+     "62 dolar"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "app": "?",
+   "estimated": "B2",
+   "toll": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-072",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Tren şirketinden tazminat",
+  "task": "Ne teklif ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Good afternoon, this is Midland Rail customer relations, regarding your claim for the delayed service on the third of May."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We've confirmed that your train arrived seventy-three minutes late, so you're entitled to a fifty percent refund of your ticket."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We can pay this by bank transfer or as rail vouchers. If you choose vouchers, we'll add an extra ten percent."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please let us know which you'd prefer by replying to our email."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tren ne kadar gecikmiş?",
+    "options": [
+     "73 dakika",
+     "37 dakika",
+     "50 dakika"
+    ]
+   },
+   {
+    "q": "Kupon seçilirse ne olur?",
+    "options": [
+     "Yüzde 10 ek",
+     "Yüzde 50 ek",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "relations": "B1",
+   "regarding": "B1",
+   "service": "B1",
+   "confirmed": "B1",
+   "entitled": "B2",
+   "percent": "B1",
+   "refund": "B1",
+   "transfer": "B1",
+   "rail": "B1",
+   "vouchers": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-073",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ehliyet dönüşümü",
+  "task": "Ne öğreniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've just moved here from Turkey. Can I use my Turkish driving licence?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "You can use it for the first three months. After that, you'll need to convert it to a local one."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do I have to take a test?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "For Turkey, yes. A knowledge test and a practical test. Some countries are exempt, but unfortunately not yours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Türk ehliyeti ne kadar kullanılabilir?",
+    "options": [
+     "İlk üç ay",
+     "Bir yıl",
+     "Hiç"
+    ]
+   },
+   {
+    "q": "Hangi sınavlar gerekli?",
+    "options": [
+     "Teorik ve pratik",
+     "Sadece teorik",
+     "Hiçbiri"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "convert": "B2",
+   "practical": "B1",
+   "exempt": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-074",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Şirket araç politikası",
+  "task": "Ne değişiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "From next quarter, we're replacing the pool cars with electric vehicles."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's great, but we only have two charging points in the car park."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're installing six more in August. Until then, staff can charge at the public station across the road, and we'll cover the cost."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What about long trips, like the Scotland office?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For anything over two hundred miles, book the train. It's cheaper anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Araçlar neyle değiştiriliyor?",
+    "options": [
+     "Elektrikli araçlar",
+     "Hibrit",
+     "Bisiklet"
+    ]
+   },
+   {
+    "q": "Ağustosta kaç şarj noktası eklenecek?",
+    "options": [
+     "Altı",
+     "İki",
+     "Sekiz"
+    ]
+   },
+   {
+    "q": "Uzun yolculukta?",
+    "options": [
+     "Trenle gitmek",
+     "Elektrikli araçla gitmek",
+     "Uçmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "vehicles": "B1",
+   "charging": "B1",
+   "installing": "B1",
+   "charge": "B1",
+   "miles": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-075",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Bavul hasarı",
+  "task": "Müşteri ne istiyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The wheel on my suitcase has been completely torn off. It was fine when I checked it in."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'm sorry. I'll need to fill in a damage report. Can I see your boarding pass?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Here. What happens next?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Once the report's submitted, you'll get an email within ten days. Usually we either repair it or pay towards a new one."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It was quite an expensive suitcase."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Then keep the receipt if you still have it. It will help your claim."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hasar ne?",
+    "options": [
+     "Tekerlek kopmuş",
+     "Fermuar bozuk",
+     "Delik"
+    ]
+   },
+   {
+    "q": "Ne zaman e-posta gelecek?",
+    "options": [
+     "10 gün içinde",
+     "Yarın",
+     "Bir ay sonra"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "completely": "B1",
+   "torn": "?",
+   "damage": "B1",
+   "submitted": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-076",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Yolculukta komşu koltuk",
+  "task": "Ne rica ediliyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Excuse me, I'm so sorry to ask, but would you mind swapping seats? My son's sitting two rows back on his own."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Is it a window seat? I booked an aisle on purpose."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's the middle, I'm afraid."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Hmm. It's a five-hour flight. Let me think. Okay, fine, I'll do it. He shouldn't be on his own."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne isteniyor?",
+    "options": [
+     "Koltuk değiştirmek",
+     "Bavul yeri",
+     "Kulaklık"
+    ]
+   },
+   {
+    "q": "Önerilen koltuk?",
+    "options": [
+     "Orta koltuk",
+     "Cam kenarı",
+     "Koridor"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "swapping": "C1",
+   "hmm": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-077",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Tren sınıfı",
+  "task": "Görevli ne söylüyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "station",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Excuse me, sir, this is the first-class carriage. Can I see your ticket?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, I'm sorry. The standard carriages were packed. I couldn't even get through."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I understand, but I'm afraid you'll need to either move or pay the upgrade."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "How much is the upgrade?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Twenty-five pounds to London."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll move. Thanks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden birinci sınıftaydı?",
+    "options": [
+     "Standart vagonlar doluydu",
+     "Bileti birinci sınıf",
+     "Yanlışlıkla"
+    ]
+   },
+   {
+    "q": "Yükseltme ne kadar?",
+    "options": [
+     "25 sterlin",
+     "15 sterlin",
+     "52 sterlin"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "carriage": "B1",
+   "standard": "B1",
+   "carriages": "B1",
+   "packed": "B2",
+   "upgrade": "B2",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-078",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Otobüs durağında",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Is the forty-two still running? I've been waiting nearly half an hour."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "They changed the timetable last month. It only comes every forty minutes now."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You're joking. It used to be every ten."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Not enough passengers, apparently. Which is a bit circular, isn't it? Fewer buses, fewer passengers."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otobüs şimdi ne sıklıkla?",
+    "options": [
+     "40 dakikada bir",
+     "10 dakikada bir",
+     "42 dakikada bir"
+    ]
+   },
+   {
+    "q": "B'nin ironik yorumu?",
+    "options": [
+     "Daha az otobüs, daha az yolcu demek",
+     "Otobüsler hep geç",
+     "Şoförler az"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "circular": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-079",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gece uçuşu ve otel",
+  "task": "Nerede kalacak?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My connecting flight isn't until nine tomorrow morning. Is there a hotel in the airport?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "There's a transit hotel airside, so you don't need to go through immigration. Rooms are by the hour."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How much for about eight hours?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Around a hundred and twenty dollars, including a shower and breakfast."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Otelin avantajı?",
+    "options": [
+     "Pasaport kontrolünden geçmeye gerek yok",
+     "Ucuz",
+     "Şehirde"
+    ]
+   },
+   {
+    "q": "Sekiz saat ne kadar?",
+    "options": [
+     "Yaklaşık 120 dolar",
+     "80 dolar",
+     "200 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "connecting": "B1",
+   "transit": "C1",
+   "airside": "?",
+   "immigration": "B1",
+   "including": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-080",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "story",
+  "title": "İlk kez sağdan sürmek",
+  "task": "Ne oldu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The first time I drove in the US, I was fine on the motorway. It was the car park that got me."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I came out of the supermarket, turned onto the road, and drove happily along on the left for about ten seconds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Then a pickup truck came round the corner straight towards me. The driver was very calm. He just pointed."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've never moved a car so fast in my life."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun nerede başladı?",
+    "options": [
+     "Süpermarket otoparkından çıkınca",
+     "Otoyolda",
+     "Benzinlikte"
+    ]
+   },
+   {
+    "q": "Hangi tarafta sürdü?",
+    "options": [
+     "Solda",
+     "Sağda",
+     "Ortada"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "drove": "?",
+   "onto": "B1",
+   "pickup": "?",
+   "calm": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-081",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Çocuk koltuğu",
+  "task": "Kiralama şirketi ne diyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We booked a car with two child seats, but there's only one in it."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'm sorry. We only have one available at this branch today."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It's the law. We can't drive without it."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Absolutely. Our airport branch has spares. I can have one sent over within the hour, or you could collect it there and we'll take ten percent off the rental."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "İki yerine bir çocuk koltuğu var",
+     "Araba küçük",
+     "Araba kirli"
+    ]
+   },
+   {
+    "q": "Teklif ne?",
+    "options": [
+     "Bir saat içinde getirmek veya yüzde 10 indirimle almaya gitmek",
+     "Para iadesi",
+     "Başka araba"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "available": "B1",
+   "absolutely": "B1",
+   "spares": "B2",
+   "percent": "B1",
+   "rental": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-082",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Otoyol ücreti",
+  "task": "Ceza için ne yapılmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You've reached the State Toll Authority."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you received a violation notice and want to pay it, press one. You'll need the notice number printed at the top of the letter."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you believe you received the notice in error, press two to dispute it."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you have an electronic toll tag and want to update your vehicle details, please visit our website."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İtiraz için?",
+    "options": [
+     "2",
+     "1",
+     "Web sitesi"
+    ]
+   },
+   {
+    "q": "Ödeme için ne gerekli?",
+    "options": [
+     "Mektuptaki ihlal numarası",
+     "Plaka",
+     "Ehliyet"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "violation": "B2",
+   "press": "B1",
+   "dispute": "B2",
+   "electronic": "B1",
+   "toll": "B2",
+   "tag": "B2",
+   "update": "B1",
+   "vehicle": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-083",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Bisiklet yolu tartışması",
+  "task": "Komşular neyi tartışıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you seen the plans for the new cycle lane on our street? They're removing all the parking."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I have. Honestly, I'm in favour. My kids could cycle to school safely."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's fine for you, but where am I supposed to park? I've got a disabled parking badge."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a good point. You should raise it at the consultation. They might keep some disabled spaces."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Plan ne?",
+    "options": [
+     "Bisiklet yolu için park yerlerini kaldırmak",
+     "Yolu genişletmek",
+     "Otopark yapmak"
+    ]
+   },
+   {
+    "q": "A'nın endişesi?",
+    "options": [
+     "Engelli park kartı var, nereye park edecek",
+     "Gürültü",
+     "Trafik"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "cycle": "B1",
+   "removing": "B1",
+   "parking": "B1",
+   "safely": "B1",
+   "supposed": "B1",
+   "disabled": "B1",
+   "badge": "B2",
+   "consultation": "C1"
+  }
+ },
+ {
+  "id": "LIS-TRN-084",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Kentsel ulaşım ve araba",
+  "task": "Görüş ayrılığı nerede?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Low-traffic neighbourhoods are a classic case of good intentions, bad implementation. Traffic doesn't disappear, it just moves onto the main roads."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Initially, yes. But the evidence from several cities shows that over time, some of that traffic evaporates. People change how they travel."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Some people. Not the plumber with a van full of tools."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Granted, and that's why exemptions matter. But you can't design a city entirely around the hardest case."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın eleştirisi?",
+    "options": [
+     "Trafik yok olmaz, ana yollara kayar",
+     "Pahalı",
+     "Gürültü artar"
+    ]
+   },
+   {
+    "q": "B'nin argümanı?",
+    "options": [
+     "Zamanla trafiğin bir kısmı buharlaşır",
+     "Ana yollar boş",
+     "Herkes bisiklete biner"
+    ]
+   },
+   {
+    "q": "B'nin son cümlesinin anlamı?",
+    "options": [
+     "Şehri en zor duruma göre tasarlayamayız",
+     "İstisna gereksiz",
+     "Tesisatçılar önemsiz"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "neighbourhoods": "B1",
+   "intentions": "B1",
+   "implementation": "?",
+   "onto": "B1",
+   "main": "B1",
+   "initially": "B1",
+   "evaporates": "?",
+   "plumber": "B2",
+   "van": "B1",
+   "granted": "B1",
+   "exemptions": "?",
+   "entirely": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-085",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Havalimanı genişletme",
+  "task": "Hangi riskler tartışılıyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The economic case for the third runway is strong. Projected thirty thousand jobs over ten years."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Projected by whom? The airport's own consultants. I'd want independent modelling."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Fair, but even conservative estimates are in the tens of thousands."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And the noise impact on the eastern suburbs? We've had four hundred formal complaints already, and it's not even built."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Which is why the proposal includes a night-flight ban and an insulation fund."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "A fund of what size? Until we see numbers, it's a promise, not a policy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B neden projeksiyona şüpheli?",
+    "options": [
+     "Havalimanının kendi danışmanları hazırlamış",
+     "Rakamlar düşük",
+     "Eski veriler"
+    ]
+   },
+   {
+    "q": "Gürültü için ne öneriliyor?",
+    "options": [
+     "Gece uçuş yasağı ve yalıtım fonu",
+     "Pistin taşınması",
+     "Tazminat"
+    ]
+   },
+   {
+    "q": "B'nin son itirazı?",
+    "options": [
+     "Fon miktarı belli değil",
+     "Yasak yetersiz",
+     "Proje gereksiz"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "economic": "B1",
+   "runway": "B1",
+   "projected": "B2",
+   "consultants": "B2",
+   "independent": "B1",
+   "conservative": "B1",
+   "estimates": "B1",
+   "eastern": "B1",
+   "suburbs": "B2",
+   "formal": "B1",
+   "proposal": "B1",
+   "ban": "B2",
+   "insulation": "?",
+   "fund": "B1",
+   "policy": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-086",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Uçuş tazminatı itirazı",
+  "task": "Yolcu hangi argümanı kullanıyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The airline's saying the delay was due to \"extraordinary circumstances\", so no compensation."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What was the actual cause?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "A technical fault with the aircraft. They're calling it unforeseeable."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Courts have ruled pretty consistently that routine technical problems aren't extraordinary. It's part of running an airline. I'd push back and cite that."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "And if they still refuse?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then there's an independent dispute body. Airlines tend to settle once you mention it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Havayolunun gerekçesi?",
+    "options": [
+     "Olağanüstü durum",
+     "Hava koşulları",
+     "Grev"
+    ]
+   },
+   {
+    "q": "B'nin argümanı?",
+    "options": [
+     "Rutin teknik arızalar olağanüstü sayılmaz",
+     "Uçak eski",
+     "Pilot hata yaptı"
+    ]
+   },
+   {
+    "q": "Reddederlerse ne yapılmalı?",
+    "options": [
+     "Bağımsız uyuşmazlık kurumuna gitmek",
+     "Dava açmak",
+     "Vazgeçmek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "airline": "B1",
+   "extraordinary": "B1",
+   "circumstances": "B2",
+   "compensation": "B2",
+   "actual": "B2",
+   "technical": "B2",
+   "aircraft": "B2",
+   "unforeseeable": "?",
+   "consistently": "B2",
+   "routine": "B1",
+   "cite": "C1",
+   "refuse": "B1",
+   "independent": "B1",
+   "dispute": "B2",
+   "tend": "B1",
+   "settle": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-087",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Sürücüsüz araçta ilk yolculuk",
+  "task": "Anlatıcı ne hissetti?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "In San Francisco last year, I took a driverless taxi for the first time. For the first two minutes, my hands were literally gripping the seat."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Then something odd happened. I got bored. It drove so cautiously, so politely, that it was almost dull."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "What unsettled me wasn't the driving. It was the moment a pedestrian looked straight into the empty front seat and I realised he had no one to make eye contact with."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "All those tiny negotiations we do on the road, with a nod or a wave, just weren't there."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlk iki dakika nasıldı?",
+    "options": [
+     "Çok gergindi",
+     "Sıkıcıydı",
+     "Heyecanlıydı"
+    ]
+   },
+   {
+    "q": "Onu asıl ne rahatsız etti?",
+    "options": [
+     "Yayanın göz teması kuracak kimsesinin olmaması",
+     "Hızlı sürüş",
+     "Fiyat"
+    ]
+   },
+   {
+    "q": "Ana fikir?",
+    "options": [
+     "Yoldaki küçük insani iletişimler kayboluyor",
+     "Sürücüsüz araçlar tehlikeli",
+     "Taksiler pahalı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "driverless": "?",
+   "literally": "B2",
+   "gripping": "B2",
+   "odd": "B2",
+   "drove": "?",
+   "cautiously": "B1",
+   "politely": "B1",
+   "dull": "B1",
+   "unsettled": "C1",
+   "pedestrian": "B2",
+   "tiny": "B1",
+   "negotiations": "B1",
+   "nod": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-088",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Kısa mesafe uçuş yasağı",
+  "task": "Konuşmacılar neyi tartıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "France banned domestic flights where there's a train alternative under two and a half hours. Should others follow?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Symbolically, yes. In terms of emissions, the impact is tiny. Most aviation emissions come from long-haul."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But symbols matter. It shifts the default. People start asking \"why fly?\" for longer trips too."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Only if the trains are actually affordable. Otherwise you just punish people on lower incomes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yasağın şartı?",
+    "options": [
+     "2,5 saatten kısa tren alternatifi",
+     "1 saatlik uçuş",
+     "Tüm iç hatlar"
+    ]
+   },
+   {
+    "q": "B'nin emisyon argümanı?",
+    "options": [
+     "Emisyonların çoğu uzun yoldan geliyor",
+     "Trenler daha kirli",
+     "Etkisi büyük"
+    ]
+   },
+   {
+    "q": "B'nin şartı?",
+    "options": [
+     "Trenlerin uygun fiyatlı olması",
+     "Uçakların pahalanması",
+     "Vergi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "france": "?",
+   "banned": "B2",
+   "domestic": "B2",
+   "alternative": "B1",
+   "symbolically": "?",
+   "terms": "B1",
+   "emissions": "?",
+   "tiny": "B1",
+   "aviation": "?",
+   "long-haul": "?",
+   "shifts": "B1",
+   "default": "?",
+   "affordable": "B2",
+   "punish": "B1",
+   "lower": "B2",
+   "incomes": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-089",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Kaza raporu sigortacıyla",
+  "task": "Sigortacı neyi sorguluyor?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You said in your statement that the other driver pulled out without indicating."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's right. I had no time to stop."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The dashcam footage from your car shows his indicator was on for about three seconds before he moved."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Was it? I genuinely didn't see it. The sun was right in my eyes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That may be relevant, but it does change the picture. We may be looking at shared liability rather than a full claim against him."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sigortacı neyi fark etmiş?",
+    "options": [
+     "Diğer sürücünün sinyal verdiği",
+     "Hız aşımı",
+     "Kırmızı ışık"
+    ]
+   },
+   {
+    "q": "B'nin açıklaması?",
+    "options": [
+     "Güneş gözünü alıyordu",
+     "Telefona bakıyordu",
+     "Dalgındı"
+    ]
+   },
+   {
+    "q": "Olası sonuç?",
+    "options": [
+     "Ortak kusur",
+     "Tam tazminat",
+     "Ceza"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "dashcam": "?",
+   "footage": "?",
+   "indicator": "?",
+   "genuinely": "B2",
+   "relevant": "B2",
+   "liability": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-090",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Belediyeden ulaşım anketi",
+  "task": "Mesajın asıl amacı ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, this is Dana Ortiz from the city's transportation department, following up on your comments at last week's public meeting."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You raised a point about the bus route changes and elderly residents on Hill Street, and frankly, it wasn't something our modeling had picked up."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We'd like to invite you to a small working group, maybe five or six residents, before the plan goes to council in March."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No pressure, of course. But your input could genuinely shape the final proposal."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden aradılar?",
+    "options": [
+     "Toplantıdaki yorumu üzerine çalışma grubuna davet",
+     "Şikâyet için",
+     "Anket için"
+    ]
+   },
+   {
+    "q": "Hangi konuyu fark etmemişlerdi?",
+    "options": [
+     "Hill Street'teki yaşlı sakinler",
+     "Otobüs fiyatı",
+     "Park sorunu"
+    ]
+   },
+   {
+    "q": "Plan ne zaman meclise gidecek?",
+    "options": [
+     "Mart'ta",
+     "Mayıs'ta",
+     "Gelecek hafta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "transportation": "B1",
+   "department": "B1",
+   "comments": "B1",
+   "route": "B2",
+   "residents": "B1",
+   "frankly": "B2",
+   "working": "B1",
+   "council": "B1",
+   "input": "B2",
+   "genuinely": "B2",
+   "proposal": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-091",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Hava trafik gecikmesi pilot anonsu",
+  "task": "Pilot neyi ima ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Ladies and gentlemen, a quick update from the flight deck. We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There's some weather over northern France that's slowing things down, so we're looking at about thirty-five minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The good news is we've got a decent tailwind on the other side, so we should make up at least some of that time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kalkış sırası?",
+    "options": [
+     "14",
+     "4",
+     "35"
+    ]
+   },
+   {
+    "q": "Gecikme sebebi?",
+    "options": [
+     "Kuzey Fransa'daki hava durumu",
+     "Teknik arıza",
+     "Grev"
+    ]
+   },
+   {
+    "q": "İyi haber?",
+    "options": [
+     "Arka rüzgâr zamanı telafi edecek",
+     "Uçak boş",
+     "Erken iniş garanti"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "gentlemen": "?",
+   "update": "B1",
+   "deck": "B2",
+   "queue": "B1",
+   "terms": "B1",
+   "northern": "B1",
+   "decent": "B2",
+   "tailwind": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-092",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Lojistik şirketi teslimat süresi",
+  "task": "Hangi ödünleşim var?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Customers keep asking for same-day delivery. Our competitors offer it in three cities already."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "And they're losing money on every one of those orders. I've seen the leaked figures."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Maybe, but they're winning market share. Once people get used to it, they won't go back."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "So we burn cash to train customers to expect something we can't afford to provide?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Or we pilot it in one city, with a premium fee, and see what people will actually pay."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Rakipler kaç şehirde aynı gün teslimat yapıyor?",
+    "options": [
+     "Üç",
+     "Bir",
+     "On üç"
+    ]
+   },
+   {
+    "q": "B'nin itirazı?",
+    "options": [
+     "Her siparişte para kaybediliyor",
+     "Talep yok",
+     "Araç yok"
+    ]
+   },
+   {
+    "q": "Uzlaşma önerisi?",
+    "options": [
+     "Bir şehirde ücretli deneme",
+     "Hemen her yerde başlatmak",
+     "Hiç başlatmamak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "delivery": "B1",
+   "competitors": "B1",
+   "leaked": "B2",
+   "afford": "B1",
+   "premium": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-093",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Turizm ve toplu taşıma",
+  "task": "Ne öneriliyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "In my town, the buses are packed with tourists all summer, and locals can't get to work."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Some cities are trying separate tourist fares. Higher prices for visitors, subsidised for residents."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That feels a bit unwelcoming, though. Tourists keep the local economy going."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "True, but if residents start resenting tourists, that's worse for everyone in the long run."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yazın otobüsler turistlerle dolu",
+     "Otobüs yok",
+     "Fiyatlar düşük"
+    ]
+   },
+   {
+    "q": "Önerilen çözüm?",
+    "options": [
+     "Turist ve yerli için farklı ücret",
+     "Daha az turist",
+     "Yeni hat"
+    ]
+   },
+   {
+    "q": "B'nin uzun vadeli endişesi?",
+    "options": [
+     "Yerlilerin turistlere kızması",
+     "Ekonominin bozulması",
+     "Otobüs şirketinin batması"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "packed": "B2",
+   "trying": "C1",
+   "subsidised": "?",
+   "residents": "B1",
+   "unwelcoming": "?",
+   "economy": "B1",
+   "resenting": "C1"
+  }
+ },
+ {
+  "id": "LIS-TRN-094",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Gemi yolculuğunda tahliye tatbikatı",
+  "task": "Ne yapılması gerekiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Good afternoon, everyone. Before we sail, all passengers are required to take part in the safety drill. This isn't optional, I'm afraid."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "When you hear seven short blasts followed by one long one, go to your muster station. The letter is printed on the back of your cabin door."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You don't need to bring your life jacket. They're stored at the muster stations."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Staff will scan your card so we know everyone's accounted for."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Alarm sinyali?",
+    "options": [
+     "Yedi kısa bir uzun",
+     "Üç kısa",
+     "Bir uzun"
+    ]
+   },
+   {
+    "q": "Toplanma yeri nerede yazıyor?",
+    "options": [
+     "Kabin kapısının arkasında",
+     "Biletin üstünde",
+     "Koridorda"
+    ]
+   },
+   {
+    "q": "Can yeleği?",
+    "options": [
+     "Toplanma yerlerinde, getirmeye gerek yok",
+     "Getirilmeli",
+     "Kabinde"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "sail": "B2",
+   "required": "B1",
+   "safety": "B1",
+   "optional": "B2",
+   "blasts": "B2",
+   "cabin": "B1",
+   "scan": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-095",
+  "domain": "transport",
+  "cefr": "C1",
+  "format": "overheard",
+  "title": "Uçakta iki iş insanı",
+  "task": "Neyi tartışıyorlar?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Honestly, I've started questioning whether these trips are worth it. Twelve hours each way for a two-hour meeting."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The meeting isn't the point, though. It's the dinner afterwards, where they actually tell you what they think."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You can't get that on a video call?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "You get the polite version. The real one comes out over the second bottle of wine."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neyi sorguluyor?",
+    "options": [
+     "Uzun yolculuğun kısa toplantıya değip değmediğini",
+     "Uçuş fiyatını",
+     "Oteli"
+    ]
+   },
+   {
+    "q": "B'ye göre asıl değer nerede?",
+    "options": [
+     "Sonraki akşam yemeğinde",
+     "Toplantıda",
+     "Havalimanında"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "honestly": "B1",
+   "whether": "B1",
+   "worth": "B1",
+   "afterwards": "B1",
+   "version": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-096",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "instructions",
+  "title": "Kiralık araçta şarj",
+  "task": "Elektrikli araç nasıl şarj edilir?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Park so that the charging port, on the front left, is close to the charger."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Open the app, select the charger number, and only then plug the cable into the car."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Charging usually stops automatically at eighty percent, which protects the battery. If you need a full charge for a long trip, you can change that in the settings."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Please don't leave the car at the charger once it's finished. There's an idle fee after fifteen minutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kablo ne zaman takılmalı?",
+    "options": [
+     "Uygulamada şarj cihazı seçildikten sonra",
+     "Önce",
+     "Fark etmez"
+    ]
+   },
+   {
+    "q": "Şarj nerede otomatik durur?",
+    "options": [
+     "Yüzde 80",
+     "Yüzde 100",
+     "Yüzde 50"
+    ]
+   },
+   {
+    "q": "Bekleme ücreti ne zaman başlar?",
+    "options": [
+     "Şarj bittikten 15 dakika sonra",
+     "Hemen",
+     "1 saat sonra"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "charging": "B1",
+   "port": "B1",
+   "charger": "B1",
+   "app": "?",
+   "select": "B1",
+   "plug": "B1",
+   "cable": "B2",
+   "percent": "B1",
+   "protects": "B1",
+   "charge": "B1",
+   "settings": "B1",
+   "idle": "B2"
+  }
+ },
+ {
+  "id": "LIS-TRN-097",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kayıp pasaport havalimanında",
+  "task": "Ne yapılabilir?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've lost my passport. I had it at security, I'm sure of it, and now it's gone. My flight boards in forty minutes."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Okay, let's stay calm. Have you checked with the security desk? People leave them in the trays all the time."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No, I came straight here."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'll call them now. What's your name? ... They've got it. It's at the lost property desk by gate twelve."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Pasaport nerede bulundu?",
+    "options": [
+     "12. kapıdaki kayıp eşya masasında",
+     "Güvenlikte",
+     "Kafede"
+    ]
+   },
+   {
+    "q": "Uçuşa ne kadar var?",
+    "options": [
+     "40 dakika",
+     "14 dakika",
+     "1 saat"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "passport": "B1",
+   "security": "B1",
+   "calm": "B1",
+   "trays": "B2",
+   "property": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-098",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Uzaktan çalışma ve trafik",
+  "task": "Hangi değişim konuşuluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Since half the office started working from home, my commute's gone from fifty minutes to thirty."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Same here. But I read that public transport companies are struggling. Fewer passengers, less money."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So the trains will get worse for the people who still have to use them."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Exactly. Some cities are cutting services on Mondays and Fridays because nobody travels those days anymore."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın yolculuğu ne kadar kısaldı?",
+    "options": [
+     "50'den 30 dakikaya",
+     "30'dan 15'e",
+     "1 saatten 30'a"
+    ]
+   },
+   {
+    "q": "Toplu taşımanın sorunu?",
+    "options": [
+     "Daha az yolcu, daha az gelir",
+     "Pahalı",
+     "Kalabalık"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "working": "B1",
+   "commute": "B2",
+   "transport": "B1",
+   "struggling": "B1",
+   "services": "B1"
+  }
+ },
+ {
+  "id": "LIS-TRN-099",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kiralık karavan",
+  "task": "Şirket ne uyarıyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So, this is your campervan for the next two weeks. Any questions before you go?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Can we drive on the unsealed roads to the national park?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Technically you can, but our insurance doesn't cover damage on unsealed roads. If something happens, it's on you."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Ah. Is there a way round it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Most people park at the visitor centre and take the shuttle in. It's twenty dollars return and you'll see more anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sigorta neyi kapsamıyor?",
+    "options": [
+     "Asfaltsız yollardaki hasarı",
+     "Lastikleri",
+     "Camları"
+    ]
+   },
+   {
+    "q": "Önerilen çözüm?",
+    "options": [
+     "Ziyaretçi merkezine park edip servisle gitmek",
+     "Ekstra sigorta",
+     "Başka park"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "campervan": "?",
+   "unsealed": "?",
+   "technically": "B2",
+   "insurance": "B1",
+   "damage": "B1",
+   "shuttle": "?"
+  }
+ },
+ {
+  "id": "LIS-TRN-100",
+  "domain": "transport",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Taşınma firması",
+  "task": "Ne değişti?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hello, this is Sunil from Easy Move. I'm calling about your move on Saturday."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The council has suspended parking on your new street for road resurfacing that day, so we can't park the lorry outside."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We can either park round the corner and carry everything, which will add about an hour and roughly a hundred pounds, or move the date to Sunday at no extra cost."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Let me know which you'd prefer by Thursday."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yeni sokakta park yasağı",
+     "Kamyon bozuk",
+     "İşçi yok"
+    ]
+   },
+   {
+    "q": "Ücretsiz seçenek?",
+    "options": [
+     "Tarihi pazara almak",
+     "Köşeye park etmek",
+     "Erken başlamak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "council": "B1",
+   "suspended": "B2",
+   "parking": "B1",
+   "resurfacing": "?",
+   "lorry": "B1",
+   "pounds": "B1"
+  }
  }
 ]

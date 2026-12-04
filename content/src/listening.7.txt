@@ -1,0 +1,848 @@
+# Dinleme metinleri — 7: transport (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## transport
+@ A1 | dialogue | Otobüs bileti | Nereye, ne kadar? | en-GB | slow | street
+A: A ticket to the city centre, please.
+B: Single or return?
+A: Single, please.
+B: That's two pounds fifty.
+? Nereye gidiyor? | Şehir merkezine | İstasyona | Havalimanına
+? Ne kadar? | 2,50 sterlin | 2,15 sterlin | 5 sterlin
+! 1
+
+@ A1 | dialogue | Hangi otobüs | Hangi otobüs müzeye gidiyor? | en-US | slow | street
+A: Excuse me, which bus goes to the museum?
+B(en-IN): The number fourteen.
+A: Where is the bus stop?
+B(en-IN): Over there, next to the bank.
+? Hangi otobüs? | 14 | 40 | 4
+? Durak nerede? | Bankanın yanında | Okulun önünde | Parkta
+! 1
+
+@ A1 | announcement | Metro anonsu | Sonraki durak ne? | en-GB | slow | station
+A: The next station is Green Park.
+A: Change here for the Victoria line.
+A: Please mind the gap between the train and the platform.
+? Sonraki istasyon? | Green Park | Victoria | Oxford Circus
+? Ne konusunda dikkat? | Tren ile peron arasındaki boşluk | Kapılar | Merdivenler
+! 1
+
+@ A1 | dialogue | Taksi adresi | Nereye gidiyor? | en-AU | slow | street
+A: Hi. Where to?
+B: The Grand Hotel, please.
+A: On King Street?
+B: Yes, that's right. How long does it take?
+A: About fifteen minutes.
+? Nereye? | Grand Hotel | İstasyon | King Park
+? Ne kadar sürer? | 15 dakika | 50 dakika | 5 dakika
+! 2
+
+@ A1 | dialogue | Tren saati | Tren saat kaçta? | en-US | slow | station
+A: What time is the next train to Boston?
+B: At ten twenty.
+A: Which platform?
+B: Platform three.
+? Tren saat kaçta? | 10:20 | 10:02 | 12:20
+? Hangi peron? | 3 | 2 | 10
+! 1
+
+@ A1 | dialogue | Bisiklet kiralama | Kaç saat, ne kadar? | en-IN | slow | street
+A: I want to rent a bike, please.
+B: For how long?
+A: Two hours.
+B: Okay. That's six dollars. Here is your helmet.
+? Kaç saat? | İki | Bir | Altı
+? Ne verdi? | Kask | Harita | Kilit
+! 1
+
+@ A1 | dialogue | Otobüste yer | Neden yer veriyor? | en-GB | slow | none
+A: Would you like to sit down?
+B: Oh, thank you. That's very kind.
+A: No problem. I'm getting off soon.
+? Ne teklif etti? | Oturmasını | Bilet | Yardım
+! 1
+
+@ A1 | dialogue | Havalimanı yolu | Havalimanına nasıl gidilir? | en-AU | slow | none
+A: How do I get to the airport?
+B: Take the train. It's fast.
+A: How long is it?
+B: Twenty-five minutes. The trains go every ten minutes.
+? Nasıl gidilir? | Trenle | Otobüsle | Taksiyle
+? Trenler ne sıklıkla? | Her 10 dakikada | Her 25 dakikada | Saatte bir
+! 4
+
+@ A1 | dialogue | Kayıp bilet | Ne kayboldu? | en-US | slow | none
+A: Tickets, please.
+B: Oh no. I can't find my ticket.
+A: Do you have it on your phone?
+B: Yes! Here it is.
+? Bilet nerede çıktı? | Telefonda | Cebinde | Çantada
+! 3
+
+@ A1 | announcement | Otobüs durağı | Otobüs neden geç? | en-IN | slow | street
+A: Attention, passengers. The number nine bus is late today.
+A: It will come in twenty minutes.
+A: We are sorry for the delay.
+? Hangi otobüs geç? | 9 | 19 | 20
+? Ne zaman gelecek? | 20 dakika sonra | 9 dakika sonra | Gelmeyecek
+! 2
+
+@ A1 | dialogue | Park yeri | Nereye park etmeli? | en-GB | slow | street
+A: Excuse me, can I park here?
+B: No, sorry. Only for buses.
+A: Where can I park?
+B: There's a car park behind the supermarket.
+? Neden park edemez? | Sadece otobüsler için | Ücretli | Dolu
+? Otopark nerede? | Süpermarketin arkasında | Bankanın önünde | Okulun yanında
+! 4
+
+@ A1 | dialogue | Kaçıncı durak | Kaç durak sonra inmeli? | en-US | slow | none
+A: Does this bus go to Central Park?
+B: Yes, it does.
+A: How many stops?
+B: Five stops. I'll tell you when.
+? Kaç durak? | Beş | Dört | Dokuz
+! 3
+
+@ A2 | dialogue | Tren aktarması | Nerede aktarma yapacak? | en-GB | normal | station
+A: Hi, I need to get to Oxford. Is there a direct train?
+B: Not at this time. You'll need to change at Reading.
+A: How long do I have to wait in Reading?
+B: About twelve minutes. The connecting train leaves from platform seven.
+? Nerede aktarma? | Reading | Oxford | Londra
+? Reading'de ne kadar bekleyecek? | Yaklaşık 12 dakika | 20 dakika | 7 dakika
+! 2
+
+@ A2 | announcement | Uçak biniş | Kimler önce biniyor? | en-US | normal | none
+A: Good afternoon. We're now ready to begin boarding flight two-six-one to Chicago.
+A: We'd like to invite passengers with small children, or anyone needing extra time, to board first.
+A: After that, we'll board by group number, starting with group one.
+? Uçuş nereye? | Chicago | Boston | New York
+? Önce kimler biniyor? | Küçük çocuklu ve ek zamana ihtiyacı olanlar | Grup 1 | Business yolcular
+! 2
+
+@ A2 | dialogue | Araba benzin | Ne kadar benzin? | en-AU | normal | street
+A: Hi, pump number six, please.
+B: That's fifty-two dollars.
+A: Can I also get a bottle of water?
+B: Sure. Fifty-four fifty all together.
+? Hangi pompa? | 6 | 5 | 2
+? Toplam ne kadar? | 54,50 dolar | 52 dolar | 45,50 dolar
+! 3
+
+@ A2 | dialogue | Taksi ücreti | Ne kadar tuttu? | en-IN | normal | none
+A: Here we are. That's twenty-three dollars.
+B: Can I pay by card?
+A: Sorry, the machine isn't working today. Cash only.
+B: Oh. Is there an ATM near here?
+A: Yes, there's one at the corner.
+? Neden nakit? | Kart makinesi çalışmıyor | Kart kabul etmiyor | Küçük tutar
+? ATM nerede? | Köşede | İstasyonda | Hiç yok
+! 3
+
+@ A2 | voicemail | Havalimanı transferi | Şoför nerede bekleyecek? | en-GB | normal | none
+A: Hello, this is Airport Cars. Your driver tomorrow is called David.
+A: He'll meet you in the arrivals hall at seven fifteen.
+A: He'll be holding a sign with your name on it.
+A: If your flight is late, don't worry. We check the flight times.
+? Şoförün adı? | David | Daniel | Dave
+? Nerede bekleyecek? | Varış salonunda | Otoparkta | Çıkış kapısında
+! 2
+
+@ A2 | dialogue | Feribot bileti | Araba ile mi? | en-AU | normal | station
+A: Two tickets for the ferry, please.
+B: With a car or just foot passengers?
+A: With a car.
+B: That's eighty-five dollars. The ferry leaves at half past four. Please be here thirty minutes before.
+? Feribot saat kaçta? | 16:30 | 16:00 | 14:30
+? Ne zaman orada olmalılar? | 30 dakika önce | 1 saat önce | 15 dakika önce
+! 4
+
+@ A2 | dialogue | Otobüste kart | Ödeme nasıl? | en-US | normal | none
+A: Can I pay with cash?
+B: No, sorry. Only cards or the travel app.
+A: Can I use a normal bank card?
+B: Yes, just tap it here on the reader.
+? Nakit kabul ediliyor mu? | Hayır | Evet | Sadece bozuk para
+? Nasıl ödüyor? | Banka kartını okuyucuya dokundurarak | Uygulama ile | Şoföre vererek
+! 4
+
+@ A2 | announcement | Tren peronu değişikliği | Tren hangi perondan? | en-GB | normal | station
+A: This is a platform change.
+A: The eleven forty train to Manchester will now leave from platform nine, not platform four.
+A: Platform nine is at the far end of the station.
+? Tren nereye? | Manchester | Leeds | Liverpool
+? Yeni peron? | 9 | 4 | 11
+! 2
+
+@ A2 | dialogue | Araba kiralama ofisi | Ne lazım? | en-IN | normal | office
+A: I have a booking for a small car for three days.
+B: Can I see your driving licence and a credit card, please?
+A: Here you are.
+B: Thank you. The car is in bay twelve. Please return it with a full tank.
+? Kaç gün? | Üç | İki | On iki
+? Araba nasıl iade edilmeli? | Deposu dolu | Temiz | Akşam
+! 4
+
+@ A2 | dialogue | Yol sormak | Nasıl gidilir? | en-AU | normal | street
+A: Excuse me, how do I get to the beach from here?
+B: Walk down this road and turn left at the traffic lights.
+A: Is it far?
+B: No, about ten minutes on foot.
+? Nerede sola dönmeli? | Trafik ışıklarında | Köprüde | Kafede
+? Ne kadar sürer? | Yürüyerek 10 dakika | 20 dakika | 5 dakika
+! 2
+
+@ A2 | dialogue | Uçuşta koltuk | Nerede oturmak istiyor? | en-US | normal | none
+A: Would you like a window or an aisle seat?
+B: An aisle seat, please. I have long legs.
+A: I have one in row twelve.
+B: Perfect. Thank you.
+? Neden koridor? | Bacakları uzun | Tuvalete yakın | Manzara istemiyor
+? Hangi sıra? | 12 | 20 | 2
+! 2
+
+@ A2 | dialogue | Bavul ağırlığı | Bavul kaç kilo? | en-GB | normal | none
+A: Please put your suitcase on the scale.
+B: Is it okay?
+A: It's twenty-four kilos. The limit is twenty-three.
+B: Oh. Can I take some things out?
+A: Yes, you can put them in your hand luggage.
+? Bavul kaç kilo? | 24 | 23 | 34
+? Çözüm ne? | Bazı eşyaları el bagajına koymak | Para ödemek | Bavulu bırakmak
+! 3
+
+@ A2 | voicemail | Okul servisi | Ne değişti? | en-AU | normal | none
+A: Hi, this is Mary from the school bus service.
+A: Tomorrow the bus will come ten minutes early, at seven thirty-five.
+A: There's road work on Beach Road, so we're taking a different way.
+? Otobüs yarın ne zaman? | 7:35 | 7:45 | 7:25
+? Neden değişti? | Beach Road'da yol çalışması | Kar | Şoför hasta
+! 2
+
+@ A2 | dialogue | Metroda harita | Hangi hat? | en-IN | normal | station
+A: Sorry, how do I get to the zoo?
+B(en-GB): Take the blue line to Riverside, then change to the yellow line.
+A: How many stops on the yellow line?
+B(en-GB): Just two. The zoo is right outside the station.
+? İlk hangi hat? | Mavi | Sarı | Kırmızı
+? Sarı hatta kaç durak? | İki | Üç | Bir
+! 1
+
+@ A2 | dialogue | Gece otobüsü | Gece otobüsü ne zaman? | en-US | normal | street
+A: Is there a bus home after midnight?
+B: Yes, the night bus N3 runs every thirty minutes.
+A: Where does it stop?
+B: Right here, outside the cinema.
+? Otobüs ne sıklıkla? | 30 dakikada bir | 13 dakikada bir | Saatte bir
+? Durak nerede? | Sinemanın önünde | Barın önünde | İstasyonda
+! 2
+
+@ A2 | dialogue | Bisiklet yolu | Bisiklet nereye bağlanır? | en-GB | normal | street
+A: Can I leave my bike here?
+B: Not here, sorry. The bike racks are around the corner.
+A: Are they safe?
+B: Yes, there's a camera. But use a good lock.
+? Bisiklet nerede bağlanmalı? | Köşedeki park yerine | Kapının önüne | İçeriye
+? Ne tavsiye ediliyor? | İyi bir kilit | Kask | Sigorta
+! 2
+
+@ A2 | dialogue | Tren gecikti, bağlantı kaçtı | Ne yapılacak? | en-AU | normal | station
+A: My train was late and I missed my connection to Sydney.
+B: Don't worry. Your ticket is valid on the next train.
+A: When is the next one?
+B: In forty-five minutes, from platform two.
+? Bilet geçerli mi? | Evet, sonraki trende | Hayır | Ek ücretle
+? Sonraki tren ne zaman? | 45 dakika sonra | 15 dakika sonra | 1 saat sonra
+! 2
+
+@ A2 | announcement | Otoyol bilgisi | Hangi yol kapalı? | en-US | normal | none
+A: Traffic news now. The I-90 is closed between exits fourteen and sixteen because of an accident.
+A: Please use Route 20 instead.
+A: Expect delays of about thirty minutes.
+? Hangi çıkışlar arası kapalı? | 14 ile 16 | 4 ile 6 | 16 ile 20
+? Gecikme ne kadar? | Yaklaşık 30 dakika | 14 dakika | 1 saat
+! 1
+
+@ A2 | dialogue | Otobüste yanlış yön | Ne yanlış oldu? | en-IN | normal | none
+A: Excuse me, is this the bus to the university?
+B: No, sorry. This one goes the other way.
+A: Oh no! What should I do?
+B: Get off at the next stop and cross the road. The bus on the other side goes to the university.
+? Sorun ne? | Ters yöne giden otobüse binmiş | Otobüs bozuk | Bileti yok
+? Ne yapmalı? | Sonraki durakta inip karşıya geçmeli | Son durağa kadar gitmeli | Taksi tutmalı
+! 4
+
+@ B1 | dialogue | Uçuş iptali | Havayolu ne teklif ediyor? | en-GB | normal | none
+A: I've just seen that my flight to Rome has been cancelled. What are my options?
+B: I'm sorry about that. I can put you on the first flight tomorrow at six forty, or this evening via Munich.
+A: Via Munich? What time would I arrive?
+B: Just after eleven tonight. The connection is quite short, though, only fifty minutes.
+A: I'll take the morning flight. I don't want to risk it.
+? Seçenekler neler? | Yarın sabah veya Münih aktarmalı bu akşam | Para iadesi | Tren
+? Neden sabah uçuşunu seçti? | Aktarma süresi kısa, risk almak istemiyor | Ucuz | Daha hızlı
+! 2
+
+@ B1 | voicemail | Servisteki araba | Araba ne zaman hazır? | en-US | normal | office
+A: Hi, this is Steve at Main Street Auto calling about your car.
+A: We did the oil change, and we noticed the front brake pads are quite worn.
+A: It's not urgent, but I'd recommend changing them in the next month or so. It'd be about a hundred and eighty dollars.
+A: The car's ready to pick up anytime before six.
+? Ne fark edilmiş? | Ön balatalar aşınmış | Lastik inik | Yağ sızıntısı
+? Ne kadar tutar? | 180 dolar | 80 dolar | 118 dolar
+! 3
+
+@ B1 | dialogue | Tren biletinde indirim | Hangi bilet daha ucuz? | en-GB | normal | station
+A: How much is a return to Bristol, please?
+B: Today, the anytime return is ninety-four pounds.
+A: That's a lot. Is there anything cheaper?
+B: If you travel after half past nine and come back after seven, an off-peak return is forty-one pounds.
+A: I can do that. One off-peak, please.
+? Off-peak bilet ne kadar? | 41 sterlin | 94 sterlin | 49 sterlin
+? Şartı ne? | 9:30'dan sonra gidip 19:00'dan sonra dönmek | Hafta sonu | Öğrenci kartı
+! 4
+
+@ B1 | dialogue | Kayıp bavul | Bavul nerede? | en-AU | normal | none
+A: My suitcase didn't come off the belt. I flew in from Singapore.
+B: Can I see your baggage tag? Ah, it looks like it's still in Singapore. It missed the connection.
+A: So when will I get it?
+B: It'll be on tomorrow's flight. We can deliver it to your hotel by the evening.
+A: Okay. Can I claim for some clothes until then?
+B: Yes, keep the receipts and we'll reimburse up to a hundred dollars.
+? Bavul nerede? | Hâlâ Singapur'da | Yanlış şehirde | Kayıp
+? Ne kadar masraf karşılanacak? | 100 dolara kadar | 200 dolar | Hiç
+! 4
+
+@ B1 | dialogue | Yol çalışması ve sapma | Nasıl gidecekler? | en-IN | normal | none
+A: The GPS wants us to go through the centre, but there's a sign saying the bridge is closed.
+B: Then we'll have to take the ring road. It's longer, but it's usually quicker at this time.
+A: How much longer?
+B: Maybe ten minutes. We'll still be there before the meeting starts.
+? Ne kapalı? | Köprü | Çevre yolu | Tünel
+? Hangi yoldan gidecekler? | Çevre yolu | Şehir merkezi | Otoyol
+! 2
+
+@ B1 | announcement | Grev duyurusu | Hangi günler etkileniyor? | en-GB | normal | station
+A: Customers are advised that, due to strike action, there will be a reduced service on Tuesday and Thursday next week.
+A: Trains will run between eight am and six pm only, and many routes will have no service at all.
+A: Tickets for those days can be used the day before or the day after, or refunded without a fee.
+? Hangi günler etkileniyor? | Salı ve perşembe | Pazartesi ve çarşamba | Tüm hafta
+? Bilet sahipleri ne yapabilir? | Bir gün önce/sonra kullanmak veya ücretsiz iade | Hiçbir şey | Ücretli değişim
+! 2
+
+@ B1 | dialogue | Ehliyet sınavı | Sınav nasıl geçti? | en-US | normal | none
+A: So? Did you pass?
+B: No. I failed on the parallel parking.
+A: Oh no. Was everything else okay?
+B: Yeah, the examiner said my driving was good, just that one thing. I can book another test in two weeks.
+? Neden kaldı? | Paralel park | Hız | Kırmızı ışık
+? Yeni sınav ne zaman? | İki hafta sonra | Yarın | Bir ay sonra
+! 3
+
+@ B1 | dialogue | Otelde araç | Otel nasıl yardım ediyor? | en-AU | normal | office
+A: Hi, we need to get to the airport tomorrow morning. Our flight is at eight.
+B: The hotel shuttle leaves every hour from five thirty. I'd recommend the five thirty one.
+A: Isn't that a bit early?
+B: The traffic can be bad, and international check-in closes an hour before.
+? Uçuş saat kaçta? | 8:00 | 5:30 | 7:00
+? Neden erken servis öneriliyor? | Trafik ve check-in bir saat önce kapanıyor | Servis az | Otel kuralı
+! 2
+
+@ B1 | dialogue | Paylaşımlı araba | Neden geç kalıyor? | en-IN | normal | street
+A: Hi, I'm your driver. Sorry, I'm a few minutes late.
+B: That's okay. The app said you were very close.
+A: The app sent me the wrong way round. There's a one-way street.
+B: No problem. We're going to the train station, right?
+A: Yes. We should be there in about twelve minutes.
+? Neden geç kaldı? | Uygulama yanlış yönlendirdi | Trafik | Benzin aldı
+? Nereye gidiyorlar? | Tren istasyonu | Havalimanı | Otel
+! 3
+
+@ B1 | overheard | Trende iki yolcu | Neden şikâyet ediyorlar? | en-GB | normal | station
+A: This is the third time this week the train's been cancelled.
+B: Tell me about it. I've been late for work every day.
+A: Have you claimed your money back? You can get compensation if it's more than fifteen minutes late.
+B: Really? I didn't know that.
+? Bu hafta kaçıncı iptal? | Üçüncü | İkinci | Dördüncü
+? Kaç dakikadan fazla gecikmede tazminat var? | 15 | 50 | 30
+! 3
+
+@ B1 | dialogue | Gümrük kontrolü | Görevli ne soruyor? | en-US | normal | none
+A: What's the purpose of your visit?
+B: I'm here for a conference, for five days.
+A: Where are you staying?
+B: At the Marriott downtown.
+A: Do you have anything to declare? Food, plants, large amounts of cash?
+B: No, nothing.
+? Ziyaretin amacı? | Konferans | Tatil | Aile ziyareti
+? Kaç gün kalacak? | Beş | On beş | Üç
+! 5
+
+@ B1 | dialogue | Elektrikli scooter | Kurallar ne? | en-AU | normal | street
+A: Can I ride these scooters on the footpath?
+B: No, only on the road or in bike lanes. And you have to wear a helmet.
+A: Is there a speed limit?
+B: Twenty-five kilometres an hour. And no riding after drinking, the fines are huge.
+? Nerede sürülebilir? | Yol veya bisiklet şeridi | Kaldırım | Park
+? Hız sınırı? | 25 km/s | 15 km/s | 50 km/s
+! 2
+
+@ B1 | phone-menu | Havayolu müşteri hattı | Bagaj sorunu için? | en-IN | normal | none
+A: Welcome to Sky India Airlines. For new bookings, press one.
+A: To change or cancel an existing booking, press two.
+A: For delayed or damaged baggage, press three. Please have your file reference ready.
+A: For all other enquiries, visit our website.
+? Rezervasyon değişikliği için? | 2 | 1 | 3
+? Bagaj sorunu için ne hazır olmalı? | Dosya referansı | Pasaport | Bilet
+! 3
+
+@ B1 | dialogue | Araba kiralamada sigorta | Ne teklif ediliyor? | en-GB | normal | office
+A: Would you like to add our full insurance? It's twelve pounds a day.
+B: What does the basic insurance cover?
+A: It covers damage, but there's an excess of a thousand pounds. With full cover, the excess is zero.
+B: I'll take the full one. I don't want to worry about it.
+? Tam sigorta günlük ne kadar? | 12 sterlin | 1.000 sterlin | 20 sterlin
+? Temel sigortada muafiyet ne kadar? | 1.000 sterlin | 0 | 12 sterlin
+! 3
+
+@ B1 | dialogue | Vapur rötarı | Neden gecikme? | en-US | normal | station
+A: Is the ferry running today?
+B: It's delayed. The wind is too strong at the moment.
+A: Any idea how long?
+B: They're checking again at two. If the wind drops, it should leave around half past.
+? Neden gecikme? | Rüzgâr çok kuvvetli | Grev | Arıza
+? Ne zaman kontrol edilecek? | Saat 2'de | Saat 2:30'da | Yarın
+! 4
+
+@ B1 | instructions | Bilet uygulaması | Bilet nasıl alınır? | en-GB | normal | none
+A: First, download the app and create an account with your email address.
+A: Choose your journey and the type of ticket. Day tickets are cheaper if you travel more than twice.
+A: Pay with a card, and the ticket will appear under "My tickets".
+A: Remember to activate it before you get on the bus. It's valid for ninety minutes after activation.
+? Günlük bilet ne zaman daha ucuz? | İkiden fazla yolculukta | Hafta sonu | Sabah
+? Bilet aktifleştirildikten sonra ne kadar geçerli? | 90 dakika | 19 dakika | Tüm gün
+! 4
+
+@ B1 | voicemail | Arkadaştan yol tarifi | Nerede buluşacaklar? | en-AU | normal | none
+A: Hey, it's Tom. So, when you get off the train, don't go out the main exit. It's chaos with the roadworks.
+A: Take the side exit near the coffee stand, the one marked "Station Street".
+A: I'll be parked right there in a blue Honda. If I'm not there, I'm going round the block, just wait a minute.
+? Hangi çıkışı kullanmalı? | Kahve standı yanındaki yan çıkış | Ana çıkış | Arka çıkış
+? Tom'un arabası? | Mavi Honda | Beyaz Honda | Mavi Toyota
+! 2
+
+@ B1 | dialogue | Uzun yol otobüsü | Kaç saat sürüyor? | en-US | normal | station
+A: How long does the bus to Montreal take?
+B: About eight hours, with two stops for food.
+A: Is there wifi on board?
+B: There is, but it's not very reliable. I'd download anything you want to watch before you go.
+? Yolculuk ne kadar? | Yaklaşık 8 saat | 18 saat | 6 saat
+? Wifi hakkında ne söyleniyor? | Pek güvenilir değil | Yok | Çok hızlı
+! 3
+
+@ B1 | dialogue | Park cezası | Ne oldu? | en-IN | normal | street
+A: I can't believe it. A sixty-dollar parking ticket.
+B: Didn't you pay at the machine?
+A: I did, but only for an hour. I was in the dentist for an hour and a half.
+B: You can appeal, you know. Some people say the dentist will give you a letter.
+? Ceza ne kadar? | 60 dolar | 16 dolar | 90 dolar
+? Neden ceza yedi? | Ödediği süreyi aştı | Hiç ödemedi | Yanlış yere park etti
+! 3
+
+@ B1 | dialogue | Bisikletle işe gitmek | Neden bisikleti seçti? | en-GB | normal | office
+A: You came in by bike? In this weather?
+B: I've been doing it since spring. It's actually quicker than the bus, and I save about eighty pounds a month.
+A: Don't you arrive all sweaty?
+B: There's a shower in the basement. Most people don't know about it.
+? Ayda ne kadar tasarruf ediyor? | Yaklaşık 80 sterlin | 18 sterlin | 8 sterlin
+? Terleme sorununu nasıl çözüyor? | Bodrumdaki duşla | Yavaş sürerek | Yedek kıyafetle
+! 2
+
+@ B1 | announcement | Uçakta türbülans | Yolcular ne yapmalı? | en-US | normal | none
+A: Ladies and gentlemen, this is your captain speaking.
+A: We're expecting some turbulence for the next twenty minutes or so, so I've switched on the seat belt sign.
+A: Please return to your seats and keep your seat belts fastened. Cabin service will resume once we're through it.
+? Türbülans ne kadar sürecek? | Yaklaşık 20 dakika | 2 dakika | 1 saat
+? Kabin servisi ne zaman devam edecek? | Türbülans geçince | Hemen | İnişten sonra
+! 2
+
+@ B1 | dialogue | Tren kartı yenileme | Hangi indirim kartı? | en-AU | normal | station
+A: My student travel card has expired. Can I renew it here?
+B: You can, but you'll need a letter from the university confirming you're still enrolled.
+A: I've only got my student ID.
+B: Sorry, the ID isn't enough on its own. You can download the letter from the student portal.
+? Ne gerekli? | Üniversiteden kayıt yazısı | Sadece öğrenci kimliği | Pasaport
+? Yazı nereden alınır? | Öğrenci portalından | İstasyondan | Postayla
+! 2
+
+@ B1 | dialogue | Otostop yapan turist | Nereye gidiyor? | en-IN | normal | street
+A: Hi! Are you going towards the coast?
+B(en-AU): Yeah, as far as Byron Bay. Where are you headed?
+A: Byron Bay is perfect. I'm meeting friends there.
+B(en-AU): Hop in. It's about two hours, so I hope you like music.
+? Nereye gidiyor? | Byron Bay | Sidney | Brisbane
+? Yolculuk ne kadar? | Yaklaşık iki saat | Yarım saat | Dört saat
+! 3
+
+@ B1 | dialogue | Uçak rötarı ve yemek | Yolculara ne veriliyor? | en-GB | normal | none
+A: Excuse me, our flight's been delayed three hours. Is there anything we can get?
+B: Yes, you're entitled to meal vouchers. Here you go, fifteen pounds each.
+A: Can we use them anywhere?
+B: In any café or restaurant after security, but not in the shops.
+? Rötar ne kadar? | Üç saat | Bir saat | Beş saat
+? Kupon kişi başı ne kadar? | 15 sterlin | 50 sterlin | 5 sterlin
+! 2
+
+@ B1 | dialogue | Toplu taşıma kartı kaybı | Bakiye kurtarılabilir mi? | en-US | normal | office
+A: I lost my transit card yesterday, and it had about forty dollars on it.
+B: Was it registered online?
+A: Yes, I think so.
+B: Then we can cancel it and move the balance to a new card. There's a five-dollar fee for the new card.
+? Kartta ne kadar vardı? | Yaklaşık 40 dolar | 14 dolar | 5 dolar
+? Yeni kart ücreti? | 5 dolar | Ücretsiz | 40 dolar
+! 4
+
+@ B1 | story | Yanlış tren | Ne oldu? | en-AU | normal | none
+A: On my first trip to Japan, I got on what I thought was the train to Kyoto.
+A: After about twenty minutes, I realised all the station names were wrong. I was going in completely the opposite direction.
+A: A very kind old man saw my face, took my map, and got off with me at the next station to show me the right platform.
+A: He didn't speak English, and I didn't speak Japanese, but somehow it worked.
+? Ne fark etti? | Ters yöne gidiyordu | Bileti yoktu | Tren bozuktu
+? Kim yardım etti? | Yaşlı bir adam | Kondüktör | Bir turist
+! 2
+
+@ B2 | dialogue | Uçuş overbooking | Havayolu ne teklif ediyor? | en-US | fast | none
+A: Ladies and gentlemen, this flight is overbooked. We're looking for two volunteers to take a later flight.
+B: What's the compensation?
+A: A four-hundred-dollar travel voucher, plus a hotel tonight and a seat on the first flight tomorrow.
+B: Could I get it as cash rather than a voucher?
+A: I'm afraid it's voucher only, but it's valid for a year on any route.
+B: Fine. I'm not in a rush. I'll do it.
+? Kaç gönüllü aranıyor? | İki | Dört | Bir
+? Tazminat? | 400 dolarlık seyahat kuponu, otel ve sabah uçuşu | Nakit 400 dolar | Sadece otel
+? Kupon ne kadar geçerli? | Bir yıl | Altı ay | Sadece yarın
+! 3
+
+@ B2 | dialogue | Araba kazası sonrası | Taraflar ne yapıyor? | en-GB | normal | street
+A: Are you alright? I'm so sorry, I didn't see you braking.
+B: I'm fine, just a bit shaken. Your bumper's hit my back light.
+A: Let's swap insurance details. And I'll take some photos of both cars.
+B: Should we call the police?
+A: Nobody's hurt and the road isn't blocked, so I don't think we need to. But I'll admit it was my fault.
+? Hasar ne? | Arka lamba | Kapı | Ön cam
+? Neden polis çağırmıyorlar? | Yaralı yok ve yol kapalı değil | Polis gelmez | Acele ediyorlar
+! 3
+
+@ B2 | announcement | Havalimanı güvenlik | Yolcular ne yapmalı? | en-AU | normal | none
+A: Attention all passengers. New security screening equipment is now in use at Terminal One.
+A: You no longer need to remove laptops or liquids from your bags. However, the hundred-millilitre limit for liquids still applies.
+A: Please remove coats, belts and any metal items, and place them in the trays provided.
+? Artık ne çıkarılmıyor? | Laptop ve sıvılar | Montlar | Kemerler
+? Hâlâ geçerli kural? | Sıvılar için 100 ml sınırı | Laptop çıkarma | Ayakkabı çıkarma
+! 2
+
+@ B2 | discussion | Toplu taşıma ücretsiz olmalı mı | Konuşmacıların görüşü ne? | en-IN | normal | none
+A: Some cities have made public transport completely free. I think it's a brilliant idea.
+B: It sounds great, but somebody pays for it. Usually through taxes.
+A: Of course. But fewer cars means less pollution and less money spent on roads.
+B: The research is mixed, though. In some places, the new passengers were people who used to walk or cycle, not drive.
+? A neden destekliyor? | Daha az araba, kirlilik ve yol masrafı | Ucuz | Hızlı
+? B'nin itirazı? | Yeni yolcular yürüyen/bisikletliler olabiliyor | Vergi düşük | Otobüsler dolu
+! 1
+
+@ B2 | dialogue | Taksi ücret anlaşmazlığı | Yolcu neden itiraz ediyor? | en-US | fast | street
+A: That's sixty-two dollars.
+B: Sixty-two? The app estimated thirty-five for this trip.
+A: There was a lot of traffic, and I had to take the bridge, which has a toll.
+B: The toll is six dollars. That still doesn't explain it. You went the long way round, I watched it on my map.
+A: Okay, okay. Let's call it forty.
+? Uygulamanın tahmini? | 35 dolar | 62 dolar | 40 dolar
+? Yolcu neyi fark etmiş? | Şoför uzun yoldan gitmiş | Köprü ücreti yok | Sayaç bozuk
+? Sonunda ne kadar? | 40 dolar | 35 dolar | 62 dolar
+! 4
+
+@ B2 | voicemail | Tren şirketinden tazminat | Ne teklif ediliyor? | en-GB | normal | none
+A: Good afternoon, this is Midland Rail customer relations, regarding your claim for the delayed service on the third of May.
+A: We've confirmed that your train arrived seventy-three minutes late, so you're entitled to a fifty percent refund of your ticket.
+A: We can pay this by bank transfer or as rail vouchers. If you choose vouchers, we'll add an extra ten percent.
+A: Please let us know which you'd prefer by replying to our email.
+? Tren ne kadar gecikmiş? | 73 dakika | 37 dakika | 50 dakika
+? Kupon seçilirse ne olur? | Yüzde 10 ek | Yüzde 50 ek | Hiçbir şey
+! 2
+
+@ B2 | dialogue | Ehliyet dönüşümü | Ne öğreniyor? | en-AU | normal | office
+A: I've just moved here from Turkey. Can I use my Turkish driving licence?
+B: You can use it for the first three months. After that, you'll need to convert it to a local one.
+A: Do I have to take a test?
+B: For Turkey, yes. A knowledge test and a practical test. Some countries are exempt, but unfortunately not yours.
+? Türk ehliyeti ne kadar kullanılabilir? | İlk üç ay | Bir yıl | Hiç
+? Hangi sınavlar gerekli? | Teorik ve pratik | Sadece teorik | Hiçbiri
+! 2
+
+@ B2 | meeting | Şirket araç politikası | Ne değişiyor? | en-GB | normal | office
+A: From next quarter, we're replacing the pool cars with electric vehicles.
+B: That's great, but we only have two charging points in the car park.
+A: We're installing six more in August. Until then, staff can charge at the public station across the road, and we'll cover the cost.
+B: What about long trips, like the Scotland office?
+A: For anything over two hundred miles, book the train. It's cheaper anyway.
+? Araçlar neyle değiştiriliyor? | Elektrikli araçlar | Hibrit | Bisiklet
+? Ağustosta kaç şarj noktası eklenecek? | Altı | İki | Sekiz
+? Uzun yolculukta? | Trenle gitmek | Elektrikli araçla gitmek | Uçmak
+! 3
+
+@ B2 | dialogue | Bavul hasarı | Müşteri ne istiyor? | en-IN | normal | none
+A: The wheel on my suitcase has been completely torn off. It was fine when I checked it in.
+B: I'm sorry. I'll need to fill in a damage report. Can I see your boarding pass?
+A: Here. What happens next?
+B: Once the report's submitted, you'll get an email within ten days. Usually we either repair it or pay towards a new one.
+A: It was quite an expensive suitcase.
+B: Then keep the receipt if you still have it. It will help your claim.
+? Hasar ne? | Tekerlek kopmuş | Fermuar bozuk | Delik
+? Ne zaman e-posta gelecek? | 10 gün içinde | Yarın | Bir ay sonra
+! 4
+
+@ B2 | dialogue | Yolculukta komşu koltuk | Ne rica ediliyor? | en-US | normal | none
+A: Excuse me, I'm so sorry to ask, but would you mind swapping seats? My son's sitting two rows back on his own.
+B: Is it a window seat? I booked an aisle on purpose.
+A: It's the middle, I'm afraid.
+B: Hmm. It's a five-hour flight. Let me think. Okay, fine, I'll do it. He shouldn't be on his own.
+? Ne isteniyor? | Koltuk değiştirmek | Bavul yeri | Kulaklık
+? Önerilen koltuk? | Orta koltuk | Cam kenarı | Koridor
+! 1
+
+@ B2 | dialogue | Tren sınıfı | Görevli ne söylüyor? | en-GB | fast | station
+A: Excuse me, sir, this is the first-class carriage. Can I see your ticket?
+B: Oh, I'm sorry. The standard carriages were packed. I couldn't even get through.
+A: I understand, but I'm afraid you'll need to either move or pay the upgrade.
+B: How much is the upgrade?
+A: Twenty-five pounds to London.
+B: I'll move. Thanks.
+? Neden birinci sınıftaydı? | Standart vagonlar doluydu | Bileti birinci sınıf | Yanlışlıkla
+? Yükseltme ne kadar? | 25 sterlin | 15 sterlin | 52 sterlin
+! 2
+
+@ B2 | overheard | Otobüs durağında | Ne konuşuluyor? | en-AU | normal | street
+A: Is the forty-two still running? I've been waiting nearly half an hour.
+B: They changed the timetable last month. It only comes every forty minutes now.
+A: You're joking. It used to be every ten.
+B: Not enough passengers, apparently. Which is a bit circular, isn't it? Fewer buses, fewer passengers.
+? Otobüs şimdi ne sıklıkla? | 40 dakikada bir | 10 dakikada bir | 42 dakikada bir
+? B'nin ironik yorumu? | Daha az otobüs, daha az yolcu demek | Otobüsler hep geç | Şoförler az
+! 2
+
+@ B2 | dialogue | Gece uçuşu ve otel | Nerede kalacak? | en-IN | normal | none
+A: My connecting flight isn't until nine tomorrow morning. Is there a hotel in the airport?
+B(en-US): There's a transit hotel airside, so you don't need to go through immigration. Rooms are by the hour.
+A: How much for about eight hours?
+B(en-US): Around a hundred and twenty dollars, including a shower and breakfast.
+? Otelin avantajı? | Pasaport kontrolünden geçmeye gerek yok | Ucuz | Şehirde
+? Sekiz saat ne kadar? | Yaklaşık 120 dolar | 80 dolar | 200 dolar
+! 2
+
+@ B2 | story | İlk kez sağdan sürmek | Ne oldu? | en-GB | normal | none
+A: The first time I drove in the US, I was fine on the motorway. It was the car park that got me.
+A: I came out of the supermarket, turned onto the road, and drove happily along on the left for about ten seconds.
+A: Then a pickup truck came round the corner straight towards me. The driver was very calm. He just pointed.
+A: I've never moved a car so fast in my life.
+? Sorun nerede başladı? | Süpermarket otoparkından çıkınca | Otoyolda | Benzinlikte
+? Hangi tarafta sürdü? | Solda | Sağda | Ortada
+! 2
+
+@ B2 | dialogue | Çocuk koltuğu | Kiralama şirketi ne diyor? | en-AU | normal | office
+A: We booked a car with two child seats, but there's only one in it.
+B: I'm sorry. We only have one available at this branch today.
+A: It's the law. We can't drive without it.
+B: Absolutely. Our airport branch has spares. I can have one sent over within the hour, or you could collect it there and we'll take ten percent off the rental.
+? Sorun ne? | İki yerine bir çocuk koltuğu var | Araba küçük | Araba kirli
+? Teklif ne? | Bir saat içinde getirmek veya yüzde 10 indirimle almaya gitmek | Para iadesi | Başka araba
+! 4
+
+@ B2 | phone-menu | Otoyol ücreti | Ceza için ne yapılmalı? | en-US | normal | none
+A: You've reached the State Toll Authority.
+A: If you received a violation notice and want to pay it, press one. You'll need the notice number printed at the top of the letter.
+A: If you believe you received the notice in error, press two to dispute it.
+A: If you have an electronic toll tag and want to update your vehicle details, please visit our website.
+? İtiraz için? | 2 | 1 | Web sitesi
+? Ödeme için ne gerekli? | Mektuptaki ihlal numarası | Plaka | Ehliyet
+! 2
+
+@ B2 | dialogue | Bisiklet yolu tartışması | Komşular neyi tartışıyor? | en-GB | normal | street
+A: Have you seen the plans for the new cycle lane on our street? They're removing all the parking.
+B: I have. Honestly, I'm in favour. My kids could cycle to school safely.
+A: That's fine for you, but where am I supposed to park? I've got a disabled parking badge.
+B: That's a good point. You should raise it at the consultation. They might keep some disabled spaces.
+? Plan ne? | Bisiklet yolu için park yerlerini kaldırmak | Yolu genişletmek | Otopark yapmak
+? A'nın endişesi? | Engelli park kartı var, nereye park edecek | Gürültü | Trafik
+! 3
+
+@ C1 | discussion | Kentsel ulaşım ve araba | Görüş ayrılığı nerede? | en-GB | fast | none
+A: Low-traffic neighbourhoods are a classic case of good intentions, bad implementation. Traffic doesn't disappear, it just moves onto the main roads.
+B: Initially, yes. But the evidence from several cities shows that over time, some of that traffic evaporates. People change how they travel.
+A: Some people. Not the plumber with a van full of tools.
+B: Granted, and that's why exemptions matter. But you can't design a city entirely around the hardest case.
+? A'nın eleştirisi? | Trafik yok olmaz, ana yollara kayar | Pahalı | Gürültü artar
+? B'nin argümanı? | Zamanla trafiğin bir kısmı buharlaşır | Ana yollar boş | Herkes bisiklete biner
+? B'nin son cümlesinin anlamı? | Şehri en zor duruma göre tasarlayamayız | İstisna gereksiz | Tesisatçılar önemsiz
+! 2
+
+@ C1 | meeting | Havalimanı genişletme | Hangi riskler tartışılıyor? | en-AU | fast | office
+A: The economic case for the third runway is strong. Projected thirty thousand jobs over ten years.
+B: Projected by whom? The airport's own consultants. I'd want independent modelling.
+A: Fair, but even conservative estimates are in the tens of thousands.
+B: And the noise impact on the eastern suburbs? We've had four hundred formal complaints already, and it's not even built.
+A: Which is why the proposal includes a night-flight ban and an insulation fund.
+B: A fund of what size? Until we see numbers, it's a promise, not a policy.
+? B neden projeksiyona şüpheli? | Havalimanının kendi danışmanları hazırlamış | Rakamlar düşük | Eski veriler
+? Gürültü için ne öneriliyor? | Gece uçuş yasağı ve yalıtım fonu | Pistin taşınması | Tazminat
+? B'nin son itirazı? | Fon miktarı belli değil | Yasak yetersiz | Proje gereksiz
+! 4
+
+@ C1 | dialogue | Uçuş tazminatı itirazı | Yolcu hangi argümanı kullanıyor? | en-US | fast | none
+A: The airline's saying the delay was due to "extraordinary circumstances", so no compensation.
+B: What was the actual cause?
+A: A technical fault with the aircraft. They're calling it unforeseeable.
+B: Courts have ruled pretty consistently that routine technical problems aren't extraordinary. It's part of running an airline. I'd push back and cite that.
+A: And if they still refuse?
+B: Then there's an independent dispute body. Airlines tend to settle once you mention it.
+? Havayolunun gerekçesi? | Olağanüstü durum | Hava koşulları | Grev
+? B'nin argümanı? | Rutin teknik arızalar olağanüstü sayılmaz | Uçak eski | Pilot hata yaptı
+? Reddederlerse ne yapılmalı? | Bağımsız uyuşmazlık kurumuna gitmek | Dava açmak | Vazgeçmek
+! 4
+
+@ C1 | story | Sürücüsüz araçta ilk yolculuk | Anlatıcı ne hissetti? | en-IN | normal | none
+A: In San Francisco last year, I took a driverless taxi for the first time. For the first two minutes, my hands were literally gripping the seat.
+A: Then something odd happened. I got bored. It drove so cautiously, so politely, that it was almost dull.
+A: What unsettled me wasn't the driving. It was the moment a pedestrian looked straight into the empty front seat and I realised he had no one to make eye contact with.
+A: All those tiny negotiations we do on the road, with a nod or a wave, just weren't there.
+? İlk iki dakika nasıldı? | Çok gergindi | Sıkıcıydı | Heyecanlıydı
+? Onu asıl ne rahatsız etti? | Yayanın göz teması kuracak kimsesinin olmaması | Hızlı sürüş | Fiyat
+? Ana fikir? | Yoldaki küçük insani iletişimler kayboluyor | Sürücüsüz araçlar tehlikeli | Taksiler pahalı
+! 2
+
+@ C1 | discussion | Kısa mesafe uçuş yasağı | Konuşmacılar neyi tartıyor? | en-GB | normal | none
+A: France banned domestic flights where there's a train alternative under two and a half hours. Should others follow?
+B: Symbolically, yes. In terms of emissions, the impact is tiny. Most aviation emissions come from long-haul.
+A: But symbols matter. It shifts the default. People start asking "why fly?" for longer trips too.
+B: Only if the trains are actually affordable. Otherwise you just punish people on lower incomes.
+? Yasağın şartı? | 2,5 saatten kısa tren alternatifi | 1 saatlik uçuş | Tüm iç hatlar
+? B'nin emisyon argümanı? | Emisyonların çoğu uzun yoldan geliyor | Trenler daha kirli | Etkisi büyük
+? B'nin şartı? | Trenlerin uygun fiyatlı olması | Uçakların pahalanması | Vergi
+! 3
+
+@ C1 | dialogue | Kaza raporu sigortacıyla | Sigortacı neyi sorguluyor? | en-AU | fast | office
+A: You said in your statement that the other driver pulled out without indicating.
+B: That's right. I had no time to stop.
+A: The dashcam footage from your car shows his indicator was on for about three seconds before he moved.
+B: Was it? I genuinely didn't see it. The sun was right in my eyes.
+A: That may be relevant, but it does change the picture. We may be looking at shared liability rather than a full claim against him.
+? Sigortacı neyi fark etmiş? | Diğer sürücünün sinyal verdiği | Hız aşımı | Kırmızı ışık
+? B'nin açıklaması? | Güneş gözünü alıyordu | Telefona bakıyordu | Dalgındı
+? Olası sonuç? | Ortak kusur | Tam tazminat | Ceza
+! 3
+
+@ C1 | voicemail | Belediyeden ulaşım anketi | Mesajın asıl amacı ne? | en-US | normal | office
+A: Hi, this is Dana Ortiz from the city's transportation department, following up on your comments at last week's public meeting.
+A: You raised a point about the bus route changes and elderly residents on Hill Street, and frankly, it wasn't something our modeling had picked up.
+A: We'd like to invite you to a small working group, maybe five or six residents, before the plan goes to council in March.
+A: No pressure, of course. But your input could genuinely shape the final proposal.
+? Neden aradılar? | Toplantıdaki yorumu üzerine çalışma grubuna davet | Şikâyet için | Anket için
+? Hangi konuyu fark etmemişlerdi? | Hill Street'teki yaşlı sakinler | Otobüs fiyatı | Park sorunu
+? Plan ne zaman meclise gidecek? | Mart'ta | Mayıs'ta | Gelecek hafta
+! 2
+
+@ C1 | dialogue | Hava trafik gecikmesi pilot anonsu | Pilot neyi ima ediyor? | en-GB | normal | none
+A: Ladies and gentlemen, a quick update from the flight deck. We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds.
+A: There's some weather over northern France that's slowing things down, so we're looking at about thirty-five minutes.
+A: The good news is we've got a decent tailwind on the other side, so we should make up at least some of that time.
+? Kalkış sırası? | 14 | 4 | 35
+? Gecikme sebebi? | Kuzey Fransa'daki hava durumu | Teknik arıza | Grev
+? İyi haber? | Arka rüzgâr zamanı telafi edecek | Uçak boş | Erken iniş garanti
+! 1
+
+@ C1 | meeting | Lojistik şirketi teslimat süresi | Hangi ödünleşim var? | en-IN | fast | office
+A: Customers keep asking for same-day delivery. Our competitors offer it in three cities already.
+B: And they're losing money on every one of those orders. I've seen the leaked figures.
+A: Maybe, but they're winning market share. Once people get used to it, they won't go back.
+B: So we burn cash to train customers to expect something we can't afford to provide?
+A: Or we pilot it in one city, with a premium fee, and see what people will actually pay.
+? Rakipler kaç şehirde aynı gün teslimat yapıyor? | Üç | Bir | On üç
+? B'nin itirazı? | Her siparişte para kaybediliyor | Talep yok | Araç yok
+? Uzlaşma önerisi? | Bir şehirde ücretli deneme | Hemen her yerde başlatmak | Hiç başlatmamak
+! 2
+
+@ C1 | discussion | Turizm ve toplu taşıma | Ne öneriliyor? | en-AU | normal | none
+A: In my town, the buses are packed with tourists all summer, and locals can't get to work.
+B: Some cities are trying separate tourist fares. Higher prices for visitors, subsidised for residents.
+A: That feels a bit unwelcoming, though. Tourists keep the local economy going.
+B: True, but if residents start resenting tourists, that's worse for everyone in the long run.
+? Sorun ne? | Yazın otobüsler turistlerle dolu | Otobüs yok | Fiyatlar düşük
+? Önerilen çözüm? | Turist ve yerli için farklı ücret | Daha az turist | Yeni hat
+? B'nin uzun vadeli endişesi? | Yerlilerin turistlere kızması | Ekonominin bozulması | Otobüs şirketinin batması
+! 2
+
+@ C1 | dialogue | Gemi yolculuğunda tahliye tatbikatı | Ne yapılması gerekiyor? | en-US | normal | none
+A: Good afternoon, everyone. Before we sail, all passengers are required to take part in the safety drill. This isn't optional, I'm afraid.
+A: When you hear seven short blasts followed by one long one, go to your muster station. The letter is printed on the back of your cabin door.
+A: You don't need to bring your life jacket. They're stored at the muster stations.
+A: Staff will scan your card so we know everyone's accounted for.
+? Alarm sinyali? | Yedi kısa bir uzun | Üç kısa | Bir uzun
+? Toplanma yeri nerede yazıyor? | Kabin kapısının arkasında | Biletin üstünde | Koridorda
+? Can yeleği? | Toplanma yerlerinde, getirmeye gerek yok | Getirilmeli | Kabinde
+! 2
+
+@ C1 | overheard | Uçakta iki iş insanı | Neyi tartışıyorlar? | en-GB | fast | none
+A: Honestly, I've started questioning whether these trips are worth it. Twelve hours each way for a two-hour meeting.
+B: The meeting isn't the point, though. It's the dinner afterwards, where they actually tell you what they think.
+A: You can't get that on a video call?
+B: You get the polite version. The real one comes out over the second bottle of wine.
+? A neyi sorguluyor? | Uzun yolculuğun kısa toplantıya değip değmediğini | Uçuş fiyatını | Oteli
+? B'ye göre asıl değer nerede? | Sonraki akşam yemeğinde | Toplantıda | Havalimanında
+! 1
+
+@ B2 | instructions | Kiralık araçta şarj | Elektrikli araç nasıl şarj edilir? | en-IN | normal | street
+A: Park so that the charging port, on the front left, is close to the charger.
+A: Open the app, select the charger number, and only then plug the cable into the car.
+A: Charging usually stops automatically at eighty percent, which protects the battery. If you need a full charge for a long trip, you can change that in the settings.
+A: Please don't leave the car at the charger once it's finished. There's an idle fee after fifteen minutes.
+? Kablo ne zaman takılmalı? | Uygulamada şarj cihazı seçildikten sonra | Önce | Fark etmez
+? Şarj nerede otomatik durur? | Yüzde 80 | Yüzde 100 | Yüzde 50
+? Bekleme ücreti ne zaman başlar? | Şarj bittikten 15 dakika sonra | Hemen | 1 saat sonra
+! 3
+
+@ B2 | dialogue | Kayıp pasaport havalimanında | Ne yapılabilir? | en-GB | fast | none
+A: I've lost my passport. I had it at security, I'm sure of it, and now it's gone. My flight boards in forty minutes.
+B(en-IN): Okay, let's stay calm. Have you checked with the security desk? People leave them in the trays all the time.
+A: No, I came straight here.
+B(en-IN): I'll call them now. What's your name? ... They've got it. It's at the lost property desk by gate twelve.
+? Pasaport nerede bulundu? | 12. kapıdaki kayıp eşya masasında | Güvenlikte | Kafede
+? Uçuşa ne kadar var? | 40 dakika | 14 dakika | 1 saat
+! 2
+
+@ B2 | discussion | Uzaktan çalışma ve trafik | Hangi değişim konuşuluyor? | en-US | normal | none
+A: Since half the office started working from home, my commute's gone from fifty minutes to thirty.
+B: Same here. But I read that public transport companies are struggling. Fewer passengers, less money.
+A: So the trains will get worse for the people who still have to use them.
+B: Exactly. Some cities are cutting services on Mondays and Fridays because nobody travels those days anymore.
+? A'nın yolculuğu ne kadar kısaldı? | 50'den 30 dakikaya | 30'dan 15'e | 1 saatten 30'a
+? Toplu taşımanın sorunu? | Daha az yolcu, daha az gelir | Pahalı | Kalabalık
+! 3
+
+@ B2 | dialogue | Kiralık karavan | Şirket ne uyarıyor? | en-AU | normal | office
+A: So, this is your campervan for the next two weeks. Any questions before you go?
+B: Can we drive on the unsealed roads to the national park?
+A: Technically you can, but our insurance doesn't cover damage on unsealed roads. If something happens, it's on you.
+B: Ah. Is there a way round it?
+A: Most people park at the visitor centre and take the shuttle in. It's twenty dollars return and you'll see more anyway.
+? Sigorta neyi kapsamıyor? | Asfaltsız yollardaki hasarı | Lastikleri | Camları
+? Önerilen çözüm? | Ziyaretçi merkezine park edip servisle gitmek | Ekstra sigorta | Başka park
+! 3
+
+@ B2 | voicemail | Taşınma firması | Ne değişti? | en-IN | normal | none
+A: Hello, this is Sunil from Easy Move. I'm calling about your move on Saturday.
+A: The council has suspended parking on your new street for road resurfacing that day, so we can't park the lorry outside.
+A: We can either park round the corner and carry everything, which will add about an hour and roughly a hundred pounds, or move the date to Sunday at no extra cost.
+A: Let me know which you'd prefer by Thursday.
+? Sorun ne? | Yeni sokakta park yasağı | Kamyon bozuk | İşçi yok
+? Ücretsiz seçenek? | Tarihi pazara almak | Köşeye park etmek | Erken başlamak
+! 2
