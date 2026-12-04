@@ -313,6 +313,17 @@ function workersAiProvider(env: Env): Provider {
   };
 }
 
+/** "gemini: 429 {...}" → "gemini:429" (virgülle) */
+export function fallbackTag(errors: string[]): string {
+  return errors
+    .map((e) => {
+      const m = /^([\w.-]+): (\d{3})?/.exec(e);
+      return m ? `${m[1]}:${m[2] ?? 'err'}` : 'err';
+    })
+    .join(',')
+    .slice(0, 200);
+}
+
 async function chat(env: Env, req: ChatRequest): Promise<Response> {
   if (!Array.isArray(req.messages) || req.messages.length === 0) {
     return json({ error: 'messages required' }, 400);
@@ -324,6 +335,10 @@ async function chat(env: Env, req: ChatRequest): Promise<Response> {
       if (res.ok) {
         const headers = new Headers(res.headers);
         headers.set('x-provider', p.name);
+        // Kota göstergesi: önce denenip başarısız olanlar (ör. "gemini:429") ve Groq'un kalan günlük isteği
+        if (errors.length) headers.set('x-fallback', fallbackTag(errors));
+        const left = res.headers.get('x-ratelimit-remaining-requests');
+        if (p.name === 'groq' && left) headers.set('x-quota-left', left);
         headers.delete('content-length');
         return new Response(res.body, { status: 200, headers });
       }
@@ -385,7 +400,7 @@ async function pronounce(env: Env, request: Request): Promise<Response> {
       try {
         const start = text.indexOf('{');
         const out = JSON.parse(text.slice(start, text.lastIndexOf('}') + 1));
-        return json({ ...out, provider: model });
+        return json({ ...out, provider: model, ...(errors.length ? { fallback: fallbackTag(errors) } : {}) });
       } catch {
         errors.push(`${model}: cevap okunamadı`);
         continue;
@@ -477,7 +492,7 @@ async function clip(env: Env, request: Request): Promise<Response> {
               errors.push(`${model}: ok=false ${out.reason ?? ''}`);
               break models; // model videoyu göremediğini söylüyor: diğer model de büyük olasılıkla göremez
             }
-            return json({ ...out, provider: model });
+            return json({ ...out, provider: model, ...(errors.length ? { fallback: fallbackTag(errors) } : {}) });
           } catch {
             errors.push(`${model}: cevap okunamadı (${j.candidates?.[0]?.finishReason ?? '?'})`);
             continue models;
@@ -604,7 +619,8 @@ async function transcribe(env: Env, request: Request): Promise<Response> {
         segments?: { no_speech_prob?: number }[];
       };
       const probs = (j.segments ?? []).map((x) => x.no_speech_prob ?? 0);
-      return json({ text: (j.text ?? '').trim(), words: j.words ?? [], noSpeech: probs.length ? Math.min(...probs) : 1, provider: 'groq' });
+      const left = res.headers.get('x-ratelimit-remaining-requests');
+      return json({ text: (j.text ?? '').trim(), words: j.words ?? [], noSpeech: probs.length ? Math.min(...probs) : 1, provider: 'groq', ...(left ? { left: Number(left) } : {}) });
     }
     errors.push(`groq: ${res.status} ${(await res.text()).slice(0, 150)}`);
   }
@@ -617,7 +633,7 @@ async function transcribe(env: Env, request: Request): Promise<Response> {
       audio: btoa(bin),
       language,
     } as never)) as { text?: string; words?: { word: string; start: number; end: number }[] };
-    return json({ text: (out.text ?? '').trim(), words: out.words ?? [], noSpeech: 0, provider: 'workers-ai' });
+    return json({ text: (out.text ?? '').trim(), words: out.words ?? [], noSpeech: 0, provider: 'workers-ai', ...(errors.length ? { fallback: fallbackTag(errors) } : {}) });
   } catch (e) {
     errors.push(`workers-ai: ${String(e)}`);
   }
@@ -714,7 +730,7 @@ function corsHeaders(env: Env, request: Request): Record<string, string> {
     'access-control-allow-origin': allowed ? origin : env.APP_ORIGIN,
     'access-control-allow-methods': 'GET, POST, PUT, OPTIONS',
     'access-control-allow-headers': 'authorization, content-type',
-    'access-control-expose-headers': 'x-provider, x-tts-source',
+    'access-control-expose-headers': 'x-provider, x-tts-source, x-fallback, x-quota-left',
     vary: 'origin',
   };
 }

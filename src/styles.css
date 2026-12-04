@@ -705,3 +705,15 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .fl-tip { position: absolute; top: 0; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 12px; background: var(--text); color: var(--surface); padding: 4px 8px; border-radius: 8px; z-index: 2; }
 .fl-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
 .fl-bar.empty { border: 0; }
+/* Kota */
+.quota { display: grid; gap: 12px; }
+.quota-row { display: grid; gap: 4px; }
+.quota-hit { font-size: 13px; font-weight: 700; color: var(--bad); }
+.qm-head { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.qm-pct { font-weight: 800; }
+.qm-pct.warn { color: var(--warn); }
+.qm-pct.bad { color: var(--bad); }
+.qm-track { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.qm-fill { height: 100%; border-radius: 4px; background: var(--primary); }
+.qm-fill.warn { background: var(--warn); }
+.qm-fill.bad { background: var(--bad); }

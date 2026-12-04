@@ -438,3 +438,10 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Konuşma özeti: **hız** (kelime/dk; yalnız 3+ kelimelik turlardan), **tur başına kelime**, **100 kelimede uzun duraklama** (en az 20 ölçülü kelimeyle), **yardım oranı** (ipucu istenen turlar).
 - Sonuç ekranında "Akıcılık" kartı: önceki 5 konuşmanın ortalamasına göre ▲/▼. Haftalık raporda "Akıcılık": bu hafta vs geçen hafta + son 8 haftanın hız çubuk grafiği (dokununca hafta, hız, konuşma sayısı).
 - Test: `tests/fluency.test.ts`, `tests/e2e-fluency.cjs`, `tests/e2e-free.cjs`.
+
+## 30. Kota göstergesi (Teşhis → "Bugünkü kullanım", `src/lib/usage.ts`)
+- Sayım cihazda (localStorage `eb-usage`, son 14 gün): Worker'a fazladan KV yazması yok (ücretsiz KV günde 1.000 yazma).
+- Worker her cevapta hangi servisin cevap verdiğini (`x-provider` / `provider`), önce denenip başarısız olanları (`x-fallback` / `fallback`, ör. `gemini-flash-latest:429`) ve Groq'un kalan günlük isteğini (`x-quota-left` / `left`) bildirir.
+- Gösterilen: Groq sohbet (istek, ≈token / günlük 200 bin), Groq Whisper (istek, dakika ses / günlük 480 dk), Gemini Flash ve Flash-Lite (istek; günlük sınır hesaba göre değişir, AI Studio'da), yedekler, insan sesi (Worker'daki sayaç / bütçe). 429 alınan servis "⚠ Kota doldu (saat): yedek servise geçildi".
+- Sınırlar (Groq belgeleri, 2026): gpt-oss-120b 1.000 istek ve 200 bin token/gün; whisper-large-v3-turbo 2.000 istek ve 28.800 sn ses/gün.
+- Test: `tests/worker-clip.test.ts` (`fallbackTag`), `tests/e2e-diag.cjs`.

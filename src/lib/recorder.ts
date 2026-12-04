@@ -5,6 +5,7 @@
 // iOS notu: mikrofonu her basışta kapatıp yeniden açmak, ikinci açılışta bazen "sessiz" bir
 // mikrofon veriyor (arada uygulama ses çaldıysa). Bu yüzden mikrofon oturum boyunca açık tutulur,
 // kayıt başına yalnızca yeni bir MediaRecorder açılır; mikrofon susmuş/bitmişse yeniden alınır.
+import { trackAudio } from './usage';
 import { getSettings } from './db';
 import { logDiag } from './diag';
 import { stopSpeaking, type HeardResult, type TimedWord } from './voice';
@@ -114,7 +115,8 @@ async function postAudio(blob: Blob, lang: string): Promise<{ ok: boolean; statu
     logDiag('ses-tanima', `Whisper cevap vermedi (${res.status})`, await res.text().catch(() => ''));
     return { ok: false, status: res.status, text: '', noSpeech: 1, words: [] };
   }
-  const j = (await res.json()) as { text?: string; noSpeech?: number; words?: TimedWord[] };
+  const j = (await res.json()) as { text?: string; noSpeech?: number; words?: TimedWord[]; provider?: string; fallback?: string; left?: number };
+  trackAudio(j.provider, j.words?.length ? j.words[j.words.length - 1].end + 0.5 : blob.size / 4000, j.fallback, j.left);
   return { ok: true, status: res.status, text: (j.text ?? '').trim(), noSpeech: j.noSpeech ?? 0, words: Array.isArray(j.words) ? j.words : [] };
 }
 

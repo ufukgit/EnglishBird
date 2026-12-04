@@ -8,6 +8,7 @@ import { getSettings, type Settings } from '../lib/db';
 import { clearDiag, diagLog, type DiagEntry } from '../lib/diag';
 import { asrLog } from '../lib/recorder';
 import { humanVoiceEnabled } from '../lib/tts';
+import { LIMITS, SERVICE_TR, trackChat, usageToday, type DayUsage, type Service } from '../lib/usage';
 
 interface Check {
   name: string;
@@ -62,6 +63,8 @@ export default function Diag({ onExit }: { onExit: () => void }) {
   const [running, setRunning] = useState(false);
   const [log, setLog] = useState<DiagEntry[]>([]);
   const [copied, setCopied] = useState(false);
+  const [usage, setUsage] = useState<DayUsage>(usageToday());
+  const [tts, setTts] = useState<Health['tts'] | null>(null);
 
   useEffect(() => {
     void getSettings().then(deviceInfo).then(setInfo);
@@ -69,6 +72,12 @@ export default function Diag({ onExit }: { onExit: () => void }) {
       .filter((e) => e.error && e.error !== 'no-speech' && e.error !== 'too-short')
       .map((e) => ({ at: e.at, area: 'ses-tanima', msg: `${e.engine}: ${e.error}`, detail: e.bytes ? `${e.bytes} bayt, ${e.ms} ms` : undefined }));
     setLog([...diagLog(), ...asrErr].sort((a, b) => b.at.localeCompare(a.at)).slice(0, 40));
+    // İnsan sesi kotası Worker'da sayılır: sessizce sor
+    void getSettings().then(async (s) => {
+      if (!s.workerUrl || !s.secret) return;
+      const r = await workerFetch('/api/health').catch(() => null);
+      if (r?.ok) setTts(((await r.json()) as Health).tts);
+    });
   }, []);
 
   const run = async () => {
@@ -119,6 +128,7 @@ export default function Diag({ onExit }: { onExit: () => void }) {
         body: JSON.stringify({ purpose: 'content', json: true, max_tokens: 20, messages: [{ role: 'user', content: 'Return ONLY {"ok": true}' }] }),
       });
       const ms = Math.round(performance.now() - t0);
+      if (r?.ok) trackChat(r.headers.get('x-provider'), 40, 20, r.headers.get('x-fallback'), r.headers.get('x-quota-left'));
       push(r?.ok ? { name: 'Yapay zekâ', ok: true, msg: `Cevap ${ms} ms · ${r.headers.get('x-provider') ?? '?'}` } : { name: 'Yapay zekâ', ok: false, msg: `Hata ${r?.status}: ${(await r?.text())?.slice(0, 160)}` });
     } catch (e) {
       push({ name: 'Yapay zekâ', ok: false, msg: (e as Error).message });
@@ -136,6 +146,8 @@ export default function Diag({ onExit }: { onExit: () => void }) {
     }
     setRunning(false);
     setLog(diagLog());
+    setUsage(usageToday());
+    if (h) setTts(h.tts);
   };
 
   const copy = async () => {
@@ -143,6 +155,8 @@ export default function Diag({ onExit }: { onExit: () => void }) {
       ...info.map(([k, v]) => `${k}: ${v}`),
       '',
       ...checks.map((c) => `${c.ok ? '✓' : '✗'} ${c.name}: ${c.msg}`),
+      '',
+      `Kullanım ${usage.day}: ${JSON.stringify({ req: usage.req, tok: usage.tok, audioSec: usage.audioSec, limited: usage.limited, left: usage.left })}`,
       '',
       ...log.map((e) => `${when(e.at)} [${AREA_TR[e.area] ?? e.area}] ${e.msg}${e.detail ? ` — ${e.detail}` : ''}`),
     ].join('\n');
@@ -172,6 +186,9 @@ export default function Diag({ onExit }: { onExit: () => void }) {
             </div>
           ))}
         </dl>
+
+        <h2>Bugünkü kullanım</h2>
+        <Quota usage={usage} tts={tts} />
 
         <h2>Testler</h2>
         <button className="primary" disabled={running} onClick={() => void run()}>
@@ -218,5 +235,65 @@ export default function Diag({ onExit }: { onExit: () => void }) {
         <p className="muted small">Bir şey çalışmazsa bu sayfanın ekran görüntüsünü at. Gizli anahtarın kendisi burada hiç gösterilmez.</p>
       </div>
     </main>
+  );
+}
+
+const ORDER: Service[] = ['groq', 'gemini', 'gemini-lite', 'whisper', 'openrouter', 'workers-ai', 'whisper-cf'];
+const k = (n: number) => (n >= 1000 ? `${Math.round(n / 1000)} bin` : String(n));
+const hm = (iso: string) => new Date(iso).toLocaleTimeString('tr-TR', { hour: '2-digit', minute: '2-digit' });
+
+function Meter({ label, used, limit }: { label: string; used: number; limit: number }) {
+  const p = Math.min(1, used / limit);
+  const level = p >= 0.9 ? 'bad' : p >= 0.7 ? 'warn' : 'ok';
+  return (
+    <div className="qm">
+      <div className="qm-head">
+        <span>{label}</span>
+        <span className={`qm-pct ${level}`}>
+          {level === 'bad' ? '⚠ ' : ''}%{Math.round(p * 100)}
+        </span>
+      </div>
+      <div className="qm-track" role="progressbar" aria-valuenow={Math.round(p * 100)} aria-valuemin={0} aria-valuemax={100} aria-label={label}>
+        <div className={`qm-fill ${level}`} style={{ width: `${Math.max(2, p * 100)}%` }} />
+      </div>
+    </div>
+  );
+}
+
+/** Ücretsiz servislerin bugünkü kullanımı (cihazda sayılır; insan sesi Worker'dan) */
+function Quota({ usage: u, tts }: { usage: DayUsage; tts: { usedToday: number; budget: number } | null }) {
+  const rows = ORDER.filter((s) => u.req[s] || u.limited[s] || s === 'groq' || s === 'gemini');
+  return (
+    <div className="card quota">
+      {rows.map((s) => {
+        const lim = LIMITS[s];
+        const req = u.req[s] ?? 0;
+        return (
+          <div key={s} className="quota-row">
+            <b>{SERVICE_TR[s]}</b>
+            <span className="muted small">
+              {req} istek{u.tok[s] ? ` · ≈${k(u.tok[s]!)} token` : ''}
+              {s === 'whisper' && u.audioSec ? ` · ${Math.round(u.audioSec / 60)} dk ses` : ''}
+              {u.left[s] != null ? ` · Groq'a göre kalan ${u.left[s]} istek` : ''}
+            </span>
+            {lim?.tok && <Meter label={`Token (günlük ${k(lim.tok)})`} used={u.tok[s] ?? 0} limit={lim.tok} />}
+            {lim?.req && !lim.tok && <Meter label={`İstek (günlük ${k(lim.req)})`} used={req} limit={lim.req} />}
+            {lim?.audioSec && <Meter label={`Ses (günlük ${Math.round(lim.audioSec / 60)} dk)`} used={u.audioSec} limit={lim.audioSec} />}
+            {(s === 'gemini' || s === 'gemini-lite') && !u.limited[s] && <span className="muted small">Günlük sınır hesabına göre değişir (AI Studio → Rate limits).</span>}
+            {u.limited[s] && <span className="quota-hit">⚠ Kota doldu ({hm(u.limited[s]!)}): yedek servise geçildi.</span>}
+          </div>
+        );
+      })}
+      {tts && (
+        <div className="quota-row">
+          <b>İnsan sesi (Cloudflare)</b>
+          <span className="muted small">
+            {k(tts.usedToday)} / {k(tts.budget)} karakter · dolunca iPhone sesine geçer
+          </span>
+          <Meter label="Karakter" used={tts.usedToday} limit={tts.budget} />
+        </div>
+      )}
+      <p className="muted small">Bu cihazdan bugün (UTC) yapılan istekler; sayılar yaklaşık. Bir servis dolunca uygulama sıradaki ücretsiz servise geçer.</p>
+    </div>
   );
 }

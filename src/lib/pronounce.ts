@@ -1,6 +1,7 @@
 // Telaffuz değerlendirmesi ve cümle karşılaştırması.
 // Whisper yanlış telaffuzu doğru kelimeye çevirdiği için telaffuz, sesin kendisi üzerinden
 // (Worker → Gemini) değerlendirilir. Eksik/fazla kelimeler ise yazıya dökülmüş metinden bulunur.
+import { trackFailure, trackGemini } from './usage';
 import { getMeta, getSettings, setMeta } from './db';
 import { normalize, stem } from './match';
 
@@ -85,8 +86,12 @@ export async function checkPronunciation(audio: Blob | undefined, target: string
       headers: { authorization: `Bearer ${s.secret}` },
       body: form,
     });
-    if (!res.ok) return null;
-    const j = (await res.json()) as Partial<PronResult>;
+    if (!res.ok) {
+      trackFailure(((await res.json().catch(() => ({}))) as { details?: string[] }).details);
+      return null;
+    }
+    const j = (await res.json()) as Partial<PronResult> & { provider?: string; fallback?: string };
+    trackGemini(j.provider, j.fallback);
     const r: PronResult = {
       score: Number(j.score ?? 0),
       problems: (j.problems ?? []).filter((p) => p && p.word),

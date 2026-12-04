@@ -1,4 +1,5 @@
 // Dizi/film kesitleri: YouTube bağlantısı + aralık → transkript, Türkçe sorular, dikte. Kütüphane cihazda (meta.clips).
+import { trackFailure, trackGemini } from './usage';
 import { getMeta, getSettings, setMeta } from './db';
 import { sessionDay } from './day';
 import { chatJson } from './llm';
@@ -221,6 +222,8 @@ function normalizeAi(j: AiClip, source: Prepared['source'], fallbackLines?: Clip
 
 interface ClipResponse extends AiClip {
   details?: string[];
+  provider?: string;
+  fallback?: string;
   captions?: { t: number; text: string }[];
   duration?: number;
 }
@@ -254,6 +257,7 @@ export async function prepareFromVideo(videoId: string, start: number, end: numb
       });
       const j = (await res.json().catch(() => ({}))) as ClipResponse;
       if (res.ok && j.ok !== false) {
+        trackGemini(j.provider, j.fallback);
         const p = normalizeAi(j, 'ai');
         if (p) parts.push(p);
         else reasons.push('Kesitte yeterli İngilizce konuşma bulunamadı.');
@@ -261,6 +265,7 @@ export async function prepareFromVideo(videoId: string, start: number, end: numb
       }
       reasons.push(j.reason ?? `Sunucu hatası (${res.status}).`);
       details.push(...(j.details ?? []));
+      trackFailure(j.details);
       for (const c of j.captions ?? []) captionLines.push({ t: c.t, s: 'A', text: c.text });
     } catch {
       reasons.push('Sunucuya ulaşılamadı.');

@@ -1,5 +1,5 @@
 // Worker /api/clip: Gemini başarı, kota hatasında yeniden deneme, başarısızlıkta YouTube altyazısı yedeği.
-import worker, { mergeCues, parseTimedText } from '../worker/src/index';
+import worker, { fallbackTag, mergeCues, parseTimedText } from '../worker/src/index';
 
 let fail = 0;
 const eq = (name: string, got: unknown, want: unknown) => {
@@ -69,5 +69,7 @@ handler = (url) => (url.includes('generativelanguage') ? gem({ ok: false, reason
 r = await clip({ videoId: 'abcdefghijk', start: 0, end: 60 });
 eq('ok=false → lite yok', [r.reason, calls.filter((c) => c.includes('lite:')).length], ['Konuşma yok.', 0]);
 
+// Kota göstergesi için yedeğe geçiş etiketi
+eq('fallbackTag', fallbackTag(['gemini-flash-latest: 429 {"error"}', 'groq: TypeError: fetch failed', 'gemini-lite: 503 x']), 'gemini-flash-latest:429,groq:err,gemini-lite:503');
 console.log(fail ? `worker-clip: ${fail} hata` : 'worker-clip: ok');
 if (fail) process.exit(1);

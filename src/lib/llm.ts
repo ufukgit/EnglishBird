@@ -2,6 +2,7 @@
 // gelirken parça parça okunur, böylece ilk cümle hemen seslendirilebilir.
 import { getSettings } from './db';
 import { logDiag } from './diag';
+import { trackChat, trackFailure } from './usage';
 
 export interface ChatMessage {
   role: 'system' | 'user' | 'assistant';
@@ -10,7 +11,7 @@ export interface ChatMessage {
 
 export type Purpose = 'turn' | 'analysis' | 'content';
 
-async function post(body: unknown, signal?: AbortSignal): Promise<Response> {
+async function post(body: { messages: ChatMessage[]; max_tokens?: number } & Record<string, unknown>, signal?: AbortSignal): Promise<Response> {
   const s = await getSettings();
   if (!s.workerUrl || !s.secret) throw new Error('Worker bağlı değil. Ayarlar → Worker.');
   let res: Response;
@@ -28,8 +29,20 @@ async function post(body: unknown, signal?: AbortSignal): Promise<Response> {
   if (!res.ok) {
     const t = await res.text().catch(() => '');
     logDiag('yapay-zeka', `Yapay zekâ cevap vermedi (${res.status})`, t);
+    try {
+      trackFailure((JSON.parse(t) as { details?: string[] }).details);
+    } catch {
+      /* düz metin */
+    }
     throw new Error(res.status === 401 ? 'Worker anahtarı yanlış.' : `Yapay zekâ cevap vermedi (${res.status}). ${t.slice(0, 120)}`);
   }
+  trackChat(
+    res.headers.get('x-provider'),
+    body.messages.reduce((n, m) => n + m.content.length, 0),
+    body.max_tokens ?? 700,
+    res.headers.get('x-fallback'),
+    res.headers.get('x-quota-left'),
+  );
   return res;
 }
 
