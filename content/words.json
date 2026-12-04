@@ -16506,5 +16506,1281 @@
   ],
   "source": "project",
   "batch": 2
+ },
+ {
+  "id": "w-nice-to-meet-you",
+  "text": "nice to meet you",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "tanıştığıma memnun oldum",
+  "examples": [
+   "Nice to meet you, Tom.",
+   "Nice to meet you too."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni tanıştığın birine memnun olduğunu söyle.",
+    "en": "Hi! Nice to meet you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-long-time-no-see",
+  "text": "long time no see",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "görüşmeyeli uzun zaman oldu",
+  "examples": [
+   "Long time no see! How are you?",
+   "Wow, long time no see."
+  ],
+  "sayIt": [
+   {
+    "tr": "Uzun süredir görmediğin arkadaşını selamla.",
+    "en": "Hey! Long time no see!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-hows-it-going",
+  "text": "how's it going",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "nasıl gidiyor",
+  "examples": [
+   "Hey, how's it going?",
+   "How's it going at work?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına işlerin nasıl gittiğini sor.",
+    "en": "Hey, how's it going?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-what-have-you-been-up-to",
+  "text": "what have you been up to",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "neler yapıyordun",
+  "examples": [
+   "So, what have you been up to?",
+   "What have you been up to lately?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Uzun süre görmediğin arkadaşına neler yaptığını sor.",
+    "en": "So, what have you been up to?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-not-much",
+  "text": "not much",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "pek bir şey yok",
+  "examples": [
+   "Not much, just working.",
+   "\"What's new?\" \"Not much.\""
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın ne var ne yok diye sorunca pek bir şey olmadığını söyle.",
+    "en": "Not much, really. Just work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cant-complain",
+  "text": "can't complain",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "şikâyet edemem, idare eder",
+  "examples": [
+   "\"How are you?\" \"Can't complain.\"",
+   "I can't complain, really."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın nasılsın deyince iyi olduğunu, şikâyetin olmadığını söyle.",
+    "en": "Can't complain! You?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-same-here",
+  "text": "same here",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "ben de",
+  "examples": [
+   "\"I'm starving.\" \"Same here.\"",
+   "Same here, I'm exhausted."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın yorgun olduğunu söyleyince sen de öyle olduğunu söyle.",
+    "en": "Same here."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-likewise",
+  "text": "likewise",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "aynı şekilde",
+  "examples": [
+   "\"Nice to meet you.\" \"Likewise.\"",
+   "Likewise, it was great."
+  ],
+  "sayIt": [
+   {
+    "tr": "Biri tanıştığına memnun olduğunu söyleyince aynı şekilde karşılık ver.",
+    "en": "Likewise!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-introduce",
+  "text": "introduce",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "tanıştırmak",
+  "examples": [
+   "Let me introduce you to Sam.",
+   "Can I introduce my wife?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşını iş arkadaşınla tanıştır.",
+    "en": "Let me introduce you to my colleague, Anna."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-friend-of-a-friend",
+  "text": "friend of a friend",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "arkadaşımın arkadaşı",
+  "examples": [
+   "He's a friend of a friend.",
+   "I met her through a friend of a friend."
+  ],
+  "sayIt": [
+   {
+    "tr": "Biri nasıl tanıştığınızı sorunca ortak arkadaş üzerinden tanıştığınızı söyle.",
+    "en": "She's a friend of a friend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-grab-a-coffee",
+  "text": "grab a coffee",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "bir kahve içmek",
+  "examples": [
+   "Do you want to grab a coffee?",
+   "Let's grab a coffee sometime."
+  ],
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına sonra kahve içmeyi öner.",
+    "en": "Do you want to grab a coffee later?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-together",
+  "text": "get together",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "bir araya gelmek",
+  "examples": [
+   "Let's get together soon.",
+   "We should get together for dinner."
+  ],
+  "sayIt": [
+   {
+    "tr": "Eski arkadaşına yakında buluşmayı öner.",
+    "en": "We should get together soon."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-are-you-free",
+  "text": "are you free",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "müsait misin",
+  "examples": [
+   "Are you free on Saturday?",
+   "Are you free for lunch?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cumartesi müsait olup olmadığını sor.",
+    "en": "Are you free on Saturday?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-rain-check",
+  "text": "rain check",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "social"
+  ],
+  "tr": "başka zamana ertelemek",
+  "examples": [
+   "Can I take a rain check?",
+   "Rain check on dinner?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu akşamki daveti başka bir zamana bırakmak istediğini söyle.",
+    "en": "Can I take a rain check on tonight?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-count-me-in",
+  "text": "count me in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "ben de varım",
+  "examples": [
+   "Count me in!",
+   "If you're going, count me in."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın plan yapınca sen de katılacağını söyle.",
+    "en": "Sounds great. Count me in!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-im-up-for-it",
+  "text": "I'm up for it",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "varım, isterim",
+  "examples": [
+   "A hike? I'm up for it.",
+   "Are you up for a film?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın yürüyüş önerince istekli olduğunu söyle.",
+    "en": "A hike? I'm up for it!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-last-minute",
+  "text": "last-minute",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "son dakika",
+  "examples": [
+   "It was a last-minute decision.",
+   "Sorry it's so last-minute."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına son dakika haber verdiğin için özür dile.",
+    "en": "Sorry it's so last-minute."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cancel-on",
+  "text": "cancel on",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "(birine) plan iptal etmek",
+  "examples": [
+   "Sorry to cancel on you.",
+   "She cancelled on me again."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına son anda planı iptal ettiğin için özür dile.",
+    "en": "I'm so sorry to cancel on you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stand-someone-up",
+  "text": "stand someone up",
+  "kind": "chunk",
+  "cefr": "C1",
+  "domains": [
+   "social"
+  ],
+  "tr": "ekmek, buluşmaya gelmemek",
+  "examples": [
+   "He stood me up.",
+   "I've never stood anyone up."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına buluşmaya kimsenin gelmediğini, ekildiğini söyle.",
+    "en": "I think I've been stood up."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-bring-along",
+  "text": "bring along",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "yanında getirmek",
+  "examples": [
+   "Can I bring a friend along?",
+   "Bring your sister along."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine yanında bir arkadaş getirip getiremeyeceğini sor.",
+    "en": "Is it okay if I bring a friend along?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-plus-one",
+  "text": "plus-one",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "yanında getirilen kişi",
+  "examples": [
+   "Can I bring a plus-one?",
+   "Who's your plus-one?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Düğün davetinde yanında birini getirip getiremeyeceğini sor.",
+    "en": "Can I bring a plus-one?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dress-code",
+  "text": "dress code",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "kıyafet kuralı",
+  "examples": [
+   "What's the dress code?",
+   "The dress code is smart casual."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev sahibine kıyafet kuralı olup olmadığını sor.",
+    "en": "Is there a dress code?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-potluck",
+  "text": "potluck",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "herkesin yemek getirdiği davet",
+  "examples": [
+   "It's a potluck, so bring a dish.",
+   "We had a potluck at work."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına herkesin bir yemek getireceğini söyle.",
+    "en": "It's a potluck, so bring something to share."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-throw-a-party",
+  "text": "throw a party",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "parti vermek",
+  "examples": [
+   "We're throwing a party on Friday.",
+   "Let's throw her a party."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cuma parti vereceğinizi söyle.",
+    "en": "We're throwing a party on Friday."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-surprise-party",
+  "text": "surprise party",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "sürpriz parti",
+  "examples": [
+   "We're planning a surprise party.",
+   "Don't tell her; it's a surprise party."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına doğum günü için sürpriz parti planladığını söyle.",
+    "en": "We're planning a surprise party for Sam."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-celebrate",
+  "text": "celebrate",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "social"
+  ],
+  "tr": "kutlamak",
+  "examples": [
+   "Let's celebrate!",
+   "How do you celebrate New Year?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni işini kutlamayı öner.",
+    "en": "Let's go out and celebrate your new job!"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-have-a-great-time",
+  "text": "have a great time",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "çok eğlenmek",
+  "examples": [
+   "Have a great time!",
+   "We had a great time."
+  ],
+  "sayIt": [
+   {
+    "tr": "Tatile giden arkadaşına iyi eğlenceler dile.",
+    "en": "Have a great time!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-enjoy-yourself",
+  "text": "enjoy yourself",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "eğlen, keyfini çıkar",
+  "examples": [
+   "Enjoy yourself!",
+   "Did you enjoy yourselves?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Partiye giden arkadaşına iyi eğlenmesini söyle.",
+    "en": "Enjoy yourself tonight!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-make-friends",
+  "text": "make friends",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "arkadaş edinmek",
+  "examples": [
+   "It's hard to make friends in a new city.",
+   "She makes friends easily."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni şehirde arkadaş edinmenin zor olduğunu söyle.",
+    "en": "It's hard to make friends in a new city."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-shy",
+  "text": "shy",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "social"
+  ],
+  "tr": "utangaç",
+  "examples": [
+   "I'm a bit shy at first.",
+   "Don't be shy."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni tanıştığın birine başta biraz utangaç olduğunu söyle.",
+    "en": "I'm a bit shy at first."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-outgoing",
+  "text": "outgoing",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "dışa dönük",
+  "examples": [
+   "She's really outgoing.",
+   "I'm not very outgoing."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kız kardeşinin çok sosyal olduğunu söyle.",
+    "en": "My sister's really outgoing."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sense-of-humour",
+  "text": "sense of humour",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "espri anlayışı",
+  "examples": [
+   "He's got a great sense of humour.",
+   "I love her sense of humour."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni iş arkadaşının espri anlayışının harika olduğunu söyle.",
+    "en": "My new colleague has a great sense of humour."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-have-a-lot-in-common",
+  "text": "have a lot in common",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "çok ortak yönü olmak",
+  "examples": [
+   "We have a lot in common.",
+   "We don't have much in common."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni tanıştığın kişiyle çok ortak yönünüz olduğunu söyle.",
+    "en": "We've got a lot in common."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-close-friend",
+  "text": "close friend",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "yakın arkadaş",
+  "examples": [
+   "She's a close friend.",
+   "Only close friends were invited."
+  ],
+  "sayIt": [
+   {
+    "tr": "Birine onun yakın arkadaşın olduğunu söyle.",
+    "en": "He's one of my closest friends."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-acquaintance",
+  "text": "acquaintance",
+  "kind": "word",
+  "cefr": "C1",
+  "domains": [
+   "social"
+  ],
+  "tr": "tanıdık",
+  "examples": [
+   "He's just an acquaintance.",
+   "An acquaintance of mine works there."
+  ],
+  "sayIt": [
+   {
+    "tr": "Birine onun sadece tanıdık olduğunu, yakın arkadaş olmadığını söyle.",
+    "en": "He's more of an acquaintance than a friend."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-ex",
+  "text": "ex",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "eski sevgili",
+  "examples": [
+   "I ran into my ex.",
+   "Is that your ex?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına markette eski sevgiline rastladığını söyle.",
+    "en": "I bumped into my ex at the supermarket."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-go-out-with",
+  "text": "go out with",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "çıkmak (sevgili)",
+  "examples": [
+   "Are you going out with anyone?",
+   "They've been going out for a year."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kardeşinin biriyle çıktığını söyle.",
+    "en": "My brother's going out with someone new."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-break-up",
+  "text": "break up",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "ayrılmak (sevgili)",
+  "examples": [
+   "They broke up last month.",
+   "We broke up, but we're still friends."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sevgilinden ayrıldığını söyle.",
+    "en": "We broke up last week."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-get-married",
+  "text": "get married",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "evlenmek",
+  "examples": [
+   "They're getting married in June.",
+   "When did you get married?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kuzeninin haziranda evleneceğini söyle.",
+    "en": "My cousin's getting married in June."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-engaged",
+  "text": "engaged",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "nişanlı",
+  "examples": [
+   "We just got engaged!",
+   "Are they engaged?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına nişanlandığını söyle.",
+    "en": "We got engaged!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-my-treat",
+  "text": "my treat",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "benden, ben ısmarlıyorum",
+  "examples": [
+   "Put your wallet away; it's my treat.",
+   "Lunch is my treat."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına öğle yemeğini senin ısmarlayacağını söyle.",
+    "en": "Lunch is my treat."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fill-me-in",
+  "text": "fill me in",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "anlat bakalım, bilgi ver",
+  "examples": [
+   "Fill me in on the gossip.",
+   "Can you fill me in on the meeting?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partide ne olduğunu anlatmasını söyle.",
+    "en": "So, fill me in. What happened at the party?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-gossip",
+  "text": "gossip",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "dedikodu",
+  "examples": [
+   "Have you heard the gossip?",
+   "I don't like gossip."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iş yerindeki son dedikoduyu duyup duymadığını sor.",
+    "en": "Have you heard the latest gossip?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-compliment",
+  "text": "compliment",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "iltifat",
+  "examples": [
+   "Thanks for the compliment.",
+   "I'll take that as a compliment."
+  ],
+  "sayIt": [
+   {
+    "tr": "Biri iltifat edince teşekkür et.",
+    "en": "Thanks, I'll take that as a compliment."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-thats-so-kind-of-you",
+  "text": "that's so kind of you",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "çok naziksin",
+  "examples": [
+   "That's so kind of you.",
+   "Oh, that's really kind of you."
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşun sana yardım edince çok nazik olduğunu söyle.",
+    "en": "That's so kind of you, thank you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-i-owe-you-one",
+  "text": "I owe you one",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "sana bir borçluyum",
+  "examples": [
+   "Thanks, I owe you one.",
+   "You helped me; I owe you one."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşın yardım edince ona bir iyilik borçlu olduğunu söyle.",
+    "en": "Thanks so much. I owe you one."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-dont-mention-it",
+  "text": "don't mention it",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "lafı bile olmaz",
+  "examples": [
+   "\"Thanks!\" \"Don't mention it.\"",
+   "Don't mention it, it was nothing."
+  ],
+  "sayIt": [
+   {
+    "tr": "Teşekkür edene lafı bile olmaz de.",
+    "en": "Don't mention it."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-no-worries",
+  "text": "no worries",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "sorun değil",
+  "examples": [
+   "No worries!",
+   "\"Sorry I'm late.\" \"No worries.\""
+  ],
+  "sayIt": [
+   {
+    "tr": "Özür dileyen arkadaşına sorun olmadığını söyle.",
+    "en": "No worries at all."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sorry-to-hear-that",
+  "text": "sorry to hear that",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "buna üzüldüm",
+  "examples": [
+   "I'm sorry to hear that.",
+   "Sorry to hear about your dad."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşının işini kaybettiğini duyunca üzüldüğünü söyle.",
+    "en": "Oh no, I'm so sorry to hear that."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-fingers-crossed",
+  "text": "fingers crossed",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "social"
+  ],
+  "tr": "şans dilemek, umarım olur",
+  "examples": [
+   "Fingers crossed for tomorrow!",
+   "I'll keep my fingers crossed."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mülakata girecek arkadaşına şans dile.",
+    "en": "Fingers crossed for your interview!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-take-care",
+  "text": "take care",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "kendine iyi bak",
+  "examples": [
+   "Take care!",
+   "Take care of yourself."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşınla vedalaşırken kendine iyi bakmasını söyle.",
+    "en": "Bye! Take care."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-say-hi-to",
+  "text": "say hi to",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "selam söylemek",
+  "examples": [
+   "Say hi to your mum.",
+   "Tell Anna I said hi."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına annesine selam söylemesini rica et.",
+    "en": "Say hi to your mum for me."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-see-you-around",
+  "text": "see you around",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "görüşürüz (belirsiz)",
+  "examples": [
+   "See you around!",
+   "I'll see you around."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yeni tanıştığın komşuna vedalaşırken görüşürüz de.",
+    "en": "Nice meeting you. See you around!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-nice-talking-to-you",
+  "text": "nice talking to you",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "social"
+  ],
+  "tr": "seninle konuşmak güzeldi",
+  "examples": [
+   "It was nice talking to you.",
+   "Nice talking to you, take care."
+  ],
+  "sayIt": [
+   {
+    "tr": "Sohbeti bitirirken konuşmanın güzel olduğunu söyle.",
+    "en": "It was really nice talking to you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-id-better-get-going",
+  "text": "I'd better get going",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "artık gitsem iyi olur",
+  "examples": [
+   "I'd better get going.",
+   "Oh, it's late. I'd better get going."
+  ],
+  "sayIt": [
+   {
+    "tr": "Partide geç olduğu için gitmen gerektiğini söyle.",
+    "en": "Oh, look at the time. I'd better get going."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-time-flies",
+  "text": "time flies",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "zaman nasıl geçiyor",
+  "examples": [
+   "Time flies!",
+   "Time flies when you're having fun."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir yılın ne kadar çabuk geçtiğini söyle.",
+    "en": "A year already? Time flies!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-a-night-out",
+  "text": "a night out",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "dışarıda bir gece, eğlence",
+  "examples": [
+   "We need a night out.",
+   "It was a great night out."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hep birlikte bir gece dışarı çıkmayı öner.",
+    "en": "We need a proper night out!"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-chat",
+  "text": "chat",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "social"
+  ],
+  "tr": "sohbet etmek",
+  "examples": [
+   "We chatted for hours.",
+   "Let's have a chat later."
+  ],
+  "sayIt": [
+   {
+    "tr": "Komşuna onunla sohbet etmenin güzel olduğunu söyle.",
+    "en": "It was lovely to have a chat."
+   }
+  ],
+  "source": "project",
+  "batch": 2
  }
 ]

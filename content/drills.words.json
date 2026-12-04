@@ -8465,6 +8465,1978 @@
    }
   ]
  },
+ "w-nice-to-meet-you": {
+  "sayIt": [
+   {
+    "tr": "Partide yeni tanıştığın birine tanıştığına memnun olduğunu söyle ve adını sor.",
+    "en": "Nice to meet you. Sorry, what was your name again?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Nice to meet you.",
+    "bad": "Nice to know you.",
+    "whyTr": "İlk tanışma: meet."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Nice to ___ you.",
+    "options": [
+     "meet",
+     "know",
+     "see first"
+    ],
+    "answer": "meet",
+    "whyTr": "Nice to meet you."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm glad to know you.",
+    "right": "Nice to meet you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-long-time-no-see": {
+  "sayIt": [
+   {
+    "tr": "Eski iş arkadaşına uzun zamandır görüşemediğinizi ve iyi göründüğünü söyle.",
+    "en": "Long time no see! You look great."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Long time no see!",
+    "bad": "Long time we didn't see!",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Long time no ___!",
+    "options": [
+     "see",
+     "seen",
+     "saw"
+    ],
+    "answer": "see",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We didn't see each other for long time!",
+    "right": "Long time no see!",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-hows-it-going": {
+  "sayIt": [
+   {
+    "tr": "Yeni işine başlayan arkadaşına işin nasıl gittiğini sor.",
+    "en": "How's the new job going?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "How's it going?",
+    "bad": "How is it going on?",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "How's it ___?",
+    "options": [
+     "going",
+     "doing",
+     "gone"
+    ],
+    "answer": "going",
+    "whyTr": "How's it going?"
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How is going?",
+    "right": "How's it going?",
+    "whyTr": "\"It\" gerekli."
+   }
+  ]
+ },
+ "w-what-have-you-been-up-to": {
+  "sayIt": [
+   {
+    "tr": "Tatilden dönen arkadaşına neler yaptığını sor.",
+    "en": "What have you been up to since I last saw you?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "What have you been up to?",
+    "bad": "What did you do up?",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What have you been ___ to?",
+    "options": [
+     "up",
+     "on",
+     "in"
+    ],
+    "answer": "up",
+    "whyTr": "Be up to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What are you doing lately?",
+    "right": "What have you been up to lately?",
+    "whyTr": "Present perfect continuous."
+   }
+  ]
+ },
+ "w-not-much": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın ne var ne yok diye sorunca pek bir şey olmadığını, sadece dinlendiğini söyle.",
+    "en": "Not much. Just taking it easy."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Not much, you?",
+    "bad": "Nothing much things.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"What's new?\" \"Not ___.\"",
+    "options": [
+     "much",
+     "many",
+     "lot"
+    ],
+    "answer": "much",
+    "whyTr": "Not much."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Nothing a lot.",
+    "right": "Not much.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cant-complain": {
+  "sayIt": [
+   {
+    "tr": "Komşun hayatın nasıl gittiğini sorunca idare ettiğini söyle.",
+    "en": "Oh, can't complain. How about you?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can't complain.",
+    "bad": "I can't complaint.",
+    "whyTr": "Kalıp (fiil complain)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"How's life?\" \"Can't ___.\"",
+    "options": [
+     "complain",
+     "complaint",
+     "say"
+    ],
+    "answer": "complain",
+    "whyTr": "Can't complain."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Not bad, I don't have complain.",
+    "right": "Can't complain.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-same-here": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın filmi sevmediğini söyleyince sen de sevmediğini söyle.",
+    "en": "Same here. It was so boring."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Same here.",
+    "bad": "Same me.",
+    "whyTr": "Ben de = same here / me too."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"I'm so tired.\" \"Same ___.\"",
+    "options": [
+     "here",
+     "me",
+     "too"
+    ],
+    "answer": "here",
+    "whyTr": "Same here."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Me also.",
+    "right": "Same here. / Me too.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-likewise": {
+  "sayIt": [
+   {
+    "tr": "İş toplantısının sonunda karşı taraf memnun kaldığını söyleyince sen de aynı şekilde karşılık ver.",
+    "en": "Likewise. Looking forward to working together."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Likewise.",
+    "bad": "Same way.",
+    "whyTr": "Aynı şekilde = likewise."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"Great to meet you.\" \"___.\"",
+    "options": [
+     "Likewise",
+     "Same way",
+     "Also"
+    ],
+    "answer": "Likewise",
+    "whyTr": "Likewise."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Also for me.",
+    "right": "Likewise.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-introduce": {
+  "sayIt": [
+   {
+    "tr": "Partide kendini birine tanıt.",
+    "en": "Hi, I don't think we've met. I'm a friend of Sam's."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let me introduce myself.",
+    "bad": "Let me introduce me.",
+    "whyTr": "Kendini tanıtmak = introduce yourself."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I ___ you to my sister?",
+    "options": [
+     "introduce",
+     "present",
+     "meet"
+    ],
+    "answer": "introduce",
+    "whyTr": "Introduce to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to introduce you with Anna.",
+    "right": "I'd like to introduce you to Anna.",
+    "whyTr": "To."
+   }
+  ]
+ },
+ "w-friend-of-a-friend": {
+  "sayIt": [
+   {
+    "tr": "Yeni sevgilinle ortak bir arkadaş aracılığıyla tanıştığını söyle.",
+    "en": "We met through a friend of a friend."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's a friend of a friend.",
+    "bad": "He's my friend's friend's.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's a friend ___ a friend.",
+    "options": [
+     "of",
+     "from",
+     "to"
+    ],
+    "answer": "of",
+    "whyTr": "Friend of a friend."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He's friend's friend.",
+    "right": "He's a friend of a friend.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-grab-a-coffee": {
+  "sayIt": [
+   {
+    "tr": "Eski arkadaşına bu hafta bir ara kahve içmeyi öner.",
+    "en": "Shall we grab a coffee this week?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's grab a coffee.",
+    "bad": "Let's catch a coffee.",
+    "whyTr": "Grab a coffee."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you want to ___ a coffee?",
+    "options": [
+     "grab",
+     "catch",
+     "hold"
+    ],
+    "answer": "grab",
+    "whyTr": "Grab."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's drink a coffee together sometime.",
+    "right": "Let's grab a coffee sometime.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-together": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşlarına bayramda bir araya gelmeyi öner.",
+    "en": "Let's all get together over the holiday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We should get together.",
+    "bad": "We should come together.",
+    "whyTr": "Buluşmak = get together."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's get ___ next week.",
+    "options": [
+     "together",
+     "meet",
+     "along"
+    ],
+    "answer": "together",
+    "whyTr": "Get together."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's gather sometime.",
+    "right": "Let's get together sometime.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-are-you-free": {
+  "sayIt": [
+   {
+    "tr": "İş arkadaşına yarın öğlen müsait olup olmadığını sor.",
+    "en": "Are you free for lunch tomorrow?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Are you free tonight?",
+    "bad": "Are you empty tonight?",
+    "whyTr": "Müsait = free."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you ___ on Sunday?",
+    "options": [
+     "free",
+     "empty",
+     "available on"
+    ],
+    "answer": "free",
+    "whyTr": "Free."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Are you empty tomorrow?",
+    "right": "Are you free tomorrow?",
+    "whyTr": "Free."
+   }
+  ]
+ },
+ "w-rain-check": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu akşam yorgun olduğunu, başka bir zaman yapmayı önerdiğini söyle.",
+    "en": "I'm shattered. Can I take a rain check?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I take a rain check?",
+    "bad": "Can I take a later check?",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I take a ___ check?",
+    "options": [
+     "rain",
+     "later",
+     "time"
+    ],
+    "answer": "rain",
+    "whyTr": "Rain check."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's leave it for another time check.",
+    "right": "Can I take a rain check?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-count-me-in": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına cumartesi futboluna senin de katılacağını söyle.",
+    "en": "Football on Saturday? Count me in."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Count me in.",
+    "bad": "Count me inside.",
+    "whyTr": "Varım = count me in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Count me ___!",
+    "options": [
+     "in",
+     "on",
+     "with"
+    ],
+    "answer": "in",
+    "whyTr": "Count me in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Write me too.",
+    "right": "Count me in.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-im-up-for-it": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşın gece yüzmeyi önerince istekli olduğunu söyle.",
+    "en": "Night swimming? Sure, I'm up for it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'm up for it.",
+    "bad": "I'm up to it.",
+    "whyTr": "Up for = istekli; up to = yapabilir/meşgul."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you up ___ a game of cards?",
+    "options": [
+     "for",
+     "to",
+     "on"
+    ],
+    "answer": "for",
+    "whyTr": "Up for."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm ready for that, I want.",
+    "right": "I'm up for it.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-last-minute": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına son dakika tatil fırsatı bulduğunu söyle.",
+    "en": "I found a last-minute holiday deal."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a bit last-minute.",
+    "bad": "It's a bit last-second.",
+    "whyTr": "Son dakika = last-minute."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Sorry for the ___ change.",
+    "options": [
+     "last-minute",
+     "last-time",
+     "late-minute"
+    ],
+    "answer": "last-minute",
+    "whyTr": "Last-minute."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Sorry, it is last moment.",
+    "right": "Sorry, it's so last-minute.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-cancel-on": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürekli son anda iptal ettiği için kırıldığını söyle.",
+    "en": "You keep cancelling on me. It's a bit hurtful."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She cancelled on me.",
+    "bad": "She cancelled me.",
+    "whyTr": "Cancel on + kişi."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Sorry to cancel ___ you.",
+    "options": [
+     "on",
+     "to",
+     "at"
+    ],
+    "answer": "on",
+    "whyTr": "Cancel on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He cancelled me again.",
+    "right": "He cancelled on me again.",
+    "whyTr": "On."
+   }
+  ]
+ },
+ "w-stand-someone-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına randevuya gelmeyip onu ekenin kim olduğunu sor.",
+    "en": "Who stood you up?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I got stood up.",
+    "bad": "I got left up.",
+    "whyTr": "Ekilmek = be stood up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He ___ me up last night.",
+    "options": [
+     "stood",
+     "left",
+     "stand"
+    ],
+    "answer": "stood",
+    "whyTr": "Stand up (geçmiş: stood)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He didn't came and planted me.",
+    "right": "He stood me up.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-bring-along": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partiye sevgilisini de getirebileceğini söyle.",
+    "en": "Feel free to bring your partner along."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Bring her along.",
+    "bad": "Bring her with.",
+    "whyTr": "Bring along."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I bring my kids ___?",
+    "options": [
+     "along",
+     "with",
+     "together"
+    ],
+    "answer": "along",
+    "whyTr": "Bring along."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I bring with my friend?",
+    "right": "Can I bring my friend along?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-plus-one": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına düğüne senin artın olarak gelmek isteyip istemediğini sor.",
+    "en": "Do you want to be my plus-one at the wedding?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "You can bring a plus-one.",
+    "bad": "You can bring an extra one.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is my ___ invited too?",
+    "options": [
+     "plus-one",
+     "partner one",
+     "extra"
+    ],
+    "answer": "plus-one",
+    "whyTr": "Plus-one."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I come with one more person?",
+    "right": "Can I bring a plus-one?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dress-code": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iş yemeğinde kıyafet kuralının resmî olduğunu söyle.",
+    "en": "The dress code for the dinner is formal."
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's the dress code?",
+    "bad": "What's the clothes rule?",
+    "whyTr": "Kıyafet kuralı = dress code."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ code is smart casual.",
+    "options": [
+     "dress",
+     "clothes",
+     "wear"
+    ],
+    "answer": "dress",
+    "whyTr": "Dress code."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What should we wear rule?",
+    "right": "What's the dress code?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-potluck": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına potluck'a tatlı getireceğini söyle.",
+    "en": "I'll bring dessert to the potluck."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a potluck dinner.",
+    "bad": "It's a bring-food dinner.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's do a ___ instead of cooking it all.",
+    "options": [
+     "potluck",
+     "pot-lunch",
+     "luck pot"
+    ],
+    "answer": "potluck",
+    "whyTr": "Potluck."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Everyone brings food party.",
+    "right": "It's a potluck.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-throw-a-party": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mezuniyeti için parti vermek istediğini söyle.",
+    "en": "I want to throw a party for my graduation."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We threw a party.",
+    "bad": "We made a party.",
+    "whyTr": "Parti vermek = throw/have a party."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's ___ a party for her.",
+    "options": [
+     "throw",
+     "make",
+     "do"
+    ],
+    "answer": "throw",
+    "whyTr": "Throw a party."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We will make a party.",
+    "right": "We're having a party.",
+    "whyTr": "Have/throw."
+   }
+  ]
+ },
+ "w-surprise-party": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sürpriz partiyi ağzından kaçırmamasını söyle.",
+    "en": "Don't give away the surprise party!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a surprise party.",
+    "bad": "It's a surprised party.",
+    "whyTr": "Surprise (isim sıfat gibi)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We're planning a ___ party.",
+    "options": [
+     "surprise",
+     "surprised",
+     "surprising"
+    ],
+    "answer": "surprise",
+    "whyTr": "Surprise party."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We make a surprising party.",
+    "right": "We're throwing a surprise party.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-celebrate": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına doğum gününü nasıl kutlamak istediğini sor.",
+    "en": "How do you want to celebrate your birthday?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's celebrate!",
+    "bad": "Let's make celebration!",
+    "whyTr": "Kutlamak = celebrate."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ our anniversary in Paris.",
+    "options": [
+     "celebrated",
+     "congratulated",
+     "celebration"
+    ],
+    "answer": "celebrated",
+    "whyTr": "Celebrate (olay); congratulate (kişi)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I celebrate you for your job.",
+    "right": "Congratulations on your job!",
+    "whyTr": "Kişi tebrik: congratulate."
+   }
+  ]
+ },
+ "w-have-a-great-time": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına tatilde çok eğlendiğini söyle.",
+    "en": "We had a great time on holiday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Have a great time!",
+    "bad": "Have a great fun!",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ a great time.",
+    "options": [
+     "had",
+     "made",
+     "did"
+    ],
+    "answer": "had",
+    "whyTr": "Have a great time."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made a lot of fun.",
+    "right": "We had a great time.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-enjoy-yourself": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konserde eğlenip eğlenmediğini sor.",
+    "en": "Did you enjoy yourself at the concert?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Enjoy yourself!",
+    "bad": "Enjoy! yourself have.",
+    "whyTr": "Enjoy + -self."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Did you enjoy ___?",
+    "options": [
+     "yourself",
+     "you",
+     "it you"
+    ],
+    "answer": "yourself",
+    "whyTr": "Enjoy yourself."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I enjoyed very much.",
+    "right": "I really enjoyed myself.",
+    "whyTr": "Nesne gerekir."
+   }
+  ]
+ },
+ "w-make-friends": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına spor kulübüne katılarak arkadaş edindiğini söyle.",
+    "en": "I made friends by joining a sports club."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She makes friends easily.",
+    "bad": "She does friends easily.",
+    "whyTr": "Make friends."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's easy to ___ friends at uni.",
+    "options": [
+     "make",
+     "do",
+     "find out"
+    ],
+    "answer": "make",
+    "whyTr": "Make friends."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I found many friends.",
+    "right": "I made lots of friends.",
+    "whyTr": "Make."
+   }
+  ]
+ },
+ "w-shy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çocuğun başta utangaç olduğunu ama sonra açıldığını söyle.",
+    "en": "He's shy at first, but he soon opens up."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't be shy.",
+    "bad": "Don't be ashamed.",
+    "whyTr": "Utangaç = shy; ashamed = utanmış (suçtan)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's too ___ to speak in class.",
+    "options": [
+     "shy",
+     "ashamed",
+     "shame"
+    ],
+    "answer": "shy",
+    "whyTr": "Shy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm ashamed when I meet people.",
+    "right": "I'm shy when I meet people.",
+    "whyTr": "Shy."
+   }
+  ]
+ },
+ "w-outgoing": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partide tanıştığın kızın çok sosyal olduğunu söyle.",
+    "en": "The girl I met at the party was really outgoing."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's very outgoing.",
+    "bad": "He's very outgoer.",
+    "whyTr": "Dışa dönük = outgoing."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's really ___ and chatty.",
+    "options": [
+     "outgoing",
+     "going out",
+     "outside"
+    ],
+    "answer": "outgoing",
+    "whyTr": "Outgoing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He is a social person going out.",
+    "right": "He's very outgoing.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-sense-of-humour": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir partnerde en önemli şeyin espri anlayışı olduğunu söyle.",
+    "en": "For me, a sense of humour is the most important thing."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She has a great sense of humour.",
+    "bad": "She has a great humour sense.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He has a dry sense of ___.",
+    "options": [
+     "humour",
+     "funny",
+     "joke"
+    ],
+    "answer": "humour",
+    "whyTr": "Sense of humour."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He has good joke sense.",
+    "right": "He has a good sense of humour.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-have-a-lot-in-common": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kardeşinle hiç ortak yönünüz olmadığını söyle.",
+    "en": "My brother and I have nothing in common."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We have a lot in common.",
+    "bad": "We have a lot of common.",
+    "whyTr": "Kalıp: in common."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We have a lot ___ common.",
+    "options": [
+     "in",
+     "of",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "In common."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We have many common things.",
+    "right": "We have a lot in common.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-close-friend": {
+  "sayIt": [
+   {
+    "tr": "Birine onun yakın arkadaşın olduğunu ve çocukluktan beri tanıştığınızı söyle.",
+    "en": "She's a close friend. We've known each other since we were kids."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're close friends.",
+    "bad": "We're near friends.",
+    "whyTr": "Yakın arkadaş = close friend."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "He's one of my ___ friends.",
+    "options": [
+     "closest",
+     "nearest",
+     "closer"
+    ],
+    "answer": "closest",
+    "whyTr": "Closest."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He's my near friend.",
+    "right": "He's a close friend.",
+    "whyTr": "Close."
+   }
+  ]
+ },
+ "w-acquaintance": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına partide birkaç tanıdık dışında kimseyi tanımadığını söyle.",
+    "en": "Apart from a few acquaintances, I didn't know anyone."
+   }
+  ],
+  "natural": [
+   {
+    "good": "He's just an acquaintance.",
+    "bad": "He's just a knowing.",
+    "whyTr": "Tanıdık = acquaintance."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She's an ___ from work.",
+    "options": [
+     "acquaintance",
+     "acquainted",
+     "known"
+    ],
+    "answer": "acquaintance",
+    "whyTr": "İsim."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He's my known person.",
+    "right": "He's an acquaintance.",
+    "whyTr": "Kelime."
+   }
+  ]
+ },
+ "w-ex": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eski sevgilinle hâlâ arkadaş olduğunu söyle.",
+    "en": "I'm still friends with my ex."
+   }
+  ],
+  "natural": [
+   {
+    "good": "She's my ex.",
+    "bad": "She's my old lover.",
+    "whyTr": "Eski sevgili = ex."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I saw my ___ at the party.",
+    "options": [
+     "ex",
+     "old",
+     "former"
+    ],
+    "answer": "ex",
+    "whyTr": "Ex."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "She is my old girlfriend before.",
+    "right": "She's my ex.",
+    "whyTr": "Kısa."
+   }
+  ]
+ },
+ "w-go-out-with": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına onunla ne zamandan beri çıktığını sor.",
+    "en": "How long have you been going out with him?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They're going out.",
+    "bad": "They're going outside.",
+    "whyTr": "Çıkmak = go out (with)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you going out ___ anyone?",
+    "options": [
+     "with",
+     "to",
+     "together"
+    ],
+    "answer": "with",
+    "whyTr": "Go out with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm exiting with Anna.",
+    "right": "I'm going out with Anna.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-break-up": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ayrılığın karşılıklı olduğunu söyle.",
+    "en": "We broke up, but it was mutual."
+   }
+  ],
+  "natural": [
+   {
+    "good": "They've broken up.",
+    "bad": "They've separated up.",
+    "whyTr": "Ayrılmak = break up."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She broke ___ with him.",
+    "options": [
+     "up",
+     "off",
+     "down"
+    ],
+    "answer": "up",
+    "whyTr": "Break up with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We separated with my girlfriend.",
+    "right": "My girlfriend and I broke up.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-get-married": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına evlenmeyi düşünüp düşünmediğini sor.",
+    "en": "Are you thinking of getting married?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They got married last year.",
+    "bad": "They married themselves last year.",
+    "whyTr": "Evlenmek = get married."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We're getting ___ in May.",
+    "options": [
+     "married",
+     "marry",
+     "marriage"
+    ],
+    "answer": "married",
+    "whyTr": "Get married."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I married with her.",
+    "right": "I married her. / We got married.",
+    "whyTr": "\"With\" yok."
+   }
+  ]
+ },
+ "w-engaged": {
+  "sayIt": [
+   {
+    "tr": "Nişanlanan arkadaşını tebrik et.",
+    "en": "Congratulations on your engagement!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They got engaged.",
+    "bad": "They made engagement.",
+    "whyTr": "Nişanlanmak = get engaged."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She got ___ last week.",
+    "options": [
+     "engaged",
+     "engage",
+     "engagement"
+    ],
+    "answer": "engaged",
+    "whyTr": "Get engaged."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made engagement.",
+    "right": "We got engaged.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-my-treat": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu seferki kahveleri senin ısmarlayacağını söyle.",
+    "en": "The coffees are my treat this time."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's my treat.",
+    "bad": "It's my invite.",
+    "whyTr": "Benden = my treat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Dinner's ___ me tonight.",
+    "options": [
+     "on",
+     "my",
+     "for"
+    ],
+    "answer": "on",
+    "whyTr": "It's on me."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm inviting you to this coffee, I pay.",
+    "right": "It's my treat.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-fill-me-in": {
+  "sayIt": [
+   {
+    "tr": "Toplantıyı kaçıran iş arkadaşına sonra bilgi vereceğini söyle.",
+    "en": "Don't worry, I'll fill you in later."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Fill me in.",
+    "bad": "Fill me inside.",
+    "whyTr": "Bilgi vermek = fill in."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can you fill me ___ on what I missed?",
+    "options": [
+     "in",
+     "up",
+     "on"
+    ],
+    "answer": "in",
+    "whyTr": "Fill in."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Tell me the details full.",
+    "right": "Fill me in.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-gossip": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına dedikodu yapmak istemediğini söyle.",
+    "en": "I don't want to gossip about her."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't gossip.",
+    "bad": "Don't make gossip.",
+    "whyTr": "Dedikodu yapmak = gossip."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "They love to ___ about the neighbours.",
+    "options": [
+     "gossip",
+     "gossiping",
+     "talk gossip"
+    ],
+    "answer": "gossip",
+    "whyTr": "Gossip."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Stop making gossip.",
+    "right": "Stop gossiping.",
+    "whyTr": "Fiil."
+   }
+  ]
+ },
+ "w-compliment": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ceketine iltifat ettiğini söyle.",
+    "en": "I love your jacket. It really suits you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Thanks for the compliment.",
+    "bad": "Thanks for the complement.",
+    "whyTr": "Yazım: compliment."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "She paid me a nice ___.",
+    "options": [
+     "compliment",
+     "complement",
+     "complain"
+    ],
+    "answer": "compliment",
+    "whyTr": "Pay a compliment."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "He made me compliment.",
+    "right": "He paid me a compliment.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-thats-so-kind-of-you": {
+  "sayIt": [
+   {
+    "tr": "Seni havalimanından almayı teklif eden arkadaşına çok nazik olduğunu söyle.",
+    "en": "That's so kind of you. Are you sure?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's really kind of you.",
+    "bad": "That's really kind for you.",
+    "whyTr": "Kind of you."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's so kind ___ you.",
+    "options": [
+     "of",
+     "for",
+     "to"
+    ],
+    "answer": "of",
+    "whyTr": "Kind of."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You're so polite to do this.",
+    "right": "That's so kind of you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-i-owe-you-one": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına taşınmana yardım ettiği için bir iyilik borçlu olduğunu söyle.",
+    "en": "Thanks for helping me move. I owe you one."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I owe you one.",
+    "bad": "I owe one to you.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Thanks, I ___ you one.",
+    "options": [
+     "owe",
+     "own",
+     "borrow"
+    ],
+    "answer": "owe",
+    "whyTr": "Owe."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I am borrowed to you.",
+    "right": "I owe you one.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-dont-mention-it": {
+  "sayIt": [
+   {
+    "tr": "Kapıyı tuttuğun için teşekkür edene lafı bile olmaz de.",
+    "en": "Don't mention it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't mention it.",
+    "bad": "Don't say it.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"Thanks a lot.\" \"Don't ___ it.\"",
+    "options": [
+     "mention",
+     "tell",
+     "say"
+    ],
+    "answer": "mention",
+    "whyTr": "Don't mention it."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It's not important thing.",
+    "right": "Don't mention it.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-no-worries": {
+  "sayIt": [
+   {
+    "tr": "Masana kahve döken arkadaşına sorun olmadığını söyle.",
+    "en": "No worries, it's only a bit."
+   }
+  ],
+  "natural": [
+   {
+    "good": "No worries.",
+    "bad": "No problems worries.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "\"Sorry!\" \"No ___.\"",
+    "options": [
+     "worries",
+     "worry",
+     "problem"
+    ],
+    "answer": "worries",
+    "whyTr": "No worries."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Not problem.",
+    "right": "No worries. / No problem.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-sorry-to-hear-that": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşının köpeğinin öldüğünü duyunca üzüldüğünü söyle.",
+    "en": "I'm so sorry to hear about your dog."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sorry to hear that.",
+    "bad": "Sorry to listen that.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm sorry to ___ that.",
+    "options": [
+     "hear",
+     "listen",
+     "know"
+    ],
+    "answer": "hear",
+    "whyTr": "Hear."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I'm sad to listen this.",
+    "right": "I'm sorry to hear that.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-fingers-crossed": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sınav sonuçları için şans dilediğini söyle.",
+    "en": "Fingers crossed for your results!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Fingers crossed!",
+    "bad": "Crossed fingers for you!",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'll keep my ___ crossed.",
+    "options": [
+     "fingers",
+     "hands",
+     "toes"
+    ],
+    "answer": "fingers",
+    "whyTr": "Fingers crossed."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I pray luck for you.",
+    "right": "Fingers crossed!",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-take-care": {
+  "sayIt": [
+   {
+    "tr": "Hasta arkadaşına kendine iyi bakmasını söyle.",
+    "en": "Take care of yourself."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Take care!",
+    "bad": "Look after!",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Take ___ of yourself.",
+    "options": [
+     "care",
+     "look",
+     "mind"
+    ],
+    "answer": "care",
+    "whyTr": "Take care."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Look you well.",
+    "right": "Take care.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-say-hi-to": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına eşine selamını iletmesini söyle.",
+    "en": "Say hi to your wife for me."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Say hi to Tom.",
+    "bad": "Say hello for Tom.",
+    "whyTr": "Say hi to."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Say hi ___ your parents.",
+    "options": [
+     "to",
+     "for",
+     "at"
+    ],
+    "answer": "to",
+    "whyTr": "Say hi to."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Give my hello to your mum.",
+    "right": "Say hi to your mum.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-see-you-around": {
+  "sayIt": [
+   {
+    "tr": "Spor salonunda tanıştığın kişiyle vedalaşırken görüşürüz de.",
+    "en": "Nice chatting. See you around!"
+   }
+  ],
+  "natural": [
+   {
+    "good": "See you around.",
+    "bad": "See you somewhere.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "See you ___!",
+    "options": [
+     "around",
+     "about",
+     "round about"
+    ],
+    "answer": "around",
+    "whyTr": "See you around."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We see each other around.",
+    "right": "See you around!",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-nice-talking-to-you": {
+  "sayIt": [
+   {
+    "tr": "Uçakta yanındaki yolcuyla vedalaşırken sohbetin güzel olduğunu söyle.",
+    "en": "It was really nice talking to you. Have a good trip."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Nice talking to you.",
+    "bad": "Nice to talk with you.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It was nice ___ to you.",
+    "options": [
+     "talking",
+     "talk",
+     "to talk"
+    ],
+    "answer": "talking",
+    "whyTr": "-ing."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "It was nice to speaking you.",
+    "right": "It was nice talking to you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-id-better-get-going": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sabah erken kalkman gerektiği için gitmen gerektiğini söyle.",
+    "en": "I've got an early start, so I'd better get going."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'd better go.",
+    "bad": "I had better to go.",
+    "whyTr": "Had better + yalın."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'd better ___ going.",
+    "options": [
+     "get",
+     "to get",
+     "getting"
+    ],
+    "answer": "get",
+    "whyTr": "I'd better get going."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I must go now better.",
+    "right": "I'd better get going.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-time-flies": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çocuğunun büyüdüğünü, zamanın ne çabuk geçtiğini söyle.",
+    "en": "She's already five? Time flies."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Time flies.",
+    "bad": "Time runs fast.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Time ___ when you're having fun.",
+    "options": [
+     "flies",
+     "runs",
+     "goes fast"
+    ],
+    "answer": "flies",
+    "whyTr": "Time flies."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The time is passing so fast.",
+    "right": "Time flies.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-a-night-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına iyi bir gece geçirmek için cuma dışarı çıkmayı öner.",
+    "en": "Fancy a night out on Friday?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We had a night out.",
+    "bad": "We had an outside night.",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's have a ___ out.",
+    "options": [
+     "night",
+     "evening",
+     "late"
+    ],
+    "answer": "night",
+    "whyTr": "A night out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Let's go to out tonight.",
+    "right": "Let's have a night out. / Let's go out tonight.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-chat": {
+  "sayIt": [
+   {
+    "tr": "Komşuna onunla kısa bir sohbet etmek için vaktinin olup olmadığını sor.",
+    "en": "Have you got time for a quick chat?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "We had a chat.",
+    "bad": "We made a chat.",
+    "whyTr": "Sohbet etmek = have a chat."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let's have a ___ over coffee.",
+    "options": [
+     "chat",
+     "talking",
+     "speak"
+    ],
+    "answer": "chat",
+    "whyTr": "Have a chat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We made conversation chat.",
+    "right": "We had a chat.",
+    "whyTr": "Have."
+   }
+  ]
+ },
  "w-check-in": {
   "sayIt": [
    {
