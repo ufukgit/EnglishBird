@@ -1,4 +1,5 @@
 // Sesli senaryo: kart → karakterle sohbet → analiz ve düzeltme kartları → (isteğe bağlı) ikinci tur.
+import { saveFluency, summarize, turnFluency, type FluencyMetrics } from '../lib/fluency';
 import { buddyPrompt, getBuddy, updateBuddy } from '../lib/buddy';
 import { logDiag } from '../lib/diag';
 import AddWord from '../components/AddWord';
@@ -95,6 +96,7 @@ function useSpeechQueue(accent: Accent, setTalking: (b: boolean) => void) {
 export default function ScenarioPlay({ level, micMode, domains, todayIds, patternId, length, onDone, preset, free }: Props) {
   const [phase, setPhase] = useState<Phase>('loading');
   const [remembered, setRemembered] = useState<string[]>([]);
+  const [fluency, setFluency] = useState<{ now: FluencyMetrics; before: FluencyMetrics } | null>(null);
   const [scenario, setScenario] = useState<ScenarioSkeleton | null>(null);
   const [targets, setTargets] = useState<string[]>([]);
   const [turns, setTurns] = useState<TurnRecord[]>([]);
@@ -197,7 +199,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
   async function onHeard(h: HeardResult) {
     if (!h.transcript) return;
     stopSpeaking();
-    const turn: TurnRecord = { speaker: 'L', text: h.transcript, help: help.level, durationMs: h.durationMs };
+    const turn: TurnRecord = { speaker: 'L', text: h.transcript, help: help.level, durationMs: h.durationMs, fl: turnFluency(h) };
     setTurns((t) => [...t, turn]);
     setHelp({ level: 0, text: '', loading: false });
     setAskTurkish(false);
@@ -265,6 +267,8 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
               .then((b) => setRemembered(b.facts.filter((f) => !before.includes(f))))
               .catch((e) => logDiag('yapay-zeka', 'Sohbet hafızası güncellenemedi', (e as Error).message))
           : null;
+      const fr = summarize(free ?? 'scenario', ls);
+      if (fr) setFluency(await saveFluency(fr));
       const a = ls.length ? await analyse(scenario, level, targets, patternId, turns) : null;
       await memo;
       if (a) {
@@ -524,6 +528,7 @@ export default function ScenarioPlay({ level, micMode, domains, todayIds, patter
           <p className="muted small">{c.whyTr}</p>
         </div>
       ))}
+      {fluency && <FluencyCard {...fluency} />}
       {remembered.length > 0 && (
         <div className="card remembered">
           <p className="label">🧠 Bir dahaki sohbette hatırlayacağım</p>
@@ -569,6 +574,38 @@ function HandsFreeToggle({ on, set }: { on: boolean; set: (on: boolean) => void 
         🎧 Eller serbest: {on ? 'açık' : 'kapalı'}
       </button>
       <p className="muted small">Açıkken düğmeye basmazsın: sen susunca gönderilir, cevaptan sonra mikrofon kendiliğinden açılır.</p>
+    </div>
+  );
+}
+
+/** Konuşma sonu akıcılık: bu konuşma ve önceki 5 konuşmanın ortalaması */
+function FluencyCard({ now, before }: { now: FluencyMetrics; before: FluencyMetrics }) {
+  const cmp = (a: number | null, b: number | null, higherBetter: boolean) => {
+    if (a == null || b == null || before.n < 2) return null;
+    const d = a - b;
+    const rel = Math.abs(d) / Math.max(1, Math.abs(b));
+    if (rel < 0.08) return <span className="delta same">aynı</span>;
+    return <span className={`delta ${(d > 0) === higherBetter ? 'up' : 'down'}`}>{d > 0 ? '▲' : '▼'}</span>;
+  };
+  const rows: [string, string | null, React.ReactNode][] = [
+    ['Hız', now.wpm != null ? `${now.wpm} kelime/dk` : null, cmp(now.wpm, before.wpm, true)],
+    ['Tur başına', now.turnWords != null ? `${now.turnWords} kelime` : null, cmp(now.turnWords, before.turnWords, true)],
+    ['Uzun duraklama', now.pausesPer100 != null ? `100 kelimede ${now.pausesPer100}` : null, cmp(now.pausesPer100, before.pausesPer100, false)],
+    ['Yardım', now.helpRate != null ? `turların %${Math.round(now.helpRate * 100)}` : null, cmp(now.helpRate, before.helpRate, false)],
+  ];
+  const shown = rows.filter((r) => r[1]);
+  if (!shown.length) return null;
+  return (
+    <div className="card fluency-card">
+      <p className="label">Akıcılık{before.n >= 2 ? ' · önceki 5 konuşmaya göre' : ''}</p>
+      {shown.map(([k, v, d]) => (
+        <div key={k} className="fl-row">
+          <span className="muted">{k}</span>
+          <span>
+            <b>{v}</b> {d}
+          </span>
+        </div>
+      ))}
     </div>
   );
 }

@@ -181,6 +181,7 @@ export interface TurnRecord {
   help: number;
   notes?: TurnNotes;
   durationMs?: number;
+  fl?: import('./fluency').TurnFluency; // akıcılık ölçüleri (öğrenci turu)
 }
 
 export async function analyse(s: ScenarioSkeleton, level: Cefr, targets: string[], patternId: string, turns: TurnRecord[]): Promise<Analysis> {

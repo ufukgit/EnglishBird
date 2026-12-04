@@ -692,3 +692,16 @@ button.word-chip.small { min-height: 0; border-bottom-width: 2px; } button.word-
 .buddy-memory, .remembered { display: grid; gap: 6px; }
 .buddy-memory .vocab-row { border-top: 1px solid var(--line); padding-top: 6px; }
 .remembered p { margin: 0; }
+/* Akıcılık */
+.fluency-card { display: grid; gap: 6px; }
+.fl-row { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.fl-row .delta { margin-left: 4px; }
+.fl-chart-title { margin-top: 8px; }
+.fl-chart { position: relative; display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; height: 124px; padding-top: 28px; align-items: end; border-bottom: 1px solid var(--line); }
+.fl-col { position: relative; height: 100%; display: flex; align-items: flex-end; justify-content: center; background: none; border: 0; padding: 0 3px; cursor: pointer; }
+.fl-bar { display: block; width: 100%; max-width: 22px; border-radius: 4px 4px 0 0; background: var(--primary-soft); border: 1px solid var(--primary); border-bottom: 0; }
+.fl-bar.now { background: var(--primary); }
+.fl-val { position: absolute; top: 0; font-size: 12px; font-weight: 800; color: var(--text); }
+.fl-tip { position: absolute; top: 0; left: 50%; transform: translateX(-50%); white-space: nowrap; font-size: 12px; background: var(--text); color: var(--surface); padding: 4px 8px; border-radius: 8px; z-index: 2; }
+.fl-axis { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); }
+.fl-bar.empty { border: 0; }

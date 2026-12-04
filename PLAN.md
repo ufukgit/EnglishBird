@@ -432,3 +432,9 @@ başarısız olup elle transkripte düşüyordu (sebep gösterilmiyordu).
 - Sonuç ekranında "🧠 Bir dahaki sohbette hatırlayacağım" (yeni notlar). Seçim ekranında "Seni hatırlıyorum: N not": tek tek silme ve "Hepsini unut".
 - Notlar cihazda kalır, bulut yedeğine girer. Senaryo türünde hafıza kullanılmaz. Güncelleme başarısız olursa eski hafıza kalır, Teşhis kaydına düşer.
 - Test: `tests/e2e-free.cjs`.
+
+## 29. Akıcılık ölçümü (`src/lib/fluency.ts`, meta `fluency`)
+- Her konuşmada (günlük senaryo, serbest sohbet/senaryo) öğrenci turu başına: kelime sayısı, konuşma aralığı (Whisper kelime zamanlarıyla ilk kelimeden son kelimeye; Safari'de kayıt süresinden tahmin), uzun duraklama (kelimeler arası >0,8 sn), dolgu sesleri (um/uh/er).
+- Konuşma özeti: **hız** (kelime/dk; yalnız 3+ kelimelik turlardan), **tur başına kelime**, **100 kelimede uzun duraklama** (en az 20 ölçülü kelimeyle), **yardım oranı** (ipucu istenen turlar).
+- Sonuç ekranında "Akıcılık" kartı: önceki 5 konuşmanın ortalamasına göre ▲/▼. Haftalık raporda "Akıcılık": bu hafta vs geçen hafta + son 8 haftanın hız çubuk grafiği (dokununca hafta, hız, konuşma sayısı).
+- Test: `tests/fluency.test.ts`, `tests/e2e-fluency.cjs`, `tests/e2e-free.cjs`.

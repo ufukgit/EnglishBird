@@ -119,6 +119,7 @@ interface MetaMap {
   microHistory: import('./micro').MicroRecord[];
   clips: import('./clips').Clip[];
   levelTrack: { speak: number[]; listen: number[] }; // test sonrası günlük sonuçlar (ince ayar)
+  fluency: import('./fluency').FluencyRecord[]; // konuşma başına akıcılık ölçüleri
   buddy: import('./buddy').BuddyMemory; // serbest sohbet arkadaşının hafızası
 }
 

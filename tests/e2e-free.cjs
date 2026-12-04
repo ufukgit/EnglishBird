@@ -121,6 +121,9 @@ const memoryPrompts = [];
   const queue = await idb('meta', 'queue');
   console.log('added:', added.join(' / '), '| card:', JSON.stringify(card?.error), '| due set:', !!card?.card, '| queue head:', queue?.[0]);
   if (phr.length !== 2 || card?.error?.kind !== 'vocab' || card.error.quote !== 'tam ilaç gibi gelmek' || !card.card || queue?.[0] !== 'w-figure-out' || !/Tekrarda/.test(added[0]) || !/Yeni kelimelere/.test(added[1])) fail('add to review');
+  const flTxt = await p.locator('.fluency-card').textContent().catch(() => '');
+  console.log('fluency:', flTxt);
+  if (!/Hız\d+ kelime\/dk/.test(flTxt) || !/Tur başına/.test(flTxt)) fail('fluency card');
   // Sohbet arkadaşı hafızası: sonuçta yeni notlar, seçim ekranında liste, sonraki sohbetin isteminde
   const rem = await p.locator('.remembered').textContent().catch(() => '');
   console.log('remembered:', rem, '| memory prompt has transcript:', memoryPrompts[0]?.includes('Learner: I love cooking pasta'));

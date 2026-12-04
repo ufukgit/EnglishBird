@@ -5,6 +5,7 @@ import Icon from '../components/Icon';
 import { stepLabel } from '../lib/placement';
 import { markWeekSeen, weekLabel, weeklyReport, type WeeklyReport, type WeekStats } from '../lib/weekly';
 import { StepBar } from './LevelTest';
+import { fluencyHistory, weeklyTrend, type FluencyMetrics } from '../lib/fluency';
 
 const mins = (ms: number) => Math.round(ms / 60000);
 
@@ -55,12 +56,14 @@ function birdSay(w: WeekStats, current: boolean) {
 export default function Weekly({ offset: start = 0, onExit }: { offset?: number; onExit: () => void }) {
   const [offset, setOffset] = useState(start);
   const [r, setR] = useState<WeeklyReport | null>(null);
+  const [trend, setTrend] = useState<{ key: string; m: FluencyMetrics }[]>([]);
 
   useEffect(() => {
     setR(null);
     void (async () => {
       const rep = await weeklyReport(offset);
       setR(rep);
+      setTrend(weeklyTrend(await fluencyHistory(), rep.week.key));
       if (offset < 0) await markWeekSeen(rep.week.key);
     })();
   }, [offset]);
@@ -147,6 +150,8 @@ export default function Weekly({ offset: start = 0, onExit }: { offset?: number;
         </>
       )}
 
+      <Fluency trend={trend} />
+
       <h2>Bu haftanın 3 zayıf yönü</h2>
       {r.top.length === 0 ? (
         <p className="muted small">Yeterli kanıt yok. Senaryo ve dinleme yaptıkça burada görünür.</p>
@@ -184,5 +189,73 @@ export default function Weekly({ offset: start = 0, onExit }: { offset?: number;
         </button>
       </div>
     </main>
+  );
+}
+
+/** Akıcılık: bu hafta ve geçen hafta + son 8 haftanın konuşma hızı (tek seri çubuk grafik) */
+function Fluency({ trend }: { trend: { key: string; m: FluencyMetrics }[] }) {
+  const [tip, setTip] = useState<number | null>(null);
+  if (!trend.length) return null;
+  const w = trend[trend.length - 1].m;
+  const p = trend[trend.length - 2]?.m;
+  if (!trend.some((t) => t.m.n)) return null;
+  const max = Math.max(...trend.map((t) => t.m.wpm ?? 0), 1);
+  const dm = (k: string) => `${k.slice(8, 10)}.${k.slice(5, 7)}`;
+  const row = (k: string, v: number | null, pv: number | null | undefined, fmt: (x: number) => string, higherBetter: boolean) =>
+    v == null ? null : (
+      <div className="fl-row" key={k}>
+        <span className="muted">{k}</span>
+        <span>
+          <b>{fmt(v)}</b>{' '}
+          {pv != null && Math.abs(v - pv) / Math.max(1, Math.abs(pv)) >= 0.05 && (
+            <span className={`delta ${(v > pv) === higherBetter ? 'up' : 'down'}`}>
+              {v > pv ? '▲' : '▼'} geçen hafta {fmt(pv)}
+            </span>
+          )}
+        </span>
+      </div>
+    );
+  return (
+    <>
+      <h2>Akıcılık</h2>
+      <div className="card fluency-card">
+        {w.n === 0 ? (
+          <p className="muted small">Bu hafta konuşma (senaryo ya da sohbet) yok.</p>
+        ) : (
+          <>
+            {row('Hız', w.wpm, p?.wpm, (x) => `${x} kelime/dk`, true)}
+            {row('Tur başına', w.turnWords, p?.turnWords, (x) => `${x} kelime`, true)}
+            {row('Uzun duraklama', w.pausesPer100, p?.pausesPer100, (x) => `100 kelimede ${x}`, false)}
+            {row('Yardım', w.helpRate, p?.helpRate, (x) => `turların %${Math.round(x * 100)}`, false)}
+          </>
+        )}
+        <p className="label fl-chart-title">Konuşma hızı, son 8 hafta (kelime/dk)</p>
+        <div className="fl-chart" role="img" aria-label={trend.map((t) => `${dm(t.key)}: ${t.m.wpm ?? 'yok'}`).join(', ')}>
+          {tip != null && (
+            <span className="fl-tip">
+              {dm(trend[tip].key)} haftası · {trend[tip].m.wpm != null ? `${trend[tip].m.wpm} kelime/dk · ${trend[tip].m.n} konuşma` : 'ölçüm yok'}
+            </span>
+          )}
+          {trend.map((t, i) => (
+            <button
+              key={t.key}
+              className="fl-col"
+              aria-label={`${dm(t.key)} haftası: ${t.m.wpm ?? 'ölçüm yok'}`}
+              onPointerEnter={() => setTip(i)}
+              onPointerLeave={() => setTip(null)}
+              onClick={() => setTip(tip === i ? null : i)}
+            >
+              <span className={`fl-bar${i === trend.length - 1 ? ' now' : ''}${t.m.wpm ? '' : ' empty'}`} style={{ height: t.m.wpm ? `${Math.max(4, (t.m.wpm / max) * 78)}%` : 0 }} />
+              {i === trend.length - 1 && t.m.wpm != null && <span className="fl-val">{t.m.wpm}</span>}
+            </button>
+          ))}
+        </div>
+        <div className="fl-axis">
+          <span>{dm(trend[0].key)}</span>
+          <span>bu hafta</span>
+        </div>
+        <p className="muted small">Hız ve tur uzunluğu artarken duraklama ve yardım azalıyorsa akıcılaşıyorsun. Ana dili İngilizce olanlar sohbette dakikada ~120–160 kelime konuşur.</p>
+      </div>
+    </>
   );
 }
