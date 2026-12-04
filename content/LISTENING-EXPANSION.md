@@ -25,7 +25,7 @@ Zamanlanmış görev bu dosyayı izler. Kullanıcıya soru sorulmaz; her çalı�
 | `src/listening.12.txt` | work | ✅ |
 | `src/listening.13.txt` | social | ✅ |
 | `src/listening.14.txt` | phone | ✅ |
-| `src/listening.15.txt` | conflict | ⏳ |
+| `src/listening.15.txt` | conflict | ✅ |
 | `src/listening.16.txt` | opinion | ⏳ |
 
 Bir dosya bitince tabloda ✅ yapılır. Uzun dosya iki yazımda oluşturulabilir (önce ilk yarı, sonra ekleme); derlenmeden commit'leme.

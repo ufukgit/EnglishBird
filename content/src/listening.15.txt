@@ -1,0 +1,828 @@
+## conflict
+
+@ A1 | dialogue | Yanlış yemek | Sorun ne? | en-US | slow | cafe
+A: Excuse me. This is chicken. I ordered fish.
+B: Oh, I'm sorry! I'll change it.
+A: Thank you.
+B: Your fish is ready in five minutes.
+? Ne sipariş etmiş? | Balık | Tavuk | Et
+? Ne kadar sürecek? | 5 dakika | 15 dakika | 10 dakika
+! 1
+
+@ A1 | dialogue | Otobüste yer | Sorun ne? | en-GB | slow | none
+A: Excuse me, this is my seat. Seat fourteen.
+B: Oh, sorry. My seat is forty.
+A: No problem.
+B: Sorry again!
+? A'nın koltuğu? | 14 | 40 | 4
+? B'nin koltuğu? | 40 | 14 | 41
+! 1
+
+@ A1 | dialogue | Çok yüksek müzik | Ne istiyor? | en-AU | slow | none
+A: Hi. Your music is very loud. My baby is sleeping.
+B: Oh, I'm sorry! I'll turn it down.
+A: Thank you very much.
+B: No problem. Goodnight!
+? Neden şikâyet? | Bebek uyuyor | Ders çalışıyor | Hasta
+? B ne yapacak? | Sesi kısacak | Kapatacak | Dışarı çıkacak
+! 1
+
+@ A1 | dialogue | Bozuk ürün | Ne bozuk? | en-IN | slow | none
+A: Hello. I bought this lamp yesterday. It doesn't work.
+B: Do you have the receipt?
+A: Yes, here it is.
+B: Okay. Do you want a new lamp or your money back?
+A: A new lamp, please.
+? Ne bozuk? | Lamba | Saat | Telefon
+? Ne istiyor? | Yeni lamba | Para iadesi | Tamir
+! 1
+
+@ A1 | dialogue | Kuyrukta araya girmek | Ne oluyor? | en-US | slow | street
+A: Excuse me, there's a queue.
+B: Oh! Sorry, I didn't see.
+A: The end is over there, by the door.
+B: Thanks. Sorry!
+? B ne yapmış? | Araya girmiş | Bir şey düşürmüş | Kapıyı kapatmış
+? Sıranın sonu nerede? | Kapının yanında | Kasada | Dışarıda
+! 3
+
+@ A1 | dialogue | Geç gelen arkadaş | Ne kadar geç? | en-GB | slow | cafe
+A: You're late! It's half past seven.
+B: I'm so sorry. My train was late.
+A: Okay. I was waiting for thirty minutes.
+B: Sorry! I'll buy the coffee.
+? Saat kaç? | 7.30 | 7.00 | 8.30
+? B ne yapacak? | Kahveyi ısmarlayacak | Eve gidecek | Özür dilemeyecek
+! 2
+
+@ A1 | dialogue | Kirli bardak | Ne istiyor? | en-AU | slow | cafe
+A: Excuse me. This glass is dirty.
+B: Oh, sorry about that. Here's a clean one.
+A: Thanks.
+B: Can I get you anything else?
+? Sorun ne? | Bardak kirli | Su sıcak | Bardak kırık
+? Garson ne yapıyor? | Temiz bardak getiriyor | Para iade | Hiçbir şey
+! 1
+
+@ A1 | dialogue | Yanlış para üstü | Ne kadar eksik? | en-US | slow | none
+A: Excuse me. I gave you twenty dollars. This is change for ten.
+B: Oh! You're right. Sorry.
+A: That's okay.
+B: Here's another ten dollars.
+? Kaç dolar vermiş? | 20 | 10 | 30
+? Ne kadar eksik? | 10 dolar | 5 dolar | 20 dolar
+! 2
+
+@ A1 | dialogue | Kapıyı kapatmak | Sorun ne? | en-IN | slow | none
+A: Can you close the door, please? It's very cold.
+B: Sorry! I always forget.
+A: It's okay. And the window too, please.
+B: Okay, done.
+? Neden kapatmasını istiyor? | Çok soğuk | Gürültü | Kedi
+? Başka ne kapatılacak? | Pencere | Işık | Musluk
+! 1
+
+@ A1 | dialogue | Yanlış oda | Sorun ne? | en-GB | slow | none
+A: Hello, reception. My key doesn't work. Room two-oh-five.
+B: Let me see. Oh, sorry, your room is two-fifty.
+A: Two-fifty? Okay, thank you.
+B: Here's your new key.
+? A'nın sandığı oda? | 205 | 250 | 225
+? Doğru oda? | 250 | 205 | 215
+! 1
+
+@ A1 | dialogue | Telefon sesli | Ne istiyor? | en-US | slow | none
+A: Excuse me. This is the quiet carriage.
+B: Oh, sorry. I didn't know.
+A: No phone calls, please.
+B: Okay. I'll go to the next carriage.
+? Neresi? | Sessiz vagon | Restoran vagonu | Bisiklet vagonu
+? B ne yapacak? | Diğer vagona gidecek | Telefonu kapatacak | İnecek
+! 1
+
+@ A1 | dialogue | Uzun bekleme | Ne kadar bekledi? | en-AU | slow | cafe
+A: Excuse me, I ordered my food forty minutes ago.
+B: I'm very sorry. The kitchen is very busy today.
+A: How long now?
+B: Five minutes. And your drink is free.
+? Ne kadar beklemiş? | 40 dakika | 14 dakika | 4 dakika
+? Telafi? | İçecek bedava | Yemek bedava | İndirim
+! 2
+
+@ A2 | dialogue | Otel odası temiz değil | Ne yapılıyor? | en-GB | normal | none
+A: Hi, I've just checked in to room five-twelve, and the bathroom isn't clean.
+B: I'm so sorry about that. I'll send housekeeping up straight away.
+A: Could I have a different room instead? I'm very tired.
+B: Of course. I'll give you room six-oh-three. It's a little bigger.
+? İlk oda? | 512 | 521 | 603
+? Yeni oda? | 603 | 512 | 630
+! 1
+
+@ A2 | dialogue | Komşunun arabası | Sorun ne? | en-US | normal | street
+A: Excuse me, is this your car? It's blocking my driveway.
+B: Oh, sorry! I was only going to be five minutes.
+A: I need to leave for work now.
+B: Of course. I'll move it right away.
+? Sorun ne? | Araba garaj yolunu kapatıyor | Araba çizilmiş | Alarm çalıyor
+? A neden acele ediyor? | İşe gidecek | Hastaneye | Okula
+! 1
+
+@ A2 | voicemail | Kargo şikâyeti | Sorun ne? | en-AU | normal | none
+A: Hi, this is Joanne Lee. My parcel was supposed to arrive yesterday, but it never came.
+A: The tracking says "delivered", but it isn't here and my neighbours don't have it.
+A: Please call me back on oh-four-two-one, five-five-eight, three-three-nine.
+? Takip ne diyor? | Teslim edildi | Yolda | Depoda
+? Komşularda var mı? | Hayır | Evet | Bilmiyor
+! 2
+
+@ A2 | dialogue | Kitap ödünç | Sorun ne? | en-IN | normal | none
+A: Did you finish my book? I need it back for my exam.
+B(en-GB): Oh no, I think I left it on the train.
+A: You're joking! It was full of my notes.
+B(en-GB): I'm so sorry. I'll call the lost property office now, and if they don't have it, I'll buy you a new one.
+? Kitap nerede kalmış? | Trende | Evde | Okulda
+? B ne yapacak? | Kayıp eşyayı arayacak, yoksa yenisini alacak | Hiçbir şey | Para verecek
+! 4
+
+@ A2 | dialogue | Sinemada konuşan | Ne istiyor? | en-US | normal | none
+A: Excuse me, could you please stop talking? We can't hear the film.
+B: Sorry, we were just...
+A: Thank you.
+B: We'll be quiet.
+? Sorun ne? | Filmde konuşuyorlar | Telefon | Yemek sesi
+? B'nin tepkisi? | Sessiz olacağını söylüyor | Kızıyor | Çıkıyor
+! 1
+
+@ A2 | dialogue | Yanlış beden | Ne istiyor? | en-GB | normal | none
+A: Hi, I ordered a medium jacket, but you sent a large.
+B: I'm sorry about that. Do you still have the bag and the label?
+A: Yes, I haven't worn it.
+B: Great. Bring it in, and we'll change it for a medium. Or I can post one to you.
+? Ne sipariş etmiş? | Medium | Large | Small
+? Ne gönderilmiş? | Large | Medium | Small
+! 1
+
+@ A2 | dialogue | Ev arkadaşının yemeği | Ne olmuş? | en-AU | normal | none
+A: Did you eat my yoghurt? It was in the fridge with my name on it.
+B: Oh, sorry. I thought it was mine. I bought the same one.
+A: Yours is still there, at the back.
+B: Oops. Have mine, then. Sorry!
+? Ne yenmiş? | Yoğurt | Peynir | Süt
+? Çözüm? | B kendi yoğurdunu veriyor | Yenisini alacak | Hiçbir şey
+! 4
+
+@ A2 | dialogue | Kira gecikmesi | Neden gecikmiş? | en-IN | normal | none
+A: Hi, it's your landlord. Your rent was due on the first. It's now the fifth.
+B: I'm really sorry. My salary was late this month.
+A: When can you pay?
+B: On Friday, the eighth. I promise.
+? Kira ne zaman ödenmeliydi? | Ayın 1'i | Ayın 5'i | Ayın 8'i
+? Ne zaman ödeyecek? | Cuma, ayın 8'i | Bugün | Pazartesi
+! 2
+
+@ A2 | dialogue | Yanlış fatura | Ne yanlış? | en-US | normal | cafe
+A: Excuse me, I think the bill is wrong. We had two coffees, not three.
+B: Let me check. Yes, you're right, I'm sorry.
+A: No problem.
+B: Here's the new bill. It's eight dollars now.
+? Kaç kahve içmişler? | İki | Üç | Bir
+? Yeni hesap? | 8 dolar | 12 dolar | 6 dolar
+! 1
+
+@ A2 | dialogue | Köpek havlaması | Ne öneriyor? | en-GB | normal | street
+A: Hi, sorry, your dog barks all day when you're at work.
+B(en-US): Really? I had no idea.
+A: It starts at about nine and stops when you come home.
+B(en-US): Oh dear. I'll ask my sister to walk him at lunchtime. Thanks for telling me.
+? Köpek ne zaman havlıyor? | Sahibi işteyken | Gece | Sabah erken
+? Çözüm? | Kız kardeşi öğlen gezdirecek | Köpeği verecek | Eğitmen
+! 4
+
+@ A2 | dialogue | Uçakta koltuk | Sorun ne? | en-AU | normal | none
+A: Excuse me, could you not put your seat back, please? I can't open my laptop.
+B: Oh, sorry. It's a long flight, though.
+A: Just during the meal, then?
+B: Okay, that's fair.
+? Sorun ne? | Koltuk arkaya yatık | Gürültü | Koltuk yanlış
+? Uzlaşma? | Yemek sırasında düz | Hiç yatırmamak | Yer değiştirmek
+! 1
+
+@ A2 | voicemail | Unutulan doğum günü | Ne söylüyor? | en-US | normal | none
+A: Hi Amy, it's Kate. I'm so, so sorry I forgot your birthday yesterday.
+A: I've been really busy with work, but that's no excuse.
+A: Can I take you for dinner on Saturday? My treat. Call me back!
+? Ne unutulmuş? | Doğum günü | Randevu | Düğün
+? Teklif? | Cumartesi akşam yemeği | Hediye | Parti
+! 1
+
+@ A2 | dialogue | Çöp sorunu | Ne isteniyor? | en-IN | normal | none
+A: Excuse me, are these your rubbish bags outside the door?
+B: Yes, I'm taking them down later.
+A: The thing is, they smell, and the foxes opened one last night.
+B: Sorry, I'll take them down now.
+? Sorun ne? | Çöp torbaları kokuyor | Kapı kırık | Gürültü
+? Gece ne olmuş? | Tilkiler birini açmış | Yağmur | Kedi
+! 3
+
+@ A2 | dialogue | Garaj hatası | Ne olmuş? | en-GB | normal | none
+A: I brought my car in for new brakes. Why does the bill say new tyres too?
+B: The tyres were very old, so we changed them.
+A: But you didn't ask me first!
+B: You're right. I'm sorry. We'll take the tyres off the bill.
+? Neden gelmişti? | Fren | Lastik | Yağ
+? Çözüm? | Lastik ücreti faturadan çıkarılacak | Lastikler sökülecek | Tam ödeme
+! 3
+
+@ A2 | dialogue | Yanlış isim kahvede | Ne oluyor? | en-US | normal | cafe
+A: Excuse me, I think this is my coffee. It says "Kemal".
+B: Oh, I thought it said "Carmel". Sorry!
+A: No problem. Yours is probably the next one.
+B: Thanks. Enjoy your coffee.
+? Kahvenin üzerinde ne yazıyor? | Kemal | Carmel | Kamil
+? Sorun ne? | B yanlış kahveyi almış | Kahve soğuk | İsim yok
+! 2
+
+@ A2 | dialogue | Sabah gürültüsü | Neden şikâyet ediyor? | en-AU | normal | none
+A: Morning! Sorry, but you're doing the building work very early.
+B: We start at seven every day.
+A: The rules say not before eight. I work nights, so I sleep in the morning.
+B: Oh, okay, sorry. We'll start at eight from tomorrow.
+? Ne zaman başlıyorlar? | 7 | 8 | 6
+? Kurala göre? | 8'den önce değil | 7'den önce değil | 9'dan önce değil
+! 3
+
+@ A2 | dialogue | Mağazada indirim | Sorun ne? | en-IN | normal | none
+A: The sign says thirty percent off, but the price at the till is full price.
+B(en-AU): Let me check. Ah, the sale finished yesterday. Someone forgot to take the sign down.
+A: That's not my fault.
+B(en-AU): You're right. I'll give you the discount.
+? İndirim ne kadar? | Yüzde 30 | Yüzde 13 | Yüzde 20
+? Sonuç? | İndirim veriliyor | Tam fiyat | Ürün geri
+! 2
+
+@ A2 | voicemail | Toplantıya gelmeme | Ne söylüyor? | en-GB | normal | none
+A: Hi Mr Stone, it's Laura from the accounting team. I'm sorry I missed our meeting at two.
+A: My train was stuck outside the station for an hour.
+A: Can we meet tomorrow morning instead? Any time before eleven is fine.
+? Neden gelememiş? | Tren takılmış | Hasta | Unutmuş
+? Ne öneriyor? | Yarın 11'den önce | Bugün akşam | Pazartesi
+! 2
+
+@ A2 | dialogue | Kayıp ödünç eşya | Ne kaybolmuş? | en-US | normal | none
+A: Can I have my umbrella back? The one I lent you on Monday.
+B: Oh no. I left it in the restaurant. I'm so sorry.
+A: That was my favourite umbrella!
+B: I'll go back and ask them today. If it's not there, I'll buy you another one.
+? Ne kaybolmuş? | Şemsiye | Ceket | Çanta
+? Nerede kalmış? | Restoranda | Otobüste | Ofiste
+! 4
+
+@ A2 | dialogue | Park yeri | Sorun ne? | en-AU | normal | street
+A: Excuse me, you can't park there. It's for disabled drivers.
+B: Oh, sorry. I'm only going to the bank for two minutes.
+A: It doesn't matter. Someone might need it.
+B: You're right. I'll move.
+? Sorun ne? | Engelli park yerine park etmiş | Yasak sokak | Ücretli park
+? B nereye gidiyor? | Bankaya | Markete | Eczaneye
+! 3
+
+@ B1 | dialogue | Restoranda uzun bekleme | Müdür ne teklif ediyor? | en-GB | normal | cafe
+A: We've been waiting an hour for our main course. The table next to us came in later and they've already finished.
+B(en-IN): I'm very sorry. There was a problem with your order in the kitchen.
+A: Why didn't anyone tell us?
+B(en-IN): You're right, we should have. Your meal will be out in five minutes, and dessert is on the house tonight.
+? Ne kadar beklemişler? | Bir saat | Yarım saat | 45 dakika
+? Telafi? | Tatlı bedava | Tüm hesap bedava | İndirim
+! 4
+
+@ B1 | dialogue | Ev arkadaşı misafiri | Sorun ne? | en-US | normal | none
+A: Can we talk about Jake? He's been staying here every night for two weeks.
+B: He's my boyfriend. I didn't think it was a problem.
+A: It's just that he uses the shower in the morning when I need it, and he isn't paying any bills.
+B: Fair enough. Maybe he could stay three nights a week, and chip in for bills?
+? Jake ne zamandır kalıyor? | İki hafta | İki ay | Bir hafta
+? Öneri? | Haftada üç gece ve faturaya katkı | Taşınması | Hiç gelmemesi
+! 3
+
+@ B1 | dialogue | Telefon tamiri anlaşmazlığı | Ne tartışılıyor? | en-AU | normal | none
+A: You said the screen repair would cost eighty dollars. Now you're charging a hundred and twenty.
+B: When we opened it, the battery was damaged too.
+A: You should have called me before doing extra work.
+B: That's true. I'll charge you for the screen only, and you can decide about the battery.
+? İlk fiyat? | 80 dolar | 120 dolar | 100 dolar
+? Ek sorun? | Batarya hasarlı | Kamera | Hoparlör
+! 3
+
+@ B1 | dialogue | Komşu ağacı | Ne isteniyor? | en-IN | normal | none
+A: Hi, sorry to bother you. Your tree is hanging over our garden, and the leaves are blocking our gutters.
+B(en-GB): Oh, I hadn't noticed. What would you like me to do?
+A: Could you cut back the branches on our side?
+B(en-GB): Of course. I'll get a gardener in next week. We can share the cost if you like.
+? Sorun ne? | Ağaç dalları oluğu tıkıyor | Ağaç gölge yapıyor | Ağaç kurumuş
+? B'nin teklifi? | Bahçıvan getirmek, masrafı paylaşmak | Ağacı kesmek | Hiçbir şey
+! 3
+
+@ B1 | dialogue | Kursu iptal etmek | Okul ne diyor? | en-US | normal | none
+A: I'd like to cancel my Spanish course and get a refund. The teacher has changed three times.
+B: I understand. Unfortunately, refunds are only possible in the first two weeks.
+A: But the problem is your school, not me.
+B: That's fair. I can't refund you, but I can move you to a different class with our most experienced teacher, or give you credit for another course.
+? Neden iptal istiyor? | Öğretmen üç kez değişmiş | Pahalı | Taşınıyor
+? Okulun teklifi? | Başka sınıf ya da kredi | Para iadesi | Hiçbir şey
+! 2
+
+@ B1 | voicemail | Kızgın komşu | Ne şikâyet ediyor? | en-GB | normal | none
+A: Hello, this is Mr Hughes from flat nine. I'm calling about the water coming through my ceiling.
+A: It's dripping into my kitchen, and I think it's coming from your bathroom.
+A: Please turn off your water and call me back immediately.
+? Sorun ne? | Tavandan su sızıyor | Gürültü | Koku
+? Neresine damlıyor? | Mutfağına | Yatak odasına | Banyosuna
+! 2
+
+@ B1 | dialogue | Kayıp rezervasyon | Ne yapılıyor? | en-AU | normal | none
+A: I booked a table for six at eight o'clock. The name's Kaya.
+B: I'm sorry, I can't see that booking. When did you make it?
+A: On Tuesday, online. I've got the confirmation email here.
+B: I see it. That's our mistake. Give me ten minutes and I'll put two tables together for you. Drinks are on us while you wait.
+? Kaç kişilik? | Altı | Sekiz | Dört
+? Telafi? | Beklerken içecekler bedava | Tatlı bedava | İndirim
+! 4
+
+@ B1 | dialogue | İş arkadaşının gürültüsü | Nasıl söylüyor? | en-US | normal | office
+A: Hey, can I ask you something? Could you use headphones when you watch videos at your desk?
+B(en-IN): Oh, sorry, is it loud?
+A: A little. I'm finding it hard to concentrate on my calls.
+B(en-IN): Of course. I didn't realise. I'll bring headphones tomorrow.
+? İstek ne? | Kulaklık kullanması | Masayı değiştirmesi | Video izlememesi
+? Neden? | Telefon görüşmelerine odaklanamıyor | Başı ağrıyor | Patron kızıyor
+! 3
+
+@ B1 | dialogue | Kuru temizleme hasarı | Mağaza ne diyor? | en-GB | normal | none
+A: I brought this dress in for cleaning, and now there's a hole in it.
+B: Was it there before?
+A: No, definitely not. It was a present, and it cost two hundred pounds.
+B: I'm very sorry. Let me fill in a damage form. Our insurance covers items up to a hundred and fifty pounds.
+A: That's still fifty pounds less than I paid.
+? Sorun ne? | Elbisede delik var | Leke | Renk solmuş
+? Sigorta ne kadar karşılıyor? | 150 sterlin | 200 sterlin | 50 sterlin
+! 3
+
+@ B1 | dialogue | Yanlış suçlama | Ne oluyor? | en-AU | normal | none
+A: Did you take my charger? It was on my desk this morning.
+B: No, I've got my own.
+A: Well, it's gone, and you were the only one here.
+B: Hang on. Isn't that it, plugged in behind your monitor?
+A: Oh. I'm really sorry.
+? A ne düşünmüş? | B şarj aletini almış | B telefonunu almış | B kaybetmiş
+? Şarj aleti nerede? | Monitörün arkasında | Çantada | Mutfakta
+! 4
+
+@ B1 | dialogue | Tatil fotoğrafları | Neden üzgün? | en-US | normal | none
+A: You posted a photo of me on the beach without asking. I look terrible in it.
+B(en-GB): Oh! I thought it was a nice photo. Everyone was laughing.
+A: That's the problem. I'd rather choose which photos of me go online.
+B(en-GB): That's fair. I'll take it down now, and I'll ask first next time.
+? Sorun ne? | İzinsiz fotoğraf paylaşılmış | Fotoğraf silinmiş | Etiketlenmemiş
+? Söz ne? | Bir dahaki sefere önce sormak | Fotoğraf çekmemek | Özel hesap
+! 4
+
+@ B1 | dialogue | Ortak masraf | Ne tartışılıyor? | en-IN | normal | none
+A: You owe me forty pounds for the concert tickets. It's been a month.
+B: I know, sorry. I thought we'd said I'd pay for the taxi instead.
+A: The taxi was fifteen pounds.
+B: You're right, that's not the same. I'll send you twenty-five now.
+? Bilet borcu? | 40 sterlin | 25 sterlin | 15 sterlin
+? Ne kadar gönderecek? | 25 sterlin | 40 sterlin | 15 sterlin
+! 4
+
+@ B1 | dialogue | Okulda kavga | Veli ne öğreniyor? | en-GB | normal | none
+A: Mrs Arslan, thank you for coming in. Mert was involved in a fight at lunchtime.
+B(en-AU): Mert? He's never been in trouble before. What happened?
+A: Another boy was taking his lunch every day. Today Mert pushed him.
+B(en-AU): Why didn't anyone notice this before?
+A: That's a fair question. We're looking into it, and both boys will have a meeting with the head teacher.
+? Neden itmiş? | Çocuk her gün yemeğini alıyormuş | Oyun | Kaza
+? Sonraki adım? | Müdürle görüşme | Okuldan uzaklaştırma | Hiçbir şey
+! 3
+
+@ B1 | dialogue | Kira artışı | Ne pazarlık ediliyor? | en-AU | normal | none
+A: You're increasing the rent by a hundred and fifty dollars a month? That's nearly fifteen percent.
+B: Prices have gone up everywhere, I'm afraid.
+A: I've always paid on time, and I've never had a complaint. Could you meet me halfway?
+B: All right. Seventy-five more, if you sign for another year.
+? Önerilen artış? | 150 dolar | 75 dolar | 15 dolar
+? Anlaşma şartı? | Bir yıl daha sözleşme | Peşin ödeme | Hiç
+! 3
+
+@ B1 | voicemail | Hatalı haber | Mesajın amacı ne? | en-US | normal | none
+A: Hi, it's Dan. I need to apologise. I told Lisa you were moving to London, and it turns out I misunderstood.
+A: She's already told half the office. I'm so sorry.
+A: I'll speak to her today and clear it up. Call me if you want to talk.
+? Dan ne yanlış söylemiş? | Londra'ya taşınacağını | İşten ayrılacağını | Evleneceğini
+? Dan ne yapacak? | Lisa'yla konuşup düzeltecek | Hiçbir şey | E-posta atacak
+! 3
+
+@ B1 | dialogue | Sporda hakem kararı | Ne itiraz ediliyor? | en-IN | fast | street
+A: That was never a penalty! He fell over on his own!
+B(en-US): Calm down, the referee's decision is final.
+A: But I didn't even touch him!
+B(en-US): I believe you, but arguing will just get you a yellow card. Let it go.
+? Ne itiraz ediliyor? | Penaltı kararı | Gol | Kırmızı kart
+? B'nin uyarısı? | Tartışırsa sarı kart görür | Oyundan atılır | Ceza öder
+! 4
+
+@ B1 | dialogue | Tatil kiralama | Sorun ne? | en-GB | normal | none
+A: The apartment doesn't look anything like the photos. There's no sea view, and the pool is closed.
+B: I'm sorry. The pool is being repaired this week.
+A: That wasn't on the website. We booked this place for the pool.
+B: I understand. I can offer you a ten percent refund, or move you to our other apartment, which has a sea view.
+? Sorunlar? | Deniz manzarası yok, havuz kapalı | Kirli | Gürültülü
+? Teklifler? | Yüzde 10 iade ya da başka daire | Tam iade | Hiçbir şey
+! 1
+
+@ B1 | dialogue | Ödev kopyası | Öğretmen ne söylüyor? | en-AU | normal | none
+A: Your essay and Lucy's essay are almost exactly the same.
+B: We studied together. Maybe we had the same ideas.
+A: Same ideas, yes. But the same sentences, in the same order?
+B: Okay. She let me look at hers. I'm sorry.
+A: Thank you for being honest. You'll need to rewrite it by Monday.
+? Sorun ne? | İki ödev neredeyse aynı | Ödev geç | Ödev eksik
+? Sonuç? | Pazartesiye kadar yeniden yazacak | Sıfır not | Okuldan atılma
+! 3
+
+@ B1 | dialogue | Mağazada yanlış suçlama | Ne oluyor? | en-US | normal | none
+A: Excuse me, sir. Could you open your bag, please? The alarm went off.
+B(en-IN): I haven't taken anything. I bought this shirt next door.
+A: Do you have the receipt?
+B(en-IN): Here. And look, the other shop forgot to remove the security tag.
+A: I'm very sorry for the inconvenience.
+? Alarm neden çaldı? | Diğer dükkân güvenlik etiketini çıkarmamış | Hırsızlık | Arıza
+? B nasıl kanıtlıyor? | Fiş göstererek | Kamerayla | Tanıkla
+! 3
+
+@ B1 | dialogue | Paylaşılan arabayla | Neden tartışıyorlar? | en-GB | normal | none
+A: You brought the car back with an empty tank again.
+B: Sorry, I was in a rush this morning.
+A: That's the third time. I nearly missed my train because I had to stop for petrol.
+B: You're right. From now on, whoever uses it fills it up. I'll pay for this week's petrol.
+? Sorun ne? | Depo boş getirilmiş | Araba kirli | Araba geç gelmiş
+? Yeni kural? | Kullanan doldurur | Sırayla doldurmak | Ortak para
+! 4
+
+@ B1 | dialogue | Uçak gecikmesi tazminatı | Ne isteniyor? | en-AU | normal | none
+A: Our flight was delayed by five hours. I'd like to claim compensation.
+B: I'm sorry. The delay was because of bad weather, so compensation doesn't apply.
+A: But the other flights left on time.
+B: Let me check again. You're right, the weather wasn't the reason. It was a technical problem. I'll start your claim now.
+? Gecikme? | Beş saat | Üç saat | Bir saat
+? Gerçek neden? | Teknik sorun | Hava | Grev
+! 4
+
+@ B1 | dialogue | Kayıp kira depozitosu | Ev sahibi neden kesiyor? | en-IN | normal | none
+A: You've kept three hundred from my deposit. Why?
+B(en-GB): The carpet in the bedroom has a big stain.
+A: That stain was there when I moved in. It's in the photos I sent you on the first day.
+B(en-GB): Let me find those photos. If you're right, I'll return the full amount.
+? Ne kadar kesilmiş? | 300 | 30 | 3.000
+? A'nın kanıtı? | İlk gün gönderdiği fotoğraflar | Tanık | Sözleşme
+! 3
+
+@ B1 | dialogue | Toplantıda unutulan isim | Ne oldu? | en-US | normal | office
+A: In the meeting, you thanked everyone for the project except me.
+B: Oh no. I didn't mean to. You did most of the research!
+A: That's why I was upset.
+B: I'm really sorry. I'll email the team now and make it clear how much you contributed.
+? Neden üzgün? | Teşekkürde adı geçmemiş | Toplantıya çağrılmamış | Proje iptal
+? B ne yapacak? | Ekibe e-posta atacak | Toplantı yapacak | Hiçbir şey
+! 4
+
+@ B1 | dialogue | Parkta top | Ne isteniyor? | en-GB | normal | street
+A: Excuse me, your kids' football keeps hitting our picnic.
+B(en-AU): Oh, sorry about that! Boys, come here.
+A: It's fine, it's just that it knocked over our drinks.
+B(en-AU): Let me buy you some new ones. Boys, play over by the trees, please.
+? Sorun ne? | Top piknik yerine geliyor | Gürültü | Köpek
+? B'nin teklifi? | Yeni içecek almak | Özür mektubu | Gitmek
+! 3
+
+@ B1 | dialogue | Arkadaşa sır | Ne olmuş? | en-US | normal | none
+A: I told you about my new job in secret, and now everyone knows.
+B: I only told Emma. I didn't think she'd tell anyone.
+A: That's how secrets get out. One person at a time.
+B: You're right. I'm sorry. It won't happen again.
+? Sır ne? | Yeni işi | Ayrılık | Hamilelik
+? B kime söylemiş? | Emma'ya | Herkese | Patrona
+! 3
+
+@ B2 | dialogue | Ofiste sıcaklık savaşı | Nasıl uzlaşıyorlar? | en-GB | normal | office
+A: Someone keeps turning the air conditioning down to eighteen degrees. I'm wearing a coat at my desk.
+B(en-US): That's me, sorry. I sit by the window, and the sun makes my side really hot.
+A: So we're freezing one half of the office to cool the other.
+B(en-US): Fair. What if I move to the empty desk by the door, and we keep it at twenty-two?
+? Klima kaç dereceye ayarlanıyor? | 18 | 22 | 20
+? Uzlaşma? | B yer değiştiriyor, 22 derece | Klima kapalı | Vantilatör
+! 4
+
+@ B2 | dialogue | Düğün masrafı tartışması | Ne konuda anlaşamıyorlar? | en-AU | fast | none
+A: My mum wants to invite a hundred and fifty people. We said eighty.
+B: Your mum's paying for half of it, though.
+A: That doesn't mean she gets to invite her hairdresser.
+B: Maybe we give each family thirty invitations, and they choose. That way it's fair, and the total stays at a hundred and twenty.
+? İlk plan kaç kişi? | 80 | 150 | 120
+? Öneri? | Her aileye 30 davetiye | Anneye 70 | Hiç davetli yok
+! 4
+
+@ B2 | voicemail | Müşterinin sert mesajı | Müşteri ne istiyor? | en-US | fast | none
+A: This is Gary Lawson. I've emailed three times about the faulty boiler you installed, and nobody's replied.
+A: My family has had no hot water for six days. This is completely unacceptable.
+A: If someone isn't here by tomorrow morning, I'll be cancelling my payment and leaving a review that won't make you happy.
+? Sorun ne? | Kombi arızalı, 6 gündür sıcak su yok | Fatura hatalı | Geç geldiler
+? Tehdidi? | Ödemeyi iptal ve kötü yorum | Mahkeme | Polis
+! 2
+
+@ B2 | dialogue | Kardeşler arası miras | Ne tartışılıyor? | en-IN | normal | none
+A: Mum's house should be sold and the money split equally. That's what she would have wanted.
+B(en-GB): I lived with her for the last five years and looked after her. Doesn't that count for anything?
+A: Of course it does. I'm grateful. But it doesn't change the will.
+B(en-GB): I'm not asking to change the will. I'm asking for six months before we sell, so I can find somewhere to live.
+? A ne istiyor? | Evi satıp parayı eşit bölmek | Evde yaşamak | Vasiyeti değiştirmek
+? B'nin asıl isteği? | Satıştan önce altı ay | Daha çok pay | Evi almak
+! 4
+
+@ B2 | dialogue | Proje başarısızlığı | Kim sorumlu? | en-US | fast | office
+A: The client's furious. The launch failed because the payment system crashed.
+B: I told everyone three weeks ago we needed more time for testing.
+A: You did. And I pushed for the deadline. That's on me.
+B: I'm not trying to blame anyone. I just want us to agree on a proper testing period next time.
+? Sorun ne? | Ödeme sistemi çöktü | Tasarım kötü | Müşteri iptal etti
+? A neyi kabul ediyor? | Teslim tarihi için baskı yaptığını | Hiçbir şey | B'nin hatasını
+! 3
+
+@ B2 | dialogue | Taksi ücreti itirazı | Ne tartışılıyor? | en-AU | normal | street
+A: The meter says sixty-five dollars. Last time this trip cost forty.
+B(en-IN): There was traffic on the bridge, so I took the long way.
+A: You didn't ask me. I'd have been happy to sit in traffic.
+B(en-IN): Okay, okay. Give me forty-five, and we're done.
+? Taksimetre? | 65 dolar | 40 dolar | 45 dolar
+? Anlaşma? | 45 dolar | 40 dolar | 65 dolar
+! 3
+
+@ B2 | dialogue | Kötü yorum | İşletme sahibi ne yapıyor? | en-GB | normal | none
+A: You left a one-star review saying our staff were rude. I'd like to understand what happened.
+B: The waiter rolled his eyes when I asked for the gluten-free menu.
+A: That's not acceptable, and I'm sorry. I've spoken to him. We take allergies seriously.
+B: I appreciate you calling. I might update the review if you're genuinely changing things.
+? Yorum kaç yıldız? | Bir | İki | Üç
+? Garson ne yapmış? | Göz devirmiş | Bağırmış | Yanlış yemek getirmiş
+! 3
+
+@ B2 | dialogue | Ortak işte anlaşmazlık | Ortaklar neyi tartışıyor? | en-US | normal | office
+A: I've been working sixty hours a week for six months, and you're barely here.
+B(en-AU): I'm doing the sales calls from home. You don't see that work.
+A: Then let's make it visible. A shared calendar, and weekly numbers.
+B(en-AU): Fine, but it goes both ways. I'd like to see where your hours go too.
+? A'nın şikâyeti? | Ortak az çalışıyor | Maaş | Müşteri
+? Öneri? | Ortak takvim ve haftalık rakamlar | Ortaklığı bitirmek | Yeni çalışan
+! 3
+
+@ B2 | dialogue | Okulda not itirazı | Veli ne istiyor? | en-GB | normal | none
+A: My daughter got a C on her history project. She worked on it for weeks.
+B: I understand. The research was excellent, but she didn't answer the question that was set.
+A: Was that explained clearly to the class?
+B: It was in the brief. But I'm happy to sit down with her and show her where the marks were lost.
+? Not ne? | C | B | D
+? Not neden düşük? | Sorulan soruyu cevaplamamış | Geç teslim | Kopya
+! 2
+
+@ B2 | phone-menu | Şikâyet hattı | Resmi şikâyet için? | en-GB | normal | none
+A: You've reached the complaints line for Metro Water.
+A: If you're calling about a leak or no water supply, please hang up and call our emergency line on the back of your bill.
+A: To make a formal complaint, press one. We'll respond within ten working days.
+A: If you're unhappy with our response to a complaint, you can contact the independent water ombudsman.
+? Resmi şikâyete cevap süresi? | 10 iş günü | 10 gün | 1 ay
+? Su yoksa ne yapmalı? | Acil hattı aramak | 1'e basmak | Beklemek
+! 3
+
+@ B2 | dialogue | Arkadaşın ödünç arabası | Kim ödeyecek? | en-AU | normal | none
+A: I got a speeding ticket in the post. It was when you borrowed my car in March.
+B: Oh no. Are you sure it was me?
+A: The twelfth of March, ten a.m. You were driving to your sister's.
+B: You're right. I'll pay it, obviously, and I'll call them so the points go on my licence, not yours.
+? Ne gelmiş? | Hız cezası | Park cezası | Kaza raporu
+? B ne yapacak? | Cezayı ödeyip puanları üstlenecek | Ödemeyecek | Yarısını
+! 4
+
+@ B2 | dialogue | Gürültülü düğün | Ne müzakere ediliyor? | en-IN | normal | none
+A: The music from your garden party was still going at one a.m. We have young children.
+B(en-US): I'm sorry. It was our wedding reception. We thought it would finish by midnight.
+A: Congratulations. But a note through the door beforehand would have helped.
+B(en-US): You're absolutely right. We should have warned everyone. Can we drop round some cake tomorrow?
+? Müzik ne zamana kadar? | Gece 1 | Gece 12 | Gece 2
+? A'nın beklentisi? | Önceden not bırakılması | Partinin iptali | Para
+! 3
+
+@ B2 | dialogue | İş yerinde ayrımcılık | Çalışan ne fark etmiş? | en-GB | normal | office
+A: I've noticed I'm never asked to present to clients, even though I wrote most of the proposals.
+B: Maybe it's just coincidence.
+A: It's been eight months. Every time, it's Mark or James.
+B: Then raise it formally, with examples. Dates, proposals, who presented. Facts are hard to argue with.
+? Ne fark etmiş? | Hiç sunum yapması istenmiyor | Maaşı düşük | Toplantıya çağrılmıyor
+? Öneri? | Örneklerle resmi olarak dile getirmek | İstifa | Görmezden gelmek
+! 4
+
+@ B2 | dialogue | Eski arkadaşa kırgınlık | Ne çözülüyor? | en-US | slow | cafe
+A: I need to say something. When my dad was ill, you didn't call once.
+B: I know. I didn't know what to say, so I said nothing. It was cowardly.
+A: It really hurt.
+B: I'm sorry. I've thought about it a lot. I'd like to be better at this, if you'll let me.
+? Ne kırmış? | Babası hastayken hiç aramaması | Düğüne gelmemesi | Borç
+? B'nin tutumu? | Hatasını kabul ediyor | Savunuyor | Umursamıyor
+! 2
+
+@ B2 | announcement | Grev duyurusu | Ne değişiyor? | en-US | normal | station
+A: Due to industrial action by station staff, there will be no service on the Green Line on Monday and Tuesday.
+A: Replacement buses will run every fifteen minutes from outside each station.
+A: Journeys may take up to twice as long. Please plan ahead and consider working from home if possible.
+? Hangi hat etkileniyor? | Yeşil hat | Mavi hat | Kırmızı hat
+? Otobüs sıklığı? | 15 dakikada bir | 5 dakikada bir | 30 dakikada bir
+! 2
+
+@ B2 | dialogue | Uzun süreli misafir | Nasıl dile getiriyor? | en-AU | normal | none
+A: Your brother's been sleeping on our sofa for five weeks now. He said one week.
+B: I know. He's still looking for a job.
+A: I want to help him, but I need the living room back. Could we agree on a date?
+B: That's reasonable. I'll talk to him tonight. End of the month?
+? Ne kadar kalacaktı? | Bir hafta | Beş hafta | Bir ay
+? Öneri? | Ay sonuna kadar | Hemen gitmesi | Kira ödemesi
+! 3
+
+@ B2 | dialogue | Hatalı muayene | Hasta ne şikâyet ediyor? | en-GB | slow | none
+A: I came in last month with stomach pain, and I was told it was stress. It turned out to be my appendix.
+B: I'm very sorry. That must have been frightening.
+A: I could have been seriously ill. I want to know why the doctor didn't do any tests.
+B: You have every right to ask. I'll arrange a meeting with the doctor and the practice manager, and you can make a formal complaint as well.
+? Teşhis neydi? | Stres | Apandisit | Mide virüsü
+? Gerçek sorun? | Apandisit | Stres | Ülser
+! 3
+
+@ B2 | dialogue | Ödeme alamayan serbest çalışan | Ne yapılıyor? | en-IN | fast | none
+A: I sent my invoice sixty days ago. Your terms say thirty days.
+B(en-US): I'm sorry, our finance team has been really slow this quarter.
+A: I understand, but I have bills to pay too. My contract allows me to charge interest on late payments.
+B(en-US): Let me speak to finance today. I'll make sure it's paid by Friday.
+? Fatura kaç gün önce? | 60 | 30 | 16
+? A neyi hatırlatıyor? | Gecikme faizi hakkı | Mahkeme | Sözleşme iptali
+! 3
+
+@ B2 | overheard | Toplantı sonrası iki çalışan | Ne ima ediliyor? | en-GB | normal | office
+A: Did you notice he said "we" every time things went well, and "the team" every time things went wrong?
+B: I did. Very subtle.
+A: Not that subtle. Everyone in the room noticed.
+B: Well, maybe someone should point it out to him. Kindly.
+? Yönetici ne yapıyor? | Başarıyı sahipleniyor, hatayı ekibe atıyor | Herkesi övüyor | Sessiz kalıyor
+? B'nin önerisi? | Ona nazikçe söylemek | Şikâyet etmek | Görmezden gelmek
+! 1
+
+@ B2 | dialogue | Gerçek dışı vaatler | Satıcı ne söz vermişti? | en-US | normal | none
+A: When I bought this phone plan, your colleague said I'd pay twenty dollars a month. My bill is thirty-five.
+B: The twenty-dollar price was for the first three months only.
+A: Nobody told me that. I specifically asked about the total.
+B: I'll listen to the recording of your call. If you weren't told, I'll honour the twenty dollars for the whole contract.
+? Söz verilen fiyat? | 20 dolar | 35 dolar | 30 dolar
+? B ne yapacak? | Görüşme kaydını dinleyecek | Hiçbir şey | İptal
+! 4
+
+@ C1 | dialogue | Yöneticiyle zor konuşma | Çalışan nasıl itiraz ediyor? | en-GB | normal | office
+A: I'd like to talk about the decision to move me off the Henley project. I wasn't consulted, and I found out from a calendar invite.
+B: I understand it felt abrupt. The client asked for someone with more construction experience.
+A: I can accept that reasoning. What I'm struggling with is the way it was handled. A five-minute conversation would have made all the difference.
+B: That's fair, and I should have done that. I'll make sure that, in future, you hear about changes affecting you from me directly.
+? Çalışanın asıl itirazı? | Kararın iletilme biçimi | Kararın kendisi | Maaş
+? Projeden alınma nedeni? | Müşteri inşaat deneyimi istedi | Performans | Bütçe
+? Yöneticinin tutumu? | Hatayı kabul edip söz veriyor | Savunmacı | Kayıtsız
+! 3
+
+@ C1 | discussion | Online tartışma kültürü | Konuşmacılar neyi gözlemliyor? | en-US | fast | none
+A: Online, nobody argues to persuade anymore. They argue to perform for their own side.
+B(en-IN): Which is why nobody ever changes their mind in the comments.
+A: Exactly. In person, you see the other person's face. Online, you're arguing with a caricature.
+B(en-IN): Though I'd say some of the best conversations I've had were with strangers online, in small forums, where there's no audience.
+? A'ya göre online tartışmanın amacı? | Kendi tarafına gösteri yapmak | İkna etmek | Öğrenmek
+? B'nin istisnası? | Seyircisiz küçük forumlar | Sosyal medya | Video yorumları
+! 2
+
+@ C1 | dialogue | Arabuluculuk | Arabulucu nasıl ilerliyor? | en-AU | slow | none
+A: Before we talk about solutions, I'd like each of you to describe what the other person needs, not what they did wrong.
+B: Okay. Sarah needs to feel her ideas are taken seriously, not dismissed in front of clients.
+C(en-GB): And Tom needs to know I'll stick to deadlines, because his work depends on mine.
+A: Good. Notice that neither of those needs is unreasonable. So what would meeting both of them look like?
+? Arabulucunun ilk isteği? | Karşı tarafın ihtiyacını anlatmak | Hataları sıralamak | Özür dilemek
+? Tom'un ihtiyacı? | Teslim tarihlerine uyulması | Fikirlerinin ciddiye alınması | Terfi
+? Arabulucunun vurgusu? | İki ihtiyaç da makul | Biri haklı | Çözüm yok
+! 2
+
+@ C1 | discussion | Özür dilemenin dili | Gerçek özür ne içerir? | en-GB | normal | none
+A: "I'm sorry if you were offended" isn't an apology. It's a complaint about the other person's sensitivity.
+B: So what makes a real one?
+A: Naming what you did, acknowledging the effect it had, and saying what you'll do differently. No "but".
+B: The "no but" is the hardest part. People can't resist explaining themselves.
+A: Explanations have their place. Just not in the same breath.
+? A'ya göre "if you were offended" nedir? | Karşı tarafın hassasiyetine şikâyet | Gerçek özür | Nezaket
+? Gerçek özrün parçası değil? | "Ama" ile açıklama | Ne yapıldığını söylemek | Ne değişeceğini söylemek
+! 3
+
+@ C1 | meeting | Komşu inşaat anlaşmazlığı | Hangi çözüm öneriliyor? | en-US | normal | none
+A: Your extension will block most of the afternoon sun from our garden. We're not trying to stop it, but we'd like it reconsidered.
+B(en-AU): We've got planning permission. Everything's legal.
+A: I don't doubt that. But legal and neighbourly aren't always the same thing.
+B(en-AU): What would you suggest?
+A: If the roof sloped away from our side, instead of the flat design, we'd lose far less light. We'd even contribute towards the architect's fees for the change.
+? A'nın endişesi? | Öğleden sonra güneşinin kesilmesi | Gürültü | Manzara
+? A'nın ayrımı? | Yasal ile komşuca olan farklı | Kurallar yanlış | İzin yok
+? Teklif? | Eğimli çatı ve mimar ücretine katkı | Projeyi durdurmak | Dava
+! 5
+
+@ C1 | dialogue | Ebeveyn ve genç | Nasıl uzlaşıyorlar? | en-IN | normal | none
+A: You said you'd be home by eleven. It was two in the morning. I was about to call the police.
+B: My phone died. I couldn't let you know.
+A: Your friends all have phones.
+B: Okay, I should have borrowed one. I'm sorry. But eleven is earlier than everyone else's curfew.
+A: Then let's renegotiate it. Twelve, on one condition: if plans change, I hear about it, whatever it takes.
+? Ne zaman gelmiş? | Gece 2 | Gece 11 | Gece 12
+? Yeni kural? | Saat 12, plan değişirse haber vermek | Saat 11 | Dışarı çıkmak yasak
+! 5
+
+@ C1 | discussion | Çatışmadan kaçınmak | Konuşmacılar neyi tartışıyor? | en-AU | normal | office
+A: Our team never argues. Everyone thinks that's a sign we work well together.
+B(en-US): It can be. Or it can mean people have stopped bothering to disagree.
+A: How would you tell the difference?
+B(en-US): Look at the quality of decisions. If mistakes keep getting through that someone must have seen coming, silence isn't harmony. It's resignation.
+? A'nın ekibi? | Hiç tartışmıyor | Sürekli tartışıyor | Bölünmüş
+? B'ye göre ayrımı nasıl anlarsın? | Kararların kalitesine bakarak | Anketle | Toplantı sayısıyla
+! 4
+
+@ C1 | dialogue | Telif hakkı ihlali | Fotoğrafçı ne talep ediyor? | en-GB | fast | none
+A: You've used one of my photographs on your restaurant's website without permission or credit.
+B(en-IN): I'm sorry. Our web designer found it online. We assumed it was free to use.
+A: It's my work, and I license it professionally. I'm not looking for a fight, but I do expect it to be paid for.
+B(en-IN): That's entirely reasonable. Could you send me your standard fee? We'd like to keep using it, properly this time.
+? Sorun ne? | Fotoğraf izinsiz kullanılmış | Kötü yorum | Fatura
+? Restoranın savunması? | Tasarımcı ücretsiz sanmış | Hiç kullanmadılar | İzin almışlardı
+? Sonuç? | Ücret ödeyip kullanmaya devam | Fotoğrafı kaldırmak | Dava
+! 3
+
+@ C1 | story | Yanlış anlaşılan e-posta | Anlatıcı ne öğrendi? | en-US | normal | office
+A: Early in my career, I wrote a short email to a senior colleague: "Fine. Do it your way."
+A: I meant it genuinely. I'd thought about it and agreed with her.
+A: She read it as sarcastic, and didn't speak to me for a week. Finally, I asked her what was wrong.
+A: Since then, I never send anything important without reading it once in the angriest voice I can imagine.
+? E-posta ne diyordu? | "Peki. Senin bildiğin gibi yap." | Teşekkür | Şikâyet
+? Meslektaşı nasıl okudu? | Alaycı | Samimi | Komik
+? Anlatıcının yöntemi? | En kızgın sesle bir kez okumak | Hiç e-posta yazmamak | Emoji kullanmak
+! 4
+
+@ C1 | discussion | İş yerinde dedikodu | Görüşler nasıl ayrılıyor? | en-AU | normal | office
+A: I think office gossip is mostly harmless. It's how people bond.
+B(en-GB): Some of it, sure. But it's also how reputations get destroyed without the person ever knowing why.
+A: That's a fair distinction. Talking about a colleague's holiday isn't the same as speculating about their marriage.
+B(en-GB): My test is simple: would I say it if they were standing here? If not, I probably shouldn't say it at all.
+? A'nın görüşü? | Dedikodu çoğunlukla zararsız | Dedikodu yasaklanmalı | Dedikodu tehlikeli
+? B'nin testi? | Kişi buradaymış gibi söyleyebilir miyim | Doğru mu | Komik mi
+! 4
+
+@ C1 | dialogue | Hasta yakınının öfkesi | Hemşire nasıl karşılıyor? | en-IN | slow | none
+A: My father's been waiting on this trolley for nine hours. Nine hours! Does anyone here actually care?
+B(en-GB): I can hear how worried you are, and nine hours is far too long. I'm not going to pretend otherwise.
+A: Then do something!
+B(en-GB): Here's what I can do: I'll check his pain relief right now, and I'll find out exactly where he is on the list for a bed. I'll come back to you within thirty minutes, whatever the answer.
+? Ne kadar bekliyorlar? | Dokuz saat | Beş saat | On iki saat
+? Hemşirenin yaklaşımı? | Öfkeyi kabul edip somut söz vermek | Güvenliği çağırmak | Bekletmek
+? Ne zaman dönecek? | 30 dakika içinde | 1 saat içinde | Yarın
+! 2
+
+@ C1 | discussion | Kültürlerde çatışma | Ne karşılaştırılıyor? | en-US | normal | none
+A: In some cultures, open disagreement in a meeting shows engagement. In others, it's a serious loss of face.
+B(en-AU): Which makes international teams a minefield.
+A: It does, unless you make the rules explicit. One team I worked with agreed that disagreement would happen in writing, before meetings. It removed the personal sting.
+B(en-AU): Clever. It respects both styles without forcing anyone to change who they are.
+? Bazı kültürlerde açık itiraz? | Yüz kaybı | Normal | Zorunlu
+? Ekibin çözümü? | İtirazlar toplantıdan önce yazılı | Hiç itiraz yok | Lider karar verir
+! 3
+
+@ C1 | voicemail | Barışma mesajı | Mesajın tonu ne? | en-GB | slow | none
+A: Hi, it's Ellen. I've been thinking about our argument at Christmas, and I've realised I was defending a point I didn't even believe in, just because I didn't want to lose.
+A: That's not fair on you, and it's not who I want to be with my own sister.
+A: I'm not expecting you to call back straight away. But I miss you, and I'd like to start again whenever you're ready.
+? Ellen neyi fark etmiş? | İnanmadığı bir şeyi kazanmak için savunduğunu | Haklı olduğunu | Kız kardeşinin haksızlığını
+? Mesajın tonu? | Özeleştirel ve sıcak | Kızgın | Mesafeli
+! 2
+
+@ C1 | discussion | Haklı olmak mı, mutlu olmak mı? | Hangi ikilem tartışılıyor? | en-IN | normal | none
+A: My grandmother used to say: "Do you want to be right, or do you want to be married?"
+B(en-US): I've always found that slightly troubling. It implies one person always gives in.
+A: I read it differently. It's about choosing which battles actually matter.
+B(en-US): That's fair. Though the person who chooses peace every time often ends up resentful years later.
+A: Which is why it has to go both ways.
+? Büyükannenin sözü neyi vurgular? | Hangi kavganın önemli olduğunu seçmek | Hep haklı olmak | Boşanmak
+? B'nin endişesi? | Hep boyun eğen yıllar sonra kırgın olur | Evlilik zordur | Kavga iyidir
+! 5
