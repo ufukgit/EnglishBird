@@ -1,0 +1,843 @@
+# Dinleme metinleri — 10: home (genişletme)
+# @ CEFR | biçim | başlık | ne yakalanacak | aksan | hız | ortam
+
+## home
+@ A1 | dialogue | Anahtarı unuttum | Anahtar nerede? | en-GB | slow | none
+A: I can't find my keys!
+B: Are they in your bag?
+A: No. Not in my coat either.
+B: Look, they're on the kitchen table.
+? Anahtar nerede? | Mutfak masasında | Çantada | Montta
+! 1
+
+@ A1 | dialogue | Odayı temizlemek | Kim ne yapıyor? | en-US | slow | none
+A: Can you help me clean the living room?
+B(en-IN): Sure. What do I do?
+A: You can vacuum the floor. I'll clean the windows.
+B(en-IN): Okay. Where's the vacuum cleaner?
+A: In the cupboard under the stairs.
+? B ne yapacak? | Yerleri süpürecek | Camları silecek | Bulaşık yıkayacak
+? Süpürge nerede? | Merdiven altındaki dolapta | Mutfakta | Banyoda
+! 3
+
+@ A1 | dialogue | Işık bozuk | Ne bozuk? | en-AU | slow | none
+A: The light in the bathroom doesn't work.
+B: Maybe it's the bulb.
+A: Do we have a new one?
+B: Yes, in the kitchen drawer.
+? Hangi odada? | Banyo | Mutfak | Yatak odası
+? Yeni ampul nerede? | Mutfak çekmecesinde | Garajda | Yok
+! 1
+
+@ A1 | dialogue | Kaç oda var | Ev nasıl? | en-IN | slow | none
+A: How many bedrooms does your flat have?
+B: Two bedrooms and one bathroom.
+A: Is there a garden?
+B: No, but there's a small balcony.
+? Kaç yatak odası? | İki | Bir | Üç
+? Bahçe var mı? | Hayır, küçük balkon var | Evet | Büyük bahçe
+! 2
+
+@ A1 | dialogue | Kapı zili | Kim geldi? | en-GB | slow | none
+A: Someone's at the door.
+B: Who is it?
+A: It's the postman. He has a parcel for you.
+B: Oh, great! It's my new shoes.
+? Kim geldi? | Postacı | Komşu | Arkadaş
+? Pakette ne var? | Yeni ayakkabılar | Kitap | Telefon
+! 3
+
+@ A1 | dialogue | Soğuk ev | Ne yapmalı? | en-US | slow | none
+A: It's very cold in here.
+B: Yes. The heating is off.
+A: Can you turn it on, please?
+B: Sure. And here's a blanket.
+? Neden soğuk? | Kalorifer kapalı | Pencere açık | Kar yağıyor
+! 3
+
+@ A1 | dialogue | Bitki sulamak | Ne sıklıkla? | en-AU | slow | none
+A: I'm going on holiday next week. Can you water my plants?
+B: Of course. How often?
+A: Every two days, please.
+B: No problem.
+? Ne sıklıkla sulanmalı? | İki günde bir | Her gün | Haftada bir
+! 1
+
+@ A1 | dialogue | Yeni kanepe | Kanepe ne renk? | en-GB | slow | none
+A: Do you like the new sofa?
+B: Yes! It's very nice. Is it grey or blue?
+A: It's dark blue.
+B: It's very comfortable.
+? Kanepe ne renk? | Koyu mavi | Gri | Yeşil
+! 3
+
+@ A1 | dialogue | Kedi | Kedi nerede? | en-IN | slow | none
+A: Where's the cat?
+B(en-AU): She's under the bed.
+A: Why?
+B(en-AU): She doesn't like the noise from the street.
+? Kedi nerede? | Yatağın altında | Kanepede | Bahçede
+? Neden orada? | Sokaktaki gürültüden hoşlanmıyor | Uyuyor | Aç
+! 2
+
+@ A1 | dialogue | Çamaşır | Çamaşırlar nerede? | en-US | slow | none
+A: Are my clothes dry?
+B: Yes. They're on the chair in your room.
+A: Thank you!
+? Kıyafetler nerede? | Odasındaki sandalyede | Makinede | Balkonda
+! 2
+
+@ A1 | announcement | Asansör bozuk | Ne kullanılmalı? | en-GB | slow | none
+A: Notice to all residents.
+A: The lift is not working today.
+A: Please use the stairs. Sorry for the problem.
+? Ne bozuk? | Asansör | Kapı | Işıklar
+? Ne kullanılmalı? | Merdiven | Arka kapı | Yan bina
+! 2
+
+@ A1 | dialogue | Akşam ne yapalım | Ne izleyecekler? | en-AU | slow | none
+A: What do you want to do tonight?
+B: Let's stay at home and watch a film.
+A: Okay. A comedy?
+B: Yes, and let's make popcorn.
+? Ne yapacaklar? | Evde film izleyecekler | Sinemaya gidecekler | Dışarıda yemek
+? Ne tür film? | Komedi | Korku | Aksiyon
+! 2
+
+@ A2 | dialogue | Ev arkadaşı arayışı | Oda ne kadar? | en-GB | normal | none
+A: Hi, I'm calling about the room for rent.
+B: Yes, it's still available. It's five hundred and fifty pounds a month, bills included.
+A: When can I see it?
+B: How about tomorrow evening at six?
+A: That's perfect.
+? Kira ne kadar? | 550 sterlin | 500 sterlin | 515 sterlin
+? Faturalar dahil mi? | Evet | Hayır | Sadece elektrik
+! 2
+
+@ A2 | dialogue | Bulaşık makinesi | Makine nasıl çalışıyor? | en-US | normal | none
+A: How do I use the dishwasher?
+B: Put the tablet in this little box and close it.
+A: Which button?
+B: The one that says "eco". It takes about two hours.
+? Hangi düğme? | Eco | Hızlı | Yoğun
+? Ne kadar sürüyor? | Yaklaşık iki saat | Yarım saat | Bir saat
+! 3
+
+@ A2 | voicemail | Ev sahibinden ziyaret | Ev sahibi ne zaman gelecek? | en-AU | normal | none
+A: Hi, it's Greg, your landlord.
+A: I'd like to come round on Thursday at four to check the smoke alarms.
+A: It'll only take ten minutes.
+A: If that time isn't good, send me a message.
+? Ne zaman gelecek? | Perşembe 4'te | Salı 4'te | Perşembe 2'de
+? Neyi kontrol edecek? | Duman alarmlarını | Isıtmayı | Pencereleri
+! 2
+
+@ A2 | dialogue | Taşınma günü | Kutular nereye? | en-IN | normal | none
+A: Where do you want this box?
+B: What does it say on it?
+A: "Kitchen. Fragile."
+B: Put it on the kitchen floor, please. Don't open it yet. It has all the glasses.
+? Kutuda ne var? | Bardaklar | Kitaplar | Kıyafetler
+? Nereye konacak? | Mutfak zeminine | Masaya | Salona
+! 4
+
+@ A2 | dialogue | Komşudan şeker | Ne istiyor? | en-GB | normal | none
+A: Hi, sorry to bother you. Could I borrow some sugar?
+B: Of course. How much do you need?
+A: Just one cup. I'm making a cake and I've run out.
+B: Here you go. Bring me a piece when it's ready!
+? Ne istiyor? | Şeker | Un | Yumurta
+? Komşunun isteği? | Bir dilim kek | Para | Bir şey yok
+! 3
+
+@ A2 | dialogue | İnternet kesik | Ne yapmalı? | en-US | normal | none
+A: The internet isn't working again.
+B: Did you try turning the router off and on?
+A: Yes, twice.
+B: Then let's call the company. The number's on the back of the router.
+? Ne denendi? | Modemi kapatıp açmak | Kabloyu değiştirmek | Hiçbir şey
+? Numara nerede? | Modemin arkasında | Faturada | İnternette
+! 2
+
+@ A2 | dialogue | Mobilya yerleştirme | Masa nereye? | en-AU | normal | none
+A: Where shall we put the desk?
+B: Next to the window. You'll get more light.
+A: But the radiator's there.
+B: Then let's put it by the wall, and move the lamp next to it.
+? Neden pencere kenarı olmuyor? | Orada kalorifer var | Çok soğuk | Yer yok
+? Masa nereye? | Duvar kenarına | Kapının yanına | Ortaya
+! 4
+
+@ A2 | announcement | Su kesintisi | Su ne zaman kesik? | en-GB | normal | none
+A: Dear residents, there will be no water in the building on Tuesday from nine am to one pm.
+A: Workers are repairing a pipe in the basement.
+A: Please keep some water ready for drinking and cooking.
+? Su ne zaman kesik? | Salı 9–13 arası | Pazartesi tüm gün | Salı 13'ten sonra
+? Neden? | Bodrumda boru tamiri | Temizlik | Kontrol
+! 2
+
+@ A2 | dialogue | Çamaşır makinesi sırası | Ne zaman kullanılabilir? | en-IN | normal | none
+A: Is anyone using the washing machine?
+B(en-GB): Yes, I just put my clothes in. It'll finish at half past seven.
+A: Okay, I'll do mine after that.
+B(en-GB): Don't forget to clean the filter. It was full last time.
+? Makine ne zaman bitecek? | 19:30 | 19:00 | 20:30
+? Ne hatırlatıyor? | Filtreyi temizlemeyi | Deterjan almayı | Kapıyı kapatmayı
+! 2
+
+@ A2 | dialogue | Bahçede barbekü | Ne zaman, kaç kişi? | en-AU | normal | none
+A: We're having a barbecue on Saturday. Do you want to come?
+B: I'd love to! What time?
+A: From three. About fifteen people.
+B: Can I bring anything?
+A: Maybe some salad.
+? Barbekü saat kaçta? | 3'ten itibaren | 5'te | Öğlen
+? Kaç kişi? | Yaklaşık 15 | 50 | 5
+! 3
+
+@ A2 | dialogue | Kira ödemesi | Kira ne zaman ödenmeli? | en-US | normal | none
+A: When do I pay the rent?
+B: On the first of every month, by bank transfer.
+A: Is it okay if it's a few days late?
+B: Please don't. There's a fifty-dollar late fee after the fifth.
+? Kira ne zaman? | Her ayın birinde | Her ayın beşinde | Ay sonunda
+? Gecikme cezası? | 50 dolar | 15 dolar | 5 dolar
+! 2
+
+@ A2 | dialogue | Sıcak su yok | Sorun ne? | en-GB | normal | none
+A: There's no hot water in the shower.
+B: Did you switch on the boiler? It's on a timer.
+A: A timer?
+B: Yes, it only comes on from six to eight in the morning and evening. Press this button for an extra hour.
+? Kombi ne zaman çalışıyor? | Sabah ve akşam 6–8 arası | Tüm gün | Sadece gece
+? Ek bir saat için? | Düğmeye basmak | Tamirci çağırmak | Beklemek
+! 2
+
+@ A2 | voicemail | Kargo teslim | Paket nerede bırakıldı? | en-IN | normal | none
+A: Hi, this is your delivery driver. Nobody was home, so I left your parcel with your neighbour.
+A: She lives at number fourteen, across the street.
+A: Have a nice day.
+? Paket nerede? | Komşuda | Kapı önünde | Depoda
+? Komşu kaç numarada? | 14 | 40 | 4
+! 1
+
+@ A2 | dialogue | Sokak kedisi | Ne yapacaklar? | en-AU | normal | street
+A: There's a little cat outside our door every morning.
+B: Is it hungry?
+A: I think so. It's very thin.
+B: Let's give it some food and ask the neighbours if it belongs to someone.
+? Kedi nasıl? | Çok zayıf | Şişman | Yaralı
+? Ne yapacaklar? | Mama verip komşulara soracaklar | Veterinere götürecekler | Hiçbir şey
+! 4
+
+@ A2 | dialogue | Duvar boyamak | Hangi renk? | en-US | normal | none
+A: What color do you want for the bedroom?
+B: Something light. Maybe pale green?
+A: Green? I was thinking white.
+B: White is boring. Let's buy small pots of both and test them on the wall.
+? B hangi rengi istiyor? | Açık yeşil | Beyaz | Mavi
+? Ne yapacaklar? | İki rengi duvarda deneyecekler | Beyaz boyayacaklar | Mağazaya soracaklar
+! 4
+
+@ A2 | dialogue | Çocuğun odası | Oda neden dağınık? | en-GB | normal | none
+A: Your room is such a mess!
+B: I'll clean it later, Mum.
+A: You said that yesterday. Do it now, please, before dinner.
+B: Okay, okay. Can I play after?
+A: Yes, after it's clean.
+? Ne zaman temizlemeli? | Akşam yemeğinden önce | Yarın | Hafta sonu
+? Sonra ne yapabilir? | Oyun oynayabilir | Televizyon izleyebilir | Dışarı çıkabilir
+! 3
+
+@ A2 | dialogue | Ev sigortası | Ne kapsanıyor? | en-IN | normal | office
+A: Does the insurance cover my laptop if it's stolen from the house?
+B: Yes, up to fifteen hundred dollars.
+A: And if I take it to a café?
+B: Then you need the extra "outside the home" option. It's three dollars more a month.
+? Evden çalınırsa limit? | 1.500 dolar | 3.000 dolar | 500 dolar
+? Kafede de geçerli olması için? | Ayda 3 dolar ek | Ücretsiz | Ayrı sigorta
+! 2
+
+@ A2 | dialogue | Yeni ev hediyesi | Ne getirdi? | en-AU | normal | none
+A: Welcome to our new flat! Come in.
+B: Thanks! I brought you a plant. For good luck.
+A: Oh, it's beautiful. Where should we put it?
+B: It likes light, so somewhere near a window.
+? Ne getirdi? | Bitki | Şarap | Çiçek
+? Nereye konmalı? | Pencere yakınına | Banyoya | Karanlık köşeye
+! 2
+
+@ A2 | dialogue | Gürültü ricası | Ne istiyor? | en-US | normal | none
+A: Hi, I live downstairs. I'm sorry, but could you turn the music down a little?
+B: Oh, sorry! I didn't know it was so loud.
+A: It's okay. I just have an early start tomorrow.
+B: No problem. I'll use headphones.
+? Komşu nerede yaşıyor? | Alt katta | Üst katta | Yan dairede
+? B ne yapacak? | Kulaklık kullanacak | Müziği kapatacak | Pencereyi kapatacak
+! 1
+
+@ A2 | dialogue | Çöp ayırma | Hangi kutu? | en-GB | normal | none
+A: Where do I put this bottle?
+B: Glass goes in the green box.
+A: And this paper?
+B: Paper and cardboard in the blue box. Food goes in the small brown one.
+? Cam nereye? | Yeşil kutu | Mavi kutu | Kahverengi kutu
+? Yemek artıkları? | Kahverengi | Mavi | Yeşil
+! 2
+
+@ B1 | dialogue | Kira artışı | Ev sahibi ne söylüyor? | en-GB | normal | none
+A: I've got a letter from the landlord. He wants to put the rent up by a hundred pounds a month.
+B: A hundred? That's nearly fifteen percent.
+A: I know. He says prices in the area have gone up.
+B: Check your contract. Most contracts only allow one increase a year, and he put it up in March.
+? Artış ne kadar? | Ayda 100 sterlin | Yüzde 10 | 50 sterlin
+? B'nin önerisi? | Sözleşmeyi kontrol etmek | Taşınmak | Ödemek
+! 4
+
+@ B1 | voicemail | Tesisatçı gecikmesi | Ne zaman gelecek? | en-US | normal | none
+A: Hi, it's Mike, the plumber. I'm really sorry, but the job I'm on is taking longer than expected.
+A: I won't be with you at two as planned. More like four, four thirty.
+A: If that's a problem, I can come first thing tomorrow instead, around eight.
+A: Just text me and let me know.
+? Yeni tahmini saat? | 4–4:30 | 2 | Yarın 8
+? Neden gecikiyor? | Önceki iş uzadı | Araba bozuldu | Parça yok
+! 2
+
+@ B1 | dialogue | Nem ve küf | Ne yapmalılar? | en-AU | normal | none
+A: There's black mould in the corner of the bedroom again.
+B: It's the condensation. We need to open the windows more, even when it's cold.
+A: And stop drying clothes inside.
+B: I'll ask the landlord about a dehumidifier. It's his responsibility to fix damp.
+? Sorun ne? | Yatak odasında küf | Su kaçağı | Böcek
+? Kimin sorumluluğu? | Ev sahibinin | Kiracının | Komşunun
+! 3
+
+@ B1 | dialogue | Ev değiş tokuşu | Hangi kurallar konuşuluyor? | en-IN | normal | none
+A: So, a few house rules before you stay. Please take your shoes off inside.
+B(en-US): Of course. Anything else?
+A: The cleaner comes on Wednesday morning, so leave the bathroom free. And the cat needs feeding twice a day.
+B(en-US): No problem. I love cats.
+? Ev kuralı? | İçeride ayakkabı çıkarmak | Sigara içmemek | Gece sessiz olmak
+? Temizlikçi ne zaman? | Çarşamba sabahı | Pazartesi | Cuma
+! 3
+
+@ B1 | dialogue | Daire görmek | Kiracı neyi soruyor? | en-GB | normal | none
+A: The flat's lovely, but I noticed there's no washing machine.
+B: There's a launderette across the road, and the landlord is happy for you to install one.
+A: Would he pay for it?
+B: He'd go halves with you, I think. I'll ask him.
+? Ne eksik? | Çamaşır makinesi | Buzdolabı | Fırın
+? Ev sahibi ne yapabilir? | Masrafın yarısını ödeyebilir | Tamamını ödeyecek | Hiçbir şey
+! 4
+
+@ B1 | announcement | Site toplantısı | Ne konuşulacak? | en-US | normal | none
+A: Dear residents, the annual building meeting will take place on Monday the twelfth at seven pm in the lobby.
+A: We'll be discussing the new security cameras and the cost of repainting the hallways.
+A: If you can't attend, you can vote by email before the meeting.
+? Toplantı ne zaman? | 12'si pazartesi 19:00 | 2'si pazartesi | 12'si cuma
+? Gelemeyenler? | E-postayla oy verebilir | Oy veremez | Vekil göndermeli
+! 2
+
+@ B1 | dialogue | Komşu ile otopark | Sorun ne? | en-AU | normal | street
+A: Excuse me, I think you've parked in my space. Number twelve.
+B: Oh, sorry. I thought mine was twelve. Let me check. No, you're right, I'm fourteen.
+A: No worries. It happens.
+B: I'll move it now. Sorry again.
+? Kimin yeri 12? | A'nın | B'nin | Kimsenin
+? B'nin yeri kaç? | 14 | 12 | 4
+! 3
+
+@ B1 | dialogue | Ev arkadaşı ile faturalar | Nasıl bölüşecekler? | en-GB | normal | none
+A: The electricity bill came. It's two hundred and forty pounds for three months.
+B: Okay, so eighty each?
+A: Well, Sam's been away for a month, so maybe he should pay less.
+B: That's fair. Let's say Sam pays sixty, and we split the rest.
+? Fatura ne kadar? | 240 sterlin | 80 sterlin | 200 sterlin
+? Sam ne ödeyecek? | 60 sterlin | 80 sterlin | Hiç
+! 1
+
+@ B1 | dialogue | Alarm çalıyor | Ne oluyor? | en-US | normal | none
+A: The smoke alarm keeps beeping. Is there a fire?
+B: No, it's just one short beep every minute. That means the battery's low.
+A: Can you change it? I can't reach the ceiling.
+B: Sure. Get me the chair and a nine-volt battery from the drawer.
+? Alarm neden ötüyor? | Pil zayıf | Yangın var | Duman var
+? Ne gerekli? | Sandalye ve 9 voltluk pil | Merdiven | Tamirci
+! 2
+
+@ B1 | dialogue | Kayıp kedi | Ne yapacaklar? | en-IN | normal | street
+A: Have you seen a grey cat? She's been missing since yesterday.
+B: No, sorry. Has she got a collar?
+A: Yes, a red one, with my phone number.
+B: I'll keep an eye out. You should put up some posters, and check with the vet on the corner.
+? Kedi ne zamandır kayıp? | Dünden beri | Bir haftadır | Bu sabahtan beri
+? Tasması ne renk? | Kırmızı | Mavi | Siyah
+! 4
+
+@ B1 | dialogue | Tadilat gürültüsü | Komşu ne kadar sürecek diyor? | en-GB | normal | none
+A: Hi, sorry about the drilling. We're redoing the kitchen.
+B: How long will it go on for?
+A: About three weeks. But the builders only work from eight to five, and never at weekends.
+B: Okay. Thanks for telling me.
+? Ne yapılıyor? | Mutfak yenileniyor | Banyo | Çatı
+? Ne zaman çalışmıyorlar? | Hafta sonları | Pazartesileri | Sabahları
+! 3
+
+@ B1 | dialogue | Oda arkadaşının misafiri | Sorun ne? | en-AU | normal | none
+A: Can I ask you something? Your boyfriend's been staying here five nights a week.
+B: Is that a problem?
+A: A bit. He uses the shower in the morning, and he never pays for anything.
+B: You're right. I'll talk to him about chipping in for bills.
+? Erkek arkadaş haftada kaç gece kalıyor? | Beş | İki | Yedi
+? Çözüm? | Faturalara katkı yapması | Taşınması | Gelmemesi
+! 1
+
+@ B1 | instructions | Termostat kullanımı | Isıtma nasıl ayarlanır? | en-US | normal | none
+A: Press the menu button, then use the arrows to choose "schedule".
+A: Set the temperature for the morning, the day, and the evening separately.
+A: I'd recommend nineteen degrees during the day when you're out, and twenty-one in the evening.
+A: The holiday button keeps the house at twelve degrees so the pipes don't freeze.
+? Gündüz önerilen sıcaklık? | 19 | 21 | 12
+? Tatil düğmesi ne yapar? | Evi 12 derecede tutar | Isıtmayı kapatır | 21'e ayarlar
+! 3
+
+@ B1 | dialogue | Emlakçı ile depozito | Depozito ne kadar? | en-GB | normal | office
+A: The deposit is five weeks' rent, so just under two thousand pounds.
+B(en-IN): When do I get it back?
+A: Within ten days of the end of the tenancy, as long as there's no damage.
+B(en-IN): Is it kept somewhere safe?
+A: Yes, it goes into a government-approved deposit scheme. You'll get a certificate.
+? Depozito kaç haftalık kira? | Beş | Dört | Altı
+? Ne zaman geri verilir? | Kira bitiminden 10 gün içinde | Hemen | Bir ay sonra
+! 3
+
+@ B1 | voicemail | Apartman görevlisi | Ne yapılması isteniyor? | en-AU | normal | none
+A: Hi, this is Dave, the building caretaker. We're doing a pest control treatment on Friday morning.
+A: Please make sure the area under your kitchen sink is empty, and keep pets out of the kitchen for four hours after.
+A: You don't need to be home. We'll use the master key.
+? Cuma günü ne var? | Böcek ilaçlama | Boya | Su kesintisi
+? Evcil hayvanlar ne kadar mutfaktan uzak durmalı? | 4 saat | 1 saat | Tüm gün
+! 2
+
+@ B1 | dialogue | Bahçe işleri paylaşımı | Kim ne yapacak? | en-US | normal | none
+A: The grass is getting really long. Whose turn is it?
+B(en-GB): I did it last time. I think it's yours.
+A: Fine. But can you deal with the leaves? There are piles of them by the fence.
+B(en-GB): Deal. I'll do it on Sunday morning.
+? Çimleri kim biçecek? | A | B | Bahçıvan
+? B ne yapacak? | Yaprakları toplayacak | Çit boyayacak | Çiçek ekecek
+! 3
+
+@ B1 | dialogue | Yeni mahalle | Ne öğreniyor? | en-IN | normal | street
+A: We've just moved in. Is there a good supermarket near here?
+B(en-AU): The big one is a ten-minute drive. But there's a little shop on the corner that's open till eleven.
+A: And a park for the kids?
+B(en-AU): Right behind the school. It's got a great playground.
+? Küçük dükkân ne zamana kadar açık? | 23:00 | 21:00 | Gece yarısı
+? Park nerede? | Okulun arkasında | Süpermarketin yanında | İstasyonda
+! 2
+
+@ B1 | dialogue | Kombi tamiri | Teknisyen ne buluyor? | en-GB | normal | none
+A: Your boiler pressure's very low. That's why the radiators aren't getting hot.
+B: Is it broken?
+A: No, you just need to top it up. You turn this valve until the needle's on one point five, like this.
+B: That's it?
+A: That's it. If it keeps dropping, call me, there might be a leak somewhere.
+? Sorun ne? | Kombi basıncı düşük | Kombi bozuk | Petekler kirli
+? Basınç düşmeye devam ederse? | Sızıntı olabilir, aramalı | Normal | Yeni kombi lazım
+! 3
+
+@ B1 | dialogue | Kiralık evde evcil hayvan | Ev sahibi ne diyor? | en-AU | normal | none
+A: I'd love to get a dog. Do you think the landlord would mind?
+B: Check the contract. Ours said "no pets without written permission".
+A: So I can ask?
+B: Yes. Offer to pay a bit extra on the deposit. Landlords usually say yes if they think you're responsible.
+? Sözleşme ne diyor? | Yazılı izin olmadan evcil hayvan yok | Kesin yasak | Serbest
+? B'nin önerisi? | Depozitoya ek ödeme teklif etmek | Gizlice almak | Taşınmak
+! 2
+
+@ B1 | dialogue | Kar küreme | Komşular neyi konuşuyor? | en-US | normal | street
+A: Did you hear? We're getting thirty centimeters of snow tonight.
+B: I heard. Do you have a shovel? Mine broke last winter.
+A: I've got two. You can borrow one.
+B: Thanks. Let's do the sidewalk together in the morning, before people go to work.
+? Ne kadar kar bekleniyor? | 30 cm | 13 cm | 3 cm
+? Ne zaman küreyecekler? | Sabah, işe gitmeden önce | Gece | Öğlen
+! 4
+
+@ B1 | dialogue | Ev arkadaşının bulaşıkları | Nasıl çözülüyor? | en-IN | normal | none
+A: I don't want to start an argument, but the dishes have been in the sink for three days.
+B(en-GB): Oh, sorry. They're mine, aren't they?
+A: Mostly, yeah. Could we agree that we wash up the same day?
+B(en-GB): Fair enough. I'll do them now.
+? Bulaşıklar ne zamandır bekliyor? | Üç gündür | Bir haftadır | Dünden beri
+? Önerilen kural? | Aynı gün yıkamak | Sırayla yıkamak | Bulaşık makinesi almak
+! 3
+
+@ B1 | phone-menu | Elektrik şirketi | Arıza bildirmek için? | en-GB | normal | none
+A: Thank you for calling Bright Energy.
+A: If you have a power cut, press one. You can also check outages in your area on our website.
+A: To submit a meter reading, press two.
+A: For questions about your bill or to change your payment method, press three.
+? Elektrik kesintisi için? | 1 | 2 | 3
+? Sayaç okuması için? | 2 | 1 | 3
+! 2
+
+@ B1 | dialogue | Taşınma firması teklifi | Hangisini seçiyorlar? | en-US | normal | none
+A: I got two quotes from moving companies. One's eight hundred, one's twelve hundred.
+B: Why's the second so much more?
+A: They pack everything for you, and they include insurance.
+B: Our stuff isn't that valuable. Let's pack ourselves and save four hundred.
+? Fark ne kadar? | 400 dolar | 800 dolar | 200 dolar
+? Pahalı olan neyi içeriyor? | Paketleme ve sigorta | Depolama | Temizlik
+! 4
+
+@ B1 | story | Kilitli kalmak | Ne oldu? | en-AU | normal | none
+A: Last winter I went to put the bins out in my pyjamas, and the door shut behind me.
+A: My phone, keys, everything was inside. It was minus two degrees.
+A: My neighbour let me in and gave me a cup of tea while we waited for a locksmith.
+A: Now I keep a spare key with her. Best decision I've made.
+? Ne giyiyordu? | Pijama | Mont | Spor kıyafeti
+? Ne değişti? | Komşusunda yedek anahtar var | Kilidi değiştirdi | Akıllı kilit aldı
+! 2
+
+@ B1 | dialogue | Çocuk bakıcısı | Neler anlatılıyor? | en-GB | normal | none
+A: Thanks for coming. The kids have eaten, so it's just bath and bed.
+B(en-AU): What time do they go to bed?
+A: Seven thirty for Lily, eight for Tom. Tom will try to negotiate, don't let him.
+B(en-AU): Ha, I'm used to that. And your number's on the fridge?
+A: Yes, and we'll be back by eleven.
+? Lily ne zaman yatıyor? | 19:30 | 20:00 | 21:00
+? Ne zaman dönecekler? | 23:00'e kadar | Gece yarısı | 22:00
+! 3
+
+@ B2 | dialogue | Depozito kesintisi | Kiracı neye itiraz ediyor? | en-GB | normal | none
+A: I've had an email saying you're keeping two hundred pounds of my deposit for "cleaning".
+B: The oven was quite dirty, and there were marks on the walls.
+A: I had the oven professionally cleaned, I've got the receipt. And the marks are where the previous tenant's pictures were. They're in the check-in report.
+B: If that's in the report, then fair enough. Send me the receipt and I'll reduce the deduction.
+? Kesinti ne kadar? | 200 sterlin | 100 sterlin | Tüm depozito
+? Kiracının kanıtları? | Fırın temizlik fişi ve giriş raporu | Fotoğraflar | Şahitler
+! 3
+
+@ B2 | voicemail | Su sızıntısı | Komşu ne söylüyor? | en-US | fast | none
+A: Hi, it's Karen from downstairs. I'm so sorry to call like this, but there's water coming through my bathroom ceiling.
+A: I think it's coming from your flat. Could you check under your sink or around the bath?
+A: If you're not home, I'll call the building manager, because it's getting worse.
+A: Call me back as soon as you can.
+? Su nereden geliyor? | Üst kattaki daireden | Çatıdan | Dışarıdan
+? Cevap gelmezse ne yapacak? | Bina yöneticisini arayacak | Polisi arayacak | Bekleyecek
+! 2
+
+@ B2 | discussion | Kiralamak mı almak mı | Kim ne savunuyor? | en-AU | normal | none
+A: Everyone says renting is dead money. I'm not so sure.
+B: Why not? You pay off someone else's mortgage.
+A: Sure, but when you buy, you pay interest, repairs, insurance, stamp duty. That's dead money too.
+B: True, but at the end you own something.
+A: If you stay twenty years. If you move every few years, renting can actually come out cheaper.
+? A'nın argümanı? | Ev sahibi olmanın da geri dönmeyen masrafları var | Kira ucuz | Ev pahalı
+? Kiralamak ne zaman daha avantajlı? | Birkaç yılda bir taşınılıyorsa | Her zaman | Hiçbir zaman
+! 3
+
+@ B2 | dialogue | Komşunun ağacı | Sorun nasıl çözülüyor? | en-IN | normal | street
+A: I hope you don't mind me mentioning it, but your tree is blocking most of the light into our kitchen.
+B(en-GB): Oh, I hadn't realised. It has grown a lot this year.
+A: I don't want it cut down, just trimmed a bit on our side.
+B(en-GB): That's reasonable. I'll get a tree surgeon in next month. Would you go halves on the cost?
+A: Absolutely.
+? Sorun ne? | Ağaç mutfağın ışığını kesiyor | Yapraklar | Kökler
+? Masraf nasıl? | Yarı yarıya | Komşu ödeyecek | A ödeyecek
+! 4
+
+@ B2 | meeting | Site yönetim kurulu | Hangi karar alınıyor? | en-GB | normal | office
+A: Next item: the roof. The surveyor says it needs replacing within two years. Estimated cost, ninety thousand pounds.
+B: Split between thirty flats, that's three thousand each.
+A: We have about forty thousand in the reserve fund.
+B: Then I'd suggest we use the fund and spread the rest over two years. Nobody wants a single big bill.
+? Çatı maliyeti? | 90.000 sterlin | 40.000 sterlin | 3.000 sterlin
+? Yedek fonda ne var? | Yaklaşık 40.000 | 90.000 | Hiç
+? Öneri? | Fonu kullanıp kalanı iki yıla yaymak | Hemen tek ödeme | Ertelemek
+! 2
+
+@ B2 | dialogue | Ev arkadaşı taşınıyor | Ne konuşuluyor? | en-US | normal | none
+A: I need to tell you something. I've been offered a job in Seattle. I'll be moving out in six weeks.
+B: Wow, congratulations! But the lease runs until August.
+A: I know. I'll keep paying my share until we find someone to take over the room.
+B: That's really decent of you. Let's put an ad up this weekend.
+? A neden taşınıyor? | Seattle'da iş teklifi | Evlilik | Okul
+? A ne teklif ediyor? | Yeni biri bulunana kadar payını ödemek | Hemen gitmek | Depozitoyu bırakmak
+! 4
+
+@ B2 | dialogue | Akıllı ev sistemi | Neden tereddüt ediyor? | en-AU | normal | none
+A: You should get a smart thermostat. You can control the heating from your phone.
+B: I've heard they collect a lot of data about when you're home.
+A: Some do. But you can usually turn that off in the settings.
+B: Usually. I'd want to read the privacy policy first. Our old one works fine anyway.
+? B'nin endişesi? | Evde olma bilgisinin toplanması | Pahalı | Kullanımı zor
+? B ne yapmak istiyor? | Önce gizlilik politikasını okumak | Hemen almak | Asla almamak
+! 2
+
+@ B2 | dialogue | Kiracıdan şikâyet | Ev sahibi neyi geciktiriyor? | en-IN | fast | none
+A: I reported the broken heating three weeks ago, and nothing's happened. It's December.
+B(en-GB): I'm sorry, we've been waiting for a part.
+A: I've been using electric heaters, and my bill has doubled. I'd like that cost covered.
+B(en-GB): That's a fair request. Send me the bill, and I'll take the difference off next month's rent.
+? Ne zamandır bozuk? | Üç hafta | Üç gün | Bir ay
+? Çözüm? | Fark kiradan düşülecek | Yeni ısıtıcı | Taşınma
+! 3
+
+@ B2 | dialogue | Ev ilanı ve gerçek | Neden hayal kırıklığı? | en-US | normal | none
+A: So how was the apartment viewing?
+B: The photos must have been taken with a very wide lens. The "spacious bedroom" barely fits a bed.
+A: Oh no.
+B: And the "five minutes from the subway" is five minutes if you run. It's fifteen walking.
+? İlandaki yanıltıcı şey? | Oda ve metroya uzaklık | Fiyat | Kat
+? Metro gerçekte ne kadar? | Yürüyerek 15 dakika | 5 dakika | 30 dakika
+! 2
+
+@ B2 | announcement | Belediye geri dönüşüm değişikliği | Ne değişiyor? | en-GB | normal | none
+A: From the first of April, general waste will be collected every two weeks instead of weekly.
+A: Food waste will still be collected every week, and every household will receive a free caddy and liners.
+A: The council estimates the change will save one point two million pounds a year and increase recycling rates.
+? Genel çöp ne sıklıkla? | İki haftada bir | Haftada bir | Ayda bir
+? Yemek atığı? | Hâlâ her hafta | İki haftada bir | Toplanmayacak
+! 1
+
+@ B2 | dialogue | Taşınma stresi | Arkadaş nasıl destek oluyor? | en-AU | normal | none
+A: I've got eight days until I move, and I haven't packed a single box.
+B: Okay, don't panic. Let's make a plan. One room per day, starting with the one you use least.
+A: That's the spare room. It's full of junk.
+B: Perfect. Anything you haven't used in a year goes to charity. You'll have less to move.
+? Kaç gün kalmış? | Sekiz | Üç | On
+? Öneri? | Her gün bir oda, en az kullanılandan başla | Hepsini bir günde | Firma tutmak
+! 3
+
+@ B2 | dialogue | Gürültü şikâyeti mektubu | Komşu neye itiraz ediyor? | en-IN | normal | none
+A: I got a letter from the building manager about noise. Apparently someone complained about my piano.
+B(en-US): Do you play late?
+A: Never after eight. And only an hour a day.
+B(en-US): Then you're within the building rules. Write back and say exactly that, politely. Maybe offer to put a rug under it.
+? Şikâyet ne hakkında? | Piyano | Köpek | Müzik
+? A ne zaman çalıyor? | Hiç 20:00'den sonra değil | Gece | Sabah erken
+! 4
+
+@ B2 | dialogue | İlk ev alımı | Banka ne diyor? | en-GB | normal | office
+A: Based on your income, we could lend you up to four and a half times your salary.
+B: So around two hundred and seventy thousand.
+A: That's right. But I'd suggest you don't borrow the maximum. Interest rates can change, and you want some breathing room.
+B: What deposit would I need?
+A: At least ten percent for the best rates.
+? Kaç katı kredi verilebilir? | 4,5 | 4 | 5
+? Danışmanın tavsiyesi? | Maksimumu almamak | Hemen almak | Beklemek
+? En iyi oranlar için peşinat? | En az yüzde 10 | Yüzde 5 | Yüzde 20
+! 3
+
+@ B2 | story | Kötü ev arkadaşı | Ne öğrendi? | en-US | normal | none
+A: In college, I shared an apartment with a guy I found online. He seemed perfect in the interview.
+A: Within a month, he'd stopped paying his share of the bills and started "borrowing" my food.
+A: When I finally talked to him, he moved out overnight, owing me nearly a thousand dollars.
+A: Now I always ask for a reference from a previous landlord. Every time.
+? Ev arkadaşı ne yaptı? | Fatura ödemedi, yemeğini aldı | Gürültü yaptı | Partiler verdi
+? Ne kadar borçlu gitti? | Yaklaşık 1.000 dolar | 100 dolar | 500 dolar
+? Şimdi ne yapıyor? | Önceki ev sahibinden referans istiyor | Yalnız yaşıyor | Sözleşme yapıyor
+! 2
+
+@ B2 | dialogue | Çatı katı dönüşümü | Mimar ne söylüyor? | en-AU | normal | office
+A: Converting the loft is possible, but the ceiling height is quite low. About two point one metres at the highest point.
+B: Is that enough?
+A: It's borderline. We'd need to lower the ceiling of the room below, which adds cost and time.
+B: How much are we talking?
+A: Probably an extra fifteen thousand. I'd get a structural engineer to look before you decide.
+? Tavan yüksekliği? | Yaklaşık 2,1 metre | 3 metre | 1,5 metre
+? Ek maliyet? | Yaklaşık 15.000 | 5.000 | 50.000
+! 1
+
+@ B2 | dialogue | Ortak bahçe kuralları | Neden gerginlik var? | en-GB | fast | none
+A: Someone's left their bike in the shared garden again. It's blocking the path to the bins.
+B(en-IN): I think it's the new couple at number three.
+A: We should put a note on their door.
+B(en-IN): Or we could just knock and say hello. A note feels a bit passive-aggressive for a first contact.
+A: Fair point.
+? Sorun ne? | Bisiklet yolu kapatıyor | Çöpler | Gürültü
+? B'nin önerisi? | Kapıyı çalıp tanışmak | Not bırakmak | Yöneticiye şikâyet
+! 4
+
+@ B2 | phone-menu | Belediye konut birimi | Onarım talebi için? | en-IN | normal | none
+A: You've reached the council housing repairs line.
+A: If you have an emergency, such as a gas leak, flooding or no heating for an elderly or disabled resident, press one now.
+A: For non-urgent repairs, please use the online form. Most repairs are completed within twenty working days.
+A: To check the status of an existing repair, press two.
+? Acil durum için? | 1 | 2 | Online form
+? Acil olmayan onarımlar ne kadar sürer? | 20 iş günü içinde | 2 gün | 2 ay
+! 3
+
+@ B2 | dialogue | Ev arkadaşları ve temizlik çizelgesi | Uzlaşma ne? | en-US | normal | none
+A: The cleaning rota isn't working. Half of us skip our week.
+B: What if we all chip in and hire a cleaner every two weeks?
+A: That's about thirty dollars each a month.
+B: I'd happily pay that to stop arguing about the bathroom.
+A: Okay, let's put it to a vote at dinner.
+? Sorun ne? | Temizlik çizelgesine uyulmuyor | Ev kirli | Kira yüksek
+? Kişi başı aylık maliyet? | Yaklaşık 30 dolar | 13 dolar | 50 dolar
+! 2
+
+@ B2 | dialogue | Kapıda satış | Ev sahibi nasıl reddediyor? | en-AU | normal | none
+A: Good afternoon! We're offering free roof inspections in the area today.
+B: Thanks, but we had the roof checked last year.
+A: Things can change quickly with all the storms. It'll only take ten minutes.
+B: I appreciate it, but I don't agree to anything at the door. If you leave a leaflet, I'll look into it.
+? Ne teklif ediliyor? | Ücretsiz çatı kontrolü | Güneş paneli | Sigorta
+? Ev sahibinin kuralı? | Kapıda hiçbir şeye evet demez | Hep evet der | Hemen kovar
+! 4
+
+@ B2 | overheard | Apartman koridorunda | Ne konuşuluyor? | en-GB | normal | none
+A: Have you seen the new rent prices on the top floor? Two thousand a month.
+B: For a one-bedroom? That's madness.
+A: That's what they're asking. And people are paying it.
+B: Well, that's why mine went up. They're all comparing to each other.
+? Üst kattaki kira? | 2.000 | 1.200 | 2.200
+? B'nin çıkarımı? | Kiralar birbirine göre artıyor | Ev sahibi açgözlü | Pazar düşüyor
+! 2
+
+@ C1 | discussion | Kentsel dönüşüm | Konuşmacılar nasıl ayrışıyor? | en-GB | fast | none
+A: The regeneration scheme will replace three hundred ageing council flats with nine hundred new homes. On paper, it's a triumph.
+B: On paper. Only a third of the new homes are classed as affordable, and "affordable" is defined as eighty percent of market rent.
+A: Which is still a net gain in housing.
+B: In units, yes. But the people who lived there aren't the people who'll be able to afford it afterwards. You've moved a community, not housed it.
+? Kaç yeni ev yapılacak? | 900 | 300 | 600
+? "Uygun fiyatlı" ne demek? | Piyasa kirasının yüzde 80'i | Yarısı | Ücretsiz
+? B'nin ana itirazı? | Eski sakinler yeni evleri karşılayamayacak | İnşaat kalitesi | Gürültü
+! 2
+
+@ C1 | dialogue | Ev alımında son dakika | Alıcı neyi müzakere ediyor? | en-US | fast | office
+A: The inspection found the foundations need about twenty thousand dollars of work.
+B(en-IN): The seller won't like hearing that.
+A: They'll like losing the sale even less. I'd ask for a twenty-thousand reduction, or for them to complete the repairs before closing.
+B(en-IN): What if they say no?
+A: Then we've learned something about how they handle problems, and you walk away. There are other houses.
+? Denetim ne buldu? | Temel onarımı gerekiyor | Çatı sızıntısı | Elektrik arızası
+? Önerilen? | 20.000 indirim veya kapanıştan önce onarım | Hemen satın almak | Fiyatı artırmak
+? Satıcı reddederse? | Vazgeçmek | Yine de almak | Dava açmak
+! 3
+
+@ C1 | story | Büyükannenin evi | Anlatıcı ne fark ediyor? | en-AU | normal | none
+A: When my grandmother died, we spent a month clearing out the house she'd lived in for sixty years.
+A: I expected it to be about deciding what to keep. It wasn't. It was about learning who she'd been before she was my grandmother.
+A: Letters from a man who wasn't my grandfather. A nursing certificate I'd never heard of. Photos of her laughing in places I didn't know she'd been.
+A: The house had kept all the parts of her that she never told us about.
+? Evde kaç yıl yaşamış? | 60 | 16 | 40
+? Ne öğrendi? | Büyükannesinin anlatmadığı geçmişini | Evin değerini | Mirası
+? Ana fikir? | Ev onun anlatılmamış hayatını saklıyordu | Eşyalar değersiz | Taşınmak zor
+! 2
+
+@ C1 | meeting | Konut kooperatifi | Hangi ilke tartışılıyor? | en-GB | fast | office
+A: We've had an offer from a developer for the empty plot behind block C. It would fund all our repairs for the next decade.
+B: And in exchange, they build luxury flats overlooking our gardens.
+A: That's one way of putting it.
+B: It's the accurate way. We formed this cooperative specifically to avoid being priced out by that kind of development.
+A: I'm not arguing we should accept. I'm arguing we should at least put it to the members rather than reject it in committee.
+? Teklif ne sağlıyor? | On yıl boyunca tüm onarımların finansmanı | Yeni park | Kira indirimi
+? B neden karşı? | Kooperatif tam da bu tür gelişmeye karşı kuruldu | Gürültü | Fiyat düşük
+? A'nın asıl önerisi? | Kararı üyelere bırakmak | Kabul etmek | Reddetmek
+! 3
+
+@ C1 | discussion | Kısa dönem kiralık daireler | Hangi yaklaşım savunuluyor? | en-IN | normal | none
+A: Our city has capped short-term lets at ninety nights a year. Hosts are furious.
+B(en-US): Understandably. Some of them rely on that income.
+A: Some, yes. But the data showed forty percent of listings were whole flats rented year-round by companies with dozens of properties. That's a hotel without hotel regulations.
+B(en-US): Then why not target those companies specifically, rather than penalising someone renting out their spare room?
+A: That's essentially what the exemption for primary residences does.
+? Yıllık sınır? | 90 gece | 60 gece | 120 gece
+? İlanların yüzde kaçı şirketlerin tüm daireleri? | Yüzde 40 | Yüzde 14 | Yüzde 90
+? İstisna kimi koruyor? | Kendi evinde oda kiralayanları | Şirketleri | Turistleri
+! 3
+
+@ C1 | dialogue | Miras evi ve kardeşler | Ne konuda anlaşamıyorlar? | en-GB | normal | none
+A: I know you want to keep Mum's house, but none of us can afford to buy the others out.
+B(en-AU): We could rent it out and split the income.
+A: And who manages it? Who deals with the boiler at midnight? Because it won't be you, you're in Melbourne.
+B(en-AU): That's fair. I'm not being practical. I just can't stand the idea of strangers living there.
+A: I understand. Neither can I, really. But holding onto it out of sentiment might cost us more than it's worth.
+? B ne öneriyor? | Kiraya verip geliri paylaşmak | Satmak | Taşınmak
+? A'nın itirazı? | Kimin yöneteceği belli değil | Kira düşük | Ev eski
+? B neden direniyor? | Duygusal bağ | Para | Annesinin vasiyeti
+! 3
+
+@ C1 | voicemail | Mimari koruma birimi | Mesajın özü ne? | en-AU | normal | office
+A: Hello, this is Rachel Kim from the council's heritage team, regarding your application to replace the front windows.
+A: As the property is in a conservation area, we can't approve uPVC frames on the street-facing side. They'd need to be timber, in a style matching the original.
+A: That said, we'd have no objection to double glazing within timber frames, which should address your concerns about heat loss.
+A: I'm happy to talk through options before you resubmit.
+? Neden reddedildi? | Koruma alanında plastik çerçeve olmaz | Çok büyük | Renk
+? Ne kabul edilebilir? | Ahşap çerçevede çift cam | Plastik çerçeve | Tek cam
+! 2
+
+@ C1 | discussion | Evden çalışmak ve ev | Ne değişiyor? | en-US | fast | none
+A: Since remote work became normal, people want a spare room for an office. That's pushed demand out to the suburbs.
+B: And city-centre apartments are suddenly harder to sell.
+A: Some, yes. Though I suspect we're overcorrecting. Plenty of companies are pulling people back three days a week.
+B: Which is the worst of both worlds. You need the office space at home and you still have to commute.
+? Uzaktan çalışma neyi artırdı? | Banliyölerde yedek odalı ev talebini | Şehir merkezi talebini | Kiraları
+? A'nın tahmini? | Aşırı düzeltme yapılıyor olabilir | Herkes evde kalacak | Ofisler kapanacak
+? B'nin "en kötü durum" dediği? | Hem evde ofis hem işe gidiş | Sadece ofis | Sadece ev
+! 1
+
+@ C1 | dialogue | Kiracı hakları danışmanı | Danışman ne öneriyor? | en-GB | normal | office
+A: My landlord's given me two months' notice. He says he's selling, but I've heard he plans to renovate and re-let at a higher rent.
+B: Has he served the notice on the correct form?
+A: I don't know. It was just an email.
+B: Then it may not be valid. An email alone often isn't. Don't move out yet. Bring me everything in writing and we'll check whether he's followed the procedure.
+? Ev sahibi ne iddia ediyor? | Satacağını | Taşınacağını | Yıkacağını
+? Danışmanın şüphesi? | Bildirim geçersiz olabilir | Kira düşük | Sözleşme bitmiş
+? Tavsiye? | Henüz taşınmamak | Hemen taşınmak | Kira ödememek
+! 4
+
+@ C1 | meeting | Bina enerji dönüşümü | Ana gerilim ne? | en-AU | fast | office
+A: The heat pump retrofit would cut the building's energy use by about half. With the government grant, residents pay roughly six thousand each.
+B: Six thousand is a lot for the pensioners on the ground floor.
+A: Agreed. The grant scheme allows hardship payments. We could apply on their behalf.
+B: And for those who just don't want it?
+A: That's the difficulty. It only works if the whole building does it. One holdout can block everyone.
+? Enerji tasarrufu? | Yaklaşık yarı yarıya | Yüzde 10 | Dörtte bir
+? Daire başı maliyet? | Yaklaşık 6.000 | 600 | 16.000
+? Asıl zorluk? | Tek bir itiraz herkesi engelleyebilir | Hibe yok | Teknik sorun
+! 1
+
+@ C1 | overheard | Emlak ofisinde iki çalışan | Ne ima ediliyor? | en-GB | normal | office
+A: The couple who viewed the house on Elm Road want to offer ten percent under the asking price.
+B: The vendor won't accept that. She's already turned down five percent under.
+A: I know. But between us, the house has been on the market for seven months. She might be more flexible than she's letting on.
+B: Then let's present it, but warn the buyers not to expect a quick yes.
+? Alıcılar ne teklif ediyor? | Yüzde 10 altında | Yüzde 5 altında | İstenen fiyat
+? A neyi ima ediyor? | Satıcı göründüğünden daha esnek olabilir | Ev satılmaz | Fiyat düşük
+! 3
+
+@ C1 | discussion | Mahalle ve aidiyet | Ana fikir ne? | en-IN | normal | street
+A: I've lived on this street for twelve years, and I know maybe four neighbours by name.
+B: That's quite normal in cities now, isn't it?
+A: It is, and I think it's a quiet kind of loss. Nobody notices it until something goes wrong, a flood, an illness, and you realise there's no one to ask.
+B: So what changed for you?
+A: My daughter. Kids force you to meet people. The school gate did more for my sense of belonging than a decade of living here.
+? Kaç yıldır orada? | 12 | 4 | 20
+? A'ya göre kayıp ne zaman fark edilir? | Bir şey ters gittiğinde | Hiç | Taşınınca
+? Ne değiştirdi? | Kızı ve okul kapısı | Yeni iş | Komşu partisi
+! 3
+
+@ C1 | dialogue | Ev sahibi ve uzun kiracı | Taraflar neyi tartıyor? | en-IN | normal | none
+A: You've been an excellent tenant for six years, and I'd hate to lose you. But my costs have gone up considerably.
+B(en-GB): I understand. What sort of increase are you thinking?
+A: The market rate would be about twenty percent more. I'm proposing ten.
+B(en-GB): That's generous relative to the market, I'll admit. Could we phase it, five now and five in six months? It would make budgeting easier.
+A: I think that's a fair compromise.
+? Piyasa oranı ne kadar artış? | Yüzde 20 | Yüzde 10 | Yüzde 5
+? Uzlaşma? | Şimdi yüzde 5, altı ay sonra yüzde 5 | Hemen yüzde 10 | Artış yok
+! 3
+
+@ B2 | dialogue | Ev ısıtma faturası | Ne değiştirecekler? | en-IN | normal | none
+A: Our heating bill this winter was nearly double last year's.
+B(en-AU): Prices went up, but we've also had the heating on all day because you're working from home.
+A: True. What if I just heat my office room and wear a jumper in the rest of the house?
+B(en-AU): And let's get those draught excluders for the doors. The hallway's freezing.
+? Fatura ne kadar arttı? | Neredeyse iki katı | Yüzde 10 | Aynı
+? Plan ne? | Sadece çalışma odasını ısıtmak ve kapı fitili | Yeni kombi | Taşınmak
+! 3

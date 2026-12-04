@@ -33825,5 +33825,5350 @@
    "suppose": "B1",
    "urgent": "B1"
   }
+ },
+ {
+  "id": "LIS-HOM-010",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Anahtarı unuttum",
+  "task": "Anahtar nerede?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I can't find my keys!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Are they in your bag?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No. Not in my coat either."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Look, they're on the kitchen table."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Anahtar nerede?",
+    "options": [
+     "Mutfak masasında",
+     "Çantada",
+     "Montta"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-011",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Odayı temizlemek",
+  "task": "Kim ne yapıyor?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you help me clean the living room?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Sure. What do I do?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "You can vacuum the floor. I'll clean the windows."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Okay. Where's the vacuum cleaner?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In the cupboard under the stairs."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne yapacak?",
+    "options": [
+     "Yerleri süpürecek",
+     "Camları silecek",
+     "Bulaşık yıkayacak"
+    ]
+   },
+   {
+    "q": "Süpürge nerede?",
+    "options": [
+     "Merdiven altındaki dolapta",
+     "Mutfakta",
+     "Banyoda"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "vacuum": "?"
+  }
+ },
+ {
+  "id": "LIS-HOM-012",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Işık bozuk",
+  "task": "Ne bozuk?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The light in the bathroom doesn't work."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Maybe it's the bulb."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Do we have a new one?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, in the kitchen drawer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi odada?",
+    "options": [
+     "Banyo",
+     "Mutfak",
+     "Yatak odası"
+    ]
+   },
+   {
+    "q": "Yeni ampul nerede?",
+    "options": [
+     "Mutfak çekmecesinde",
+     "Garajda",
+     "Yok"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-013",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kaç oda var",
+  "task": "Ev nasıl?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "How many bedrooms does your flat have?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Two bedrooms and one bathroom."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is there a garden?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No, but there's a small balcony."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yatak odası?",
+    "options": [
+     "İki",
+     "Bir",
+     "Üç"
+    ]
+   },
+   {
+    "q": "Bahçe var mı?",
+    "options": [
+     "Hayır, küçük balkon var",
+     "Evet",
+     "Büyük bahçe"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-014",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kapı zili",
+  "task": "Kim geldi?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Someone's at the door."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Who is it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's the postman. He has a parcel for you."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, great! It's my new shoes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kim geldi?",
+    "options": [
+     "Postacı",
+     "Komşu",
+     "Arkadaş"
+    ]
+   },
+   {
+    "q": "Pakette ne var?",
+    "options": [
+     "Yeni ayakkabılar",
+     "Kitap",
+     "Telefon"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "postman": "B1",
+   "parcel": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-015",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Soğuk ev",
+  "task": "Ne yapmalı?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's very cold in here."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes. The heating is off."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you turn it on, please?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. And here's a blanket."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden soğuk?",
+    "options": [
+     "Kalorifer kapalı",
+     "Pencere açık",
+     "Kar yağıyor"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-016",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Bitki sulamak",
+  "task": "Ne sıklıkla?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm going on holiday next week. Can you water my plants?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Of course. How often?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Every two days, please."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "No problem."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne sıklıkla sulanmalı?",
+    "options": [
+     "İki günde bir",
+     "Her gün",
+     "Haftada bir"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-017",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Yeni kanepe",
+  "task": "Kanepe ne renk?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Do you like the new sofa?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes! It's very nice. Is it grey or blue?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's dark blue."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's very comfortable."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kanepe ne renk?",
+    "options": [
+     "Koyu mavi",
+     "Gri",
+     "Yeşil"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-018",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Kedi",
+  "task": "Kedi nerede?",
+  "accent": "en-IN",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Where's the cat?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "She's under the bed."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Why?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "She doesn't like the noise from the street."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kedi nerede?",
+    "options": [
+     "Yatağın altında",
+     "Kanepede",
+     "Bahçede"
+    ]
+   },
+   {
+    "q": "Neden orada?",
+    "options": [
+     "Sokaktaki gürültüden hoşlanmıyor",
+     "Uyuyor",
+     "Aç"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-019",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Çamaşır",
+  "task": "Çamaşırlar nerede?",
+  "accent": "en-US",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Are my clothes dry?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Yes. They're on the chair in your room."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Thank you!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kıyafetler nerede?",
+    "options": [
+     "Odasındaki sandalyede",
+     "Makinede",
+     "Balkonda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-020",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "announcement",
+  "title": "Asansör bozuk",
+  "task": "Ne kullanılmalı?",
+  "accent": "en-GB",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Notice to all residents."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The lift is not working today."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please use the stairs. Sorry for the problem."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne bozuk?",
+    "options": [
+     "Asansör",
+     "Kapı",
+     "Işıklar"
+    ]
+   },
+   {
+    "q": "Ne kullanılmalı?",
+    "options": [
+     "Merdiven",
+     "Arka kapı",
+     "Yan bina"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "residents": "B1",
+   "lift": "B1",
+   "working": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-021",
+  "domain": "home",
+  "cefr": "A1",
+  "format": "dialogue",
+  "title": "Akşam ne yapalım",
+  "task": "Ne izleyecekler?",
+  "accent": "en-AU",
+  "speed": "slow",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What do you want to do tonight?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let's stay at home and watch a film."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Okay. A comedy?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes, and let's make popcorn."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yapacaklar?",
+    "options": [
+     "Evde film izleyecekler",
+     "Sinemaya gidecekler",
+     "Dışarıda yemek"
+    ]
+   },
+   {
+    "q": "Ne tür film?",
+    "options": [
+     "Komedi",
+     "Korku",
+     "Aksiyon"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "comedy": "B1",
+   "popcorn": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-022",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ev arkadaşı arayışı",
+  "task": "Oda ne kadar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, I'm calling about the room for rent."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, it's still available. It's five hundred and fifty pounds a month, bills included."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "When can I see it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "How about tomorrow evening at six?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's perfect."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kira ne kadar?",
+    "options": [
+     "550 sterlin",
+     "500 sterlin",
+     "515 sterlin"
+    ]
+   },
+   {
+    "q": "Faturalar dahil mi?",
+    "options": [
+     "Evet",
+     "Hayır",
+     "Sadece elektrik"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "available": "B1",
+   "pounds": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-023",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bulaşık makinesi",
+  "task": "Makine nasıl çalışıyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "How do I use the dishwasher?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Put the tablet in this little box and close it."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Which button?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The one that says \"eco\". It takes about two hours."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Hangi düğme?",
+    "options": [
+     "Eco",
+     "Hızlı",
+     "Yoğun"
+    ]
+   },
+   {
+    "q": "Ne kadar sürüyor?",
+    "options": [
+     "Yaklaşık iki saat",
+     "Yarım saat",
+     "Bir saat"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "dishwasher": "B1",
+   "tablet": "B1",
+   "eco": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-024",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Ev sahibinden ziyaret",
+  "task": "Ev sahibi ne zaman gelecek?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, it's Greg, your landlord."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd like to come round on Thursday at four to check the smoke alarms."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It'll only take ten minutes."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If that time isn't good, send me a message."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman gelecek?",
+    "options": [
+     "Perşembe 4'te",
+     "Salı 4'te",
+     "Perşembe 2'de"
+    ]
+   },
+   {
+    "q": "Neyi kontrol edecek?",
+    "options": [
+     "Duman alarmlarını",
+     "Isıtmayı",
+     "Pencereleri"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "landlord": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-025",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Taşınma günü",
+  "task": "Kutular nereye?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Where do you want this box?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What does it say on it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "\"Kitchen. Fragile.\""
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Put it on the kitchen floor, please. Don't open it yet. It has all the glasses."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kutuda ne var?",
+    "options": [
+     "Bardaklar",
+     "Kitaplar",
+     "Kıyafetler"
+    ]
+   },
+   {
+    "q": "Nereye konacak?",
+    "options": [
+     "Mutfak zeminine",
+     "Masaya",
+     "Salona"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-026",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Komşudan şeker",
+  "task": "Ne istiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, sorry to bother you. Could I borrow some sugar?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Of course. How much do you need?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Just one cup. I'm making a cake and I've run out."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Here you go. Bring me a piece when it's ready!"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne istiyor?",
+    "options": [
+     "Şeker",
+     "Un",
+     "Yumurta"
+    ]
+   },
+   {
+    "q": "Komşunun isteği?",
+    "options": [
+     "Bir dilim kek",
+     "Para",
+     "Bir şey yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-027",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "İnternet kesik",
+  "task": "Ne yapmalı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The internet isn't working again."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Did you try turning the router off and on?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Yes, twice."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then let's call the company. The number's on the back of the router."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne denendi?",
+    "options": [
+     "Modemi kapatıp açmak",
+     "Kabloyu değiştirmek",
+     "Hiçbir şey"
+    ]
+   },
+   {
+    "q": "Numara nerede?",
+    "options": [
+     "Modemin arkasında",
+     "Faturada",
+     "İnternette"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "working": "B1",
+   "turning": "B1",
+   "router": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-028",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Mobilya yerleştirme",
+  "task": "Masa nereye?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Where shall we put the desk?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Next to the window. You'll get more light."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But the radiator's there."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Then let's put it by the wall, and move the lamp next to it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden pencere kenarı olmuyor?",
+    "options": [
+     "Orada kalorifer var",
+     "Çok soğuk",
+     "Yer yok"
+    ]
+   },
+   {
+    "q": "Masa nereye?",
+    "options": [
+     "Duvar kenarına",
+     "Kapının yanına",
+     "Ortaya"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "radiator": "C1"
+  }
+ },
+ {
+  "id": "LIS-HOM-029",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "announcement",
+  "title": "Su kesintisi",
+  "task": "Su ne zaman kesik?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Dear residents, there will be no water in the building on Tuesday from nine am to one pm."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Workers are repairing a pipe in the basement."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Please keep some water ready for drinking and cooking."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Su ne zaman kesik?",
+    "options": [
+     "Salı 9–13 arası",
+     "Pazartesi tüm gün",
+     "Salı 13'ten sonra"
+    ]
+   },
+   {
+    "q": "Neden?",
+    "options": [
+     "Bodrumda boru tamiri",
+     "Temizlik",
+     "Kontrol"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "residents": "B1",
+   "pipe": "B1",
+   "basement": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-030",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Çamaşır makinesi sırası",
+  "task": "Ne zaman kullanılabilir?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Is anyone using the washing machine?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, I just put my clothes in. It'll finish at half past seven."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Okay, I'll do mine after that."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Don't forget to clean the filter. It was full last time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Makine ne zaman bitecek?",
+    "options": [
+     "19:30",
+     "19:00",
+     "20:30"
+    ]
+   },
+   {
+    "q": "Ne hatırlatıyor?",
+    "options": [
+     "Filtreyi temizlemeyi",
+     "Deterjan almayı",
+     "Kapıyı kapatmayı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "filter": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-031",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Bahçede barbekü",
+  "task": "Ne zaman, kaç kişi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "We're having a barbecue on Saturday. Do you want to come?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'd love to! What time?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "From three. About fifteen people."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Can I bring anything?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Maybe some salad."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Barbekü saat kaçta?",
+    "options": [
+     "3'ten itibaren",
+     "5'te",
+     "Öğlen"
+    ]
+   },
+   {
+    "q": "Kaç kişi?",
+    "options": [
+     "Yaklaşık 15",
+     "50",
+     "5"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-032",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Kira ödemesi",
+  "task": "Kira ne zaman ödenmeli?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "When do I pay the rent?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "On the first of every month, by bank transfer."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Is it okay if it's a few days late?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Please don't. There's a fifty-dollar late fee after the fifth."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kira ne zaman?",
+    "options": [
+     "Her ayın birinde",
+     "Her ayın beşinde",
+     "Ay sonunda"
+    ]
+   },
+   {
+    "q": "Gecikme cezası?",
+    "options": [
+     "50 dolar",
+     "15 dolar",
+     "5 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "transfer": "B1",
+   "fifth": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-033",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sıcak su yok",
+  "task": "Sorun ne?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "There's no hot water in the shower."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Did you switch on the boiler? It's on a timer."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "A timer?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Yes, it only comes on from six to eight in the morning and evening. Press this button for an extra hour."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kombi ne zaman çalışıyor?",
+    "options": [
+     "Sabah ve akşam 6–8 arası",
+     "Tüm gün",
+     "Sadece gece"
+    ]
+   },
+   {
+    "q": "Ek bir saat için?",
+    "options": [
+     "Düğmeye basmak",
+     "Tamirci çağırmak",
+     "Beklemek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "switch": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-034",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "voicemail",
+  "title": "Kargo teslim",
+  "task": "Paket nerede bırakıldı?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Hi, this is your delivery driver. Nobody was home, so I left your parcel with your neighbour."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "She lives at number fourteen, across the street."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Have a nice day."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Paket nerede?",
+    "options": [
+     "Komşuda",
+     "Kapı önünde",
+     "Depoda"
+    ]
+   },
+   {
+    "q": "Komşu kaç numarada?",
+    "options": [
+     "14",
+     "40",
+     "4"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "delivery": "B1",
+   "parcel": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-035",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Sokak kedisi",
+  "task": "Ne yapacaklar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's a little cat outside our door every morning."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Is it hungry?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I think so. It's very thin."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Let's give it some food and ask the neighbours if it belongs to someone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kedi nasıl?",
+    "options": [
+     "Çok zayıf",
+     "Şişman",
+     "Yaralı"
+    ]
+   },
+   {
+    "q": "Ne yapacaklar?",
+    "options": [
+     "Mama verip komşulara soracaklar",
+     "Veterinere götürecekler",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-036",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Duvar boyamak",
+  "task": "Hangi renk?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "What color do you want for the bedroom?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Something light. Maybe pale green?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Green? I was thinking white."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "White is boring. Let's buy small pots of both and test them on the wall."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B hangi rengi istiyor?",
+    "options": [
+     "Açık yeşil",
+     "Beyaz",
+     "Mavi"
+    ]
+   },
+   {
+    "q": "Ne yapacaklar?",
+    "options": [
+     "İki rengi duvarda deneyecekler",
+     "Beyaz boyayacaklar",
+     "Mağazaya soracaklar"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "pale": "B1",
+   "pots": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-037",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Çocuğun odası",
+  "task": "Oda neden dağınık?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your room is such a mess!"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll clean it later, Mum."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You said that yesterday. Do it now, please, before dinner."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay, okay. Can I play after?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, after it's clean."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zaman temizlemeli?",
+    "options": [
+     "Akşam yemeğinden önce",
+     "Yarın",
+     "Hafta sonu"
+    ]
+   },
+   {
+    "q": "Sonra ne yapabilir?",
+    "options": [
+     "Oyun oynayabilir",
+     "Televizyon izleyebilir",
+     "Dışarı çıkabilir"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "mess": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-038",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Ev sigortası",
+  "task": "Ne kapsanıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Does the insurance cover my laptop if it's stolen from the house?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Yes, up to fifteen hundred dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And if I take it to a café?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Then you need the extra \"outside the home\" option. It's three dollars more a month."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Evden çalınırsa limit?",
+    "options": [
+     "1.500 dolar",
+     "3.000 dolar",
+     "500 dolar"
+    ]
+   },
+   {
+    "q": "Kafede de geçerli olması için?",
+    "options": [
+     "Ayda 3 dolar ek",
+     "Ücretsiz",
+     "Ayrı sigorta"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "insurance": "B1",
+   "laptop": "B2",
+   "stolen": "?",
+   "caf": "?",
+   "option": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-039",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Yeni ev hediyesi",
+  "task": "Ne getirdi?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Welcome to our new flat! Come in."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thanks! I brought you a plant. For good luck."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Oh, it's beautiful. Where should we put it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It likes light, so somewhere near a window."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne getirdi?",
+    "options": [
+     "Bitki",
+     "Şarap",
+     "Çiçek"
+    ]
+   },
+   {
+    "q": "Nereye konmalı?",
+    "options": [
+     "Pencere yakınına",
+     "Banyoya",
+     "Karanlık köşeye"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-040",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Gürültü ricası",
+  "task": "Ne istiyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, I live downstairs. I'm sorry, but could you turn the music down a little?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Oh, sorry! I didn't know it was so loud."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's okay. I just have an early start tomorrow."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. I'll use headphones."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Komşu nerede yaşıyor?",
+    "options": [
+     "Alt katta",
+     "Üst katta",
+     "Yan dairede"
+    ]
+   },
+   {
+    "q": "B ne yapacak?",
+    "options": [
+     "Kulaklık kullanacak",
+     "Müziği kapatacak",
+     "Pencereyi kapatacak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "loud": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-041",
+  "domain": "home",
+  "cefr": "A2",
+  "format": "dialogue",
+  "title": "Çöp ayırma",
+  "task": "Hangi kutu?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Where do I put this bottle?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Glass goes in the green box."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And this paper?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Paper and cardboard in the blue box. Food goes in the small brown one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Cam nereye?",
+    "options": [
+     "Yeşil kutu",
+     "Mavi kutu",
+     "Kahverengi kutu"
+    ]
+   },
+   {
+    "q": "Yemek artıkları?",
+    "options": [
+     "Kahverengi",
+     "Mavi",
+     "Yeşil"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "cardboard": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-042",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kira artışı",
+  "task": "Ev sahibi ne söylüyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've got a letter from the landlord. He wants to put the rent up by a hundred pounds a month."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "A hundred? That's nearly fifteen percent."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know. He says prices in the area have gone up."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Check your contract. Most contracts only allow one increase a year, and he put it up in March."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Artış ne kadar?",
+    "options": [
+     "Ayda 100 sterlin",
+     "Yüzde 10",
+     "50 sterlin"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Sözleşmeyi kontrol etmek",
+     "Taşınmak",
+     "Ödemek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "landlord": "B1",
+   "pounds": "B1",
+   "percent": "B1",
+   "contract": "B2",
+   "contracts": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-043",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Tesisatçı gecikmesi",
+  "task": "Ne zaman gelecek?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Mike, the plumber. I'm really sorry, but the job I'm on is taking longer than expected."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I won't be with you at two as planned. More like four, four thirty."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If that's a problem, I can come first thing tomorrow instead, around eight."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Just text me and let me know."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yeni tahmini saat?",
+    "options": [
+     "4–4:30",
+     "2",
+     "Yarın 8"
+    ]
+   },
+   {
+    "q": "Neden gecikiyor?",
+    "options": [
+     "Önceki iş uzadı",
+     "Araba bozuldu",
+     "Parça yok"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "plumber": "B2",
+   "expected": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-044",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Nem ve küf",
+  "task": "Ne yapmalılar?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "There's black mould in the corner of the bedroom again."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "It's the condensation. We need to open the windows more, even when it's cold."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "And stop drying clothes inside."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'll ask the landlord about a dehumidifier. It's his responsibility to fix damp."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Yatak odasında küf",
+     "Su kaçağı",
+     "Böcek"
+    ]
+   },
+   {
+    "q": "Kimin sorumluluğu?",
+    "options": [
+     "Ev sahibinin",
+     "Kiracının",
+     "Komşunun"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "mould": "B2",
+   "condensation": "C2",
+   "landlord": "B1",
+   "dehumidifier": "?",
+   "responsibility": "B1",
+   "damp": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-045",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ev değiş tokuşu",
+  "task": "Hangi kurallar konuşuluyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "So, a few house rules before you stay. Please take your shoes off inside."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Of course. Anything else?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The cleaner comes on Wednesday morning, so leave the bathroom free. And the cat needs feeding twice a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No problem. I love cats."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ev kuralı?",
+    "options": [
+     "İçeride ayakkabı çıkarmak",
+     "Sigara içmemek",
+     "Gece sessiz olmak"
+    ]
+   },
+   {
+    "q": "Temizlikçi ne zaman?",
+    "options": [
+     "Çarşamba sabahı",
+     "Pazartesi",
+     "Cuma"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-046",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Daire görmek",
+  "task": "Kiracı neyi soruyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The flat's lovely, but I noticed there's no washing machine."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "There's a launderette across the road, and the landlord is happy for you to install one."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Would he pay for it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "He'd go halves with you, I think. I'll ask him."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne eksik?",
+    "options": [
+     "Çamaşır makinesi",
+     "Buzdolabı",
+     "Fırın"
+    ]
+   },
+   {
+    "q": "Ev sahibi ne yapabilir?",
+    "options": [
+     "Masrafın yarısını ödeyebilir",
+     "Tamamını ödeyecek",
+     "Hiçbir şey"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "launderette": "?",
+   "landlord": "B1",
+   "install": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-047",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "announcement",
+  "title": "Site toplantısı",
+  "task": "Ne konuşulacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Dear residents, the annual building meeting will take place on Monday the twelfth at seven pm in the lobby."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We'll be discussing the new security cameras and the cost of repainting the hallways."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you can't attend, you can vote by email before the meeting."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Toplantı ne zaman?",
+    "options": [
+     "12'si pazartesi 19:00",
+     "2'si pazartesi",
+     "12'si cuma"
+    ]
+   },
+   {
+    "q": "Gelemeyenler?",
+    "options": [
+     "E-postayla oy verebilir",
+     "Oy veremez",
+     "Vekil göndermeli"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "residents": "B1",
+   "annual": "B1",
+   "twelfth": "?",
+   "lobby": "B2",
+   "security": "B1",
+   "repainting": "B2",
+   "hallways": "?",
+   "attend": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-048",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Komşu ile otopark",
+  "task": "Sorun ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Excuse me, I think you've parked in my space. Number twelve."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Oh, sorry. I thought mine was twelve. Let me check. No, you're right, I'm fourteen."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "No worries. It happens."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I'll move it now. Sorry again."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kimin yeri 12?",
+    "options": [
+     "A'nın",
+     "B'nin",
+     "Kimsenin"
+    ]
+   },
+   {
+    "q": "B'nin yeri kaç?",
+    "options": [
+     "14",
+     "12",
+     "4"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-049",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ev arkadaşı ile faturalar",
+  "task": "Nasıl bölüşecekler?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The electricity bill came. It's two hundred and forty pounds for three months."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay, so eighty each?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Well, Sam's been away for a month, so maybe he should pay less."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's fair. Let's say Sam pays sixty, and we split the rest."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fatura ne kadar?",
+    "options": [
+     "240 sterlin",
+     "80 sterlin",
+     "200 sterlin"
+    ]
+   },
+   {
+    "q": "Sam ne ödeyecek?",
+    "options": [
+     "60 sterlin",
+     "80 sterlin",
+     "Hiç"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "electricity": "B1",
+   "pounds": "B1",
+   "rest": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-050",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Alarm çalıyor",
+  "task": "Ne oluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The smoke alarm keeps beeping. Is there a fire?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "No, it's just one short beep every minute. That means the battery's low."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Can you change it? I can't reach the ceiling."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Sure. Get me the chair and a nine-volt battery from the drawer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Alarm neden ötüyor?",
+    "options": [
+     "Pil zayıf",
+     "Yangın var",
+     "Duman var"
+    ]
+   },
+   {
+    "q": "Ne gerekli?",
+    "options": [
+     "Sandalye ve 9 voltluk pil",
+     "Merdiven",
+     "Tamirci"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "beeping": "?",
+   "beep": "?",
+   "means": "B2",
+   "ceiling": "B2",
+   "nine-volt": "?"
+  }
+ },
+ {
+  "id": "LIS-HOM-051",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kayıp kedi",
+  "task": "Ne yapacaklar?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Have you seen a grey cat? She's been missing since yesterday."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "No, sorry. Has she got a collar?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Yes, a red one, with my phone number."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I'll keep an eye out. You should put up some posters, and check with the vet on the corner."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kedi ne zamandır kayıp?",
+    "options": [
+     "Dünden beri",
+     "Bir haftadır",
+     "Bu sabahtan beri"
+    ]
+   },
+   {
+    "q": "Tasması ne renk?",
+    "options": [
+     "Kırmızı",
+     "Mavi",
+     "Siyah"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "collar": "B1",
+   "vet": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-052",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Tadilat gürültüsü",
+  "task": "Komşu ne kadar sürecek diyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Hi, sorry about the drilling. We're redoing the kitchen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "How long will it go on for?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "About three weeks. But the builders only work from eight to five, and never at weekends."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Okay. Thanks for telling me."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne yapılıyor?",
+    "options": [
+     "Mutfak yenileniyor",
+     "Banyo",
+     "Çatı"
+    ]
+   },
+   {
+    "q": "Ne zaman çalışmıyorlar?",
+    "options": [
+     "Hafta sonları",
+     "Pazartesileri",
+     "Sabahları"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "redoing": "B2",
+   "builders": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-053",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Oda arkadaşının misafiri",
+  "task": "Sorun ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Can I ask you something? Your boyfriend's been staying here five nights a week."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Is that a problem?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "A bit. He uses the shower in the morning, and he never pays for anything."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "You're right. I'll talk to him about chipping in for bills."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Erkek arkadaş haftada kaç gece kalıyor?",
+    "options": [
+     "Beş",
+     "İki",
+     "Yedi"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "Faturalara katkı yapması",
+     "Taşınması",
+     "Gelmemesi"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "chipping": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-054",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "instructions",
+  "title": "Termostat kullanımı",
+  "task": "Isıtma nasıl ayarlanır?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Press the menu button, then use the arrows to choose \"schedule\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Set the temperature for the morning, the day, and the evening separately."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I'd recommend nineteen degrees during the day when you're out, and twenty-one in the evening."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The holiday button keeps the house at twelve degrees so the pipes don't freeze."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Gündüz önerilen sıcaklık?",
+    "options": [
+     "19",
+     "21",
+     "12"
+    ]
+   },
+   {
+    "q": "Tatil düğmesi ne yapar?",
+    "options": [
+     "Evi 12 derecede tutar",
+     "Isıtmayı kapatır",
+     "21'e ayarlar"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "press": "B1",
+   "arrows": "B1",
+   "separately": "B2",
+   "recommend": "B1",
+   "pipes": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-055",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Emlakçı ile depozito",
+  "task": "Depozito ne kadar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The deposit is five weeks' rent, so just under two thousand pounds."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "When do I get it back?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Within ten days of the end of the tenancy, as long as there's no damage."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Is it kept somewhere safe?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, it goes into a government-approved deposit scheme. You'll get a certificate."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Depozito kaç haftalık kira?",
+    "options": [
+     "Beş",
+     "Dört",
+     "Altı"
+    ]
+   },
+   {
+    "q": "Ne zaman geri verilir?",
+    "options": [
+     "Kira bitiminden 10 gün içinde",
+     "Hemen",
+     "Bir ay sonra"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "deposit": "B1",
+   "pounds": "B1",
+   "tenancy": "?",
+   "damage": "B1",
+   "government-approved": "B1",
+   "scheme": "B2",
+   "certificate": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-056",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "voicemail",
+  "title": "Apartman görevlisi",
+  "task": "Ne yapılması isteniyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hi, this is Dave, the building caretaker. We're doing a pest control treatment on Friday morning."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Please make sure the area under your kitchen sink is empty, and keep pets out of the kitchen for four hours after."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You don't need to be home. We'll use the master key."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Cuma günü ne var?",
+    "options": [
+     "Böcek ilaçlama",
+     "Boya",
+     "Su kesintisi"
+    ]
+   },
+   {
+    "q": "Evcil hayvanlar ne kadar mutfaktan uzak durmalı?",
+    "options": [
+     "4 saat",
+     "1 saat",
+     "Tüm gün"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "caretaker": "?",
+   "pest": "?",
+   "treatment": "B1",
+   "master": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-057",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Bahçe işleri paylaşımı",
+  "task": "Kim ne yapacak?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The grass is getting really long. Whose turn is it?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I did it last time. I think it's yours."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Fine. But can you deal with the leaves? There are piles of them by the fence."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Deal. I'll do it on Sunday morning."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çimleri kim biçecek?",
+    "options": [
+     "A",
+     "B",
+     "Bahçıvan"
+    ]
+   },
+   {
+    "q": "B ne yapacak?",
+    "options": [
+     "Yaprakları toplayacak",
+     "Çit boyayacak",
+     "Çiçek ekecek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-058",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Yeni mahalle",
+  "task": "Ne öğreniyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "We've just moved in. Is there a good supermarket near here?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "The big one is a ten-minute drive. But there's a little shop on the corner that's open till eleven."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "And a park for the kids?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Right behind the school. It's got a great playground."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Küçük dükkân ne zamana kadar açık?",
+    "options": [
+     "23:00",
+     "21:00",
+     "Gece yarısı"
+    ]
+   },
+   {
+    "q": "Park nerede?",
+    "options": [
+     "Okulun arkasında",
+     "Süpermarketin yanında",
+     "İstasyonda"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-059",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kombi tamiri",
+  "task": "Teknisyen ne buluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Your boiler pressure's very low. That's why the radiators aren't getting hot."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Is it broken?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "No, you just need to top it up. You turn this valve until the needle's on one point five, like this."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's it. If it keeps dropping, call me, there might be a leak somewhere."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Kombi basıncı düşük",
+     "Kombi bozuk",
+     "Petekler kirli"
+    ]
+   },
+   {
+    "q": "Basınç düşmeye devam ederse?",
+    "options": [
+     "Sızıntı olabilir, aramalı",
+     "Normal",
+     "Yeni kombi lazım"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "radiators": "C1",
+   "valve": "?",
+   "needle": "B1",
+   "leak": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-060",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kiralık evde evcil hayvan",
+  "task": "Ev sahibi ne diyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'd love to get a dog. Do you think the landlord would mind?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Check the contract. Ours said \"no pets without written permission\"."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "So I can ask?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Yes. Offer to pay a bit extra on the deposit. Landlords usually say yes if they think you're responsible."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sözleşme ne diyor?",
+    "options": [
+     "Yazılı izin olmadan evcil hayvan yok",
+     "Kesin yasak",
+     "Serbest"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Depozitoya ek ödeme teklif etmek",
+     "Gizlice almak",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "landlord": "B1",
+   "contract": "B2",
+   "deposit": "B1",
+   "responsible": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-061",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Kar küreme",
+  "task": "Komşular neyi konuşuyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Did you hear? We're getting thirty centimeters of snow tonight."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I heard. Do you have a shovel? Mine broke last winter."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I've got two. You can borrow one."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Thanks. Let's do the sidewalk together in the morning, before people go to work."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne kadar kar bekleniyor?",
+    "options": [
+     "30 cm",
+     "13 cm",
+     "3 cm"
+    ]
+   },
+   {
+    "q": "Ne zaman küreyecekler?",
+    "options": [
+     "Sabah, işe gitmeden önce",
+     "Gece",
+     "Öğlen"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "shovel": "?",
+   "sidewalk": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-062",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Ev arkadaşının bulaşıkları",
+  "task": "Nasıl çözülüyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I don't want to start an argument, but the dishes have been in the sink for three days."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, sorry. They're mine, aren't they?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Mostly, yeah. Could we agree that we wash up the same day?"
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Fair enough. I'll do them now."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Bulaşıklar ne zamandır bekliyor?",
+    "options": [
+     "Üç gündür",
+     "Bir haftadır",
+     "Dünden beri"
+    ]
+   },
+   {
+    "q": "Önerilen kural?",
+    "options": [
+     "Aynı gün yıkamak",
+     "Sırayla yıkamak",
+     "Bulaşık makinesi almak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {}
+ },
+ {
+  "id": "LIS-HOM-063",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "phone-menu",
+  "title": "Elektrik şirketi",
+  "task": "Arıza bildirmek için?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thank you for calling Bright Energy."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "If you have a power cut, press one. You can also check outages in your area on our website."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "To submit a meter reading, press two."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "For questions about your bill or to change your payment method, press three."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Elektrik kesintisi için?",
+    "options": [
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   {
+    "q": "Sayaç okuması için?",
+    "options": [
+     "2",
+     "1",
+     "3"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "press": "B1",
+   "outages": "?",
+   "submit": "B2",
+   "payment": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-064",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Taşınma firması teklifi",
+  "task": "Hangisini seçiyorlar?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I got two quotes from moving companies. One's eight hundred, one's twelve hundred."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Why's the second so much more?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They pack everything for you, and they include insurance."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Our stuff isn't that valuable. Let's pack ourselves and save four hundred."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fark ne kadar?",
+    "options": [
+     "400 dolar",
+     "800 dolar",
+     "200 dolar"
+    ]
+   },
+   {
+    "q": "Pahalı olan neyi içeriyor?",
+    "options": [
+     "Paketleme ve sigorta",
+     "Depolama",
+     "Temizlik"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "quotes": "B2",
+   "moving": "B2",
+   "insurance": "B1",
+   "valuable": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-065",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "story",
+  "title": "Kilitli kalmak",
+  "task": "Ne oldu?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Last winter I went to put the bins out in my pyjamas, and the door shut behind me."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My phone, keys, everything was inside. It was minus two degrees."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "My neighbour let me in and gave me a cup of tea while we waited for a locksmith."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Now I keep a spare key with her. Best decision I've made."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne giyiyordu?",
+    "options": [
+     "Pijama",
+     "Mont",
+     "Spor kıyafeti"
+    ]
+   },
+   {
+    "q": "Ne değişti?",
+    "options": [
+     "Komşusunda yedek anahtar var",
+     "Kilidi değiştirdi",
+     "Akıllı kilit aldı"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "bins": "B1",
+   "pyjamas": "B2",
+   "minus": "B1",
+   "locksmith": "?",
+   "spare": "B2",
+   "decision": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-066",
+  "domain": "home",
+  "cefr": "B1",
+  "format": "dialogue",
+  "title": "Çocuk bakıcısı",
+  "task": "Neler anlatılıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Thanks for coming. The kids have eaten, so it's just bath and bed."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "What time do they go to bed?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Seven thirty for Lily, eight for Tom. Tom will try to negotiate, don't let him."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Ha, I'm used to that. And your number's on the fridge?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Yes, and we'll be back by eleven."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Lily ne zaman yatıyor?",
+    "options": [
+     "19:30",
+     "20:00",
+     "21:00"
+    ]
+   },
+   {
+    "q": "Ne zaman dönecekler?",
+    "options": [
+     "23:00'e kadar",
+     "Gece yarısı",
+     "22:00"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "negotiate": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-067",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Depozito kesintisi",
+  "task": "Kiracı neye itiraz ediyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I've had an email saying you're keeping two hundred pounds of my deposit for \"cleaning\"."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The oven was quite dirty, and there were marks on the walls."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I had the oven professionally cleaned, I've got the receipt. And the marks are where the previous tenant's pictures were. They're in the check-in report."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "If that's in the report, then fair enough. Send me the receipt and I'll reduce the deduction."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kesinti ne kadar?",
+    "options": [
+     "200 sterlin",
+     "100 sterlin",
+     "Tüm depozito"
+    ]
+   },
+   {
+    "q": "Kiracının kanıtları?",
+    "options": [
+     "Fırın temizlik fişi ve giriş raporu",
+     "Fotoğraflar",
+     "Şahitler"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "pounds": "B1",
+   "deposit": "B1",
+   "previous": "B1",
+   "tenant": "?",
+   "reduce": "B1",
+   "deduction": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-068",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "voicemail",
+  "title": "Su sızıntısı",
+  "task": "Komşu ne söylüyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Hi, it's Karen from downstairs. I'm so sorry to call like this, but there's water coming through my bathroom ceiling."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I think it's coming from your flat. Could you check under your sink or around the bath?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "If you're not home, I'll call the building manager, because it's getting worse."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Call me back as soon as you can."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Su nereden geliyor?",
+    "options": [
+     "Üst kattaki daireden",
+     "Çatıdan",
+     "Dışarıdan"
+    ]
+   },
+   {
+    "q": "Cevap gelmezse ne yapacak?",
+    "options": [
+     "Bina yöneticisini arayacak",
+     "Polisi arayacak",
+     "Bekleyecek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "ceiling": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-069",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "discussion",
+  "title": "Kiralamak mı almak mı",
+  "task": "Kim ne savunuyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Everyone says renting is dead money. I'm not so sure."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Why not? You pay off someone else's mortgage."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Sure, but when you buy, you pay interest, repairs, insurance, stamp duty. That's dead money too."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "True, but at the end you own something."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you stay twenty years. If you move every few years, renting can actually come out cheaper."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A'nın argümanı?",
+    "options": [
+     "Ev sahibi olmanın da geri dönmeyen masrafları var",
+     "Kira ucuz",
+     "Ev pahalı"
+    ]
+   },
+   {
+    "q": "Kiralamak ne zaman daha avantajlı?",
+    "options": [
+     "Birkaç yılda bir taşınılıyorsa",
+     "Her zaman",
+     "Hiçbir zaman"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "mortgage": "B2",
+   "insurance": "B1",
+   "duty": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-070",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Komşunun ağacı",
+  "task": "Sorun nasıl çözülüyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I hope you don't mind me mentioning it, but your tree is blocking most of the light into our kitchen."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Oh, I hadn't realised. It has grown a lot this year."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I don't want it cut down, just trimmed a bit on our side."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's reasonable. I'll get a tree surgeon in next month. Would you go halves on the cost?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Absolutely."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Ağaç mutfağın ışığını kesiyor",
+     "Yapraklar",
+     "Kökler"
+    ]
+   },
+   {
+    "q": "Masraf nasıl?",
+    "options": [
+     "Yarı yarıya",
+     "Komşu ödeyecek",
+     "A ödeyecek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "grown": "?",
+   "trimmed": "B1",
+   "reasonable": "B1",
+   "surgeon": "B1",
+   "absolutely": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-071",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "meeting",
+  "title": "Site yönetim kurulu",
+  "task": "Hangi karar alınıyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Next item: the roof. The surveyor says it needs replacing within two years. Estimated cost, ninety thousand pounds."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Split between thirty flats, that's three thousand each."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We have about forty thousand in the reserve fund."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then I'd suggest we use the fund and spread the rest over two years. Nobody wants a single big bill."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Çatı maliyeti?",
+    "options": [
+     "90.000 sterlin",
+     "40.000 sterlin",
+     "3.000 sterlin"
+    ]
+   },
+   {
+    "q": "Yedek fonda ne var?",
+    "options": [
+     "Yaklaşık 40.000",
+     "90.000",
+     "Hiç"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Fonu kullanıp kalanı iki yıla yaymak",
+     "Hemen tek ödeme",
+     "Ertelemek"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "surveyor": "?",
+   "pounds": "B1",
+   "reserve": "B1",
+   "fund": "B1",
+   "rest": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-072",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ev arkadaşı taşınıyor",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I need to tell you something. I've been offered a job in Seattle. I'll be moving out in six weeks."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Wow, congratulations! But the lease runs until August."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "I know. I'll keep paying my share until we find someone to take over the room."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "That's really decent of you. Let's put an ad up this weekend."
+   }
+  ],
+  "questions": [
+   {
+    "q": "A neden taşınıyor?",
+    "options": [
+     "Seattle'da iş teklifi",
+     "Evlilik",
+     "Okul"
+    ]
+   },
+   {
+    "q": "A ne teklif ediyor?",
+    "options": [
+     "Yeni biri bulunana kadar payını ödemek",
+     "Hemen gitmek",
+     "Depozitoyu bırakmak"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "moving": "B2",
+   "wow": "?",
+   "congratulations": "B1",
+   "lease": "B2",
+   "decent": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-073",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Akıllı ev sistemi",
+  "task": "Neden tereddüt ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "You should get a smart thermostat. You can control the heating from your phone."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I've heard they collect a lot of data about when you're home."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Some do. But you can usually turn that off in the settings."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Usually. I'd want to read the privacy policy first. Our old one works fine anyway."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B'nin endişesi?",
+    "options": [
+     "Evde olma bilgisinin toplanması",
+     "Pahalı",
+     "Kullanımı zor"
+    ]
+   },
+   {
+    "q": "B ne yapmak istiyor?",
+    "options": [
+     "Önce gizlilik politikasını okumak",
+     "Hemen almak",
+     "Asla almamak"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "thermostat": "?",
+   "data": "B2",
+   "settings": "B1",
+   "privacy": "B1",
+   "policy": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-074",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kiracıdan şikâyet",
+  "task": "Ev sahibi neyi geciktiriyor?",
+  "accent": "en-IN",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I reported the broken heating three weeks ago, and nothing's happened. It's December."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm sorry, we've been waiting for a part."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've been using electric heaters, and my bill has doubled. I'd like that cost covered."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's a fair request. Send me the bill, and I'll take the difference off next month's rent."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne zamandır bozuk?",
+    "options": [
+     "Üç hafta",
+     "Üç gün",
+     "Bir ay"
+    ]
+   },
+   {
+    "q": "Çözüm?",
+    "options": [
+     "Fark kiradan düşülecek",
+     "Yeni ısıtıcı",
+     "Taşınma"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "heaters": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-075",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ev ilanı ve gerçek",
+  "task": "Neden hayal kırıklığı?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "So how was the apartment viewing?"
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "The photos must have been taken with a very wide lens. The \"spacious bedroom\" barely fits a bed."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Oh no."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And the \"five minutes from the subway\" is five minutes if you run. It's fifteen walking."
+   }
+  ],
+  "questions": [
+   {
+    "q": "İlandaki yanıltıcı şey?",
+    "options": [
+     "Oda ve metroya uzaklık",
+     "Fiyat",
+     "Kat"
+    ]
+   },
+   {
+    "q": "Metro gerçekte ne kadar?",
+    "options": [
+     "Yürüyerek 15 dakika",
+     "5 dakika",
+     "30 dakika"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "lens": "?",
+   "spacious": "C1",
+   "barely": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-076",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "announcement",
+  "title": "Belediye geri dönüşüm değişikliği",
+  "task": "Ne değişiyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "From the first of April, general waste will be collected every two weeks instead of weekly."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Food waste will still be collected every week, and every household will receive a free caddy and liners."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The council estimates the change will save one point two million pounds a year and increase recycling rates."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Genel çöp ne sıklıkla?",
+    "options": [
+     "İki haftada bir",
+     "Haftada bir",
+     "Ayda bir"
+    ]
+   },
+   {
+    "q": "Yemek atığı?",
+    "options": [
+     "Hâlâ her hafta",
+     "İki haftada bir",
+     "Toplanmayacak"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "general": "B1",
+   "waste": "B1",
+   "household": "B1",
+   "caddy": "?",
+   "liners": "B2",
+   "council": "B1",
+   "estimates": "B1",
+   "pounds": "B1",
+   "recycling": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-077",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Taşınma stresi",
+  "task": "Arkadaş nasıl destek oluyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've got eight days until I move, and I haven't packed a single box."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Okay, don't panic. Let's make a plan. One room per day, starting with the one you use least."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's the spare room. It's full of junk."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Perfect. Anything you haven't used in a year goes to charity. You'll have less to move."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç gün kalmış?",
+    "options": [
+     "Sekiz",
+     "Üç",
+     "On"
+    ]
+   },
+   {
+    "q": "Öneri?",
+    "options": [
+     "Her gün bir oda, en az kullanılandan başla",
+     "Hepsini bir günde",
+     "Firma tutmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "packed": "B2",
+   "per": "B1",
+   "spare": "B2",
+   "charity": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-078",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Gürültü şikâyeti mektubu",
+  "task": "Komşu neye itiraz ediyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I got a letter from the building manager about noise. Apparently someone complained about my piano."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Do you play late?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Never after eight. And only an hour a day."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then you're within the building rules. Write back and say exactly that, politely. Maybe offer to put a rug under it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Şikâyet ne hakkında?",
+    "options": [
+     "Piyano",
+     "Köpek",
+     "Müzik"
+    ]
+   },
+   {
+    "q": "A ne zaman çalıyor?",
+    "options": [
+     "Hiç 20:00'den sonra değil",
+     "Gece",
+     "Sabah erken"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "politely": "B1",
+   "rug": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-079",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "İlk ev alımı",
+  "task": "Banka ne diyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Based on your income, we could lend you up to four and a half times your salary."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "So around two hundred and seventy thousand."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's right. But I'd suggest you don't borrow the maximum. Interest rates can change, and you want some breathing room."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "What deposit would I need?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "At least ten percent for the best rates."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç katı kredi verilebilir?",
+    "options": [
+     "4,5",
+     "4",
+     "5"
+    ]
+   },
+   {
+    "q": "Danışmanın tavsiyesi?",
+    "options": [
+     "Maksimumu almamak",
+     "Hemen almak",
+     "Beklemek"
+    ]
+   },
+   {
+    "q": "En iyi oranlar için peşinat?",
+    "options": [
+     "En az yüzde 10",
+     "Yüzde 5",
+     "Yüzde 20"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "income": "B1",
+   "times": "B2",
+   "salary": "B2",
+   "maximum": "B1",
+   "breathing": "B1",
+   "deposit": "B1",
+   "percent": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-080",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "story",
+  "title": "Kötü ev arkadaşı",
+  "task": "Ne öğrendi?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "In college, I shared an apartment with a guy I found online. He seemed perfect in the interview."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Within a month, he'd stopped paying his share of the bills and started \"borrowing\" my food."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "When I finally talked to him, he moved out overnight, owing me nearly a thousand dollars."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Now I always ask for a reference from a previous landlord. Every time."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ev arkadaşı ne yaptı?",
+    "options": [
+     "Fatura ödemedi, yemeğini aldı",
+     "Gürültü yaptı",
+     "Partiler verdi"
+    ]
+   },
+   {
+    "q": "Ne kadar borçlu gitti?",
+    "options": [
+     "Yaklaşık 1.000 dolar",
+     "100 dolar",
+     "500 dolar"
+    ]
+   },
+   {
+    "q": "Şimdi ne yapıyor?",
+    "options": [
+     "Önceki ev sahibinden referans istiyor",
+     "Yalnız yaşıyor",
+     "Sözleşme yapıyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "overnight": "B1",
+   "owing": "B1",
+   "reference": "B2",
+   "previous": "B1",
+   "landlord": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-081",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Çatı katı dönüşümü",
+  "task": "Mimar ne söylüyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Converting the loft is possible, but the ceiling height is quite low. About two point one metres at the highest point."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Is that enough?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It's borderline. We'd need to lower the ceiling of the room below, which adds cost and time."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "How much are we talking?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Probably an extra fifteen thousand. I'd get a structural engineer to look before you decide."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tavan yüksekliği?",
+    "options": [
+     "Yaklaşık 2,1 metre",
+     "3 metre",
+     "1,5 metre"
+    ]
+   },
+   {
+    "q": "Ek maliyet?",
+    "options": [
+     "Yaklaşık 15.000",
+     "5.000",
+     "50.000"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "converting": "B2",
+   "loft": "?",
+   "ceiling": "B2",
+   "height": "B1",
+   "borderline": "?",
+   "lower": "B2",
+   "structural": "C1"
+  }
+ },
+ {
+  "id": "LIS-HOM-082",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ortak bahçe kuralları",
+  "task": "Neden gerginlik var?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Someone's left their bike in the shared garden again. It's blocking the path to the bins."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "I think it's the new couple at number three."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We should put a note on their door."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "Or we could just knock and say hello. A note feels a bit passive-aggressive for a first contact."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Fair point."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Bisiklet yolu kapatıyor",
+     "Çöpler",
+     "Gürültü"
+    ]
+   },
+   {
+    "q": "B'nin önerisi?",
+    "options": [
+     "Kapıyı çalıp tanışmak",
+     "Not bırakmak",
+     "Yöneticiye şikâyet"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "bins": "B1",
+   "passive-aggressive": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-083",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "phone-menu",
+  "title": "Belediye konut birimi",
+  "task": "Onarım talebi için?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You've reached the council housing repairs line."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you have an emergency, such as a gas leak, flooding or no heating for an elderly or disabled resident, press one now."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "For non-urgent repairs, please use the online form. Most repairs are completed within twenty working days."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "To check the status of an existing repair, press two."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Acil durum için?",
+    "options": [
+     "1",
+     "2",
+     "Online form"
+    ]
+   },
+   {
+    "q": "Acil olmayan onarımlar ne kadar sürer?",
+    "options": [
+     "20 iş günü içinde",
+     "2 gün",
+     "2 ay"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "council": "B1",
+   "leak": "B2",
+   "disabled": "B1",
+   "resident": "B1",
+   "press": "B1",
+   "non-urgent": "?",
+   "working": "B1",
+   "status": "B1",
+   "existing": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-084",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ev arkadaşları ve temizlik çizelgesi",
+  "task": "Uzlaşma ne?",
+  "accent": "en-US",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The cleaning rota isn't working. Half of us skip our week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "What if we all chip in and hire a cleaner every two weeks?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "That's about thirty dollars each a month."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "I'd happily pay that to stop arguing about the bathroom."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Okay, let's put it to a vote at dinner."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Sorun ne?",
+    "options": [
+     "Temizlik çizelgesine uyulmuyor",
+     "Ev kirli",
+     "Kira yüksek"
+    ]
+   },
+   {
+    "q": "Kişi başı aylık maliyet?",
+    "options": [
+     "Yaklaşık 30 dolar",
+     "13 dolar",
+     "50 dolar"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "rota": "?",
+   "working": "B1",
+   "skip": "B2",
+   "chip": "B2",
+   "hire": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-085",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Kapıda satış",
+  "task": "Ev sahibi nasıl reddediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Good afternoon! We're offering free roof inspections in the area today."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Thanks, but we had the roof checked last year."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Things can change quickly with all the storms. It'll only take ten minutes."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "I appreciate it, but I don't agree to anything at the door. If you leave a leaflet, I'll look into it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ne teklif ediliyor?",
+    "options": [
+     "Ücretsiz çatı kontrolü",
+     "Güneş paneli",
+     "Sigorta"
+    ]
+   },
+   {
+    "q": "Ev sahibinin kuralı?",
+    "options": [
+     "Kapıda hiçbir şeye evet demez",
+     "Hep evet der",
+     "Hemen kovar"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "inspections": "B1",
+   "leaflet": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-086",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "overheard",
+  "title": "Apartman koridorunda",
+  "task": "Ne konuşuluyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Have you seen the new rent prices on the top floor? Two thousand a month."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "For a one-bedroom? That's madness."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's what they're asking. And people are paying it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Well, that's why mine went up. They're all comparing to each other."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Üst kattaki kira?",
+    "options": [
+     "2.000",
+     "1.200",
+     "2.200"
+    ]
+   },
+   {
+    "q": "B'nin çıkarımı?",
+    "options": [
+     "Kiralar birbirine göre artıyor",
+     "Ev sahibi açgözlü",
+     "Pazar düşüyor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "madness": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-087",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Kentsel dönüşüm",
+  "task": "Konuşmacılar nasıl ayrışıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The regeneration scheme will replace three hundred ageing council flats with nine hundred new homes. On paper, it's a triumph."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "On paper. Only a third of the new homes are classed as affordable, and \"affordable\" is defined as eighty percent of market rent."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Which is still a net gain in housing."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "In units, yes. But the people who lived there aren't the people who'll be able to afford it afterwards. You've moved a community, not housed it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yeni ev yapılacak?",
+    "options": [
+     "900",
+     "300",
+     "600"
+    ]
+   },
+   {
+    "q": "\"Uygun fiyatlı\" ne demek?",
+    "options": [
+     "Piyasa kirasının yüzde 80'i",
+     "Yarısı",
+     "Ücretsiz"
+    ]
+   },
+   {
+    "q": "B'nin ana itirazı?",
+    "options": [
+     "Eski sakinler yeni evleri karşılayamayacak",
+     "İnşaat kalitesi",
+     "Gürültü"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "regeneration": "?",
+   "scheme": "B2",
+   "council": "B1",
+   "triumph": "B1",
+   "affordable": "B2",
+   "defined": "B1",
+   "percent": "B1",
+   "gain": "B1",
+   "able": "B1",
+   "afford": "B1",
+   "afterwards": "B1",
+   "community": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-088",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Ev alımında son dakika",
+  "task": "Alıcı neyi müzakere ediyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "The inspection found the foundations need about twenty thousand dollars of work."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "The seller won't like hearing that."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They'll like losing the sale even less. I'd ask for a twenty-thousand reduction, or for them to complete the repairs before closing."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "What if they say no?"
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Then we've learned something about how they handle problems, and you walk away. There are other houses."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Denetim ne buldu?",
+    "options": [
+     "Temel onarımı gerekiyor",
+     "Çatı sızıntısı",
+     "Elektrik arızası"
+    ]
+   },
+   {
+    "q": "Önerilen?",
+    "options": [
+     "20.000 indirim veya kapanıştan önce onarım",
+     "Hemen satın almak",
+     "Fiyatı artırmak"
+    ]
+   },
+   {
+    "q": "Satıcı reddederse?",
+    "options": [
+     "Vazgeçmek",
+     "Yine de almak",
+     "Dava açmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "inspection": "B1",
+   "foundations": "B1",
+   "seller": "B2",
+   "hearing": "B1",
+   "reduction": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-089",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "story",
+  "title": "Büyükannenin evi",
+  "task": "Anlatıcı ne fark ediyor?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "When my grandmother died, we spent a month clearing out the house she'd lived in for sixty years."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I expected it to be about deciding what to keep. It wasn't. It was about learning who she'd been before she was my grandmother."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Letters from a man who wasn't my grandfather. A nursing certificate I'd never heard of. Photos of her laughing in places I didn't know she'd been."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The house had kept all the parts of her that she never told us about."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Evde kaç yıl yaşamış?",
+    "options": [
+     "60",
+     "16",
+     "40"
+    ]
+   },
+   {
+    "q": "Ne öğrendi?",
+    "options": [
+     "Büyükannesinin anlatmadığı geçmişini",
+     "Evin değerini",
+     "Mirası"
+    ]
+   },
+   {
+    "q": "Ana fikir?",
+    "options": [
+     "Ev onun anlatılmamış hayatını saklıyordu",
+     "Eşyalar değersiz",
+     "Taşınmak zor"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "expected": "B2",
+   "learning": "B2",
+   "certificate": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-090",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Konut kooperatifi",
+  "task": "Hangi ilke tartışılıyor?",
+  "accent": "en-GB",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We've had an offer from a developer for the empty plot behind block C. It would fund all our repairs for the next decade."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "And in exchange, they build luxury flats overlooking our gardens."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "That's one way of putting it."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It's the accurate way. We formed this cooperative specifically to avoid being priced out by that kind of development."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I'm not arguing we should accept. I'm arguing we should at least put it to the members rather than reject it in committee."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Teklif ne sağlıyor?",
+    "options": [
+     "On yıl boyunca tüm onarımların finansmanı",
+     "Yeni park",
+     "Kira indirimi"
+    ]
+   },
+   {
+    "q": "B neden karşı?",
+    "options": [
+     "Kooperatif tam da bu tür gelişmeye karşı kuruldu",
+     "Gürültü",
+     "Fiyat düşük"
+    ]
+   },
+   {
+    "q": "A'nın asıl önerisi?",
+    "options": [
+     "Kararı üyelere bırakmak",
+     "Kabul etmek",
+     "Reddetmek"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "plot": "B2",
+   "fund": "B1",
+   "decade": "B2",
+   "luxury": "B1",
+   "overlooking": "B2",
+   "accurate": "B1",
+   "cooperative": "B2",
+   "specifically": "B2",
+   "development": "B1",
+   "reject": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-091",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Kısa dönem kiralık daireler",
+  "task": "Hangi yaklaşım savunuluyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Our city has capped short-term lets at ninety nights a year. Hosts are furious."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Understandably. Some of them rely on that income."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Some, yes. But the data showed forty percent of listings were whole flats rented year-round by companies with dozens of properties. That's a hotel without hotel regulations."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Then why not target those companies specifically, rather than penalising someone renting out their spare room?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "That's essentially what the exemption for primary residences does."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Yıllık sınır?",
+    "options": [
+     "90 gece",
+     "60 gece",
+     "120 gece"
+    ]
+   },
+   {
+    "q": "İlanların yüzde kaçı şirketlerin tüm daireleri?",
+    "options": [
+     "Yüzde 40",
+     "Yüzde 14",
+     "Yüzde 90"
+    ]
+   },
+   {
+    "q": "İstisna kimi koruyor?",
+    "options": [
+     "Kendi evinde oda kiralayanları",
+     "Şirketleri",
+     "Turistleri"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "short-term": "B1",
+   "furious": "B2",
+   "understandably": "?",
+   "rely": "B1",
+   "income": "B1",
+   "data": "B2",
+   "percent": "B1",
+   "listings": "?",
+   "dozens": "B1",
+   "properties": "B1",
+   "regulations": "B1",
+   "specifically": "B2",
+   "penalising": "B2",
+   "spare": "B2",
+   "essentially": "B2",
+   "exemption": "?",
+   "primary": "B2",
+   "residences": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-092",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Miras evi ve kardeşler",
+  "task": "Ne konuda anlaşamıyorlar?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know you want to keep Mum's house, but none of us can afford to buy the others out."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "We could rent it out and split the income."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "And who manages it? Who deals with the boiler at midnight? Because it won't be you, you're in Melbourne."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "That's fair. I'm not being practical. I just can't stand the idea of strangers living there."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I understand. Neither can I, really. But holding onto it out of sentiment might cost us more than it's worth."
+   }
+  ],
+  "questions": [
+   {
+    "q": "B ne öneriyor?",
+    "options": [
+     "Kiraya verip geliri paylaşmak",
+     "Satmak",
+     "Taşınmak"
+    ]
+   },
+   {
+    "q": "A'nın itirazı?",
+    "options": [
+     "Kimin yöneteceği belli değil",
+     "Kira düşük",
+     "Ev eski"
+    ]
+   },
+   {
+    "q": "B neden direniyor?",
+    "options": [
+     "Duygusal bağ",
+     "Para",
+     "Annesinin vasiyeti"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "none": "B1",
+   "afford": "B1",
+   "income": "B1",
+   "practical": "B1",
+   "onto": "B1",
+   "sentiment": "C1",
+   "worth": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-093",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "voicemail",
+  "title": "Mimari koruma birimi",
+  "task": "Mesajın özü ne?",
+  "accent": "en-AU",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Hello, this is Rachel Kim from the council's heritage team, regarding your application to replace the front windows."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "As the property is in a conservation area, we can't approve uPVC frames on the street-facing side. They'd need to be timber, in a style matching the original."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That said, we'd have no objection to double glazing within timber frames, which should address your concerns about heat loss."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm happy to talk through options before you resubmit."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Neden reddedildi?",
+    "options": [
+     "Koruma alanında plastik çerçeve olmaz",
+     "Çok büyük",
+     "Renk"
+    ]
+   },
+   {
+    "q": "Ne kabul edilebilir?",
+    "options": [
+     "Ahşap çerçevede çift cam",
+     "Plastik çerçeve",
+     "Tek cam"
+    ]
+   }
+  ],
+  "dictation": 1,
+  "vocab": {
+   "council": "B1",
+   "heritage": "B2",
+   "regarding": "B1",
+   "application": "B1",
+   "property": "B1",
+   "conservation": "B1",
+   "approve": "B1",
+   "upvc": "?",
+   "timber": "?",
+   "objection": "B1",
+   "glazing": "?",
+   "loss": "B1",
+   "options": "B1",
+   "resubmit": "?"
+  }
+ },
+ {
+  "id": "LIS-HOM-094",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Evden çalışmak ve ev",
+  "task": "Ne değişiyor?",
+  "accent": "en-US",
+  "speed": "fast",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Since remote work became normal, people want a spare room for an office. That's pushed demand out to the suburbs."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "And city-centre apartments are suddenly harder to sell."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Some, yes. Though I suspect we're overcorrecting. Plenty of companies are pulling people back three days a week."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Which is the worst of both worlds. You need the office space at home and you still have to commute."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Uzaktan çalışma neyi artırdı?",
+    "options": [
+     "Banliyölerde yedek odalı ev talebini",
+     "Şehir merkezi talebini",
+     "Kiraları"
+    ]
+   },
+   {
+    "q": "A'nın tahmini?",
+    "options": [
+     "Aşırı düzeltme yapılıyor olabilir",
+     "Herkes evde kalacak",
+     "Ofisler kapanacak"
+    ]
+   },
+   {
+    "q": "B'nin \"en kötü durum\" dediği?",
+    "options": [
+     "Hem evde ofis hem işe gidiş",
+     "Sadece ofis",
+     "Sadece ev"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "became": "?",
+   "spare": "B2",
+   "demand": "B1",
+   "suburbs": "B2",
+   "suddenly": "B1",
+   "suspect": "B1",
+   "overcorrecting": "?",
+   "commute": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-095",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Kiracı hakları danışmanı",
+  "task": "Danışman ne öneriyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "My landlord's given me two months' notice. He says he's selling, but I've heard he plans to renovate and re-let at a higher rent."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Has he served the notice on the correct form?"
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I don't know. It was just an email."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then it may not be valid. An email alone often isn't. Don't move out yet. Bring me everything in writing and we'll check whether he's followed the procedure."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ev sahibi ne iddia ediyor?",
+    "options": [
+     "Satacağını",
+     "Taşınacağını",
+     "Yıkacağını"
+    ]
+   },
+   {
+    "q": "Danışmanın şüphesi?",
+    "options": [
+     "Bildirim geçersiz olabilir",
+     "Kira düşük",
+     "Sözleşme bitmiş"
+    ]
+   },
+   {
+    "q": "Tavsiye?",
+    "options": [
+     "Henüz taşınmamak",
+     "Hemen taşınmak",
+     "Kira ödememek"
+    ]
+   }
+  ],
+  "dictation": 3,
+  "vocab": {
+   "landlord": "B1",
+   "renovate": "?",
+   "re-let": "?",
+   "valid": "B2",
+   "whether": "B1",
+   "procedure": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-096",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "meeting",
+  "title": "Bina enerji dönüşümü",
+  "task": "Ana gerilim ne?",
+  "accent": "en-AU",
+  "speed": "fast",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The heat pump retrofit would cut the building's energy use by about half. With the government grant, residents pay roughly six thousand each."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Six thousand is a lot for the pensioners on the ground floor."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Agreed. The grant scheme allows hardship payments. We could apply on their behalf."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And for those who just don't want it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "That's the difficulty. It only works if the whole building does it. One holdout can block everyone."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Enerji tasarrufu?",
+    "options": [
+     "Yaklaşık yarı yarıya",
+     "Yüzde 10",
+     "Dörtte bir"
+    ]
+   },
+   {
+    "q": "Daire başı maliyet?",
+    "options": [
+     "Yaklaşık 6.000",
+     "600",
+     "16.000"
+    ]
+   },
+   {
+    "q": "Asıl zorluk?",
+    "options": [
+     "Tek bir itiraz herkesi engelleyebilir",
+     "Hibe yok",
+     "Teknik sorun"
+    ]
+   }
+  ],
+  "dictation": 0,
+  "vocab": {
+   "pump": "B1",
+   "retrofit": "?",
+   "energy": "B2",
+   "grant": "B1",
+   "residents": "B1",
+   "pensioners": "?",
+   "scheme": "B2",
+   "hardship": "B1",
+   "payments": "B2",
+   "behalf": "B1",
+   "holdout": "?"
+  }
+ },
+ {
+  "id": "LIS-HOM-097",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "overheard",
+  "title": "Emlak ofisinde iki çalışan",
+  "task": "Ne ima ediliyor?",
+  "accent": "en-GB",
+  "speed": "normal",
+  "noise": "office",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "The couple who viewed the house on Elm Road want to offer ten percent under the asking price."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The vendor won't accept that. She's already turned down five percent under."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "I know. But between us, the house has been on the market for seven months. She might be more flexible than she's letting on."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Then let's present it, but warn the buyers not to expect a quick yes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Alıcılar ne teklif ediyor?",
+    "options": [
+     "Yüzde 10 altında",
+     "Yüzde 5 altında",
+     "İstenen fiyat"
+    ]
+   },
+   {
+    "q": "A neyi ima ediyor?",
+    "options": [
+     "Satıcı göründüğünden daha esnek olabilir",
+     "Ev satılmaz",
+     "Fiyat düşük"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "percent": "B1",
+   "vendor": "?",
+   "flexible": "B2",
+   "warn": "B1",
+   "buyers": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-098",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "discussion",
+  "title": "Mahalle ve aidiyet",
+  "task": "Ana fikir ne?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "street",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I've lived on this street for twelve years, and I know maybe four neighbours by name."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "That's quite normal in cities now, isn't it?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It is, and I think it's a quiet kind of loss. Nobody notices it until something goes wrong, a flood, an illness, and you realise there's no one to ask."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "So what changed for you?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "My daughter. Kids force you to meet people. The school gate did more for my sense of belonging than a decade of living here."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Kaç yıldır orada?",
+    "options": [
+     "12",
+     "4",
+     "20"
+    ]
+   },
+   {
+    "q": "A'ya göre kayıp ne zaman fark edilir?",
+    "options": [
+     "Bir şey ters gittiğinde",
+     "Hiç",
+     "Taşınınca"
+    ]
+   },
+   {
+    "q": "Ne değiştirdi?",
+    "options": [
+     "Kızı ve okul kapısı",
+     "Yeni iş",
+     "Komşu partisi"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "loss": "B1",
+   "illness": "B1",
+   "decade": "B2"
+  }
+ },
+ {
+  "id": "LIS-HOM-099",
+  "domain": "home",
+  "cefr": "C1",
+  "format": "dialogue",
+  "title": "Ev sahibi ve uzun kiracı",
+  "task": "Taraflar neyi tartıyor?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "You've been an excellent tenant for six years, and I'd hate to lose you. But my costs have gone up considerably."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I understand. What sort of increase are you thinking?"
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "The market rate would be about twenty percent more. I'm proposing ten."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "That's generous relative to the market, I'll admit. Could we phase it, five now and five in six months? It would make budgeting easier."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "I think that's a fair compromise."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Piyasa oranı ne kadar artış?",
+    "options": [
+     "Yüzde 20",
+     "Yüzde 10",
+     "Yüzde 5"
+    ]
+   },
+   {
+    "q": "Uzlaşma?",
+    "options": [
+     "Şimdi yüzde 5, altı ay sonra yüzde 5",
+     "Hemen yüzde 10",
+     "Artış yok"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "tenant": "?",
+   "considerably": "B2",
+   "sort": "B1",
+   "percent": "B1",
+   "proposing": "B1",
+   "generous": "B1",
+   "relative": "B1",
+   "phase": "B2",
+   "compromise": "B1"
+  }
+ },
+ {
+  "id": "LIS-HOM-100",
+  "domain": "home",
+  "cefr": "B2",
+  "format": "dialogue",
+  "title": "Ev ısıtma faturası",
+  "task": "Ne değiştirecekler?",
+  "accent": "en-IN",
+  "speed": "normal",
+  "noise": "none",
+  "lines": [
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Our heating bill this winter was nearly double last year's."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Prices went up, but we've also had the heating on all day because you're working from home."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "True. What if I just heat my office room and wear a jumper in the rest of the house?"
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "And let's get those draught excluders for the doors. The hallway's freezing."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Fatura ne kadar arttı?",
+    "options": [
+     "Neredeyse iki katı",
+     "Yüzde 10",
+     "Aynı"
+    ]
+   },
+   {
+    "q": "Plan ne?",
+    "options": [
+     "Sadece çalışma odasını ısıtmak ve kapı fitili",
+     "Yeni kombi",
+     "Taşınmak"
+    ]
+   }
+  ],
+  "dictation": 2,
+  "vocab": {
+   "working": "B1",
+   "jumper": "B1",
+   "rest": "B1",
+   "draught": "B2",
+   "excluders": "?",
+   "hallway": "?",
+   "freezing": "B1"
+  }
  }
 ]
