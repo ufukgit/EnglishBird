@@ -12170,5 +12170,1977 @@
     "whyTr": "\"Drink to someone\"."
    }
   ]
+ },
+ "w-price-tag": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya etiketteki fiyatın kasadakinden farklı olduğunu söyle.",
+    "en": "The price tag says fifteen, but you charged me twenty."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The price tag says £20.",
+    "bad": "The price paper says £20.",
+    "whyTr": "Fiyat etiketi = price tag."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I can't find the price ___.",
+    "options": [
+     "tag",
+     "card",
+     "label price"
+    ],
+    "answer": "tag",
+    "whyTr": "Price tag."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "How much is the price of this?",
+    "right": "How much is this?",
+    "whyTr": "\"Price\" ve \"how much\" tekrar."
+   }
+  ]
+ },
+ "w-cashier": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere poşet isteyip istemediğini sorduğunda hayır de.",
+    "en": "No bag, thanks."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The cashier was really friendly.",
+    "bad": "The kasa person was really friendly.",
+    "whyTr": "Kasiyer = cashier."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please pay the ___.",
+    "options": [
+     "cashier",
+     "cash",
+     "casher"
+    ],
+    "answer": "cashier",
+    "whyTr": "Cashier."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Where is the cash place?",
+    "right": "Where's the till? / Where do I pay?",
+    "whyTr": "Kasa: till / checkout."
+   }
+  ]
+ },
+ "w-queue": {
+  "sayIt": [
+   {
+    "tr": "Sıraya kaçak giren birine sıranın arkada olduğunu kibarca söyle.",
+    "en": "Sorry, the queue starts back there."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Are you in the queue?",
+    "bad": "Are you in the row?",
+    "whyTr": "İngiltere'de sıra = queue (ABD: line)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We had to ___ for an hour.",
+    "options": [
+     "queue",
+     "row",
+     "wait queue"
+    ],
+    "answer": "queue",
+    "whyTr": "Fiil: queue."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There was a long row at the bank.",
+    "right": "There was a long queue at the bank.",
+    "whyTr": "\"Row\" sıra (oturma), queue kuyruk."
+   }
+  ]
+ },
+ "w-contactless": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere temassız ödemenin çalışmadığını, kartı takacağını söyle.",
+    "en": "Contactless isn't working. I'll insert my card."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I paid contactless.",
+    "bad": "I paid by touching the card.",
+    "whyTr": "Temassız = contactless."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I pay ___?",
+    "options": [
+     "contactless",
+     "no-contact",
+     "touchless"
+    ],
+    "answer": "contactless",
+    "whyTr": "Pay contactless."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I pay without contact?",
+    "right": "Can I pay contactless?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-pin": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere şifreyi girmeye hazır olduğunu söyle.",
+    "en": "Okay, I'll enter my PIN."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Enter your PIN, please.",
+    "bad": "Write your password, please.",
+    "whyTr": "Kart şifresi = PIN."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please ___ your PIN.",
+    "options": [
+     "enter",
+     "write",
+     "say"
+    ],
+    "answer": "enter",
+    "whyTr": "Enter your PIN."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I forgot my card password number.",
+    "right": "I've forgotten my PIN.",
+    "whyTr": "PIN zaten \"number\" içerir."
+   }
+  ]
+ },
+ "w-change": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere para üstünü yanlış verdiğini söyle.",
+    "en": "Sorry, I think you've given me the wrong change."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Do you have any change?",
+    "bad": "Do you have any small money?",
+    "whyTr": "Bozuk para = change."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Here's your ___.",
+    "options": [
+     "change",
+     "rest",
+     "remaining"
+    ],
+    "answer": "change",
+    "whyTr": "Para üstü: change."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you give me the rest of my money?",
+    "right": "Can I have my change, please?",
+    "whyTr": "Para üstü = change."
+   }
+  ]
+ },
+ "w-keep-the-change": {
+  "sayIt": [
+   {
+    "tr": "Garsona 50 lira verip üstünün kalmasını söyle.",
+    "en": "Here's fifty. Keep the change."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Keep the change.",
+    "bad": "The rest stays with you.",
+    "whyTr": "Üstü kalsın = keep the change."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "___ the change.",
+    "options": [
+     "Keep",
+     "Take",
+     "Hold"
+    ],
+    "answer": "Keep",
+    "whyTr": "Keep the change."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The change is yours, take.",
+    "right": "Keep the change.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-return": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere ayakkabıları fişsiz iade edip edemeyeceğini sor.",
+    "en": "Can I return these shoes without a receipt?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'd like to return this.",
+    "bad": "I'd like to give back this to shop.",
+    "whyTr": "İade etmek = return."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can ___ it within 30 days.",
+    "options": [
+     "return",
+     "turn",
+     "come back"
+    ],
+    "answer": "return",
+    "whyTr": "Return an item."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I want to return back this.",
+    "right": "I'd like to return this.",
+    "whyTr": "\"Back\" gereksiz."
+   }
+  ]
+ },
+ "w-faulty": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya kulaklığın bir tarafının çalışmadığını, arızalı olduğunu söyle.",
+    "en": "These headphones are faulty. The left side doesn't work."
+   }
+  ],
+  "natural": [
+   {
+    "good": "The cable is faulty.",
+    "bad": "The cable is mistake.",
+    "whyTr": "Arızalı = faulty."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's ___, so you can get a refund.",
+    "options": [
+     "faulty",
+     "wrong",
+     "mistaken"
+    ],
+    "answer": "faulty",
+    "whyTr": "Arızalı ürün: faulty."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This kettle is broke.",
+    "right": "This kettle is broken / faulty.",
+    "whyTr": "\"Broke\" = parasız."
+   }
+  ]
+ },
+ "w-damaged": {
+  "sayIt": [
+   {
+    "tr": "Kuryeye paketin ezilmiş geldiğini söyle.",
+    "en": "The parcel's damaged. The box is crushed."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It arrived damaged.",
+    "bad": "It arrived as damage.",
+    "whyTr": "Sıfat: damaged."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The screen was ___ in delivery.",
+    "options": [
+     "damaged",
+     "damage",
+     "damaging"
+    ],
+    "answer": "damaged",
+    "whyTr": "Edilgen: was damaged."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There is a damage on the box.",
+    "right": "The box is damaged.",
+    "whyTr": "\"Damage\" sayılamaz; sıfatla söyle."
+   }
+  ]
+ },
+ "w-scratch": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya kullanılmış görünen telefonun çizik olduğunu söyle.",
+    "en": "This one's got a scratch on the back."
+   }
+  ],
+  "natural": [
+   {
+    "good": "There's a small scratch on it.",
+    "bad": "There's a small line wound on it.",
+    "whyTr": "Çizik = scratch."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is there a ___ on the lens?",
+    "options": [
+     "scratch",
+     "scrape line",
+     "cut"
+    ],
+    "answer": "scratch",
+    "whyTr": "Çizik: scratch."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The screen is scratching.",
+    "right": "The screen is scratched.",
+    "whyTr": "Sıfat: scratched."
+   }
+  ]
+ },
+ "w-brand": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına marka önemsemediğini, en ucuzunu alacağını söyle.",
+    "en": "I don't care about the brand. I'll get the cheapest."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a good brand.",
+    "bad": "It's a good mark.",
+    "whyTr": "Marka = brand (\"mark\" işaret)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "What ___ is your phone?",
+    "options": [
+     "brand",
+     "mark",
+     "marka"
+    ],
+    "answer": "brand",
+    "whyTr": "Brand."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Which mark is this laptop?",
+    "right": "What brand is this laptop?",
+    "whyTr": "Marka: brand."
+   }
+  ]
+ },
+ "w-second-hand": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu kitapları ikinci el dükkanından aldığını söyle.",
+    "en": "I got these books from a second-hand shop."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I bought it second-hand.",
+    "bad": "I bought it as a second hand.",
+    "whyTr": "İkinci el = second-hand (sıfat/zarf)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's a ___-hand car.",
+    "options": [
+     "second",
+     "two",
+     "used"
+    ],
+    "answer": "second",
+    "whyTr": "Second-hand."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is a two-hand bike.",
+    "right": "This is a second-hand bike.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-brand-new": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ayakkabılarının yepyeni olduğunu, ilk kez giydiğini söyle.",
+    "en": "They're brand new. It's the first time I've worn them."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's brand new.",
+    "bad": "It's very new zero.",
+    "whyTr": "Sıfır = brand new."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "My laptop is ___ new.",
+    "options": [
+     "brand",
+     "very",
+     "totally"
+    ],
+    "answer": "brand",
+    "whyTr": "Brand new."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My car is zero kilometre.",
+    "right": "My car is brand new.",
+    "whyTr": "\"Zero km\" İngilizcede doğal değil."
+   }
+  ]
+ },
+ "w-gift-wrap": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya hediye paketinin ücretli olup olmadığını sor.",
+    "en": "Do you charge for gift wrapping?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Could you gift wrap this?",
+    "bad": "Could you make a gift package?",
+    "whyTr": "Hediye paketi yapmak = gift wrap."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Would you like it gift ___?",
+    "options": [
+     "wrapped",
+     "packed",
+     "boxed"
+    ],
+    "answer": "wrapped",
+    "whyTr": "Gift wrapped."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can you do it present paper?",
+    "right": "Could you gift wrap it?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-gift-card": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına hediye olarak kitapçı hediye kartı vermeyi öner.",
+    "en": "Why don't we get her a bookshop gift card?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll get him a gift card.",
+    "bad": "I'll get him a present card.",
+    "whyTr": "Hediye kartı = gift card."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Can I use this gift ___ online?",
+    "options": [
+     "card",
+     "ticket",
+     "paper"
+    ],
+    "answer": "card",
+    "whyTr": "Gift card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "There's still money inside the gift card.",
+    "right": "There's still some credit on the gift card.",
+    "whyTr": "Bakiye = credit on."
+   }
+  ]
+ },
+ "w-loyalty-card": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere üyelik kartı ile puanını kullanmak istediğini söyle.",
+    "en": "I'd like to use the points on my loyalty card."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Do you have a loyalty card?",
+    "bad": "Do you have a member card?",
+    "whyTr": "Market kartı = loyalty card."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Would you like to sign up for a ___ card?",
+    "options": [
+     "loyalty",
+     "loyal",
+     "faithful"
+    ],
+    "answer": "loyalty",
+    "whyTr": "Loyalty card."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Do you have our customer card member?",
+    "right": "Do you have a loyalty card?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-voucher": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere indirim çekinin tarihinin geçip geçmediğini sor.",
+    "en": "Is this voucher still valid?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I've got a voucher.",
+    "bad": "I've got a discount paper.",
+    "whyTr": "İndirim çeki = voucher."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The ___ expires on Friday.",
+    "options": [
+     "voucher",
+     "ticket",
+     "receipt"
+    ],
+    "answer": "voucher",
+    "whyTr": "Voucher."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I use this coupon voucher ticket?",
+    "right": "Can I use this voucher?",
+    "whyTr": "Tek kelime yeter."
+   }
+  ]
+ },
+ "w-promo-code": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sitede indirim kodu olup olmadığını sor.",
+    "en": "Do you have a promo code for this site?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Use the promo code SAVE10.",
+    "bad": "Use the sale password SAVE10.",
+    "whyTr": "İndirim kodu = promo/discount code."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Enter the ___ code at checkout.",
+    "options": [
+     "promo",
+     "sale",
+     "cheap"
+    ],
+    "answer": "promo",
+    "whyTr": "Promo code."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The discount code is not running.",
+    "right": "The discount code isn't working.",
+    "whyTr": "Kod \"çalışmaz\": isn't working."
+   }
+  ]
+ },
+ "w-buy-one-get-one-free": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu kampanyanın tüm şampuanlarda geçerli olup olmadığını sor.",
+    "en": "Is the buy one get one free offer on all shampoos?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "They're buy one get one free.",
+    "bad": "They're one buy, one gift.",
+    "whyTr": "Kalıp: buy one get one free (BOGOF)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Buy one, get one ___.",
+    "options": [
+     "free",
+     "gift",
+     "present"
+    ],
+    "answer": "free",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "If I buy one, the second is free gift?",
+    "right": "Is the second one free?",
+    "whyTr": "Kısa ve doğal soru."
+   }
+  ]
+ },
+ "w-half-price": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu kazağı yarı fiyatına bulduğunu söyle.",
+    "en": "I found this jumper at half price."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It was half price.",
+    "bad": "It was half of the money.",
+    "whyTr": "Yarı fiyatına = half price."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Everything's ___ price.",
+    "options": [
+     "half",
+     "half of",
+     "middle"
+    ],
+    "answer": "half",
+    "whyTr": "Half price."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bought it in half price.",
+    "right": "I bought it half price.",
+    "whyTr": "Edat yok (ya da \"at half price\")."
+   }
+  ]
+ },
+ "w-sold-out": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına konser biletlerinin tükendiğini söyle.",
+    "en": "The concert's sold out."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Sorry, we're sold out.",
+    "bad": "Sorry, it is finished selling.",
+    "whyTr": "Tükendi = sold out."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The tickets are ___ out.",
+    "options": [
+     "sold",
+     "sell",
+     "finished"
+    ],
+    "answer": "sold",
+    "whyTr": "Sold out."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The bread is finished from the shop.",
+    "right": "The shop has sold out of bread.",
+    "whyTr": "Kalıp: sold out of."
+   }
+  ]
+ },
+ "w-shipping": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya Türkiye'ye gönderim yapıp yapmadıklarını sor.",
+    "en": "Do you ship to Turkey?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Shipping is free over £50.",
+    "bad": "Cargo is free over £50.",
+    "whyTr": "Kargo = shipping/delivery (\"cargo\" yük gemisi)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "How much is ___?",
+    "options": [
+     "shipping",
+     "cargo",
+     "carry"
+    ],
+    "answer": "shipping",
+    "whyTr": "Shipping."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "When will the cargo arrive?",
+    "right": "When will the parcel arrive?",
+    "whyTr": "Paket = parcel/package."
+   }
+  ]
+ },
+ "w-pick-up-in-store": {
+  "sayIt": [
+   {
+    "tr": "Siparişini mağazadan ne zaman alabileceğini sor.",
+    "en": "When can I pick up my order in store?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll pick it up in store.",
+    "bad": "I'll take it from the shop myself.",
+    "whyTr": "Mağazadan teslim = pick up in store (click and collect)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can ___ it up in store tomorrow.",
+    "options": [
+     "pick",
+     "take",
+     "get"
+    ],
+    "answer": "pick",
+    "whyTr": "Pick up."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I will take my order from the store at tomorrow.",
+    "right": "I'll pick up my order in store tomorrow.",
+    "whyTr": "\"At tomorrow\" yanlış."
+   }
+  ]
+ },
+ "w-add-to-cart": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ürünü sepete eklediğini ama henüz almadığını söyle.",
+    "en": "I've added it to my cart, but I haven't bought it yet."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Add it to your basket.",
+    "bad": "Put it inside your basket.",
+    "whyTr": "Online sepet: cart (ABD), basket (BrE)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I ___ it to my cart.",
+    "options": [
+     "added",
+     "put on",
+     "threw"
+    ],
+    "answer": "added",
+    "whyTr": "Add to cart."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I put it to the cart.",
+    "right": "I added it to my cart.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-return-policy": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya hediye olarak alacağın ürünün iade koşullarını sor.",
+    "en": "It's a gift. What's the return policy?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "What's your return policy?",
+    "bad": "What is your giving-back rule?",
+    "whyTr": "İade politikası = return policy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The return ___ is 14 days.",
+    "options": [
+     "policy",
+     "politic",
+     "rule"
+    ],
+    "answer": "policy",
+    "whyTr": "Return policy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "What is your return politics?",
+    "right": "What's your return policy?",
+    "whyTr": "\"Politics\" siyaset."
+   }
+  ]
+ },
+ "w-store-credit": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya mağaza kredisinin ne kadar süre geçerli olduğunu sor.",
+    "en": "How long is the store credit valid for?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Can I get store credit instead?",
+    "bad": "Can I get shop money instead?",
+    "whyTr": "Mağaza kredisi = store credit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We can only offer store ___.",
+    "options": [
+     "credit",
+     "money",
+     "points"
+    ],
+    "answer": "credit",
+    "whyTr": "Store credit."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I don't want a credit for shop, I want my money.",
+    "right": "I'd prefer a refund to store credit.",
+    "whyTr": "Prefer X to Y."
+   }
+  ]
+ },
+ "w-aisle": {
+  "sayIt": [
+   {
+    "tr": "Market çalışanına makarnanın hangi reyonda olduğunu sor.",
+    "en": "Excuse me, which aisle is the pasta in?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's in aisle three.",
+    "bad": "It's in corridor three.",
+    "whyTr": "Market reyonu = aisle (s okunmaz)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Toilet paper is in ___ 7.",
+    "options": [
+     "aisle",
+     "row",
+     "section line"
+    ],
+    "answer": "aisle",
+    "whyTr": "Aisle."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "In which shelf road is the milk?",
+    "right": "Which aisle is the milk in?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-trolley": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına arabaya bozuk para gerektiğini söyle.",
+    "en": "You need a coin for the trolley."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's get a trolley.",
+    "bad": "Let's get a market car.",
+    "whyTr": "Market arabası = trolley (ABD: cart)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Grab a ___, we need lots of stuff.",
+    "options": [
+     "trolley",
+     "car",
+     "wagon"
+    ],
+    "answer": "trolley",
+    "whyTr": "Trolley."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The shopping car is full.",
+    "right": "The trolley is full.",
+    "whyTr": "\"Car\" otomobil."
+   }
+  ]
+ },
+ "w-basket": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere sepeti nereye bırakacağını sor.",
+    "en": "Where should I leave the basket?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll just grab a basket.",
+    "bad": "I'll just take a bucket.",
+    "whyTr": "Market sepeti = basket."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Put it in the ___.",
+    "options": [
+     "basket",
+     "bucket",
+     "box"
+    ],
+    "answer": "basket",
+    "whyTr": "Sepet: basket."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I take a sepet?",
+    "right": "Can I take a basket?",
+    "whyTr": "Türkçe kelime değil."
+   }
+  ]
+ },
+ "w-shopping-list": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına alışveriş listesini evde unuttuğunu söyle.",
+    "en": "I left the shopping list at home."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's on the shopping list.",
+    "bad": "It's on the buying paper.",
+    "whyTr": "Alışveriş listesi = shopping list."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Let me check the shopping ___.",
+    "options": [
+     "list",
+     "paper",
+     "note list"
+    ],
+    "answer": "list",
+    "whyTr": "Shopping list."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Write bread to the list.",
+    "right": "Add bread to the list.",
+    "whyTr": "Listeye eklemek: add to."
+   }
+  ]
+ },
+ "w-window-shopping": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya şimdilik vitrin gezdiğini söyle.",
+    "en": "We're just window shopping today."
+   }
+  ],
+  "natural": [
+   {
+    "good": "Let's go window shopping.",
+    "bad": "Let's go to look at windows.",
+    "whyTr": "Vitrin gezmek = window shopping."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I'm not buying, just ___ shopping.",
+    "options": [
+     "window",
+     "eye",
+     "look"
+    ],
+    "answer": "window",
+    "whyTr": "Window shopping."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "We are doing showcase walking.",
+    "right": "We're just window shopping.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-impulse-buy": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu lambayı plansızca aldığını, aslında ihtiyacın olmadığını söyle.",
+    "en": "This lamp was an impulse buy. I don't really need it."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It was a total impulse buy.",
+    "bad": "It was a sudden shopping.",
+    "whyTr": "Plansız alım = impulse buy."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Chocolate by the till is a classic ___ buy.",
+    "options": [
+     "impulse",
+     "sudden",
+     "quick"
+    ],
+    "answer": "impulse",
+    "whyTr": "Impulse buy."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bought it suddenly without thinking buying.",
+    "right": "It was an impulse buy.",
+    "whyTr": "Kısa kalıp."
+   }
+  ]
+ },
+ "w-overpriced": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına havalimanında her şeyin fahiş fiyatlı olduğunu söyle.",
+    "en": "Everything at the airport is so overpriced."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's overpriced.",
+    "bad": "It's too much price.",
+    "whyTr": "Fahiş fiyatlı = overpriced."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The drinks were really ___.",
+    "options": [
+     "overpriced",
+     "expensive price",
+     "high-priced price"
+    ],
+    "answer": "overpriced",
+    "whyTr": "Overpriced."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The hotel is very much expensive.",
+    "right": "The hotel is really overpriced.",
+    "whyTr": "\"Very much expensive\" yanlış."
+   }
+  ]
+ },
+ "w-good-value": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu telefonun fiyatına göre çok iyi olduğunu söyle.",
+    "en": "This phone is great value for money."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's good value for money.",
+    "bad": "It's worth its price money.",
+    "whyTr": "Fiyat/performans = good value (for money)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The lunch deal is great ___.",
+    "options": [
+     "value",
+     "price",
+     "worth"
+    ],
+    "answer": "value",
+    "whyTr": "Great value."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is cheap price and good quality.",
+    "right": "This is really good value.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-reasonable": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya fiyatı biraz indirirse makul olacağını söyle.",
+    "en": "If you could take ten off, that would be reasonable."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That's a reasonable price.",
+    "bad": "That's a logical price.",
+    "whyTr": "Makul fiyat = reasonable price."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The rent is quite ___.",
+    "options": [
+     "reasonable",
+     "reasonably",
+     "reason"
+    ],
+    "answer": "reasonable",
+    "whyTr": "Sıfat."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The price is logic.",
+    "right": "The price is reasonable.",
+    "whyTr": "\"Logic\" isim ve yanlış anlam."
+   }
+  ]
+ },
+ "w-haggle": {
+  "sayIt": [
+   {
+    "tr": "Halı satıcısıyla fiyatta biraz pazarlık yapmak istediğini söyle.",
+    "en": "Is there any room to haggle on the price?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Don't be afraid to haggle.",
+    "bad": "Don't be afraid to fight the price.",
+    "whyTr": "Pazarlık etmek = haggle."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We ___ for ten minutes.",
+    "options": [
+     "haggled",
+     "bargain",
+     "discussed price"
+    ],
+    "answer": "haggled",
+    "whyTr": "Haggle."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can we make a bargain on the price?",
+    "right": "Can we haggle a bit? / Can you do a better price?",
+    "whyTr": "Doğal pazarlık cümlesi."
+   }
+  ]
+ },
+ "w-quality": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya iki ürün arasındaki kalite farkını sor.",
+    "en": "What's the difference in quality between these two?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "The quality is excellent.",
+    "bad": "The quality is very quality.",
+    "whyTr": "Kalite = quality."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "It's cheap, but the ___ is poor.",
+    "options": [
+     "quality",
+     "quantity",
+     "class"
+    ],
+    "answer": "quality",
+    "whyTr": "Quality vs quantity (miktar)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is very quality product.",
+    "right": "This is a high-quality product.",
+    "whyTr": "\"Quality\" sıfat gibi kullanılmaz (resmi değil)."
+   }
+  ]
+ },
+ "w-made-of": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu montun içinin neyden yapıldığını sor.",
+    "en": "What's the lining made of?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's made of wool.",
+    "bad": "It's made from of wool.",
+    "whyTr": "Malzeme: made of."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The table is made ___ oak.",
+    "options": [
+     "of",
+     "with",
+     "by"
+    ],
+    "answer": "of",
+    "whyTr": "Made of + malzeme."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This bag is made by leather.",
+    "right": "This bag is made of leather.",
+    "whyTr": "\"By\" yapan kişi için."
+   }
+  ]
+ },
+ "w-leather": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya deri ceketin bakımı nasıl yapılır diye sor.",
+    "en": "How do I look after a leather jacket?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Real leather lasts longer.",
+    "bad": "Real skin lasts longer.",
+    "whyTr": "Deri (ürün) = leather."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Is it real ___?",
+    "options": [
+     "leather",
+     "skin",
+     "lather"
+    ],
+    "answer": "leather",
+    "whyTr": "Leather."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I bought a skin jacket.",
+    "right": "I bought a leather jacket.",
+    "whyTr": "\"Skin\" insan/hayvan derisi (canlı)."
+   }
+  ]
+ },
+ "w-tight": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya ayakkabının burnunun dar geldiğini söyle.",
+    "en": "They're a bit tight at the toes."
+   }
+  ],
+  "natural": [
+   {
+    "good": "These shoes are too tight.",
+    "bad": "These shoes are too narrow for me small.",
+    "whyTr": "Dar (giysi) = tight."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The jeans are a bit ___ around the waist.",
+    "options": [
+     "tight",
+     "narrow",
+     "thin"
+    ],
+    "answer": "tight",
+    "whyTr": "Giyside dar: tight."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This shirt is very narrow for me.",
+    "right": "This shirt is too tight for me.",
+    "whyTr": "\"Narrow\" yol, sokak için."
+   }
+  ]
+ },
+ "w-loose": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya pantolonun belden bol olduğunu söyle.",
+    "en": "They're a bit loose around the waist."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a loose fit.",
+    "bad": "It's a wide fit body.",
+    "whyTr": "Bol = loose."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "I like ___ T-shirts.",
+    "options": [
+     "loose",
+     "lose",
+     "wide"
+    ],
+    "answer": "loose",
+    "whyTr": "Loose (bol) ≠ lose (kaybetmek)."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This dress is too lose.",
+    "right": "This dress is too loose.",
+    "whyTr": "Yazım: loose."
+   }
+  ]
+ },
+ "w-suits-you": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına yeni saç kesiminin ona yakıştığını söyle.",
+    "en": "Your new haircut really suits you."
+   }
+  ],
+  "natural": [
+   {
+    "good": "That colour suits you.",
+    "bad": "That colour is looking you.",
+    "whyTr": "Yakışmak = suit."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Red really ___ you.",
+    "options": [
+     "suits",
+     "fits",
+     "matches"
+    ],
+    "answer": "suits",
+    "whyTr": "Tarz/renk: suit; beden: fit."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This dress is very yakışıyor to you.",
+    "right": "This dress really suits you.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-go-with": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu kemerin kahverengi ayakkabılarla uyup uymayacağını sor.",
+    "en": "Will this belt go with brown shoes?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Does this go with my jacket?",
+    "bad": "Does this suitable with my jacket?",
+    "whyTr": "Uymak (eşya) = go with."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "White goes ___ everything.",
+    "options": [
+     "with",
+     "to",
+     "for"
+    ],
+    "answer": "with",
+    "whyTr": "Go with."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "These colours are not matching each other good.",
+    "right": "These colours don't go together.",
+    "whyTr": "Go together."
+   }
+  ]
+ },
+ "w-do-you-have-this-in": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu kazağın siyahının olup olmadığını sor.",
+    "en": "Do you have this in black?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Do you have this in a size 40?",
+    "bad": "Is there this one with 40 size?",
+    "whyTr": "Kalıp: Do you have this in + renk/beden?"
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Do you have this ___ red?",
+    "options": [
+     "in",
+     "with",
+     "at"
+    ],
+    "answer": "in",
+    "whyTr": "In + renk."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is there black one of this?",
+    "right": "Do you have this in black?",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-out-of-my-price-range": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya beğendiğin kanepenin bütçeni aştığını söyle.",
+    "en": "I love it, but it's out of my price range."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's out of my price range.",
+    "bad": "It's outside my money.",
+    "whyTr": "Bütçeyi aşmak = out of my price range."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's a bit out of my price ___.",
+    "options": [
+     "range",
+     "limit area",
+     "zone"
+    ],
+    "answer": "range",
+    "whyTr": "Price range."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My budget is not enough for this money.",
+    "right": "This is out of my price range.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-tax-free": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere vergi iadesi formu isteyip isteyemeyeceğini sor.",
+    "en": "Could I get a tax-free form, please?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is this shop tax-free?",
+    "bad": "Is this shop without tax-free?",
+    "whyTr": "Vergisiz = tax-free."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "You can claim the tax back at the ___-free desk.",
+    "options": [
+     "tax",
+     "taxes",
+     "taxi"
+    ],
+    "answer": "tax",
+    "whyTr": "Tax-free."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Can I take the tax back money?",
+    "right": "Can I get a tax refund?",
+    "whyTr": "Vergi iadesi = tax refund."
+   }
+  ]
+ },
+ "w-shop-assistant": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına satış görevlisinin çok yardımcı olduğunu söyle.",
+    "en": "The shop assistant was so helpful."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll ask the assistant.",
+    "bad": "I'll ask the shop worker man.",
+    "whyTr": "Satış görevlisi = shop assistant."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The shop ___ found my size.",
+    "options": [
+     "assistant",
+     "helper",
+     "seller"
+    ],
+    "answer": "assistant",
+    "whyTr": "Shop assistant."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The seller girl helped me.",
+    "right": "The shop assistant helped me.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-are-you-being-served": {
+  "sayIt": [
+   {
+    "tr": "Satıcı \"Are you being served?\" dediğinde henüz kimse ilgilenmediğini söyle.",
+    "en": "Not yet, actually. Could you help me?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is anyone helping you?",
+    "bad": "Is anyone looking with you?",
+    "whyTr": "İlgilenen var mı = Are you being served / Is anyone helping you?"
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Are you being ___?",
+    "options": [
+     "served",
+     "helped by",
+     "looked"
+    ],
+    "answer": "served",
+    "whyTr": "Kalıp."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is someone interested with you?",
+    "right": "Is anyone helping you?",
+    "whyTr": "\"İlgilenmek\" ≠ interested."
+   }
+  ]
+ },
+ "w-self-checkout": {
+  "sayIt": [
+   {
+    "tr": "Market görevlisine self servis kasada yaş kontrolü için yardım iste.",
+    "en": "Could you help me at the self-checkout? It needs an age check."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I'll use the self-checkout.",
+    "bad": "I'll use the self-cashier.",
+    "whyTr": "Self servis kasa = self-checkout."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "The self-___ is quicker.",
+    "options": [
+     "checkout",
+     "check",
+     "cash"
+    ],
+    "answer": "checkout",
+    "whyTr": "Self-checkout."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The automatic cash machine for shopping is broken.",
+    "right": "The self-checkout is broken.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-scan": {
+  "sayIt": [
+   {
+    "tr": "Kasiyere ürünün iki kez okutulduğunu söyle.",
+    "en": "I think that was scanned twice."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It didn't scan.",
+    "bad": "It didn't read.",
+    "whyTr": "Barkod okutmak = scan."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Please ___ your loyalty card.",
+    "options": [
+     "scan",
+     "read",
+     "see"
+    ],
+    "answer": "scan",
+    "whyTr": "Scan."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "The machine doesn't read my card barcode.",
+    "right": "The barcode won't scan.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-in-bulk": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına deterjanı toptan almanın daha mantıklı olduğunu söyle.",
+    "en": "It makes sense to buy detergent in bulk."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We buy in bulk.",
+    "bad": "We buy in big quantity much.",
+    "whyTr": "Toptan = in bulk."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Buy ___ bulk and save.",
+    "options": [
+     "in",
+     "at",
+     "by"
+    ],
+    "answer": "in",
+    "whyTr": "In bulk."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I buy toptan to save money.",
+    "right": "I buy in bulk to save money.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-pricey": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bu kafenin biraz pahalı ama güzel olduğunu söyle.",
+    "en": "It's a bit pricey, but it's lovely."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a bit pricey.",
+    "bad": "It's a bit pricy-expensive.",
+    "whyTr": "Pahalıca = pricey (samimi)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "That's a bit ___ for a sandwich.",
+    "options": [
+     "pricey",
+     "price",
+     "priced"
+    ],
+    "answer": "pricey",
+    "whyTr": "Pricey."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This is a little bit much expensive.",
+    "right": "This is a bit pricey.",
+    "whyTr": "Doğal ifade."
+   }
+  ]
+ },
+ "w-stock-up-on": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bayram öncesi market alışverişini büyük yapmayı öner.",
+    "en": "Let's stock up on food before the holiday."
+   }
+  ],
+  "natural": [
+   {
+    "good": "I stocked up on coffee.",
+    "bad": "I made a stock of coffee.",
+    "whyTr": "Stoklamak = stock up on."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "We need to stock up ___ batteries.",
+    "options": [
+     "on",
+     "with",
+     "for"
+    ],
+    "answer": "on",
+    "whyTr": "Stock up on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "I stocked coffee for winter.",
+    "right": "I stocked up on coffee for the winter.",
+    "whyTr": "Phrasal verb."
+   }
+  ]
+ },
+ "w-on-a-budget": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına kısıtlı bütçeyle seyahat ettiğini söyle.",
+    "en": "I'm travelling on a budget."
+   }
+  ],
+  "natural": [
+   {
+    "good": "We're on a tight budget.",
+    "bad": "We have a narrow budget.",
+    "whyTr": "Kısıtlı bütçe = tight budget."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Students are usually ___ a budget.",
+    "options": [
+     "on",
+     "in",
+     "with"
+    ],
+    "answer": "on",
+    "whyTr": "On a budget."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "My budget is very narrow this month.",
+    "right": "I'm on a tight budget this month.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-waste-money": {
+  "sayIt": [
+   {
+    "tr": "Kardeşine her gün kahve almanın para israfı olduğunu söyle.",
+    "en": "Buying coffee every day is a waste of money."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a waste of money.",
+    "bad": "It's a money loss.",
+    "whyTr": "Para israfı = a waste of money."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Don't ___ your money on it.",
+    "options": [
+     "waste",
+     "lose",
+     "spend out"
+    ],
+    "answer": "waste",
+    "whyTr": "Waste money on."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "You lose your money for nothing things.",
+    "right": "You're wasting your money.",
+    "whyTr": "Kalıp."
+   }
+  ]
+ },
+ "w-genuine": {
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu kolyenin hakiki gümüş olup olmadığını sor.",
+    "en": "Is this genuine silver?"
+   }
+  ],
+  "natural": [
+   {
+    "good": "Is it genuine leather?",
+    "bad": "Is it original leather?",
+    "whyTr": "Malzeme için: genuine/real; \"original\" orijinal ürün (taklit değil)."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Each item comes with a certificate saying it's ___.",
+    "options": [
+     "genuine",
+     "true",
+     "correct"
+    ],
+    "answer": "genuine",
+    "whyTr": "Genuine."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "Is this original real?",
+    "right": "Is this genuine?",
+    "whyTr": "Tek kelime."
+   }
+  ]
+ },
+ "w-fake": {
+  "sayIt": [
+   {
+    "tr": "Arkadaşına pazarda sahte markalı ürünler satıldığını söyle.",
+    "en": "They sell fake designer stuff at the market."
+   }
+  ],
+  "natural": [
+   {
+    "good": "It's a fake.",
+    "bad": "It's an imitation fake copy.",
+    "whyTr": "Sahte = fake."
+   }
+  ],
+  "collocation": [
+   {
+    "prompt": "Those sunglasses are ___.",
+    "options": [
+     "fake",
+     "false",
+     "lie"
+    ],
+    "answer": "fake",
+    "whyTr": "Ürün: fake."
+   }
+  ],
+  "errorHunt": [
+   {
+    "wrong": "This watch is false.",
+    "right": "This watch is fake.",
+    "whyTr": "\"False\" yanlış (bilgi)."
+   }
+  ]
  }
 }

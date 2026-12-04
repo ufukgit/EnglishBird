@@ -7249,7 +7249,7 @@
   "id": "w-brunch",
   "text": "brunch",
   "kind": "word",
-  "cefr": "B1",
+  "cefr": "A2",
   "domains": [
    "food"
   ],
@@ -7264,7 +7264,7 @@
     "en": "Do you want to get brunch on Sunday?"
    }
   ],
-  "source": "cefr-j",
+  "source": "project",
   "batch": 2
  },
  {
@@ -7330,7 +7330,7 @@
     "en": "Can I have a sip?"
    }
   ],
-  "source": "cefr-j",
+  "source": "project",
   "batch": 2
  },
  {
@@ -7403,7 +7403,7 @@
   "id": "w-greasy",
   "text": "greasy",
   "kind": "word",
-  "cefr": "B1",
+  "cefr": "B2",
   "domains": [
    "food"
   ],
@@ -7418,7 +7418,7 @@
     "en": "I'm not a fan of greasy food."
    }
   ],
-  "source": "cefr-j",
+  "source": "project",
   "batch": 2
  },
  {
@@ -7573,6 +7573,1282 @@
    }
   ],
   "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-price-tag",
+  "text": "price tag",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "fiyat etiketi",
+  "examples": [
+   "There's no price tag on this.",
+   "Check the price tag first."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya üründe fiyat etiketi olmadığını söyle.",
+    "en": "Excuse me, there's no price tag on this."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-cashier",
+  "text": "cashier",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kasiyer",
+  "examples": [
+   "The cashier gave me the wrong change.",
+   "Pay at the cashier, please."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kasiyere kart ile ödeyebilir miyim diye sor.",
+    "en": "Can I pay by card here?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-queue",
+  "text": "queue",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sıra, kuyruk",
+  "examples": [
+   "Is this the queue for the till?",
+   "The queue was really long."
+  ],
+  "sayIt": [
+   {
+    "tr": "Birine bunun kasa sırası olup olmadığını sor.",
+    "en": "Excuse me, is this the queue?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-contactless",
+  "text": "contactless",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "temassız",
+  "examples": [
+   "Can I pay contactless?",
+   "Contactless isn't working today."
+  ],
+  "sayIt": [
+   {
+    "tr": "Temassız ödeyip ödeyemeyeceğini sor.",
+    "en": "Can I pay contactless?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pin",
+  "text": "PIN",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kart şifresi",
+  "examples": [
+   "Please enter your PIN.",
+   "I forgot my PIN."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kart şifreni unuttuğunu söyle.",
+    "en": "Sorry, I've forgotten my PIN."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-change",
+  "text": "change",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "para üstü, bozuk para",
+  "examples": [
+   "Here's your change.",
+   "Do you have change for a twenty?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kasiyere yirmilik için bozuk parası olup olmadığını sor.",
+    "en": "Do you have change for a twenty?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-keep-the-change",
+  "text": "keep the change",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "üstü kalsın",
+  "examples": [
+   "Here's ten, keep the change.",
+   "Thanks, keep the change."
+  ],
+  "sayIt": [
+   {
+    "tr": "Taksiciye üstünün kalmasını söyle.",
+    "en": "Here you go. Keep the change."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-return",
+  "text": "return",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "iade etmek",
+  "examples": [
+   "I'd like to return this jacket.",
+   "Can I return it without the box?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Ceketi iade etmek istediğini söyle.",
+    "en": "I'd like to return this jacket, please."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-faulty",
+  "text": "faulty",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "arızalı, kusurlu",
+  "examples": [
+   "The charger is faulty.",
+   "You can return faulty items within a year."
+  ],
+  "sayIt": [
+   {
+    "tr": "Şarj aletinin arızalı olduğunu söyle.",
+    "en": "This charger is faulty. It doesn't work."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-damaged",
+  "text": "damaged",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "hasarlı",
+  "examples": [
+   "The box arrived damaged.",
+   "Is it damaged or just dirty?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kutunun hasarlı geldiğini söyle.",
+    "en": "The box arrived damaged."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-scratch",
+  "text": "scratch",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "çizik",
+  "examples": [
+   "There's a scratch on the screen.",
+   "It's got a few scratches."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ekranda çizik olduğunu söyle.",
+    "en": "There's a scratch on the screen."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-brand",
+  "text": "brand",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "marka",
+  "examples": [
+   "Which brand is better?",
+   "I don't care about brands."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya hangi markayı önerdiğini sor.",
+    "en": "Which brand would you recommend?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-second-hand",
+  "text": "second-hand",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "ikinci el",
+  "examples": [
+   "I bought a second-hand bike.",
+   "Second-hand books are much cheaper."
+  ],
+  "sayIt": [
+   {
+    "tr": "İkinci el bir telefon aradığını söyle.",
+    "en": "I'm looking for a second-hand phone."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-brand-new",
+  "text": "brand new",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "yepyeni, sıfır",
+  "examples": [
+   "It's brand new, still in the box.",
+   "Is the car brand new?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Telefonun sıfır mı yoksa kullanılmış mı olduğunu sor.",
+    "en": "Is the phone brand new or used?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-gift-wrap",
+  "text": "gift wrap",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "hediye paketi yapmak",
+  "examples": [
+   "Could you gift wrap it?",
+   "Gift wrapping is free."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıdan hediye paketi yapmasını iste.",
+    "en": "Could you gift wrap it, please?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-gift-card",
+  "text": "gift card",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "hediye kartı",
+  "examples": [
+   "I got a gift card for my birthday.",
+   "Can I pay with a gift card?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Hediye kartıyla ödeyip ödeyemeyeceğini sor.",
+    "en": "Can I pay with a gift card?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-loyalty-card",
+  "text": "loyalty card",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sadakat kartı, üyelik kartı",
+  "examples": [
+   "Do you have a loyalty card?",
+   "I get points with my loyalty card."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kasiyere üyelik kartın olmadığını söyle.",
+    "en": "No, I don't have a loyalty card."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-voucher",
+  "text": "voucher",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kupon, indirim çeki",
+  "examples": [
+   "I have a voucher for ten percent off.",
+   "The voucher expires next week."
+  ],
+  "sayIt": [
+   {
+    "tr": "Yüzde on indirim kuponun olduğunu söyle.",
+    "en": "I've got a voucher for ten percent off."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-promo-code",
+  "text": "promo code",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "indirim kodu",
+  "examples": [
+   "Enter the promo code at checkout.",
+   "The promo code didn't work."
+  ],
+  "sayIt": [
+   {
+    "tr": "İndirim kodunun çalışmadığını söyle.",
+    "en": "The promo code isn't working."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-buy-one-get-one-free",
+  "text": "buy one get one free",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "bir alana bir bedava",
+  "examples": [
+   "These are buy one get one free.",
+   "Is the buy one get one free deal still on?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Kampanyanın hâlâ geçerli olup olmadığını sor.",
+    "en": "Is the buy one get one free offer still on?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-half-price",
+  "text": "half price",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "yarı fiyatına",
+  "examples": [
+   "Everything is half price today.",
+   "I got it half price."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ceketi yarı fiyatına aldığını söyle.",
+    "en": "I got this jacket half price."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-sold-out",
+  "text": "sold out",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "tükendi",
+  "examples": [
+   "Sorry, it's sold out.",
+   "The tickets sold out in an hour."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu modelin tükenip tükenmediğini sor.",
+    "en": "Is this model sold out?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-shipping",
+  "text": "shipping",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kargo, gönderim",
+  "examples": [
+   "Is shipping free?",
+   "Shipping takes three to five days."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kargonun ücretsiz olup olmadığını sor.",
+    "en": "Is shipping free?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-pick-up-in-store",
+  "text": "pick up in store",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "mağazadan teslim almak",
+  "examples": [
+   "Can I pick it up in store?",
+   "Order online and pick up in store."
+  ],
+  "sayIt": [
+   {
+    "tr": "İnternetten alıp mağazadan teslim alıp alamayacağını sor.",
+    "en": "Can I order online and pick it up in store?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-add-to-cart",
+  "text": "add to cart",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sepete eklemek",
+  "examples": [
+   "Just add it to your cart.",
+   "I added three things to my cart."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına ürünü sepete eklemesini söyle.",
+    "en": "Just add it to the cart."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-return-policy",
+  "text": "return policy",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "iade politikası",
+  "examples": [
+   "What's your return policy?",
+   "The return policy is thirty days."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mağazanın iade politikasını sor.",
+    "en": "What's your return policy?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-store-credit",
+  "text": "store credit",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "mağaza kredisi",
+  "examples": [
+   "We can only give you store credit.",
+   "I'd prefer a refund to store credit."
+  ],
+  "sayIt": [
+   {
+    "tr": "Mağaza kredisi yerine para iadesi istediğini söyle.",
+    "en": "I'd prefer a refund rather than store credit."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-aisle",
+  "text": "aisle",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "reyon, koridor",
+  "examples": [
+   "Which aisle is the rice in?",
+   "It's in aisle five."
+  ],
+  "sayIt": [
+   {
+    "tr": "Market çalışanına pirincin hangi reyonda olduğunu sor.",
+    "en": "Which aisle is the rice in?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-trolley",
+  "text": "trolley",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "alışveriş arabası",
+  "examples": [
+   "Let's get a trolley.",
+   "The trolley needs a coin."
+  ],
+  "sayIt": [
+   {
+    "tr": "Alışveriş arabası almayı öner.",
+    "en": "Let's get a trolley."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-basket",
+  "text": "basket",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sepet",
+  "examples": [
+   "Do you need a basket?",
+   "I'll just take a basket."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına sadece sepet almanın yeteceğini söyle.",
+    "en": "A basket's enough. We don't need much."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-shopping-list",
+  "text": "shopping list",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "alışveriş listesi",
+  "examples": [
+   "Did you bring the shopping list?",
+   "Add eggs to the shopping list."
+  ],
+  "sayIt": [
+   {
+    "tr": "Ev arkadaşına alışveriş listesine süt eklemesini söyle.",
+    "en": "Can you add milk to the shopping list?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-window-shopping",
+  "text": "window shopping",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "vitrin gezmek",
+  "examples": [
+   "We're just window shopping.",
+   "I love window shopping on Saturdays."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına bir şey almayacağınızı, sadece vitrin gezeceğinizi söyle.",
+    "en": "Let's just go window shopping."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-impulse-buy",
+  "text": "impulse buy",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "anlık alışveriş, plansız alım",
+  "examples": [
+   "It was an impulse buy.",
+   "Sweets by the till encourage impulse buys."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu ayakkabıyı plansızca aldığını söyle.",
+    "en": "These shoes were a total impulse buy."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-overpriced",
+  "text": "overpriced",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "fahiş fiyatlı",
+  "examples": [
+   "Everything here is overpriced.",
+   "The coffee is a bit overpriced."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu dükkânın fazla pahalı olduğunu söyle.",
+    "en": "This place is so overpriced."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-good-value",
+  "text": "good value",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "fiyatına göre iyi",
+  "examples": [
+   "It's good value for money.",
+   "The set menu is really good value."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu ceketin fiyatına göre çok iyi olduğunu söyle.",
+    "en": "This jacket is really good value for money."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-reasonable",
+  "text": "reasonable",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "makul",
+  "examples": [
+   "The prices are reasonable.",
+   "That seems like a reasonable price."
+  ],
+  "sayIt": [
+   {
+    "tr": "Fiyatın makul olduğunu söyle.",
+    "en": "That's a reasonable price."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-haggle",
+  "text": "haggle",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "pazarlık etmek",
+  "examples": [
+   "You can haggle at the market.",
+   "I'm terrible at haggling."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına pazarda pazarlık yapabileceğini söyle.",
+    "en": "You can haggle at the market."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-quality",
+  "text": "quality",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kalite",
+  "examples": [
+   "The quality is much better.",
+   "It's cheap, but the quality is poor."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kalitesinin daha iyi olduğu için pahalı olanı seçtiğini söyle.",
+    "en": "I'll get the expensive one. The quality's much better."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-made-of",
+  "text": "made of",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "...dan yapılmış",
+  "examples": [
+   "What's it made of?",
+   "The bag is made of leather."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya kazağın neyden yapıldığını sor.",
+    "en": "What's this jumper made of?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-leather",
+  "text": "leather",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "deri",
+  "examples": [
+   "Is it real leather?",
+   "A leather jacket."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya çantanın gerçek deri olup olmadığını sor.",
+    "en": "Is this real leather?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-tight",
+  "text": "tight",
+  "kind": "word",
+  "cefr": "A1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "dar",
+  "examples": [
+   "These jeans are too tight.",
+   "It's a bit tight around the shoulders."
+  ],
+  "sayIt": [
+   {
+    "tr": "Pantolonun çok dar olduğunu söyle.",
+    "en": "These trousers are too tight."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-loose",
+  "text": "loose",
+  "kind": "word",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "bol",
+  "examples": [
+   "The shirt is a bit loose.",
+   "I prefer loose clothes in summer."
+  ],
+  "sayIt": [
+   {
+    "tr": "Gömleğin biraz bol olduğunu söyle.",
+    "en": "This shirt's a bit loose on me."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-suits-you",
+  "text": "suits you",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sana yakışıyor",
+  "examples": [
+   "That colour really suits you.",
+   "Does this suit me?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına mavinin ona çok yakıştığını söyle.",
+    "en": "Blue really suits you."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-go-with",
+  "text": "go with",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "uymak, gitmek (renk, parça)",
+  "examples": [
+   "Does this top go with these trousers?",
+   "Black goes with everything."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya bu ayakkabının elbiseye uyup uymadığını sor.",
+    "en": "Do these shoes go with this dress?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-do-you-have-this-in",
+  "text": "do you have this in",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "bunun ... olanı var mı",
+  "examples": [
+   "Do you have this in blue?",
+   "Do you have this in a medium?"
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya bunun daha büyük bedeni olup olmadığını sor.",
+    "en": "Do you have this in a larger size?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-out-of-my-price-range",
+  "text": "out of my price range",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "bütçemi aşıyor",
+  "examples": [
+   "That's a bit out of my price range.",
+   "Anything over 200 is out of my price range."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya bunun bütçeni aştığını söyle.",
+    "en": "It's lovely, but it's a bit out of my price range."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-tax-free",
+  "text": "tax-free",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "vergisiz",
+  "examples": [
+   "Can I shop tax-free here?",
+   "Tourists can get a tax-free refund."
+  ],
+  "sayIt": [
+   {
+    "tr": "Turist olarak vergisiz alışveriş yapıp yapamayacağını sor.",
+    "en": "Can I get a tax-free refund as a tourist?"
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-shop-assistant",
+  "text": "shop assistant",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "satış görevlisi",
+  "examples": [
+   "Ask the shop assistant.",
+   "The shop assistant was really helpful."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına satış görevlisine sormasını söyle.",
+    "en": "Let's ask a shop assistant."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-are-you-being-served",
+  "text": "are you being served",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "ilgilenen var mı",
+  "examples": [
+   "Are you being served?",
+   "Yes, thanks, I'm being served."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcı ilgilenen var mı diye sorunca biri ilgilendiğini söyle.",
+    "en": "Yes, thanks, someone's helping me."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-self-checkout",
+  "text": "self-checkout",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "self servis kasa",
+  "examples": [
+   "Let's use the self-checkout.",
+   "The self-checkout isn't scanning my card."
+  ],
+  "sayIt": [
+   {
+    "tr": "Self servis kasanın kartını okumadığını söyle.",
+    "en": "The self-checkout won't accept my card."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-scan",
+  "text": "scan",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "okutmak, taramak",
+  "examples": [
+   "Can you scan this again?",
+   "The barcode won't scan."
+  ],
+  "sayIt": [
+   {
+    "tr": "Kasiyere ürünü bir daha okutmasını iste.",
+    "en": "Could you scan that again? I think it went through twice."
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-in-bulk",
+  "text": "in bulk",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "toptan, çok miktarda",
+  "examples": [
+   "It's cheaper to buy in bulk.",
+   "We buy rice in bulk."
+  ],
+  "sayIt": [
+   {
+    "tr": "Toptan almanın daha ucuz olduğunu söyle.",
+    "en": "It's cheaper if you buy in bulk."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-pricey",
+  "text": "pricey",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "pahalıca",
+  "examples": [
+   "That restaurant is a bit pricey.",
+   "Nice, but pricey."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu ayakkabının biraz pahalı olduğunu söyle.",
+    "en": "They're nice, but a bit pricey."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-stock-up-on",
+  "text": "stock up on",
+  "kind": "chunk",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "stok yapmak",
+  "examples": [
+   "Let's stock up on water.",
+   "I stocked up on pasta."
+  ],
+  "sayIt": [
+   {
+    "tr": "Fırtına öncesi su stoklamayı öner.",
+    "en": "We should stock up on water before the storm."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-on-a-budget",
+  "text": "on a budget",
+  "kind": "chunk",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "kısıtlı bütçeyle",
+  "examples": [
+   "I'm on a tight budget this month.",
+   "Travelling on a budget."
+  ],
+  "sayIt": [
+   {
+    "tr": "Bu ay bütçenin kısıtlı olduğunu söyle.",
+    "en": "I'm on a tight budget this month."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-waste-money",
+  "text": "waste money",
+  "kind": "chunk",
+  "cefr": "A2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "para israf etmek",
+  "examples": [
+   "Don't waste money on that.",
+   "I wasted so much money on apps."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına buna para harcamamasını söyle.",
+    "en": "Don't waste your money on that."
+   }
+  ],
+  "source": "project",
+  "batch": 2
+ },
+ {
+  "id": "w-genuine",
+  "text": "genuine",
+  "kind": "word",
+  "cefr": "B2",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "hakiki, orijinal",
+  "examples": [
+   "Is this a genuine Rolex?",
+   "Genuine leather."
+  ],
+  "sayIt": [
+   {
+    "tr": "Satıcıya saatin orijinal olup olmadığını sor.",
+    "en": "Is this watch genuine?"
+   }
+  ],
+  "source": "cefr-j",
+  "batch": 2
+ },
+ {
+  "id": "w-fake",
+  "text": "fake",
+  "kind": "word",
+  "cefr": "B1",
+  "domains": [
+   "shopping"
+  ],
+  "tr": "sahte",
+  "examples": [
+   "It's obviously fake.",
+   "Fake designer bags."
+  ],
+  "sayIt": [
+   {
+    "tr": "Arkadaşına çantanın sahte olduğunu düşündüğünü söyle.",
+    "en": "I think that bag is fake."
+   }
+  ],
+  "source": "cefr-j",
   "batch": 2
  }
 ]

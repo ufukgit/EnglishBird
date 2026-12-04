@@ -597,6 +597,25 @@
  {
   "day": 32,
   "domains": [
+   "shopping"
+  ],
+  "items": [
+   "w-change",
+   "w-tight",
+   "w-cashier",
+   "w-keep-the-change",
+   "w-return",
+   "w-brand",
+   "w-gift-card",
+   "w-half-price",
+   "w-sold-out",
+   "w-add-to-cart"
+  ],
+  "pattern": "p-id-rather-than"
+ },
+ {
+  "day": 33,
+  "domains": [
    "food"
   ],
   "items": [
@@ -607,47 +626,28 @@
    "w-spill",
    "w-pass-the-salt",
    "w-eat-out",
+   "w-brunch",
    "w-on-a-diet",
-   "w-to-share",
-   "w-chef"
-  ],
-  "pattern": "p-id-rather-than"
- },
- {
-  "day": 33,
-  "domains": [
-   "food"
-  ],
-  "items": [
-   "w-appetizer",
-   "w-side-dish",
-   "w-vegetarian",
-   "w-vegan",
-   "w-gluten-free",
-   "w-ingredient",
-   "w-grill",
-   "w-rare",
-   "w-sour",
-   "w-bitter"
+   "w-to-share"
   ],
   "pattern": "p-if-i-were-you-id"
  },
  {
   "day": 34,
   "domains": [
-   "food"
+   "shopping"
   ],
   "items": [
-   "w-takeaway",
-   "w-delivery",
-   "w-home-made",
-   "w-sparkling",
-   "w-decaf",
-   "w-on-the-side",
-   "w-cutlery",
-   "w-dig-in",
-   "w-food-poisoning",
-   "w-best-before"
+   "w-basket",
+   "w-shopping-list",
+   "w-quality",
+   "w-made-of",
+   "w-leather",
+   "w-loose",
+   "w-do-you-have-this-in",
+   "w-shop-assistant",
+   "w-waste-money",
+   "w-price-tag"
   ],
   "pattern": "p-i-could-be-wrong-but"
  },
@@ -657,34 +657,146 @@
    "food"
   ],
   "items": [
-   "w-brunch",
-   "w-picky-eater",
-   "w-sip",
-   "w-taste",
-   "w-crispy",
-   "w-juicy",
-   "w-greasy",
-   "w-cut-down-on",
-   "w-flavour",
-   "w-recipe"
+   "w-chef",
+   "w-appetizer",
+   "w-side-dish",
+   "w-vegetarian",
+   "w-vegan",
+   "w-gluten-free",
+   "w-ingredient",
+   "w-grill",
+   "w-rare",
+   "w-sour"
   ],
   "pattern": "p-im-used-to"
  },
  {
   "day": 36,
   "domains": [
+   "shopping"
+  ],
+  "items": [
+   "w-queue",
+   "w-contactless",
+   "w-pin",
+   "w-damaged",
+   "w-scratch",
+   "w-second-hand",
+   "w-brand-new",
+   "w-gift-wrap",
+   "w-loyalty-card",
+   "w-voucher"
+  ],
+  "pattern": "p-its-been-ages-since"
+ },
+ {
+  "day": 37,
+  "domains": [
    "food"
   ],
   "items": [
-   "w-chop",
+   "w-bitter",
+   "w-takeaway",
+   "w-delivery",
+   "w-home-made",
+   "w-sparkling",
+   "w-decaf",
+   "w-on-the-side",
+   "w-cutlery",
+   "w-dig-in",
+   "w-food-poisoning"
+  ],
+  "pattern": "p-do-you-mind-if-i"
+ },
+ {
+  "day": 38,
+  "domains": [
+   "shopping"
+  ],
+  "items": [
+   "w-promo-code",
+   "w-buy-one-get-one-free",
+   "w-pick-up-in-store",
+   "w-return-policy",
+   "w-aisle",
+   "w-trolley",
+   "w-window-shopping",
+   "w-good-value",
+   "w-reasonable",
+   "w-suits-you"
+  ],
+  "pattern": "p-sorry-i-didnt-catch-that"
+ },
+ {
+  "day": 39,
+  "domains": [
+   "food"
+  ],
+  "items": [
+   "w-best-before",
+   "w-picky-eater",
+   "w-sip",
+   "w-taste",
+   "w-crispy",
+   "w-juicy",
+   "w-cut-down-on",
+   "w-flavour",
+   "w-recipe",
+   "w-chop"
+  ],
+  "pattern": "p-what-do-you-mean-by"
+ },
+ {
+  "day": 40,
+  "domains": [
+   "shopping"
+  ],
+  "items": [
+   "w-go-with",
+   "w-tax-free",
+   "w-are-you-being-served",
+   "w-self-checkout",
+   "w-scan",
+   "w-on-a-budget",
+   "w-fake",
+   "w-faulty",
+   "w-shipping",
+   "w-store-credit"
+  ],
+  "pattern": "p-so-what-youre-saying-is"
+ },
+ {
+  "day": 41,
+  "domains": [
+   "food"
+  ],
+  "items": [
    "w-stale",
    "w-salty",
    "w-sweet-tooth",
    "w-second-helping",
    "w-go-off",
+   "w-greasy",
    "w-filling",
    "w-make-a-toast"
   ],
-  "pattern": "p-its-been-ages-since"
+  "pattern": "p-just-to-be-clear"
+ },
+ {
+  "day": 42,
+  "domains": [
+   "shopping"
+  ],
+  "items": [
+   "w-impulse-buy",
+   "w-overpriced",
+   "w-haggle",
+   "w-out-of-my-price-range",
+   "w-in-bulk",
+   "w-pricey",
+   "w-stock-up-on",
+   "w-genuine"
+  ],
+  "pattern": "p-thanks-but-im-good"
  }
 ]
