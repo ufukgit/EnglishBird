@@ -40,10 +40,11 @@ A: For all other enquiries, press three.
 @ B1 | voicemail | İş görüşmesi daveti | Görüşme ne zaman, ne getirmeli? | en-US | normal | none
 A: Hi, this is Rachel from Greenfield Marketing, calling about your application for the assistant position.
 A: We'd love to invite you for an interview next Tuesday at two p.m. at our office on Fifth Avenue.
-A: Please bring a copy of your CV and some examples of your work. Give me a call back to confirm. Thanks!
+A: Please bring a copy of your CV and some examples of your work.
+A: Give me a call back to confirm. Thanks!
 ? Görüşme ne zaman? | Gelecek salı 14:00 | Bu salı 12:00 | Gelecek perşembe 14:00
 ? Ne getirmeli? | CV ve iş örnekleri | Diploma | Referans mektubu
-! 2
+! 3
 
 @ B1 | dialogue | Otel rezervasyonu değişikliği | Ne değişti, ek ücret var mı? | en-IN | normal | none
 A: Good morning, Lotus Hotel. How may I help you?
@@ -144,7 +145,8 @@ B: Let me check if we have your size in stock. If we do, I can do an exchange to
 A: Can we talk about the dishes? It's the third time this week I've come home to a full sink.
 B: I know, I know. I've just been working double shifts, I barely have time to sleep.
 A: I get that, but I've been working too, and it's not fair if I'm always the one doing it.
-B: You're right. Honestly, it's not about the dishes. I've been really stressed about money. Could we maybe get a dishwasher and split it?
+B: You're right. Honestly, it's not about the dishes. I've been really stressed about money.
+B: Could we maybe get a dishwasher and split it?
 ? B neden bulaşık yıkamamış? | Çift vardiya çalışıyor | Hasta | Tatildeydi
 ? B ne öneriyor? | Bulaşık makinesi alıp masrafı bölmek | Temizlikçi tutmak | Taşınmak
 ! 4

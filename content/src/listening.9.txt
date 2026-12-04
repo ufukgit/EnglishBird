@@ -588,13 +588,14 @@ A: Alcohol hand gels don't kill this virus, so washing hands with soap and water
 ! 3
 
 @ B2 | dialogue | Kronik ağrı | Doktor neyi açıklıyor? | en-AU | normal | none
-A: The scans don't show anything wrong, but the pain is real. I'm not imagining it.
+A: The scans don't show anything wrong, but the pain is real.
+A: I'm not imagining it.
 B: I absolutely believe you. Chronic pain is complicated. Sometimes the nervous system keeps sending pain signals even after the original injury has healed.
 A: So what can I do?
 B: A combination usually works best: gentle exercise, a pain management programme, and sometimes medication that calms the nerves.
 ? Taramalar ne gösteriyor? | Hiçbir sorun | Kırık | İltihap
 ? Doktorun açıklaması? | Sinir sistemi ağrı sinyali göndermeye devam ediyor | Hasta hayal ediyor | Yeni sakatlık
-! 2
+! 1
 
 @ B2 | dialogue | Diş tedavisi maliyeti | Hasta ne seçiyor? | en-GB | normal | none
 A: The tooth can be saved with a root canal and a crown, which would be around eight hundred pounds altogether.
@@ -608,14 +609,15 @@ A: Yes, we offer twelve months interest-free.
 ! 1
 
 @ B2 | meeting | Hastane bekleme süreleri | Hangi çözüm öneriliyor? | en-US | normal | office
-A: Emergency waiting times are now averaging five hours. We need to do something before winter.
+A: Emergency waiting times are now averaging five hours.
+A: We need to do something before winter.
 B: Thirty percent of the patients we see could be treated at an urgent care clinic or by a pharmacist.
 A: So we redirect them?
 B: Better signage, a nurse at the door to assess people on arrival, and a direct line to the urgent care centre next door.
 ? Ortalama bekleme süresi? | 5 saat | 3 saat | 30 dakika
 ? Hastaların yüzde kaçı başka yerde tedavi edilebilir? | Yüzde 30 | Yüzde 50 | Yüzde 13
 ? Önerilerden biri? | Girişte değerlendirme yapan hemşire | Daha çok doktor | Yeni hastane
-! 2
+! 1
 
 @ B2 | dialogue | Antibiyotik isteyen hasta | Doktor neden vermiyor? | en-IN | normal | none
 A: I really need antibiotics. I've got a big presentation on Friday.
@@ -638,21 +640,24 @@ B: Okay. Let's try that for a couple of months and see.
 ! 1
 
 @ B2 | dialogue | Spor salonu sözleşmesi iptali | Ne oluyor? | en-AU | normal | office
-A: I'd like to cancel my membership. I've broken my leg and I won't be able to use the gym for months.
+A: I'd like to cancel my membership.
+A: I've broken my leg and I won't be able to use the gym for months.
 B: I'm sorry to hear that. Normally there's a three-month notice period, but with a medical certificate, we can freeze it instead.
 A: Freeze it?
 B: Yes, you don't pay anything while it's frozen, and you can restart when you're ready.
 ? Neden iptal etmek istiyor? | Bacağını kırmış | Taşınıyor | Pahalı
 ? Önerilen? | Doktor raporuyla üyeliği dondurmak | İndirim | Online ders
-! 2
+! 1
 
 @ B2 | overheard | Bekleme odasında iki kişi | Hangi sistem eleştiriliyor? | en-GB | normal | none
 A: I rang at eight o'clock on the dot, and I was forty-third in the queue.
-B: That's nothing. Last week I was on hold for an hour and by the time I got through, all the appointments had gone.
+B: That's nothing.
+B: Last week I was on hold for an hour.
+B: By the time I got through, all the appointments had gone.
 A: It's ridiculous. You have to be ill enough to need a doctor but well enough to spend an hour on the phone.
 ? Kaçıncı sıradaymış? | 43 | 34 | 13
 ? A'nın ironik yorumu? | Doktora ihtiyaç duyacak kadar hasta, bir saat telefonda bekleyecek kadar sağlıklı olmak | Doktorlar tembel | Telefon bozuk
-! 3
+! 4
 
 @ B2 | dialogue | Gebelik kontrolü | Doktor ne söylüyor? | en-IN | normal | none
 A: Everything looks good. The baby's growing well, and the heartbeat is strong.
@@ -705,11 +710,12 @@ A: That would explain it. It's not just the sugar, it's the acid. If you can't s
 A: There are studies showing AI reading mammograms as accurately as experienced radiologists. Sometimes more accurately.
 B: In trials, yes. In a real hospital, with different machines, different populations, the performance often drops.
 A: Granted, but even as a second reader, it could catch cancers that would otherwise be missed.
-B: I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much. It becomes the first reader in practice, even if not on paper.
+B: I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much.
+B: It becomes the first reader in practice, even if not on paper.
 ? Çalışmalar ne gösteriyor? | Yapay zekâ radyologlar kadar doğru okuyabiliyor | Yapay zekâ hatalı | Radyolog gereksiz
 ? B'nin endişesi? | İnsan okuyucunun sisteme fazla güvenmesi | Maliyet | Gizlilik
 ? "On paper" ifadesi neyi anlatıyor? | Resmî olarak öyle olmasa da pratikte | Kâğıt raporlar | Yasa
-! 4
+! 5
 
 @ C1 | dialogue | Kötü haber vermek | Doktor nasıl yaklaşıyor? | en-US | normal | none
 A: Before we look at the results, can I ask what you're expecting to hear?
@@ -723,13 +729,14 @@ A: Yes. But I want to be clear about what "early" means here. With treatment, th
 
 @ C1 | voicemail | Klinik araştırma daveti | Mesajın amacı ve şartları ne? | en-AU | normal | office
 A: Hello, this is Dr Morgan from the university's research unit. Your GP passed on your details, with your consent, regarding our study on a new asthma inhaler.
-A: The study runs for twelve weeks and involves four visits to the clinic. Travel expenses are covered, and there's a small payment for your time.
+A: The study runs for twelve weeks and involves four visits to the clinic.
+A: Travel expenses are covered, and there's a small payment for your time.
 A: I should stress that participation is entirely voluntary, and you can withdraw at any point without it affecting your usual care.
 A: If you're interested, I'd be happy to send you the full information sheet before you decide anything.
 ? Çalışma ne hakkında? | Yeni astım inhaleri | Alerji ilacı | Uyku
 ? Kaç ziyaret? | Dört | On iki | İki
 ? Vurgulanan? | Katılım tamamen gönüllü, istediği zaman çekilebilir | Ücret yüksek | Zorunlu
-! 3
+! 2
 
 @ C1 | discussion | Şeker vergisi | Hangi argümanlar karşılaşıyor? | en-IN | fast | none
 A: The sugar tax worked better than critics predicted. Manufacturers reformulated their drinks to avoid it.
@@ -789,7 +796,8 @@ A: Exactly. Adding years is easy to measure. Adding good years is harder, and mu
 A: You want to discharge my father tomorrow, but he can barely walk to the bathroom.
 B(en-GB): Medically, he's stable, and staying in hospital longer carries its own risks. Infections, losing muscle strength.
 A: I understand that. But who's going to help him at home? I work full-time, and he lives alone.
-B(en-GB): That's a fair concern, and it's not one we should dismiss. Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place.
+B(en-GB): That's a fair concern, and it's not one we should dismiss.
+B(en-GB): Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place.
 ? Yakının endişesi? | Evde ona kimse bakamayacak | Ameliyat | Para
 ? Hastanede uzun kalmanın riski? | Enfeksiyon ve kas kaybı | Maliyet | Yer yok
 ? Doktorun kararı? | Bakım planı olmadan taburcu etmemek | Yarın taburcu | Bir hafta tutmak
@@ -797,14 +805,15 @@ B(en-GB): That's a fair concern, and it's not one we should dismiss. Let me ask 
 
 @ C1 | meeting | Ruh sağlığı hizmetleri bütçesi | Hangi öncelik tartışılıyor? | en-US | fast | office
 A: We've got funding for either more crisis beds or an expansion of the early intervention team. Not both.
-B: Crisis beds are where the pressure is most visible. People are waiting days in emergency rooms.
+B: Crisis beds are where the pressure is most visible.
+B: People are waiting days in emergency rooms.
 A: Visible, yes. But early intervention reduces the number of people who reach crisis in the first place. It's the upstream fix.
 B: Which pays off in three to five years. People in the ER need help now.
 A: Then maybe a phased approach: a smaller number of beds now, and ring-fenced funding for early intervention from next year.
 ? Seçenekler neler? | Kriz yatağı veya erken müdahale ekibi | Yeni hastane veya personel | İlaç veya terapi
 ? A'nın argümanı? | Erken müdahale krize gelenlerin sayısını azaltır | Yataklar ucuz | Acil boş
 ? Uzlaşma? | Şimdi az yatak, gelecek yıl erken müdahaleye ayrılmış fon | Sadece yatak | Sadece ekip
-! 3
+! 2
 
 @ C1 | discussion | Sosyal reçete | Ne tartışılıyor? | en-AU | normal | none
 A: Some GPs are now prescribing things like gardening clubs or choir instead of, or alongside, medication.
@@ -849,11 +858,12 @@ B: Blackout curtains help more than people think. And try to keep the same sleep
 A: If someone collapses and isn't breathing normally, call for an ambulance first, or get someone else to call.
 A: Place the heel of your hand in the centre of their chest, put your other hand on top, and lock your elbows.
 A: Push down hard, about five centimetres, at a rate of a hundred to a hundred and twenty times a minute.
-A: Don't stop until help arrives or the person starts breathing. It's exhausting, so swap with someone every two minutes if you can.
+A: Don't stop until help arrives or the person starts breathing.
+A: It's exhausting, so swap with someone every two minutes if you can.
 ? İlk ne yapılmalı? | Ambulans çağırmak | Kalp masajı | Su vermek
 ? Dakikada kaç bası? | 100–120 | 50–60 | 200
 ? Neden iki dakikada bir değişmeli? | Çok yorucu | Kural | Hasta için
-! 3
+! 5
 
 @ B2 | discussion | Ücretsiz sağlık hizmeti | Konuşmacılar neyi karşılaştırıyor? | en-AU | normal | none
 A: When I lived in the States, I got a bill for three thousand dollars after a night in the ER. And I had insurance.

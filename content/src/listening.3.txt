@@ -80,7 +80,8 @@ B: Of course. If you can send me a photo of your meter today, I'll recalculate i
 @ C1 | meeting | Müşteri hizmetleri stratejisi | Hangi değişiklik öneriliyor, endişe ne? | en-GB | fast | office
 A: The data's pretty clear. Seventy percent of calls are about the same five issues. If we put those into the chatbot, we free up the team for complex cases.
 B: I don't disagree with the logic, but our older customers are the ones calling, and they're the least likely to use a chatbot.
-A: Which is why I'm not suggesting we remove the phone line. Just that the bot handles the first step.
+A: Which is why I'm not suggesting we remove the phone line.
+A: Just that the bot handles the first step.
 B: As long as there's an obvious way to reach a human. Otherwise we're going to see complaints go through the roof.
 ? A ne öneriyor? | Sık sorunları sohbet botuna vermek | Telefon hattını kapatmak | Daha çok personel almak
 ? B'nin endişesi ne? | Yaşlı müşteriler botu kullanmaz | Bot pahalı | Veriler yanlış
@@ -142,7 +143,8 @@ A: Let me know. Thanks, and sorry for the short notice.
 
 @ B2 | dialogue | Zam isteği | Yönetici ne diyor? | en-GB | fast | office
 A: I wanted to talk about my salary. I've taken on the two new clients this year, and I think my pay should reflect that.
-B: I agree you've done brilliant work. The problem is the budget's already been set until April.
+B: I agree you've done brilliant work.
+B: The problem is the budget's already been set until April.
 A: I understand. But can we at least agree on something now, so it's not just pushed back again?
 B: That's fair. I'll put it in writing that we'll review it in April, and I'll push for a proper increase.
 ? Yönetici neden şimdi zam yapamıyor? | Bütçe Nisan'a kadar belli | Performans düşük | Şirket zarar ediyor
@@ -243,10 +245,11 @@ A: Me too. Can I at least help with the planning, the hen do, anything?
 ! 3
 
 @ C1 | discussion | Arkadaşlık ve sosyal medya | Konuşmacıların görüşü ne? | en-GB | fast | cafe
-A: I've basically stopped posting anything. It felt like I was performing my life rather than living it.
+A: I've basically stopped posting anything.
+A: It felt like I was performing my life rather than living it.
 B: I get that, but for me it's the only way I keep up with friends abroad. Without it, I'd lose touch with half of them.
 A: Do you actually keep up, though? Or do you just watch their highlights and assume you know what's going on?
 B: Ouch. Okay, fair. But it's a starting point. I message people because I see their posts.
 ? A neden paylaşmayı bıraktı? | Hayatını sergiliyor gibi hissetti | Vakti yok | Telefonu bozuk
 ? B sosyal medyayı neden kullanıyor? | Yurt dışındaki arkadaşlarla bağ | İş için | Haber okumak için
-! 1
+! 2

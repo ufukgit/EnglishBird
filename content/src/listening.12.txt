@@ -535,7 +535,8 @@ A: That would help. Thanks.
 ! 4
 
 @ B2 | voicemail | İşe alım uzmanı | Ne teklif ediyor? | en-AU | normal | none
-A: Hi, this is Ben from TechTalent. I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients.
+A: Hi, this is Ben from TechTalent.
+A: I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients.
 A: It's fully remote, and the salary range is a hundred and twenty to a hundred and forty thousand.
 A: They're moving quickly, so if you're interested, could you call me back today or tomorrow?
 ? Pozisyon? | Kıdemli yazılımcı | Proje müdürü | Tasarımcı
@@ -619,7 +620,8 @@ B: Yes. And any meeting without an agenda gets cancelled automatically.
 
 @ B2 | announcement | Şirket birleşmesi | Çalışanlara ne söyleniyor? | en-US | normal | office
 A: I want to share some news before you read it online. We've agreed to merge with Horizon Group.
-A: I know the first question on everyone's mind is about jobs. No role changes are planned for at least twelve months.
+A: I know the first question on everyone's mind is about jobs.
+A: No role changes are planned for at least twelve months.
 A: There'll be a full Q&A session on Thursday, and you can send questions anonymously beforehand.
 ? Ne oluyor? | Horizon Group ile birleşme | Şirket kapanıyor | Yeni müdür
 ? İşler hakkında? | En az 12 ay değişiklik planlanmıyor | İşten çıkarma var | Belli değil
@@ -681,7 +683,8 @@ B(en-US): Oh. I didn't realise. Sorry, let's go through it together now.
 
 @ B2 | story | İş görüşmesi felaketi | Ne oldu? | en-GB | normal | none
 A: I once had a video interview, and halfway through, my neighbour started drilling through the wall.
-A: I apologised, tried to keep going, but I couldn't hear a word they were saying.
+A: I apologised and tried to keep going.
+A: But I couldn't hear a word they were saying.
 A: In the end I said, "I'm so sorry, can I call you back in ten minutes from my car?"
 A: I got the job. They said the way I handled it told them more than any of my answers.
 ? Sorun ne oldu? | Komşu duvar deliyordu | İnternet koptu | Köpek havladı
@@ -749,22 +752,26 @@ A: Then the company has to explain its reasoning, which is a healthy discipline 
 @ C1 | story | Kariyer değişikliği | Anlatıcı neyi fark etti? | en-GB | normal | none
 A: At thirty-eight, I left a well-paid job in finance to train as a teacher. My family thought I'd lost my mind.
 A: The first year was humbling. Thirty teenagers can spot insecurity faster than any client I ever had.
-A: What surprised me most was how tired I was, and how little that bothered me. In finance, I'd come home drained but restless. Now I come home exhausted but satisfied.
+A: What surprised me most was how tired I was, and how little that bothered me.
+A: In finance, I'd come home drained but restless.
+A: Now I come home exhausted but satisfied.
 A: It turns out I didn't want an easier job. I wanted one that felt like it mattered.
 ? Kaç yaşında değiştirdi? | 38 | 28 | 48
 ? En çok neye şaşırdı? | Yorgunluğun onu rahatsız etmemesine | Maaşın düşüklüğüne | Öğrencilerin uslu olmasına
 ? Asıl istediği? | Anlamlı hissettiren bir iş | Kolay iş | Daha çok para
-! 3
+! 4
 
 @ C1 | dialogue | Sendika ve yönetim | Taraflar neyi müzakere ediyor? | en-GB | fast | office
 A: The company's offer of a three percent increase is, frankly, a real-terms pay cut with inflation at five.
-B(en-US): We understand. But the company has had two difficult years. Three percent is what we can sustain.
+B(en-US): We understand.
+B(en-US): But the company has had two difficult years.
+B(en-US): Three percent is what we can sustain.
 A: Then let's look at non-pay elements. An extra two days' leave, and a commitment to review again in six months if profits recover.
 B(en-US): The review we can do. The leave I'd need to take back to the board.
 ? Teklif? | Yüzde 3 | Yüzde 5 | Yüzde 2
 ? Sendika neden itiraz ediyor? | Enflasyon yüzde 5, reel kayıp | Çalışma saatleri | İşten çıkarma
 ? Hangisine olumlu bakılıyor? | Altı ay sonra yeniden değerlendirme | Ek izin | Yüzde 5
-! 1
+! 3
 
 @ C1 | voicemail | Yönetici koçu | Mesajın özü ne? | en-AU | normal | office
 A: Hi Sam, it's Claire. I've been thinking about what you said in our last session, about feeling you have to have all the answers as a new manager.

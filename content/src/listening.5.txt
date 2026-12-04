@@ -663,7 +663,8 @@ A: Not necessarily. Maybe it just belongs later in the menu. Think about the who
 ! 3
 
 @ C1 | voicemail | Yatırımcıya dönüş | Mesajın asıl amacı ne? | en-AU | normal | office
-A: Hi James, it's Priya. Thanks for sending over the term sheet for the restaurant group.
+A: Hi James, it's Priya.
+A: Thanks for sending over the term sheet for the restaurant group.
 A: I've been through it with our accountant and, broadly speaking, we're comfortable, but the clause on menu approval gives you more say than we'd anticipated.
 A: We'd be happy for you to have input on pricing, but creative control over the food really needs to stay with us. Otherwise, I'm not sure what we'd be bringing to the table.
 A: Could we find twenty minutes this week to talk it through? I'm fairly flexible after Wednesday.
@@ -697,11 +698,12 @@ A: At least for repeat customers. Offer a loyalty discount if they order directl
 A: My first day in a serious kitchen, I was given one job: peeling shallots. Two crates of them.
 A: I thought it was some kind of hazing ritual. By lunchtime my eyes were streaming and I was quietly furious.
 A: Then the head chef came over, picked one up, and said, "This one's nicked. If it's nicked, it burns." I'd damaged about a third of them.
-A: That was the lesson. Nobody cared about my ambition. They cared whether I could do the smallest thing perfectly, every single time.
+A: That was the lesson. Nobody cared about my ambition.
+A: They cared whether I could do the smallest thing perfectly, every single time.
 ? İlk gün ne yaptı? | Arpacık soğan soydu | Bulaşık yıkadı | Sos yaptı
 ? Şef neden eleştirdi? | Soğanların bir kısmı zarar görmüştü | Çok yavaştı | Yanlış soğan soymuştu
 ? Asıl ders? | En küçük işi her seferinde kusursuz yapmak | Hırslı olmak | Hızlı çalışmak
-! 4
+! 5
 
 @ C1 | discussion | Bahşiş kültürü | Hangi noktada anlaşamıyorlar? | en-US | fast | cafe
 A: I'm sorry, but twenty percent as a default is absurd. I'm being asked to tip at a self-service kiosk now.

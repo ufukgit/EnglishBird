@@ -82,5 +82,7 @@ Katalog tamamlandı: **1.200 dinleme metni**, 12 alanın her birinde 100, toplam
 - Biçim: dialogue 777 · discussion 118 · voicemail 113 · announcement 52 · story 34 · meeting 33 · overheard 30 · phone-menu 26 · instructions 17.
 - Aksan (ana konuşmacı): en-GB 378 · en-US 338 · en-AU 276 · en-IN 208; 183 metinde ikinci konuşmacı farklı aksanlı.
 - Ortam: sessiz 817 · ofis 189 · sokak 99 · kafe 66 · istasyon 29. Hız: yavaş 184 · normal 882 · hızlı 134.
-- Dikte: 1.017 satır ≤ 14 kelime, 135 satır 15–16, 48 satır > 16 (yalnız uzun satırlardan oluşan C1 metinleri).
+- Dikte: 1.017 satır ≤ 14 kelime, 135 satır 15–16, 48 satır > 16 (yalnız uzun satırlardan oluşan metinler).
+- Dikte düzeltmesi (04.12.2026): bu 48 metinde işaretli uzun satır cümle sınırından bölündü (aynı konuşmacı, metin aynı; 3 metinde
+  bir cümle ikiye ayrıldı: TRN-046, HLT-079, WRK-085) ve dikte 6–14 kelimelik parçaya işaretlendi. Sonuç: 1.065 ≤ 14, 135 15–16, 0 > 16.
 - Zamanlanmış görev kapatıldı. Sıradaki iş: Aşama 4 (dizi/film kesitleri).

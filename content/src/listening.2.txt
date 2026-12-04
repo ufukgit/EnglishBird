@@ -49,7 +49,8 @@ A: Keep the receipts. You can claim up to fifty euros for essentials.
 
 @ B1 | voicemail | Ev sahibinden mesaj | Anahtar nerede, Wi-Fi şifresi ne? | en-AU | normal | none
 A: Hi, it's Jack, your host for this weekend. I'm stuck at work, so I won't be there to meet you.
-A: The key's in a little box next to the front door. The code is four, seven, one, nine.
+A: The key's in a little box next to the front door.
+A: The code is four, seven, one, nine.
 A: The Wi-Fi password is on the fridge. Make yourselves at home, and call me if anything comes up.
 ? Kutunun şifresi ne? | 4719 | 4791 | 1947
 ? Wi-Fi şifresi nerede? | Buzdolabının üstünde | Kapıda | Mesajda

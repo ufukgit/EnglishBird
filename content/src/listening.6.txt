@@ -738,12 +738,13 @@ B: That's... actually reasonable. I'll need to run it past finance.
 @ C1 | meeting | Online mağaza iadeleri | Hangi ikilem tartışılıyor? | en-AU | fast | office
 A: Returns are now running at thirty-five percent on clothing. Free returns are killing our margins.
 B: But every competitor offers them. If we start charging, conversion drops. We tested it last year.
-A: I'm not suggesting charging everyone. What about free returns for loyalty members, and a small fee for everyone else?
+A: I'm not suggesting charging everyone.
+A: What about free returns for loyalty members, and a small fee for everyone else?
 B: That could work, as long as joining is free. Otherwise it just looks like a penalty.
 ? Giyimde iade oranı? | Yüzde 35 | Yüzde 15 | Yüzde 53
 ? B neden ücrete karşı? | Rakipler ücretsiz, satışlar düşer | Müşteriler şikâyet eder | Yasak
 ? Önerilen çözüm? | Sadakat üyelerine ücretsiz, diğerlerine küçük ücret | Herkese ücret | İadeyi kaldırmak
-! 3
+! 4
 
 @ C1 | discussion | Nakitsiz toplum | Hangi risk vurgulanıyor? | en-IN | normal | none
 A: My local café stopped taking cash last month. Card only. I found it oddly upsetting.
@@ -819,16 +820,18 @@ A: I know you are. But a sale that comes back isn't a sale. I'd rather you sold 
 @ C1 | discussion | Fiyat algısı | Hangi psikolojik etki anlatılıyor? | en-US | normal | none
 A: Have you noticed the restaurant menus that have one absurdly expensive dish? A two-hundred-dollar steak?
 B: Nobody orders it, surely.
-A: That's the point. It's not there to be ordered. It makes the eighty-dollar steak next to it look reasonable.
+A: That's the point. It's not there to be ordered.
+A: It makes the eighty-dollar steak next to it look reasonable.
 B: So it's an anchor.
 A: Exactly. And once you see it, you see it everywhere. Phone plans, cars, even coffee sizes.
 ? Pahalı yemeğin amacı? | Diğer fiyatları makul göstermek | Satmak | Şefin reklamı
 ? Bu etki nerelerde görülüyor? | Telefon paketleri, arabalar, kahve boyları | Sadece restoranlar | Hiçbir yerde
-! 3
+! 4
 
 @ C1 | meeting | Mağaza zinciri ve sürdürülebilirlik | Kim neye itiraz ediyor? | en-GB | fast | office
 A: Removing plastic packaging from fruit and veg would be a strong message, and customers say they want it.
-B: Customers say a lot of things. Our trial store saw a twelve percent rise in food waste because produce went off faster.
+B: Customers say a lot of things.
+B: Our trial store saw a twelve percent rise in food waste because produce went off faster.
 A: Then the problem is the trial design, not the idea. We need better storage, faster turnover.
 B: Which costs money. I'm not against it, I just want a plan that doesn't trade one environmental problem for another.
 ? Denemede ne oldu? | Gıda israfı yüzde 12 arttı | Satışlar düştü | Müşteriler şikâyet etti
@@ -855,7 +858,8 @@ A: Turn the table over and you're done.
 
 @ B2 | overheard | Mağazada telefon konuşması | Kadın neye karar veremiyor? | en-GB | normal | none
 A: I'm standing in front of them right now. The cheaper one is fine, but the expensive one is so much nicer.
-A: No, I know we said we'd stick to the budget. But we'll have this sofa for ten years.
+A: No, I know we said we'd stick to the budget.
+A: But we'll have this sofa for ten years.
 A: Okay, okay. I'll take a photo of both and send them to you. You decide.
 ? Neye karar veremiyor? | Ucuz ve pahalı kanepe arasında | Renk | Teslimat günü
 ? Sonunda ne yapıyor? | Fotoğraf gönderip karşı tarafa karar bıraktırıyor | Pahalıyı alıyor | Hiçbirini almıyor

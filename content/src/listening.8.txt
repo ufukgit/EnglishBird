@@ -513,10 +513,12 @@ B(en-AU): Let me check. Yes, the driver found a black camera under seat twelve. 
 A: There's a charge on my bill for the minibar, but I didn't take anything from it.
 B: The system shows two bottles of water and a chocolate bar were removed on Tuesday.
 A: I moved them to make room for my medication, which needs to be kept cold. I put them back.
-B: Ah, the minibar has sensors. If items are lifted, it charges automatically. I'll remove it from your bill.
+B: Ah, the minibar has sensors.
+B: If items are lifted, it charges automatically.
+B: I'll remove it from your bill.
 ? Ücret neden çıkmış? | Minibardaki sensör ürünlerin kaldırıldığını algılamış | Bir şey içilmiş | Hata
 ? Ürünleri neden çıkarmış? | İlacı için yer açmak | Yemek için | Yanlışlıkla
-! 3
+! 5
 
 @ B2 | dialogue | Tur sözleşmesi değişikliği | Müşteri ne istiyor? | en-US | fast | office
 A: We booked a seven-day tour with a stay in Florence, and now the itinerary says Florence has been replaced by Pisa.
@@ -673,7 +675,8 @@ B: I agree, it's high. A lot of guests have complained. You could message the ho
 ! 3
 
 @ C1 | discussion | Seyahat ve karbon | Konuşmacılar nasıl ayrışıyor? | en-GB | fast | none
-A: I've decided to stop flying for holidays. One long-haul trip wipes out a year of cycling to work.
+A: I've decided to stop flying for holidays.
+A: One long-haul trip wipes out a year of cycling to work.
 B: Admirable, but isn't that a luxury position? You live in Europe. Everything's a train ride away.
 A: That's true, it's easier for me. But I'm not telling anyone else what to do.
 B: Except you sort of are, by making it a moral stance. People with family on another continent can't just stop.
@@ -681,7 +684,7 @@ A: Fair. I'd distinguish between visiting family and flying to Bali for a week b
 ? A neden uçmayı bırakmış? | Uzun yolculuğun karbon etkisi | Korku | Pahalı
 ? B'nin itirazı? | Avrupa'da yaşamak bir ayrıcalık | Trenler pahalı | Uçmak güvenli
 ? A'nın ayrımı? | Aile ziyareti ile ucuz tatil uçuşu | İş ve tatil | Kısa ve uzun
-! 1
+! 2
 
 @ C1 | dialogue | Otel müdürüyle şikâyet | Müdür neyi kabul ediyor? | en-US | fast | none
 A: I've stayed here eleven times, and this is the first time I've felt genuinely let down.
@@ -846,9 +849,10 @@ B: I'll take it. It's my own fault.
 ! 3
 
 @ B2 | dialogue | Gezide iklim uyarısı | Rehber neyi değiştiriyor? | en-GB | normal | none
-A: Change of plan for this afternoon, I'm afraid. It's forty-one degrees, and the ruins have no shade at all.
+A: Change of plan for this afternoon, I'm afraid.
+A: It's forty-one degrees, and the ruins have no shade at all.
 B: So we're not going?
 A: We'll go at six, when it's cooler. The light's better for photos anyway. This afternoon, I'd suggest the museum. It's air-conditioned.
 ? Sıcaklık kaç? | 41 | 31 | 14
 ? Harabelere ne zaman gidecekler? | Saat 6'da | Hemen | Yarın sabah
-! 1
+! 2

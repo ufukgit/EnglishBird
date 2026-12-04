@@ -424,7 +424,8 @@ A: Of course. I'll pay for everything.
 ! 4
 
 @ B1 | voicemail | Eski öğretmen | Neden arıyor? | en-AU | normal | none
-A: Hello, this is Mrs Hall. I taught you English at Bayside High, many years ago!
+A: Hello, this is Mrs Hall.
+A: I taught you English at Bayside High, many years ago!
 A: We're organising a reunion for the class of twenty-ten, on the eighth of November at the school hall.
 A: I'd be delighted if you could come. Please ring the school office on nine-five-five-two, one-one-four-oh.
 ? Hangi sınıfın buluşması? | 2010 mezunları | 2001 mezunları | 2012 mezunları
@@ -769,14 +770,15 @@ A: When I left three years later, she cried. I realised she'd been the closest f
 ! 2
 
 @ C1 | discussion | Arkadaşlar arası para farkı | Gerilim nereden geliyor? | en-US | normal | cafe
-A: Half my friends earn twice what I do now. Every plan is an expensive restaurant or a weekend away.
+A: Half my friends earn twice what I do now.
+A: Every plan is an expensive restaurant or a weekend away.
 B(en-IN): Have you told them?
 A: It feels humiliating. And I don't want them to pity me or pay for me.
 B(en-IN): You could suggest the next plan yourself. Something cheap but good, a picnic, a walk. Most people are relieved when someone else breaks the pattern.
 ? Sorun ne? | Arkadaşlarının planları pahalı | Arkadaşları kaba | İşini kaybetmiş
 ? A neden söylemiyor? | Utanç verici buluyor | Önemsemiyor | Unutuyor
 ? Öneri? | Ucuz ama güzel bir plan önermek | Daha çok kazanmak | Arkadaşları bırakmak
-! 1
+! 2
 
 @ C1 | dialogue | İlişki tavsiyesi | Arkadaş nasıl yaklaşıyor? | en-GB | normal | none
 A: Tom wants us to move in together. I love him, but I've only known him eight months.
@@ -800,11 +802,12 @@ B: Okay, that's indefensible. I suppose it depends on how much of someone's life
 @ C1 | voicemail | Yıllar sonra arkadaşa | Mesajın amacı ne? | en-AU | slow | none
 A: Hi Jess. It's Kate. I know, it's been... what, six years? I've wanted to call so many times and never quite managed it.
 A: I was going through some old photos and found one of us at Byron Bay, both sunburnt and laughing at something.
-A: I don't expect anything. I just wanted to say I'm sorry I let us drift. If you ever fancy a chat, I'd really love that.
+A: I don't expect anything. I just wanted to say I'm sorry I let us drift.
+A: If you ever fancy a chat, I'd really love that.
 ? Ne zamandır konuşmuyorlar? | Altı yıl | Altı ay | On yıl
 ? Ne tetiklemiş? | Eski bir fotoğraf | Ortak arkadaş | Doğum günü
 ? Kate'in tutumu? | Beklentisiz, pişman ve sıcak | Kızgın | Talepkar
-! 3
+! 4
 
 @ C1 | meeting | Komşuluk toplantısı | Hangi uzlaşma bulunuyor? | en-GB | normal | none
 A: The proposal is to close our street to traffic every second Sunday so children can play outside.

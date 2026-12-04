@@ -643,7 +643,8 @@ A: Now I always ask for a reference from a previous landlord. Every time.
 ! 2
 
 @ B2 | dialogue | Çatı katı dönüşümü | Mimar ne söylüyor? | en-AU | normal | office
-A: Converting the loft is possible, but the ceiling height is quite low. About two point one metres at the highest point.
+A: Converting the loft is possible, but the ceiling height is quite low.
+A: About two point one metres at the highest point.
 B: Is that enough?
 A: It's borderline. We'd need to lower the ceiling of the room below, which adds cost and time.
 B: How much are we talking?
@@ -722,13 +723,14 @@ A: Then we've learned something about how they handle problems, and you walk awa
 
 @ C1 | story | Büyükannenin evi | Anlatıcı ne fark ediyor? | en-AU | normal | none
 A: When my grandmother died, we spent a month clearing out the house she'd lived in for sixty years.
-A: I expected it to be about deciding what to keep. It wasn't. It was about learning who she'd been before she was my grandmother.
+A: I expected it to be about deciding what to keep.
+A: It wasn't. It was about learning who she'd been before she was my grandmother.
 A: Letters from a man who wasn't my grandfather. A nursing certificate I'd never heard of. Photos of her laughing in places I didn't know she'd been.
 A: The house had kept all the parts of her that she never told us about.
 ? Evde kaç yıl yaşamış? | 60 | 16 | 40
 ? Ne öğrendi? | Büyükannesinin anlatmadığı geçmişini | Evin değerini | Mirası
 ? Ana fikir? | Ev onun anlatılmamış hayatını saklıyordu | Eşyalar değersiz | Taşınmak zor
-! 2
+! 3
 
 @ C1 | meeting | Konut kooperatifi | Hangi ilke tartışılıyor? | en-GB | fast | office
 A: We've had an offer from a developer for the empty plot behind block C. It would fund all our repairs for the next decade.

@@ -426,7 +426,8 @@ B: I've read that some studies agree with me. Anyway, my eyes get tired on a scr
 @ B1 | voicemail | Podcast dinleyici yorumu | Dinleyici ne öneriyor? | en-IN | normal | none
 A: Hi, I'm a big fan of the show. I listen every Monday on my way to work.
 A: I loved last week's episode about saving money, but I think you forgot one thing: cooking at home.
-A: It saved my family over two hundred a month. Maybe you could do an episode about it?
+A: It saved my family over two hundred a month.
+A: Maybe you could do an episode about it?
 ? Ne zaman dinliyor? | Pazartesi işe giderken | Akşam | Hafta sonu
 ? Aile ne kadar tasarruf etmiş? | Ayda 200'den fazla | Yılda 200 | Ayda 20
 ! 3
@@ -722,7 +723,8 @@ A: Exactly. A myth that comforts the winners isn't harmless.
 @ C1 | discussion | Yapay zekâ sanatı | Sanat mı değil mi? | en-US | fast | none
 A: If a machine can produce a painting people find moving, I don't see why it isn't art.
 B(en-AU): Because art, for me, is communication between minds. A machine has nothing it's trying to say.
-A: But the viewer brings the meaning anyway. Half the art in museums is interpreted in ways the artist never intended.
+A: But the viewer brings the meaning anyway.
+A: Half the art in museums is interpreted in ways the artist never intended.
 B(en-AU): That's true. Still, I'd feel cheated if I wept at a poem and then found out no one had felt anything writing it.
 ? A'nın argümanı? | Duygulandırıyorsa sanattır | Makine sanat yapamaz | Sanat pahalıdır
 ? B'ye göre sanat nedir? | Zihinler arası iletişim | Güzellik | Teknik
@@ -730,14 +732,15 @@ B(en-AU): That's true. Still, I'd feel cheated if I wept at a poem and then foun
 ! 4
 
 @ C1 | discussion | Mutluluk ölçümü | Ne öneriliyor? | en-AU | normal | none
-A: Countries measure success by economic growth. But GDP rises when people buy more medicine or rebuild after a flood.
+A: Countries measure success by economic growth.
+A: But GDP rises when people buy more medicine or rebuild after a flood.
 B(en-IN): So you'd prefer measuring happiness?
 A: Wellbeing, more broadly. Health, free time, trust in institutions. Bhutan and New Zealand have experimented with it.
 B(en-IN): My worry is that happiness is so subjective. Governments could manipulate the figures far more easily.
 ? A'nın GSYH eleştirisi? | Sel sonrası yeniden yapım bile büyüme sayılır | Çok karmaşık | Yanlış hesaplanır
 ? Hangi ülkeler denemiş? | Butan ve Yeni Zelanda | Japonya ve Kanada | Norveç ve İsveç
 ? B'nin endişesi? | Öznel olması, manipülasyon | Pahalı olması | Gereksiz olması
-! 1
+! 2
 
 @ C1 | discussion | Ünlü eserler ve sanatçının ahlakı | İkilem ne? | en-GB | slow | none
 A: Can you still enjoy a film once you know the director behaved terribly?
@@ -791,12 +794,13 @@ A: And the product rarely gets a say in its own price.
 @ C1 | story | Fikir değiştirmek | Anlatıcı neyi fark etti? | en-GB | slow | none
 A: For years, I argued passionately against nuclear power. I marched, I signed petitions, I was absolutely certain.
 A: Then I was asked to debate the other side at university, and I had to actually read the research.
-A: What shook me wasn't that I lost the debate. It was realising I'd held such a strong view without ever really examining it.
+A: What shook me wasn't that I lost the debate.
+A: It was realising I'd held such a strong view without ever really examining it.
 A: I'm not sure where I stand now. But I'm far more suspicious of my own certainty.
 ? Neye karşıydı? | Nükleer enerji | Rüzgâr enerjisi | Kömür
 ? Onu ne sarstı? | Görüşünü hiç incelemeden savunmuş olması | Tartışmayı kaybetmesi | Hocası
 ? Şimdiki tutumu? | Kendi kesinliğinden şüpheleniyor | Nükleer savunucusu | Hâlâ karşı
-! 3
+! 4
 
 @ C1 | discussion | Hayırseverlik etkinliği | Nasıl bağış yapılmalı? | en-US | normal | none
 A: Some philosophers argue you should give to whichever charity saves the most lives per dollar, even if it's on another continent.

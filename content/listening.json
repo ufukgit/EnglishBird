@@ -1929,7 +1929,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "The key's in a little box next to the front door. The code is four, seven, one, nine."
+    "text": "The key's in a little box next to the front door."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "The code is four, seven, one, nine."
    },
    {
     "s": "A",
@@ -3702,7 +3707,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Which is why I'm not suggesting we remove the phone line. Just that the bot handles the first step."
+    "text": "Which is why I'm not suggesting we remove the phone line."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Just that the bot handles the first step."
    },
    {
     "s": "B",
@@ -4089,7 +4099,12 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "I agree you've done brilliant work. The problem is the budget's already been set until April."
+    "text": "I agree you've done brilliant work."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "The problem is the budget's already been set until April."
    },
    {
     "s": "A",
@@ -4714,7 +4729,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "I've basically stopped posting anything. It felt like I was performing my life rather than living it."
+    "text": "I've basically stopped posting anything."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It felt like I was performing my life rather than living it."
    },
    {
     "s": "B",
@@ -4750,7 +4770,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "highlights": "B1",
    "assume": "B1",
@@ -5001,7 +5021,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "Please bring a copy of your CV and some examples of your work. Give me a call back to confirm. Thanks!"
+    "text": "Please bring a copy of your CV and some examples of your work."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Give me a call back to confirm. Thanks!"
    }
   ],
   "questions": [
@@ -5022,7 +5047,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "application": "B1",
    "confirm": "B1"
@@ -5659,7 +5684,12 @@
    {
     "s": "B",
     "accent": "en-AU",
-    "text": "You're right. Honestly, it's not about the dishes. I've been really stressed about money. Could we maybe get a dishwasher and split it?"
+    "text": "You're right. Honestly, it's not about the dishes. I've been really stressed about money."
+   },
+   {
+    "s": "B",
+    "accent": "en-AU",
+    "text": "Could we maybe get a dishwasher and split it?"
    }
   ],
   "questions": [
@@ -10475,7 +10505,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "Hi James, it's Priya. Thanks for sending over the term sheet for the restaurant group."
+    "text": "Hi James, it's Priya."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Thanks for sending over the term sheet for the restaurant group."
    },
    {
     "s": "A",
@@ -10711,7 +10746,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "That was the lesson. Nobody cared about my ambition. They cared whether I could do the smallest thing perfectly, every single time."
+    "text": "That was the lesson. Nobody cared about my ambition."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "They cared whether I could do the smallest thing perfectly, every single time."
    }
   ],
   "questions": [
@@ -10740,7 +10780,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "serious": "B1",
    "peeling": "B2",
@@ -16592,7 +16632,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "I'm not suggesting charging everyone. What about free returns for loyalty members, and a small fee for everyone else?"
+    "text": "I'm not suggesting charging everyone."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "What about free returns for loyalty members, and a small fee for everyone else?"
    },
    {
     "s": "B",
@@ -16626,7 +16671,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "percent": "B1",
    "clothing": "B2",
@@ -17126,7 +17171,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "That's the point. It's not there to be ordered. It makes the eighty-dollar steak next to it look reasonable."
+    "text": "That's the point. It's not there to be ordered."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It makes the eighty-dollar steak next to it look reasonable."
    },
    {
     "s": "B",
@@ -17157,7 +17207,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "absurdly": "B2",
    "surely": "B1",
@@ -17184,7 +17234,12 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "Customers say a lot of things. Our trial store saw a twelve percent rise in food waste because produce went off faster."
+    "text": "Customers say a lot of things."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Our trial store saw a twelve percent rise in food waste because produce went off faster."
    },
    {
     "s": "A",
@@ -17362,7 +17417,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "No, I know we said we'd stick to the budget. But we'll have this sofa for ten years."
+    "text": "No, I know we said we'd stick to the budget."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But we'll have this sofa for ten years."
    },
    {
     "s": "A",
@@ -19363,7 +19423,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Trains will run between eight am and six pm only, and many routes will have no service at all."
+    "text": "Trains will run between eight am and six pm only."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Many routes will have no service at all."
    },
    {
     "s": "A",
@@ -21894,7 +21959,12 @@
    {
     "s": "A",
     "accent": "en-IN",
-    "text": "Then something odd happened. I got bored. It drove so cautiously, so politely, that it was almost dull."
+    "text": "Then something odd happened. I got bored."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "It drove so cautiously, so politely, that it was almost dull."
    },
    {
     "s": "A",
@@ -21933,7 +22003,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "driverless": "?",
    "literally": "B2",
@@ -22188,7 +22258,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Ladies and gentlemen, a quick update from the flight deck. We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds."
+    "text": "Ladies and gentlemen, a quick update from the flight deck."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds."
    },
    {
     "s": "A",
@@ -22532,7 +22607,12 @@
    {
     "s": "A",
     "accent": "en-IN",
-    "text": "Charging usually stops automatically at eighty percent, which protects the battery. If you need a full charge for a long trip, you can change that in the settings."
+    "text": "Charging usually stops automatically at eighty percent, which protects the battery."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "If you need a full charge for a long trip, you can change that in the settings."
    },
    {
     "s": "A",
@@ -22601,7 +22681,12 @@
    {
     "s": "B",
     "accent": "en-IN",
-    "text": "Okay, let's stay calm. Have you checked with the security desk? People leave them in the trays all the time."
+    "text": "Okay, let's stay calm. Have you checked with the security desk?"
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "People leave them in the trays all the time."
    },
    {
     "s": "A",
@@ -26007,7 +26092,17 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "Ah, the minibar has sensors. If items are lifted, it charges automatically. I'll remove it from your bill."
+    "text": "Ah, the minibar has sensors."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "If items are lifted, it charges automatically."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'll remove it from your bill."
    }
   ],
   "questions": [
@@ -26028,7 +26123,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 4,
   "vocab": {
    "charge": "B1",
    "minibar": "?",
@@ -27053,7 +27148,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "I've decided to stop flying for holidays. One long-haul trip wipes out a year of cycling to work."
+    "text": "I've decided to stop flying for holidays."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "One long-haul trip wipes out a year of cycling to work."
    },
    {
     "s": "B",
@@ -27102,7 +27202,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "long-haul": "?",
    "wipes": "B2",
@@ -28237,7 +28337,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Change of plan for this afternoon, I'm afraid. It's forty-one degrees, and the ruins have no shade at all."
+    "text": "Change of plan for this afternoon, I'm afraid."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It's forty-one degrees, and the ruins have no shade at all."
    },
    {
     "s": "B",
@@ -28268,7 +28373,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {}
  },
  {
@@ -31935,7 +32040,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "The scans don't show anything wrong, but the pain is real. I'm not imagining it."
+    "text": "The scans don't show anything wrong, but the pain is real."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I'm not imagining it."
    },
    {
     "s": "B",
@@ -31971,7 +32081,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "scans": "B1",
    "pain": "B1",
@@ -32075,7 +32185,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "Emergency waiting times are now averaging five hours. We need to do something before winter."
+    "text": "Emergency waiting times are now averaging five hours."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "We need to do something before winter."
    },
    {
     "s": "B",
@@ -32119,7 +32234,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "times": "B2",
    "percent": "B1",
@@ -32272,7 +32387,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "I'd like to cancel my membership. I've broken my leg and I won't be able to use the gym for months."
+    "text": "I'd like to cancel my membership."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I've broken my leg and I won't be able to use the gym for months."
    },
    {
     "s": "B",
@@ -32308,7 +32428,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 0,
   "vocab": {
    "cancel": "B1",
    "membership": "B1",
@@ -32338,7 +32458,17 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "That's nothing. Last week I was on hold for an hour and by the time I got through, all the appointments had gone."
+    "text": "That's nothing."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Last week I was on hold for an hour."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "By the time I got through, all the appointments had gone."
    },
    {
     "s": "A",
@@ -32364,7 +32494,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "rang": "?",
    "dot": "B1",
@@ -32714,7 +32844,12 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much. It becomes the first reader in practice, even if not on paper."
+    "text": "I don't disagree with that. My worry is that, once it's there, the human reader starts trusting it too much."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "It becomes the first reader in practice, even if not on paper."
    }
   ],
   "questions": [
@@ -32743,7 +32878,7 @@
     ]
    }
   ],
-  "dictation": 3,
+  "dictation": 4,
   "vocab": {
    "mammograms": "?",
    "accurately": "B1",
@@ -32841,7 +32976,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "The study runs for twelve weeks and involves four visits to the clinic. Travel expenses are covered, and there's a small payment for your time."
+    "text": "The study runs for twelve weeks and involves four visits to the clinic."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "Travel expenses are covered, and there's a small payment for your time."
    },
    {
     "s": "A",
@@ -32880,7 +33020,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "consent": "B2",
    "regarding": "B1",
@@ -33309,7 +33449,12 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "That's a fair concern, and it's not one we should dismiss. Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place."
+    "text": "That's a fair concern, and it's not one we should dismiss."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "Let me ask the occupational therapist to assess him today, and we'll only discharge him once there's a care plan in place."
    }
   ],
   "questions": [
@@ -33370,7 +33515,12 @@
    {
     "s": "B",
     "accent": "en-US",
-    "text": "Crisis beds are where the pressure is most visible. People are waiting days in emergency rooms."
+    "text": "Crisis beds are where the pressure is most visible."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "People are waiting days in emergency rooms."
    },
    {
     "s": "A",
@@ -33414,7 +33564,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 1,
   "vocab": {
    "funding": "B1",
    "crisis": "B1",
@@ -33726,7 +33876,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "Don't stop until help arrives or the person starts breathing. It's exhausting, so swap with someone every two minutes if you can."
+    "text": "Don't stop until help arrives or the person starts breathing."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "It's exhausting, so swap with someone every two minutes if you can."
    }
   ],
   "questions": [
@@ -33755,7 +33910,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 4,
   "vocab": {
    "collapses": "B1",
    "breathing": "B1",
@@ -37831,7 +37986,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "Converting the loft is possible, but the ceiling height is quite low. About two point one metres at the highest point."
+    "text": "Converting the loft is possible, but the ceiling height is quite low."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "About two point one metres at the highest point."
    },
    {
     "s": "B",
@@ -38347,7 +38507,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "I expected it to be about deciding what to keep. It wasn't. It was about learning who she'd been before she was my grandmother."
+    "text": "I expected it to be about deciding what to keep."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "It wasn't. It was about learning who she'd been before she was my grandmother."
    },
    {
     "s": "A",
@@ -38386,7 +38551,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 2,
   "vocab": {
    "expected": "B2",
    "learning": "B2",
@@ -47808,7 +47973,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "Hi, this is Ben from TechTalent. I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients."
+    "text": "Hi, this is Ben from TechTalent."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I came across your profile, and I think you'd be a great fit for a senior developer role with one of our clients."
    },
    {
     "s": "A",
@@ -48357,7 +48527,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "I know the first question on everyone's mind is about jobs. No role changes are planned for at least twelve months."
+    "text": "I know the first question on everyone's mind is about jobs."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "No role changes are planned for at least twelve months."
    },
    {
     "s": "A",
@@ -48756,7 +48931,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "I apologised, tried to keep going, but I couldn't hear a word they were saying."
+    "text": "I apologised and tried to keep going."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But I couldn't hear a word they were saying."
    },
    {
     "s": "A",
@@ -49211,7 +49391,17 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "What surprised me most was how tired I was, and how little that bothered me. In finance, I'd come home drained but restless. Now I come home exhausted but satisfied."
+    "text": "What surprised me most was how tired I was, and how little that bothered me."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "In finance, I'd come home drained but restless."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "Now I come home exhausted but satisfied."
    },
    {
     "s": "A",
@@ -49245,7 +49435,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "finance": "B1",
    "humbling": "B2",
@@ -49277,7 +49467,17 @@
    {
     "s": "B",
     "accent": "en-US",
-    "text": "We understand. But the company has had two difficult years. Three percent is what we can sustain."
+    "text": "We understand."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "But the company has had two difficult years."
+   },
+   {
+    "s": "B",
+    "accent": "en-US",
+    "text": "Three percent is what we can sustain."
    },
    {
     "s": "A",
@@ -49316,7 +49516,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 2,
   "vocab": {
    "percent": "B1",
    "frankly": "B2",
@@ -52385,7 +52585,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "Hello, this is Mrs Hall. I taught you English at Bayside High, many years ago!"
+    "text": "Hello, this is Mrs Hall."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "I taught you English at Bayside High, many years ago!"
    },
    {
     "s": "A",
@@ -54579,7 +54784,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "Half my friends earn twice what I do now. Every plan is an expensive restaurant or a weekend away."
+    "text": "Half my friends earn twice what I do now."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Every plan is an expensive restaurant or a weekend away."
    },
    {
     "s": "B",
@@ -54623,7 +54833,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "humiliating": "B2",
    "relieved": "B2",
@@ -54778,7 +54988,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "I don't expect anything. I just wanted to say I'm sorry I let us drift. If you ever fancy a chat, I'd really love that."
+    "text": "I don't expect anything. I just wanted to say I'm sorry I let us drift."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "If you ever fancy a chat, I'd really love that."
    }
   ],
   "questions": [
@@ -54807,7 +55022,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "times": "B2",
    "sunburnt": "?",
@@ -57325,7 +57540,12 @@
    {
     "s": "B",
     "accent": "en-IN",
-    "text": "I'll confirm your address now and put a new label on it. You should get it on Friday."
+    "text": "I'll confirm your address now and put a new label on it."
+   },
+   {
+    "s": "B",
+    "accent": "en-IN",
+    "text": "You should get it on Friday."
    }
   ],
   "questions": [
@@ -59473,7 +59693,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Good evening, this is James from Clearwater, the clean water charity. You supported us last spring, and I wanted to say thank you."
+    "text": "Good evening, this is James from Clearwater, the clean water charity."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You supported us last spring, and I wanted to say thank you."
    },
    {
     "s": "A",
@@ -59901,7 +60126,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "Hello, this is Mr Briggs. You might not remember me, I taught you maths nearly twenty years ago."
+    "text": "Hello, this is Mr Briggs."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "You might not remember me, I taught you maths nearly twenty years ago."
    },
    {
     "s": "A",
@@ -65106,7 +65336,12 @@
    {
     "s": "B",
     "accent": "en-GB",
-    "text": "I can hear how worried you are, and nine hours is far too long. I'm not going to pretend otherwise."
+    "text": "I can hear how worried you are, and nine hours is far too long."
+   },
+   {
+    "s": "B",
+    "accent": "en-GB",
+    "text": "I'm not going to pretend otherwise."
    },
    {
     "s": "A",
@@ -65241,7 +65476,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "I'm not expecting you to call back straight away. But I miss you, and I'd like to start again whenever you're ready."
+    "text": "I'm not expecting you to call back straight away."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "But I miss you, and I'd like to start again whenever you're ready."
    }
   ],
   "questions": [
@@ -65262,7 +65502,7 @@
     ]
    }
   ],
-  "dictation": 1,
+  "dictation": 3,
   "vocab": {
    "defending": "B1",
    "whenever": "B1"
@@ -67910,7 +68150,12 @@
    {
     "s": "A",
     "accent": "en-IN",
-    "text": "It saved my family over two hundred a month. Maybe you could do an episode about it?"
+    "text": "It saved my family over two hundred a month."
+   },
+   {
+    "s": "A",
+    "accent": "en-IN",
+    "text": "Maybe you could do an episode about it?"
    }
   ],
   "questions": [
@@ -69823,7 +70068,12 @@
    {
     "s": "A",
     "accent": "en-US",
-    "text": "But the viewer brings the meaning anyway. Half the art in museums is interpreted in ways the artist never intended."
+    "text": "But the viewer brings the meaning anyway."
+   },
+   {
+    "s": "A",
+    "accent": "en-US",
+    "text": "Half the art in museums is interpreted in ways the artist never intended."
    },
    {
     "s": "B",
@@ -69883,7 +70133,12 @@
    {
     "s": "A",
     "accent": "en-AU",
-    "text": "Countries measure success by economic growth. But GDP rises when people buy more medicine or rebuild after a flood."
+    "text": "Countries measure success by economic growth."
+   },
+   {
+    "s": "A",
+    "accent": "en-AU",
+    "text": "But GDP rises when people buy more medicine or rebuild after a flood."
    },
    {
     "s": "B",
@@ -69927,7 +70182,7 @@
     ]
    }
   ],
-  "dictation": 0,
+  "dictation": 1,
   "vocab": {
    "measure": "B1",
    "economic": "B1",
@@ -70291,7 +70546,12 @@
    {
     "s": "A",
     "accent": "en-GB",
-    "text": "What shook me wasn't that I lost the debate. It was realising I'd held such a strong view without ever really examining it."
+    "text": "What shook me wasn't that I lost the debate."
+   },
+   {
+    "s": "A",
+    "accent": "en-GB",
+    "text": "It was realising I'd held such a strong view without ever really examining it."
    },
    {
     "s": "A",
@@ -70325,7 +70585,7 @@
     ]
    }
   ],
-  "dictation": 2,
+  "dictation": 3,
   "vocab": {
    "passionately": "B2",
    "nuclear": "B1",

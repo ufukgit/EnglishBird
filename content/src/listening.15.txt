@@ -792,7 +792,8 @@ B(en-GB): My test is simple: would I say it if they were standing here? If not, 
 
 @ C1 | dialogue | Hasta yakınının öfkesi | Hemşire nasıl karşılıyor? | en-IN | slow | none
 A: My father's been waiting on this trolley for nine hours. Nine hours! Does anyone here actually care?
-B(en-GB): I can hear how worried you are, and nine hours is far too long. I'm not going to pretend otherwise.
+B(en-GB): I can hear how worried you are, and nine hours is far too long.
+B(en-GB): I'm not going to pretend otherwise.
 A: Then do something!
 B(en-GB): Here's what I can do: I'll check his pain relief right now, and I'll find out exactly where he is on the list for a bed. I'll come back to you within thirty minutes, whatever the answer.
 ? Ne kadar bekliyorlar? | Dokuz saat | Beş saat | On iki saat
@@ -812,10 +813,11 @@ B(en-AU): Clever. It respects both styles without forcing anyone to change who t
 @ C1 | voicemail | Barışma mesajı | Mesajın tonu ne? | en-GB | slow | none
 A: Hi, it's Ellen. I've been thinking about our argument at Christmas, and I've realised I was defending a point I didn't even believe in, just because I didn't want to lose.
 A: That's not fair on you, and it's not who I want to be with my own sister.
-A: I'm not expecting you to call back straight away. But I miss you, and I'd like to start again whenever you're ready.
+A: I'm not expecting you to call back straight away.
+A: But I miss you, and I'd like to start again whenever you're ready.
 ? Ellen neyi fark etmiş? | İnanmadığı bir şeyi kazanmak için savunduğunu | Haklı olduğunu | Kız kardeşinin haksızlığını
 ? Mesajın tonu? | Özeleştirel ve sıcak | Kızgın | Mesafeli
-! 2
+! 4
 
 @ C1 | discussion | Haklı olmak mı, mutlu olmak mı? | Hangi ikilem tartışılıyor? | en-IN | normal | none
 A: My grandmother used to say: "Do you want to be right, or do you want to be married?"

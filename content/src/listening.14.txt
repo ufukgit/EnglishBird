@@ -387,7 +387,8 @@ A: It's a bit more money, and they're flexible about remote work. Call me if you
 A: Hi, I ordered a laptop last week, and the tracking hasn't changed for four days.
 B(en-IN): Let me check. I'm sorry, it's stuck at our depot in Leeds because the address label was damaged.
 A: So what happens now?
-B(en-IN): I'll confirm your address now and put a new label on it. You should get it on Friday.
+B(en-IN): I'll confirm your address now and put a new label on it.
+B(en-IN): You should get it on Friday.
 ? Paket neden takıldı? | Adres etiketi hasarlı | Grev | Yanlış ürün
 ? Ne zaman gelecek? | Cuma | Yarın | Gelecek hafta
 ! 4
@@ -722,7 +723,8 @@ A: That's a conversation I can take back to my director.
 ! 4
 
 @ C1 | voicemail | Hayır kurumu araması | Mesajın stratejisi ne? | en-GB | normal | none
-A: Good evening, this is James from Clearwater, the clean water charity. You supported us last spring, and I wanted to say thank you.
+A: Good evening, this is James from Clearwater, the clean water charity.
+A: You supported us last spring, and I wanted to say thank you.
 A: Your donation helped fund a well in a village in northern Ghana, which now serves over four hundred people.
 A: I'm not calling to ask for anything today. I just thought you'd like to know what your generosity achieved. There's a short video on our website if you'd like to see it.
 ? Bağış neyi finanse etmiş? | Gana'da bir kuyu | Okul | Hastane
@@ -787,7 +789,8 @@ B: The flipside is that calls leave no record. So I'll often follow up with "as 
 ! 3
 
 @ C1 | voicemail | Eski öğrenciye mesaj | Mesajın duygusu ne? | en-GB | slow | none
-A: Hello, this is Mr Briggs. You might not remember me, I taught you maths nearly twenty years ago.
+A: Hello, this is Mr Briggs.
+A: You might not remember me, I taught you maths nearly twenty years ago.
 A: I saw your name in the newspaper this morning, in the article about your engineering award, and I had to find your number.
 A: You used to tell me you were "rubbish at numbers". I'm so very glad you were wrong. Congratulations.
 ? Mr Briggs kim? | Eski matematik öğretmeni | Gazeteci | Mühendis

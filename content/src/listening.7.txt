@@ -325,7 +325,8 @@ B: Maybe ten minutes. We'll still be there before the meeting starts.
 
 @ B1 | announcement | Grev duyurusu | Hangi günler etkileniyor? | en-GB | normal | station
 A: Customers are advised that, due to strike action, there will be a reduced service on Tuesday and Thursday next week.
-A: Trains will run between eight am and six pm only, and many routes will have no service at all.
+A: Trains will run between eight am and six pm only.
+A: Many routes will have no service at all.
 A: Tickets for those days can be used the day before or the day after, or refunded without a fee.
 ? Hangi günler etkileniyor? | Salı ve perşembe | Pazartesi ve çarşamba | Tüm hafta
 ? Bilet sahipleri ne yapabilir? | Bir gün önce/sonra kullanmak veya ücretsiz iade | Hiçbir şey | Ücretli değişim
@@ -712,13 +713,14 @@ B: Then there's an independent dispute body. Airlines tend to settle once you me
 
 @ C1 | story | Sürücüsüz araçta ilk yolculuk | Anlatıcı ne hissetti? | en-IN | normal | none
 A: In San Francisco last year, I took a driverless taxi for the first time. For the first two minutes, my hands were literally gripping the seat.
-A: Then something odd happened. I got bored. It drove so cautiously, so politely, that it was almost dull.
+A: Then something odd happened. I got bored.
+A: It drove so cautiously, so politely, that it was almost dull.
 A: What unsettled me wasn't the driving. It was the moment a pedestrian looked straight into the empty front seat and I realised he had no one to make eye contact with.
 A: All those tiny negotiations we do on the road, with a nod or a wave, just weren't there.
 ? İlk iki dakika nasıldı? | Çok gergindi | Sıkıcıydı | Heyecanlıydı
 ? Onu asıl ne rahatsız etti? | Yayanın göz teması kuracak kimsesinin olmaması | Hızlı sürüş | Fiyat
 ? Ana fikir? | Yoldaki küçük insani iletişimler kayboluyor | Sürücüsüz araçlar tehlikeli | Taksiler pahalı
-! 2
+! 3
 
 @ C1 | discussion | Kısa mesafe uçuş yasağı | Konuşmacılar neyi tartıyor? | en-GB | normal | none
 A: France banned domestic flights where there's a train alternative under two and a half hours. Should others follow?
@@ -752,7 +754,8 @@ A: No pressure, of course. But your input could genuinely shape the final propos
 ! 2
 
 @ C1 | dialogue | Hava trafik gecikmesi pilot anonsu | Pilot neyi ima ediyor? | en-GB | normal | none
-A: Ladies and gentlemen, a quick update from the flight deck. We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds.
+A: Ladies and gentlemen, a quick update from the flight deck.
+A: We're number fourteen in the queue for take-off, which, in Heathrow terms, is not as bad as it sounds.
 A: There's some weather over northern France that's slowing things down, so we're looking at about thirty-five minutes.
 A: The good news is we've got a decent tailwind on the other side, so we should make up at least some of that time.
 ? Kalkış sırası? | 14 | 4 | 35
@@ -803,7 +806,8 @@ B: You get the polite version. The real one comes out over the second bottle of 
 @ B2 | instructions | Kiralık araçta şarj | Elektrikli araç nasıl şarj edilir? | en-IN | normal | street
 A: Park so that the charging port, on the front left, is close to the charger.
 A: Open the app, select the charger number, and only then plug the cable into the car.
-A: Charging usually stops automatically at eighty percent, which protects the battery. If you need a full charge for a long trip, you can change that in the settings.
+A: Charging usually stops automatically at eighty percent, which protects the battery.
+A: If you need a full charge for a long trip, you can change that in the settings.
 A: Please don't leave the car at the charger once it's finished. There's an idle fee after fifteen minutes.
 ? Kablo ne zaman takılmalı? | Uygulamada şarj cihazı seçildikten sonra | Önce | Fark etmez
 ? Şarj nerede otomatik durur? | Yüzde 80 | Yüzde 100 | Yüzde 50
@@ -812,7 +816,8 @@ A: Please don't leave the car at the charger once it's finished. There's an idle
 
 @ B2 | dialogue | Kayıp pasaport havalimanında | Ne yapılabilir? | en-GB | fast | none
 A: I've lost my passport. I had it at security, I'm sure of it, and now it's gone. My flight boards in forty minutes.
-B(en-IN): Okay, let's stay calm. Have you checked with the security desk? People leave them in the trays all the time.
+B(en-IN): Okay, let's stay calm. Have you checked with the security desk?
+B(en-IN): People leave them in the trays all the time.
 A: No, I came straight here.
 B(en-IN): I'll call them now. What's your name? ... They've got it. It's at the lost property desk by gate twelve.
 ? Pasaport nerede bulundu? | 12. kapıdaki kayıp eşya masasında | Güvenlikte | Kafede
