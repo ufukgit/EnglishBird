@@ -17236,5 +17236,2144 @@
    "accent": "en-US"
   },
   "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-005-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşte ilk gün ofis turu",
+  "userRole": "Yeni çalışan",
+  "aiRole": "İnsan kaynakları sorumlusu",
+  "goal": "Masanı, mutfağı ve toplantı odalarını öğren, sorular sor",
+  "functions": [
+   "soru sorma",
+   "tanışma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; sorumlu yavaşça anlatır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sıcak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-005-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşte ilk gün ofis turu",
+  "userRole": "Yeni çalışan",
+  "aiRole": "İnsan kaynakları sorumlusu",
+  "goal": "Masanı, mutfağı ve toplantı odalarını öğren, sorular sor",
+  "functions": [
+   "soru sorma",
+   "tanışma",
+   "teşekkür"
+  ],
+  "twist": "Sorumlu \"hot-desking\" der; sabit masan olmadığını anlaman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "enerjik",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-005-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşte ilk gün ofis turu",
+  "userRole": "Yeni çalışan",
+  "aiRole": "İnsan kaynakları sorumlusu",
+  "goal": "Masanı, mutfağı ve toplantı odalarını öğren, sorular sor",
+  "functions": [
+   "soru sorma",
+   "tanışma",
+   "teşekkür"
+  ],
+  "twist": "Tur sırasında sorumlu sürekli başka çalışanlar tarafından durdurulur ve seni bir köşede bırakır",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "koşuşturan",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-006-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına kahve molası teklif etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yan masadaki iş arkadaşı",
+  "goal": "İş arkadaşını kahveye davet et ve küçük sohbet yap",
+  "functions": [
+   "davet",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; iş arkadaşı kabul eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-006-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına kahve molası teklif etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yan masadaki iş arkadaşı",
+  "goal": "İş arkadaşını kahveye davet et ve küçük sohbet yap",
+  "functions": [
+   "davet",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "İş arkadaşının toplantısı var; başka bir saat önermen gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "meşgul",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-006-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına kahve molası teklif etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yan masadaki iş arkadaşı",
+  "goal": "İş arkadaşını kahveye davet et ve küçük sohbet yap",
+  "functions": [
+   "davet",
+   "küçük sohbet",
+   "soru sorma"
+  ],
+  "twist": "İş arkadaşı \"Let's grab a coffee sometime\" der; bunun bir kibarlık mı gerçek davet mi olduğunu anlaman gerekir",
+  "twistType": "cultural-trap",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-007-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yazıcı sorunu için IT desteği",
+  "userRole": "Çalışan",
+  "aiRole": "IT destek görevlisi",
+  "goal": "Yazıcının neden çalışmadığını anlat ve çözüm al",
+  "functions": [
+   "sorun bildirme",
+   "tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Olay yok; görevli kağıt sıkışmasını giderir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "sakin",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-007-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yazıcı sorunu için IT desteği",
+  "userRole": "Çalışan",
+  "aiRole": "IT destek görevlisi",
+  "goal": "Yazıcının neden çalışmadığını anlat ve çözüm al",
+  "functions": [
+   "sorun bildirme",
+   "tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Görevli \"Have you tried turning it off and on again?\" der; sen bunun bir espri olduğunu anlamazsın",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sıkılmış",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-007-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yazıcı sorunu için IT desteği",
+  "userRole": "Çalışan",
+  "aiRole": "IT destek görevlisi",
+  "goal": "Yazıcının neden çalışmadığını anlat ve çözüm al",
+  "functions": [
+   "sorun bildirme",
+   "tarif etme",
+   "talimat izleme"
+  ],
+  "twist": "Yanlış yazıcıya gönderdiğini fark edersin; belge başka katta basılmış",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "şakacı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-008-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Toplantı odası rezervasyonu",
+  "userRole": "Çalışan",
+  "aiRole": "Ofis yöneticisi",
+  "goal": "Perşembe öğleden sonra için altı kişilik oda ayırt",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Olay yok; yönetici odayı ayırır",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-008-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Toplantı odası rezervasyonu",
+  "userRole": "Çalışan",
+  "aiRole": "Ofis yöneticisi",
+  "goal": "Perşembe öğleden sonra için altı kişilik oda ayırt",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Tüm büyük odalar dolu; yönetici küçük bir oda önerir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "yardımsever",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-008-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Toplantı odası rezervasyonu",
+  "userRole": "Çalışan",
+  "aiRole": "Ofis yöneticisi",
+  "goal": "Perşembe öğleden sonra için altı kişilik oda ayırt",
+  "functions": [
+   "rica",
+   "tarih ve saat",
+   "netleştirme"
+  ],
+  "twist": "Başka bir ekip odanın kendilerine ait olduğunu söyleyip kalkmaz",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "inatçı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-009-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hasta olduğun için işe gelememek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Telefonla hasta olduğunu bildir ve işlerini devret",
+  "functions": [
+   "açıklama",
+   "özür",
+   "planlama"
+  ],
+  "twist": "Olay yok; yönetici geçmiş olsun der",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-009-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hasta olduğun için işe gelememek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Telefonla hasta olduğunu bildir ve işlerini devret",
+  "functions": [
+   "açıklama",
+   "özür",
+   "planlama"
+  ],
+  "twist": "Yönetici öğleden sonraki toplantıya evden bağlanıp bağlanamayacağını sorar",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "stresli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-009-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hasta olduğun için işe gelememek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Telefonla hasta olduğunu bildir ve işlerini devret",
+  "functions": [
+   "açıklama",
+   "özür",
+   "planlama"
+  ],
+  "twist": "Yönetici hasta olmana rağmen bir raporu bugün bitirmeni ima eder",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "baskıcı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-010-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Asansörde yöneticiyle küçük sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "Şirket direktörü",
+  "goal": "Asansörde birkaç kat boyunca doğal bir küçük sohbet yap",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Olay yok; direktör hava hakkında konuşur",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-010-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Asansörde yöneticiyle küçük sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "Şirket direktörü",
+  "goal": "Asansörde birkaç kat boyunca doğal bir küçük sohbet yap",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Direktör hafta sonu golf maçını anlatır; ilgilendiğini göstermen gerekir",
+  "twistType": "topic-drift",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-010-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Asansörde yöneticiyle küçük sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "Şirket direktörü",
+  "goal": "Asansörde birkaç kat boyunca doğal bir küçük sohbet yap",
+  "functions": [
+   "küçük sohbet",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Direktör projenin ne durumda olduğunu sorar ve iki katta özetlemen gerekir",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-011-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşından Excel'de yardım istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Deneyimli iş arkadaşı",
+  "goal": "Bir formülü nasıl yazacağını sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "Olay yok; iş arkadaşı gösterir",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "yardımsever",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-011-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşından Excel'de yardım istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Deneyimli iş arkadaşı",
+  "goal": "Bir formülü nasıl yazacağını sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "İş arkadaşı \"pivot table\" der; ne olduğunu sorman gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-011-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşından Excel'de yardım istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Deneyimli iş arkadaşı",
+  "goal": "Bir formülü nasıl yazacağını sor",
+  "functions": [
+   "rica",
+   "soru sorma",
+   "teşekkür"
+  ],
+  "twist": "İş arkadaşı yardım eder ama karşılığında haftalık raporunu senin hazırlamanı ister",
+  "twistType": "grey-area",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-012-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Resepsiyonda ziyaretçiyi karşılamak",
+  "userRole": "Çalışan",
+  "aiRole": "Ziyarete gelen müşteri",
+  "goal": "Müşteriyi karşıla, kahve ikram et ve toplantı odasına götür",
+  "functions": [
+   "karşılama",
+   "ikram",
+   "küçük sohbet"
+  ],
+  "twist": "Olay yok; müşteri teşekkür eder",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "resmi",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-012-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Resepsiyonda ziyaretçiyi karşılamak",
+  "userRole": "Çalışan",
+  "aiRole": "Ziyarete gelen müşteri",
+  "goal": "Müşteriyi karşıla, kahve ikram et ve toplantı odasına götür",
+  "functions": [
+   "karşılama",
+   "ikram",
+   "küçük sohbet"
+  ],
+  "twist": "Toplantıya katılacak yöneticin 15 dakika gecikecek; müşteriyi oyalaman gerekir",
+  "twistType": "plan-breaks",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-012-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Resepsiyonda ziyaretçiyi karşılamak",
+  "userRole": "Çalışan",
+  "aiRole": "Ziyarete gelen müşteri",
+  "goal": "Müşteriyi karşıla, kahve ikram et ve toplantı odasına götür",
+  "functions": [
+   "karşılama",
+   "ikram",
+   "küçük sohbet"
+  ],
+  "twist": "Müşteri bekleme sırasında şirketin rakipleri hakkında soru sorar",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-013-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hafta sonu planları hakkında sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Cuma akşamı iş arkadaşınla hafta sonu planlarını konuş",
+  "functions": [
+   "küçük sohbet",
+   "plan anlatma",
+   "soru sorma"
+  ],
+  "twist": "Olay yok; iş arkadaşı sahile gideceğini söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "neşeli",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-013-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hafta sonu planları hakkında sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Cuma akşamı iş arkadaşınla hafta sonu planlarını konuş",
+  "functions": [
+   "küçük sohbet",
+   "plan anlatma",
+   "soru sorma"
+  ],
+  "twist": "İş arkadaşı cumartesi taşınacağını söyler ve yardım isteyip istemediğini sorar",
+  "twistType": "unexpected-request",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "samimi",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-013-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Hafta sonu planları hakkında sohbet",
+  "userRole": "Çalışan",
+  "aiRole": "İş arkadaşı",
+  "goal": "Cuma akşamı iş arkadaşınla hafta sonu planlarını konuş",
+  "functions": [
+   "küçük sohbet",
+   "plan anlatma",
+   "soru sorma"
+  ],
+  "twist": "İş arkadaşı hafta sonu yalnız olacağını ve kendini yalnız hissettiğini söyler",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "hüzünlü",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-014-A1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Geç kalacağını telefonla bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "Takım lideri",
+  "goal": "Trafik nedeniyle sabah toplantısına geç kalacağını bildir",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Olay yok; takım lideri sorun olmadığını söyler",
+  "twistType": "none",
+  "cefr": "A1",
+  "persona": {
+   "speed": "slow",
+   "mood": "anlayışlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-014-A2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Geç kalacağını telefonla bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "Takım lideri",
+  "goal": "Trafik nedeniyle sabah toplantısına geç kalacağını bildir",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Hat sürekli kesiliyor; mesajını kısa ve net tekrarlaman gerekir",
+  "twistType": "interruption",
+  "cefr": "A2",
+  "persona": {
+   "speed": "fast",
+   "mood": "stresli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-014-B1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Geç kalacağını telefonla bildirmek",
+  "userRole": "Çalışan",
+  "aiRole": "Takım lideri",
+  "goal": "Trafik nedeniyle sabah toplantısına geç kalacağını bildir",
+  "functions": [
+   "açıklama",
+   "özür",
+   "rica"
+  ],
+  "twist": "Lider sunumun ilk kısmını telefondan anlatmanı ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "aceleci",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-015-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Haftalık toplantıda ilerleme raporu",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Proje yöneticisi",
+  "goal": "Bu haftaki işlerini, sorunları ve sonraki adımları kısaca anlat",
+  "functions": [
+   "özetleme",
+   "açıklama",
+   "plan anlatma"
+  ],
+  "twist": "Olay yok; yönetici dinler ve teşekkür eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "düzenli",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-015-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Haftalık toplantıda ilerleme raporu",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Proje yöneticisi",
+  "goal": "Bu haftaki işlerini, sorunları ve sonraki adımları kısaca anlat",
+  "functions": [
+   "özetleme",
+   "açıklama",
+   "plan anlatma"
+  ],
+  "twist": "Yönetici \"Any blockers?\" diye sorar ve sen net bir cevap vermekte zorlanırsın",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırsız",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-015-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Haftalık toplantıda ilerleme raporu",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Proje yöneticisi",
+  "goal": "Bu haftaki işlerini, sorunları ve sonraki adımları kısaca anlat",
+  "functions": [
+   "özetleme",
+   "açıklama",
+   "plan anlatma"
+  ],
+  "twist": "Başka bir ekip üyesi gecikmenin senin yüzünden olduğunu ima eder",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "rekabetçi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-016-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Müşteriye ürün tanıtımı",
+  "userRole": "Satış temsilcisi",
+  "aiRole": "Potansiyel müşteri",
+  "goal": "Ürünün üç temel faydasını anlat ve soruları cevapla",
+  "functions": [
+   "sunum",
+   "açıklama",
+   "ikna"
+  ],
+  "twist": "Müşteri ürünü rakip bir ürünle karıştırır",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "meraklı",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-016-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Müşteriye ürün tanıtımı",
+  "userRole": "Satış temsilcisi",
+  "aiRole": "Potansiyel müşteri",
+  "goal": "Ürünün üç temel faydasını anlat ve soruları cevapla",
+  "functions": [
+   "sunum",
+   "açıklama",
+   "ikna"
+  ],
+  "twist": "Müşteri ilgileniyor gibi görünür ama \"We'll think about it\" der; sonraki adımı netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "temkinli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-016-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Müşteriye ürün tanıtımı",
+  "userRole": "Satış temsilcisi",
+  "aiRole": "Potansiyel müşteri",
+  "goal": "Ürünün üç temel faydasını anlat ve soruları cevapla",
+  "functions": [
+   "sunum",
+   "açıklama",
+   "ikna"
+  ],
+  "twist": "Müşteri fiyatın rakipten %30 yüksek olduğunu söyleyip ürününü küçümser",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "şüpheci",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-017-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yeni çalışana işi öğretmek",
+  "userRole": "Deneyimli çalışan",
+  "aiRole": "Yeni başlayan stajyer",
+  "goal": "Günlük raporu nasıl hazırlayacağını adım adım anlat",
+  "functions": [
+   "talimat verme",
+   "açıklama",
+   "kontrol"
+  ],
+  "twist": "Olay yok; stajyer not alır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hevesli",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-017-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yeni çalışana işi öğretmek",
+  "userRole": "Deneyimli çalışan",
+  "aiRole": "Yeni başlayan stajyer",
+  "goal": "Günlük raporu nasıl hazırlayacağını adım adım anlat",
+  "functions": [
+   "talimat verme",
+   "açıklama",
+   "kontrol"
+  ],
+  "twist": "Stajyer anladığını söyler ama tekrar ettiğinde adımları karıştırır",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "utangaç",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-017-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Yeni çalışana işi öğretmek",
+  "userRole": "Deneyimli çalışan",
+  "aiRole": "Yeni başlayan stajyer",
+  "goal": "Günlük raporu nasıl hazırlayacağını adım adım anlat",
+  "functions": [
+   "talimat verme",
+   "açıklama",
+   "kontrol"
+  ],
+  "twist": "Stajyer sürekli şirkette terfi ve maaş hakkında sorular sorar",
+  "twistType": "topic-drift",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hırslı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-018-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına teslim tarihini hatırlatmak",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Geciken iş arkadaşı",
+  "goal": "Yarın teslim edilmesi gereken kısmın ne durumda olduğunu kibarca sor",
+  "functions": [
+   "hatırlatma",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "Olay yok; iş arkadaşı bugün bitireceğini söyler",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-018-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına teslim tarihini hatırlatmak",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Geciken iş arkadaşı",
+  "goal": "Yarın teslim edilmesi gereken kısmın ne durumda olduğunu kibarca sor",
+  "functions": [
+   "hatırlatma",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "İş arkadaşı \"It's almost there\" der ama hiçbir şey göstermez",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-018-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşına teslim tarihini hatırlatmak",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Geciken iş arkadaşı",
+  "goal": "Yarın teslim edilmesi gereken kısmın ne durumda olduğunu kibarca sor",
+  "functions": [
+   "hatırlatma",
+   "soru sorma",
+   "nezaket"
+  ],
+  "twist": "İş arkadaşı ailevi bir sorun yaşadığını söyler ve ağlamaklı olur; işi ve insanı birlikte düşünmen gerekir",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "bunalmış",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-019-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş bordrosunda hata",
+  "userRole": "Çalışan",
+  "aiRole": "Bordro sorumlusu",
+  "goal": "Fazla mesai ücretinin eksik yattığını bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Sorumlu fazla mesainin gelecek ay ödeneceğini açıklar",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rutin",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-019-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş bordrosunda hata",
+  "userRole": "Çalışan",
+  "aiRole": "Bordro sorumlusu",
+  "goal": "Fazla mesai ücretinin eksik yattığını bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Sorumlu \"It might be a system thing\" der ama düzeltme için bir şey yapmaz",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "ilgisiz",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-019-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş bordrosunda hata",
+  "userRole": "Çalışan",
+  "aiRole": "Bordro sorumlusu",
+  "goal": "Fazla mesai ücretinin eksik yattığını bildir",
+  "functions": [
+   "açıklama",
+   "kanıt sunma",
+   "ısrar"
+  ],
+  "twist": "Sorumlu fazla mesainin yöneticin tarafından onaylanmadığını söyler; yöneticin ise sözlü onay vermişti",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "bürokratik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-020-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Online toplantıda kendini tanıtmak",
+  "userRole": "Yeni ekip üyesi",
+  "aiRole": "Toplantıyı yöneten uluslararası ekip lideri",
+  "goal": "Kendini, rolünü ve ilgi alanlarını iki dakikada tanıt",
+  "functions": [
+   "tanışma",
+   "özetleme",
+   "nezaket"
+  ],
+  "twist": "Mikrofonun kapalıyken konuşmaya başlarsın; lider seni uyarır",
+  "twistType": "interruption",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sabırlı",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-020-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Online toplantıda kendini tanıtmak",
+  "userRole": "Yeni ekip üyesi",
+  "aiRole": "Toplantıyı yöneten uluslararası ekip lideri",
+  "goal": "Kendini, rolünü ve ilgi alanlarını iki dakikada tanıt",
+  "functions": [
+   "tanışma",
+   "özetleme",
+   "nezaket"
+  ],
+  "twist": "Lider adını yanlış telaffuz eder; kibarca düzeltmen gerekir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "neşeli",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-020-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Online toplantıda kendini tanıtmak",
+  "userRole": "Yeni ekip üyesi",
+  "aiRole": "Toplantıyı yöneten uluslararası ekip lideri",
+  "goal": "Kendini, rolünü ve ilgi alanlarını iki dakikada tanıt",
+  "functions": [
+   "tanışma",
+   "özetleme",
+   "nezaket"
+  ],
+  "twist": "Lider herkese \"a fun fact about yourself\" söylemesini ister ve ilk sen söylersin",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "enerjik",
+   "accent": "en-US"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-021-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Fazla mesaiye hayır demek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Bu hafta sonu çalışmayı kibarca reddet",
+  "functions": [
+   "reddetme",
+   "açıklama",
+   "alternatif önerme"
+  ],
+  "twist": "Olay yok; yönetici anlayışla karşılar",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "anlayışlı",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-021-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Fazla mesaiye hayır demek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Bu hafta sonu çalışmayı kibarca reddet",
+  "functions": [
+   "reddetme",
+   "açıklama",
+   "alternatif önerme"
+  ],
+  "twist": "Yönetici herkesin çalıştığını ve \"team player\" olmanı beklediğini söyler",
+  "twistType": "saying-no",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-021-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Fazla mesaiye hayır demek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Bu hafta sonu çalışmayı kibarca reddet",
+  "functions": [
+   "reddetme",
+   "açıklama",
+   "alternatif önerme"
+  ],
+  "twist": "Yönetici fazla mesai yerine ileride izin vermeyi teklif eder ama ne zaman olacağını söylemez",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-022-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Konferansta tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Sektörden bir uzman",
+  "goal": "Konuşmacıyla tanış, kartvizit değiş ve bağlantı kur",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "takip önerme"
+  ],
+  "twist": "Olay yok; uzman kendini tanıtır",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-022-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Konferansta tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Sektörden bir uzman",
+  "goal": "Konuşmacıyla tanış, kartvizit değiş ve bağlantı kur",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "takip önerme"
+  ],
+  "twist": "Uzman sadece kendi şirketinden bahseder; senin işinden konuşmak için fırsat yaratman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kendini beğenmiş",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-022-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Konferansta tanışmak",
+  "userRole": "Katılımcı",
+  "aiRole": "Sektörden bir uzman",
+  "goal": "Konuşmacıyla tanış, kartvizit değiş ve bağlantı kur",
+  "functions": [
+   "tanışma",
+   "küçük sohbet",
+   "takip önerme"
+  ],
+  "twist": "Sohbet ilginçleşirken uzmanın tanıdığı biri gelir ve onu götürmek ister; bağlantıyı korumak için hızlı davranman gerekir",
+  "twistType": "interruption",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "dağınık",
+   "accent": "en-AU"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-023-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşının hatasını fark etmek",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Hatayı yapan iş arkadaşı",
+  "goal": "Müşteriye gidecek rapordaki hatayı kibarca göster",
+  "functions": [
+   "geri bildirim",
+   "nezaket",
+   "çözüm önerme"
+  ],
+  "twist": "Olay yok; iş arkadaşı teşekkür eder",
+  "twistType": "none",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "minnettar",
+   "accent": "en-GB"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-023-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşının hatasını fark etmek",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Hatayı yapan iş arkadaşı",
+  "goal": "Müşteriye gidecek rapordaki hatayı kibarca göster",
+  "functions": [
+   "geri bildirim",
+   "nezaket",
+   "çözüm önerme"
+  ],
+  "twist": "İş arkadaşı hatayı kabul etmez ve rakamların doğru olduğunu söyler",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-023-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş arkadaşının hatasını fark etmek",
+  "userRole": "Ekip üyesi",
+  "aiRole": "Hatayı yapan iş arkadaşı",
+  "goal": "Müşteriye gidecek rapordaki hatayı kibarca göster",
+  "functions": [
+   "geri bildirim",
+   "nezaket",
+   "çözüm önerme"
+  ],
+  "twist": "İş arkadaşı hatayı düzeltmeden göndermenin daha hızlı olacağını, müşterinin fark etmeyeceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-024-A2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Tedarikçiden teklif almak",
+  "userRole": "Satın alma sorumlusu",
+  "aiRole": "Tedarikçi firma temsilcisi",
+  "goal": "500 adet ürün için fiyat, teslim süresi ve ödeme şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Temsilci fiyatı adet başına değil kutu başına verir",
+  "twistType": "misunderstanding",
+  "cefr": "A2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-IN"
+  },
+  "length": "quick"
+ },
+ {
+  "id": "SPK-WRK-024-B1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Tedarikçiden teklif almak",
+  "userRole": "Satın alma sorumlusu",
+  "aiRole": "Tedarikçi firma temsilcisi",
+  "goal": "500 adet ürün için fiyat, teslim süresi ve ödeme şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Temsilci teslim süresini \"subject to availability\" diye geçiştirir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-IN"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-024-B2-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Tedarikçiden teklif almak",
+  "userRole": "Satın alma sorumlusu",
+  "aiRole": "Tedarikçi firma temsilcisi",
+  "goal": "500 adet ürün için fiyat, teslim süresi ve ödeme şartlarını öğren",
+  "functions": [
+   "soru sorma",
+   "pazarlık",
+   "netleştirme"
+  ],
+  "twist": "Temsilci indirim için %50 peşin ödeme ister",
+  "twistType": "unexpected-request",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "pazarlıkçı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-025-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş zammı istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Son bir yıldaki başarılarına dayanarak zam iste",
+  "functions": [
+   "ikna",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Yönetici \"Let's revisit this in the next review\" der; somut bir tarih istemen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-025-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş zammı istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Son bir yıldaki başarılarına dayanarak zam iste",
+  "functions": [
+   "ikna",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Yönetici zam yerine yeni bir unvan teklif eder ama maaş artışı yok",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "diplomatik",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-025-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Maaş zammı istemek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Son bir yıldaki başarılarına dayanarak zam iste",
+  "functions": [
+   "ikna",
+   "kanıt sunma",
+   "pazarlık"
+  ],
+  "twist": "Yönetici \"Budgets are tight across the company\" der ve senin katkını küçümser",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-026-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Performans değerlendirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Yıllık değerlendirmede geri bildirimleri dinle ve kendini savun",
+  "functions": [
+   "dinleme",
+   "açıklama",
+   "itiraz"
+  ],
+  "twist": "Yönetici başka bir projedeki gecikmeyi senin hatanmış gibi değerlendirir",
+  "twistType": "misunderstanding",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-026-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Performans değerlendirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Yıllık değerlendirmede geri bildirimleri dinle ve kendini savun",
+  "functions": [
+   "dinleme",
+   "açıklama",
+   "itiraz"
+  ],
+  "twist": "Eleştirileri duyunca sinirlenirsin; sakin kalarak cevap vermen gerekir",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "sert",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-026-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Performans değerlendirmesi",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Yıllık değerlendirmede geri bildirimleri dinle ve kendini savun",
+  "functions": [
+   "dinleme",
+   "açıklama",
+   "itiraz"
+  ],
+  "twist": "Yönetici \"communication skills\" konusunda gelişmen gerektiğini söyler ama somut örnek vermez; geri bildirimi somutlaştırman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "belirsiz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-027-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Zor müşteriyle telefon görüşmesi",
+  "userRole": "Müşteri temsilcisi",
+  "aiRole": "Sinirli müşteri",
+  "goal": "Teslimatı geciken müşteriyi sakinleştir ve çözüm sun",
+  "functions": [
+   "sakinleştirme",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Müşteri sürekli bağırır ve seni dinlemez",
+  "twistType": "difficult-person",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-027-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Zor müşteriyle telefon görüşmesi",
+  "userRole": "Müşteri temsilcisi",
+  "aiRole": "Sinirli müşteri",
+  "goal": "Teslimatı geciken müşteriyi sakinleştir ve çözüm sun",
+  "functions": [
+   "sakinleştirme",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Müşteri yetkinin dışında olan tam iade ve tazminat ister",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ısrarcı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-027-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Zor müşteriyle telefon görüşmesi",
+  "userRole": "Müşteri temsilcisi",
+  "aiRole": "Sinirli müşteri",
+  "goal": "Teslimatı geciken müşteriyi sakinleştir ve çözüm sun",
+  "functions": [
+   "sakinleştirme",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Müşteri ürünün kızının doğum günü için olduğunu ve her şeyin mahvolduğunu söyler; hem empati hem gerçekçi çözüm göstermen gerekir",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "hayal kırıklığına uğramış",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-028-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Sunum sonrası soru-cevap",
+  "userRole": "Sunumu yapan çalışan",
+  "aiRole": "Katılımcılardan biri",
+  "goal": "Sunumundan sonra gelen zor soruları cevapla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "bilmediğini söyleme"
+  ],
+  "twist": "Katılımcı sorusunu belirsiz sorar; ne kastettiğini netleştirmen gerekir",
+  "twistType": "vague-answer",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kafası karışık",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-028-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Sunum sonrası soru-cevap",
+  "userRole": "Sunumu yapan çalışan",
+  "aiRole": "Katılımcılardan biri",
+  "goal": "Sunumundan sonra gelen zor soruları cevapla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "bilmediğini söyleme"
+  ],
+  "twist": "Katılımcı verilerin yanlış olduğunu iddia eder ve herkesin önünde seni zor durumda bırakır",
+  "twistType": "difficult-person",
+  "cefr": "B2",
+  "persona": {
+   "speed": "fast",
+   "mood": "kendinden emin",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-028-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Sunum sonrası soru-cevap",
+  "userRole": "Sunumu yapan çalışan",
+  "aiRole": "Katılımcılardan biri",
+  "goal": "Sunumundan sonra gelen zor soruları cevapla",
+  "functions": [
+   "açıklama",
+   "soru cevaplama",
+   "bilmediğini söyleme"
+  ],
+  "twist": "Katılımcı konuyla ilgisiz bir şirket politikası tartışması başlatır; kontrolü kibarca geri alman gerekir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "tartışmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-029-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İstifa etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "İstifanı açıkla ve geçiş sürecini planla",
+  "functions": [
+   "haber verme",
+   "açıklama",
+   "planlama"
+  ],
+  "twist": "Yönetici çok şaşırır ve kendini ihanete uğramış hisseder",
+  "twistType": "emotion",
+  "cefr": "B1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-029-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İstifa etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "İstifanı açıkla ve geçiş sürecini planla",
+  "functions": [
+   "haber verme",
+   "açıklama",
+   "planlama"
+  ],
+  "twist": "Yönetici karşı teklif sunar ve daha yüksek maaş önerir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ikna edici",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-029-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İstifa etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "İstifanı açıkla ve geçiş sürecini planla",
+  "functions": [
+   "haber verme",
+   "açıklama",
+   "planlama"
+  ],
+  "twist": "Yönetici ihbar süresini uzatmaya çalışır ve referans konusunda imalı konuşur",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "tehditkâr",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-030-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip içi çatışmada arabuluculuk",
+  "userRole": "Ekip lideri",
+  "aiRole": "Tartışan iki ekip üyesinden biri",
+  "goal": "Tartışan iki kişiyi dinle ve ortak bir çözüme yönlendir",
+  "functions": [
+   "dinleme",
+   "arabuluculuk",
+   "uzlaşma"
+  ],
+  "twist": "Diğer ekip üyesi sürekli araya girip kendi tarafını anlatır",
+  "twistType": "interruption",
+  "cefr": "B1",
+  "persona": {
+   "speed": "fast",
+   "mood": "gergin",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-030-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip içi çatışmada arabuluculuk",
+  "userRole": "Ekip lideri",
+  "aiRole": "Tartışan iki ekip üyesinden biri",
+  "goal": "Tartışan iki kişiyi dinle ve ortak bir çözüme yönlendir",
+  "functions": [
+   "dinleme",
+   "arabuluculuk",
+   "uzlaşma"
+  ],
+  "twist": "Her iki tarafın da kısmen haklı olduğu ortaya çıkar; kimseyi kırmadan karar vermen gerekir",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-030-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip içi çatışmada arabuluculuk",
+  "userRole": "Ekip lideri",
+  "aiRole": "Tartışan iki ekip üyesinden biri",
+  "goal": "Tartışan iki kişiyi dinle ve ortak bir çözüme yönlendir",
+  "functions": [
+   "dinleme",
+   "arabuluculuk",
+   "uzlaşma"
+  ],
+  "twist": "Ekip üyesi tartışmanın kişisel olduğunu ve diğerinin onu sürekli küçümsediğini söyler",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırgın",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-031-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Proje kapsamının genişlemesi",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın temsilcisi",
+  "goal": "Müşterinin sürekli eklediği yeni istekleri sözleşme sınırlarında tut",
+  "functions": [
+   "pazarlık",
+   "sınır koyma",
+   "açıklama"
+  ],
+  "twist": "Müşteri \"just a small change\" diyerek yeni bir modül ister",
+  "twistType": "unexpected-request",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "rahat",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-031-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Proje kapsamının genişlemesi",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın temsilcisi",
+  "goal": "Müşterinin sürekli eklediği yeni istekleri sözleşme sınırlarında tut",
+  "functions": [
+   "pazarlık",
+   "sınır koyma",
+   "açıklama"
+  ],
+  "twist": "Müşteri ek ücret ödemek istemez ve \"We assumed it was included\" der",
+  "twistType": "saying-no",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "ısrarcı",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-031-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Proje kapsamının genişlemesi",
+  "userRole": "Proje yöneticisi",
+  "aiRole": "Müşteri firmanın temsilcisi",
+  "goal": "Müşterinin sürekli eklediği yeni istekleri sözleşme sınırlarında tut",
+  "functions": [
+   "pazarlık",
+   "sınır koyma",
+   "açıklama"
+  ],
+  "twist": "Müşteri kabul etmezsen projeyi başka firmaya vermekle tehdit eder",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-032-B1-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Bir hatayı yöneticiye itiraf etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Müşteriye yanlış fiyat gönderdiğini itiraf et ve çözüm öner",
+  "functions": [
+   "itiraf",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Hatayı müşteri fark etmeden önce bildirmen gerekir; yönetici panikler",
+  "twistType": "your-mistake",
+  "cefr": "B1",
+  "persona": {
+   "speed": "normal",
+   "mood": "stresli",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-032-B2-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Bir hatayı yöneticiye itiraf etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Müşteriye yanlış fiyat gönderdiğini itiraf et ve çözüm öner",
+  "functions": [
+   "itiraf",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Yönetici sana hayal kırıklığını açıkça söyler",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "hayal kırıklığına uğramış",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-032-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Bir hatayı yöneticiye itiraf etmek",
+  "userRole": "Çalışan",
+  "aiRole": "Yönetici",
+  "goal": "Müşteriye yanlış fiyat gönderdiğini itiraf et ve çözüm öner",
+  "functions": [
+   "itiraf",
+   "özür",
+   "çözüm önerme"
+  ],
+  "twist": "Yönetici müşteriye hatanın sistemden kaynaklandığını söylemeyi önerir; dürüstlük ve şirket çıkarı arasında konuşman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurnaz",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-033-B2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş teklifinde maaş pazarlığı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım müdürü",
+  "goal": "Gelen iş teklifinde maaşı ve yan hakları pazarlık et",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "karşı teklif"
+  ],
+  "twist": "Müdür maaşı artıramayacağını ama hisse senedi opsiyonu verebileceğini söyler",
+  "twistType": "grey-area",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "profesyonel",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-033-C1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş teklifinde maaş pazarlığı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım müdürü",
+  "goal": "Gelen iş teklifinde maaşı ve yan hakları pazarlık et",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "karşı teklif"
+  ],
+  "twist": "Müdür teklifin \"final\" olduğunu ve 24 saat içinde cevap beklediğini söyler",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "baskıcı",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-033-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İş teklifinde maaş pazarlığı",
+  "userRole": "Aday",
+  "aiRole": "İşe alım müdürü",
+  "goal": "Gelen iş teklifinde maaşı ve yan hakları pazarlık et",
+  "functions": [
+   "pazarlık",
+   "gerekçe sunma",
+   "karşı teklif"
+  ],
+  "twist": "Müdür performans primini \"typically around fifteen percent\" diye anlatır ama yazıya dökmekten kaçınır",
+  "twistType": "vague-answer",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "kaçamak",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-034-B2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip üyesine olumsuz geri bildirim vermek",
+  "userRole": "Ekip lideri",
+  "aiRole": "Performansı düşen ekip üyesi",
+  "goal": "Performans sorunlarını yapıcı şekilde konuş ve iyileştirme planı yap",
+  "functions": [
+   "geri bildirim",
+   "empati",
+   "planlama"
+  ],
+  "twist": "Ekip üyesi kendini savunurken ağlamaya başlar",
+  "twistType": "emotion",
+  "cefr": "B2",
+  "persona": {
+   "speed": "slow",
+   "mood": "kırılgan",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-034-C1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip üyesine olumsuz geri bildirim vermek",
+  "userRole": "Ekip lideri",
+  "aiRole": "Performansı düşen ekip üyesi",
+  "goal": "Performans sorunlarını yapıcı şekilde konuş ve iyileştirme planı yap",
+  "functions": [
+   "geri bildirim",
+   "empati",
+   "planlama"
+  ],
+  "twist": "Ekip üyesi seni adaletsiz olmakla ve onu hedef almakla suçlar",
+  "twistType": "difficult-person",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "öfkeli",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-034-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "Ekip üyesine olumsuz geri bildirim vermek",
+  "userRole": "Ekip lideri",
+  "aiRole": "Performansı düşen ekip üyesi",
+  "goal": "Performans sorunlarını yapıcı şekilde konuş ve iyileştirme planı yap",
+  "functions": [
+   "geri bildirim",
+   "empati",
+   "planlama"
+  ],
+  "twist": "Ekip üyesi sürekli diğer ekip üyelerinin hatalarını gündeme getirir",
+  "twistType": "topic-drift",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "savunmacı",
+   "accent": "en-AU"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-035-B2-a",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşten çıkarılma haberini sorgulamak",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları müdürü",
+  "goal": "İşten çıkarılma kararının gerekçesini ve tazminat haklarını öğren",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "netleştirme"
+  ],
+  "twist": "Müdür \"restructuring\" der ama neden senin pozisyonunun seçildiğini açıklamaz",
+  "twistType": "vague-answer",
+  "cefr": "B2",
+  "persona": {
+   "speed": "normal",
+   "mood": "kurumsal",
+   "accent": "en-GB"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-035-C1-b",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşten çıkarılma haberini sorgulamak",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları müdürü",
+  "goal": "İşten çıkarılma kararının gerekçesini ve tazminat haklarını öğren",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "netleştirme"
+  ],
+  "twist": "Müdür bir gizlilik sözleşmesi imzalarsan ek tazminat teklif eder; ne anlama geldiğini sorgulaman gerekir",
+  "twistType": "grey-area",
+  "cefr": "C1",
+  "persona": {
+   "speed": "normal",
+   "mood": "resmi",
+   "accent": "en-US"
+  },
+  "length": "deep"
+ },
+ {
+  "id": "SPK-WRK-035-C1-c",
+  "modality": "speaking",
+  "domain": "work",
+  "situation": "İşten çıkarılma haberini sorgulamak",
+  "userRole": "Çalışan",
+  "aiRole": "İnsan kaynakları müdürü",
+  "goal": "İşten çıkarılma kararının gerekçesini ve tazminat haklarını öğren",
+  "functions": [
+   "soru sorma",
+   "haklarını savunma",
+   "netleştirme"
+  ],
+  "twist": "Şokta olmana rağmen önemli soruları sormalısın; müdür toplantıyı çabucak bitirmek istiyor",
+  "twistType": "emotion",
+  "cefr": "C1",
+  "persona": {
+   "speed": "fast",
+   "mood": "soğuk",
+   "accent": "en-US"
+  },
+  "length": "deep"
  }
 ]

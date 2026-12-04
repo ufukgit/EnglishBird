@@ -1,0 +1,128 @@
+# Konuşma senaryoları — genişletme 9: work
+# Biçim için content/EXPANSION.md
+
+## work
+= İşte ilk gün ofis turu | Yeni çalışan | İnsan kaynakları sorumlusu | Masanı, mutfağı ve toplantı odalarını öğren, sorular sor | soru sorma, tanışma, teşekkür
+- none | A1 | quick | Olay yok; sorumlu yavaşça anlatır | slow | sıcak | en-GB
+- misunderstanding | A2 | quick | Sorumlu "hot-desking" der; sabit masan olmadığını anlaman gerekir | normal | enerjik | en-GB
+- interruption | B1 | quick | Tur sırasında sorumlu sürekli başka çalışanlar tarafından durdurulur ve seni bir köşede bırakır | fast | koşuşturan | en-US
+= İş arkadaşına kahve molası teklif etmek | Çalışan | Yan masadaki iş arkadaşı | İş arkadaşını kahveye davet et ve küçük sohbet yap | davet, küçük sohbet, soru sorma
+- none | A1 | quick | Olay yok; iş arkadaşı kabul eder | slow | neşeli | en-AU
+- plan-breaks | A2 | quick | İş arkadaşının toplantısı var; başka bir saat önermen gerekir | normal | meşgul | en-AU
+- cultural-trap | B1 | quick | İş arkadaşı "Let's grab a coffee sometime" der; bunun bir kibarlık mı gerçek davet mi olduğunu anlaman gerekir | normal | belirsiz | en-GB
+= Yazıcı sorunu için IT desteği | Çalışan | IT destek görevlisi | Yazıcının neden çalışmadığını anlat ve çözüm al | sorun bildirme, tarif etme, talimat izleme
+- none | A1 | quick | Olay yok; görevli kağıt sıkışmasını giderir | slow | sakin | en-US
+- misunderstanding | A2 | quick | Görevli "Have you tried turning it off and on again?" der; sen bunun bir espri olduğunu anlamazsın | normal | sıkılmış | en-GB
+- your-mistake | B1 | quick | Yanlış yazıcıya gönderdiğini fark edersin; belge başka katta basılmış | normal | şakacı | en-IN
+= Toplantı odası rezervasyonu | Çalışan | Ofis yöneticisi | Perşembe öğleden sonra için altı kişilik oda ayırt | rica, tarih ve saat, netleştirme
+- none | A1 | quick | Olay yok; yönetici odayı ayırır | slow | profesyonel | en-GB
+- plan-breaks | A2 | quick | Tüm büyük odalar dolu; yönetici küçük bir oda önerir | normal | yardımsever | en-GB
+- difficult-person | B1 | quick | Başka bir ekip odanın kendilerine ait olduğunu söyleyip kalkmaz | normal | inatçı | en-US
+= Hasta olduğun için işe gelememek | Çalışan | Yönetici | Telefonla hasta olduğunu bildir ve işlerini devret | açıklama, özür, planlama
+- none | A1 | quick | Olay yok; yönetici geçmiş olsun der | slow | anlayışlı | en-US
+- unexpected-request | A2 | quick | Yönetici öğleden sonraki toplantıya evden bağlanıp bağlanamayacağını sorar | normal | stresli | en-US
+- grey-area | B1 | deep | Yönetici hasta olmana rağmen bir raporu bugün bitirmeni ima eder | normal | baskıcı | en-GB
+= Asansörde yöneticiyle küçük sohbet | Çalışan | Şirket direktörü | Asansörde birkaç kat boyunca doğal bir küçük sohbet yap | küçük sohbet, soru sorma, nezaket
+- none | A1 | quick | Olay yok; direktör hava hakkında konuşur | slow | rahat | en-GB
+- topic-drift | A2 | quick | Direktör hafta sonu golf maçını anlatır; ilgilendiğini göstermen gerekir | normal | samimi | en-US
+- unexpected-request | B1 | quick | Direktör projenin ne durumda olduğunu sorar ve iki katta özetlemen gerekir | normal | meraklı | en-US
+= İş arkadaşından Excel'de yardım istemek | Çalışan | Deneyimli iş arkadaşı | Bir formülü nasıl yazacağını sor | rica, soru sorma, teşekkür
+- none | A1 | quick | Olay yok; iş arkadaşı gösterir | slow | yardımsever | en-IN
+- misunderstanding | A2 | quick | İş arkadaşı "pivot table" der; ne olduğunu sorman gerekir | normal | sabırlı | en-IN
+- grey-area | B1 | quick | İş arkadaşı yardım eder ama karşılığında haftalık raporunu senin hazırlamanı ister | normal | pazarlıkçı | en-AU
+= Resepsiyonda ziyaretçiyi karşılamak | Çalışan | Ziyarete gelen müşteri | Müşteriyi karşıla, kahve ikram et ve toplantı odasına götür | karşılama, ikram, küçük sohbet
+- none | A1 | quick | Olay yok; müşteri teşekkür eder | slow | resmi | en-GB
+- plan-breaks | A2 | quick | Toplantıya katılacak yöneticin 15 dakika gecikecek; müşteriyi oyalaman gerekir | normal | sabırlı | en-US
+- topic-drift | B1 | quick | Müşteri bekleme sırasında şirketin rakipleri hakkında soru sorar | normal | meraklı | en-AU
+= Hafta sonu planları hakkında sohbet | Çalışan | İş arkadaşı | Cuma akşamı iş arkadaşınla hafta sonu planlarını konuş | küçük sohbet, plan anlatma, soru sorma
+- none | A1 | quick | Olay yok; iş arkadaşı sahile gideceğini söyler | slow | neşeli | en-AU
+- unexpected-request | A2 | quick | İş arkadaşı cumartesi taşınacağını söyler ve yardım isteyip istemediğini sorar | normal | samimi | en-AU
+- emotion | B1 | quick | İş arkadaşı hafta sonu yalnız olacağını ve kendini yalnız hissettiğini söyler | slow | hüzünlü | en-GB
+= Geç kalacağını telefonla bildirmek | Çalışan | Takım lideri | Trafik nedeniyle sabah toplantısına geç kalacağını bildir | açıklama, özür, rica
+- none | A1 | quick | Olay yok; takım lideri sorun olmadığını söyler | slow | anlayışlı | en-US
+- interruption | A2 | quick | Hat sürekli kesiliyor; mesajını kısa ve net tekrarlaman gerekir | fast | stresli | en-US
+- unexpected-request | B1 | quick | Lider sunumun ilk kısmını telefondan anlatmanı ister | normal | aceleci | en-GB
+= Haftalık toplantıda ilerleme raporu | Ekip üyesi | Proje yöneticisi | Bu haftaki işlerini, sorunları ve sonraki adımları kısaca anlat | özetleme, açıklama, plan anlatma
+- none | A2 | quick | Olay yok; yönetici dinler ve teşekkür eder | normal | düzenli | en-GB
+- vague-answer | B1 | quick | Yönetici "Any blockers?" diye sorar ve sen net bir cevap vermekte zorlanırsın | normal | sabırsız | en-US
+- difficult-person | B2 | deep | Başka bir ekip üyesi gecikmenin senin yüzünden olduğunu ima eder | fast | rekabetçi | en-US
+= Müşteriye ürün tanıtımı | Satış temsilcisi | Potansiyel müşteri | Ürünün üç temel faydasını anlat ve soruları cevapla | sunum, açıklama, ikna
+- misunderstanding | A2 | quick | Müşteri ürünü rakip bir ürünle karıştırır | normal | meraklı | en-AU
+- vague-answer | B1 | deep | Müşteri ilgileniyor gibi görünür ama "We'll think about it" der; sonraki adımı netleştirmen gerekir | normal | temkinli | en-GB
+- difficult-person | B2 | deep | Müşteri fiyatın rakipten %30 yüksek olduğunu söyleyip ürününü küçümser | fast | şüpheci | en-US
+= Yeni çalışana işi öğretmek | Deneyimli çalışan | Yeni başlayan stajyer | Günlük raporu nasıl hazırlayacağını adım adım anlat | talimat verme, açıklama, kontrol
+- none | A2 | quick | Olay yok; stajyer not alır | normal | hevesli | en-US
+- misunderstanding | B1 | quick | Stajyer anladığını söyler ama tekrar ettiğinde adımları karıştırır | normal | utangaç | en-IN
+- topic-drift | B2 | deep | Stajyer sürekli şirkette terfi ve maaş hakkında sorular sorar | normal | hırslı | en-US
+= İş arkadaşına teslim tarihini hatırlatmak | Ekip üyesi | Geciken iş arkadaşı | Yarın teslim edilmesi gereken kısmın ne durumda olduğunu kibarca sor | hatırlatma, soru sorma, nezaket
+- none | A2 | quick | Olay yok; iş arkadaşı bugün bitireceğini söyler | normal | rahat | en-GB
+- vague-answer | B1 | quick | İş arkadaşı "It's almost there" der ama hiçbir şey göstermez | normal | kaçamak | en-GB
+- emotion | B2 | deep | İş arkadaşı ailevi bir sorun yaşadığını söyler ve ağlamaklı olur; işi ve insanı birlikte düşünmen gerekir | slow | bunalmış | en-AU
+= Maaş bordrosunda hata | Çalışan | Bordro sorumlusu | Fazla mesai ücretinin eksik yattığını bildir | açıklama, kanıt sunma, ısrar
+- misunderstanding | A2 | quick | Sorumlu fazla mesainin gelecek ay ödeneceğini açıklar | normal | rutin | en-GB
+- vague-answer | B1 | deep | Sorumlu "It might be a system thing" der ama düzeltme için bir şey yapmaz | normal | ilgisiz | en-GB
+- grey-area | B2 | deep | Sorumlu fazla mesainin yöneticin tarafından onaylanmadığını söyler; yöneticin ise sözlü onay vermişti | normal | bürokratik | en-US
+= Online toplantıda kendini tanıtmak | Yeni ekip üyesi | Toplantıyı yöneten uluslararası ekip lideri | Kendini, rolünü ve ilgi alanlarını iki dakikada tanıt | tanışma, özetleme, nezaket
+- interruption | A2 | quick | Mikrofonun kapalıyken konuşmaya başlarsın; lider seni uyarır | normal | sabırlı | en-US
+- misunderstanding | B1 | quick | Lider adını yanlış telaffuz eder; kibarca düzeltmen gerekir | normal | neşeli | en-IN
+- unexpected-request | B2 | quick | Lider herkese "a fun fact about yourself" söylemesini ister ve ilk sen söylersin | fast | enerjik | en-US
+= Fazla mesaiye hayır demek | Çalışan | Yönetici | Bu hafta sonu çalışmayı kibarca reddet | reddetme, açıklama, alternatif önerme
+- none | A2 | quick | Olay yok; yönetici anlayışla karşılar | normal | anlayışlı | en-GB
+- saying-no | B1 | deep | Yönetici herkesin çalıştığını ve "team player" olmanı beklediğini söyler | normal | baskıcı | en-US
+- grey-area | B2 | deep | Yönetici fazla mesai yerine ileride izin vermeyi teklif eder ama ne zaman olacağını söylemez | normal | pazarlıkçı | en-AU
+= Konferansta tanışmak | Katılımcı | Sektörden bir uzman | Konuşmacıyla tanış, kartvizit değiş ve bağlantı kur | tanışma, küçük sohbet, takip önerme
+- none | A2 | quick | Olay yok; uzman kendini tanıtır | normal | rahat | en-GB
+- topic-drift | B1 | deep | Uzman sadece kendi şirketinden bahseder; senin işinden konuşmak için fırsat yaratman gerekir | normal | kendini beğenmiş | en-US
+- interruption | B2 | quick | Sohbet ilginçleşirken uzmanın tanıdığı biri gelir ve onu götürmek ister; bağlantıyı korumak için hızlı davranman gerekir | fast | dağınık | en-AU
+= İş arkadaşının hatasını fark etmek | Ekip üyesi | Hatayı yapan iş arkadaşı | Müşteriye gidecek rapordaki hatayı kibarca göster | geri bildirim, nezaket, çözüm önerme
+- none | A2 | quick | Olay yok; iş arkadaşı teşekkür eder | normal | minnettar | en-GB
+- difficult-person | B1 | deep | İş arkadaşı hatayı kabul etmez ve rakamların doğru olduğunu söyler | normal | savunmacı | en-US
+- grey-area | B2 | deep | İş arkadaşı hatayı düzeltmeden göndermenin daha hızlı olacağını, müşterinin fark etmeyeceğini söyler | normal | rahat | en-AU
+= Tedarikçiden teklif almak | Satın alma sorumlusu | Tedarikçi firma temsilcisi | 500 adet ürün için fiyat, teslim süresi ve ödeme şartlarını öğren | soru sorma, pazarlık, netleştirme
+- misunderstanding | A2 | quick | Temsilci fiyatı adet başına değil kutu başına verir | normal | profesyonel | en-IN
+- vague-answer | B1 | deep | Temsilci teslim süresini "subject to availability" diye geçiştirir | normal | kaçamak | en-IN
+- unexpected-request | B2 | deep | Temsilci indirim için %50 peşin ödeme ister | normal | pazarlıkçı | en-GB
+= Maaş zammı istemek | Çalışan | Yönetici | Son bir yıldaki başarılarına dayanarak zam iste | ikna, kanıt sunma, pazarlık
+- vague-answer | B1 | deep | Yönetici "Let's revisit this in the next review" der; somut bir tarih istemen gerekir | normal | kaçamak | en-GB
+- grey-area | B2 | deep | Yönetici zam yerine yeni bir unvan teklif eder ama maaş artışı yok | normal | diplomatik | en-US
+- difficult-person | C1 | deep | Yönetici "Budgets are tight across the company" der ve senin katkını küçümser | fast | soğuk | en-US
+= Performans değerlendirmesi | Çalışan | Yönetici | Yıllık değerlendirmede geri bildirimleri dinle ve kendini savun | dinleme, açıklama, itiraz
+- misunderstanding | B1 | deep | Yönetici başka bir projedeki gecikmeyi senin hatanmış gibi değerlendirir | normal | profesyonel | en-GB
+- emotion | B2 | deep | Eleştirileri duyunca sinirlenirsin; sakin kalarak cevap vermen gerekir | normal | sert | en-US
+- grey-area | C1 | deep | Yönetici "communication skills" konusunda gelişmen gerektiğini söyler ama somut örnek vermez; geri bildirimi somutlaştırman gerekir | normal | belirsiz | en-AU
+= Zor müşteriyle telefon görüşmesi | Müşteri temsilcisi | Sinirli müşteri | Teslimatı geciken müşteriyi sakinleştir ve çözüm sun | sakinleştirme, özür, çözüm önerme
+- difficult-person | B1 | deep | Müşteri sürekli bağırır ve seni dinlemez | fast | öfkeli | en-US
+- saying-no | B2 | deep | Müşteri yetkinin dışında olan tam iade ve tazminat ister | normal | ısrarcı | en-GB
+- emotion | C1 | deep | Müşteri ürünün kızının doğum günü için olduğunu ve her şeyin mahvolduğunu söyler; hem empati hem gerçekçi çözüm göstermen gerekir | normal | hayal kırıklığına uğramış | en-AU
+= Sunum sonrası soru-cevap | Sunumu yapan çalışan | Katılımcılardan biri | Sunumundan sonra gelen zor soruları cevapla | açıklama, soru cevaplama, bilmediğini söyleme
+- vague-answer | B1 | deep | Katılımcı sorusunu belirsiz sorar; ne kastettiğini netleştirmen gerekir | normal | kafası karışık | en-GB
+- difficult-person | B2 | deep | Katılımcı verilerin yanlış olduğunu iddia eder ve herkesin önünde seni zor durumda bırakır | fast | kendinden emin | en-US
+- topic-drift | C1 | deep | Katılımcı konuyla ilgisiz bir şirket politikası tartışması başlatır; kontrolü kibarca geri alman gerekir | normal | tartışmacı | en-GB
+= İstifa etmek | Çalışan | Yönetici | İstifanı açıkla ve geçiş sürecini planla | haber verme, açıklama, planlama
+- emotion | B1 | deep | Yönetici çok şaşırır ve kendini ihanete uğramış hisseder | slow | kırgın | en-GB
+- grey-area | B2 | deep | Yönetici karşı teklif sunar ve daha yüksek maaş önerir | normal | ikna edici | en-US
+- difficult-person | C1 | deep | Yönetici ihbar süresini uzatmaya çalışır ve referans konusunda imalı konuşur | normal | tehditkâr | en-US
+= Ekip içi çatışmada arabuluculuk | Ekip lideri | Tartışan iki ekip üyesinden biri | Tartışan iki kişiyi dinle ve ortak bir çözüme yönlendir | dinleme, arabuluculuk, uzlaşma
+- interruption | B1 | deep | Diğer ekip üyesi sürekli araya girip kendi tarafını anlatır | fast | gergin | en-AU
+- grey-area | B2 | deep | Her iki tarafın da kısmen haklı olduğu ortaya çıkar; kimseyi kırmadan karar vermen gerekir | normal | savunmacı | en-GB
+- emotion | C1 | deep | Ekip üyesi tartışmanın kişisel olduğunu ve diğerinin onu sürekli küçümsediğini söyler | slow | kırgın | en-US
+= Proje kapsamının genişlemesi | Proje yöneticisi | Müşteri firmanın temsilcisi | Müşterinin sürekli eklediği yeni istekleri sözleşme sınırlarında tut | pazarlık, sınır koyma, açıklama
+- unexpected-request | B1 | deep | Müşteri "just a small change" diyerek yeni bir modül ister | normal | rahat | en-US
+- saying-no | B2 | deep | Müşteri ek ücret ödemek istemez ve "We assumed it was included" der | normal | ısrarcı | en-GB
+- difficult-person | C1 | deep | Müşteri kabul etmezsen projeyi başka firmaya vermekle tehdit eder | fast | baskıcı | en-US
+= Bir hatayı yöneticiye itiraf etmek | Çalışan | Yönetici | Müşteriye yanlış fiyat gönderdiğini itiraf et ve çözüm öner | itiraf, özür, çözüm önerme
+- your-mistake | B1 | deep | Hatayı müşteri fark etmeden önce bildirmen gerekir; yönetici panikler | normal | stresli | en-GB
+- emotion | B2 | deep | Yönetici sana hayal kırıklığını açıkça söyler | normal | hayal kırıklığına uğramış | en-US
+- grey-area | C1 | deep | Yönetici müşteriye hatanın sistemden kaynaklandığını söylemeyi önerir; dürüstlük ve şirket çıkarı arasında konuşman gerekir | normal | kurnaz | en-AU
+= İş teklifinde maaş pazarlığı | Aday | İşe alım müdürü | Gelen iş teklifinde maaşı ve yan hakları pazarlık et | pazarlık, gerekçe sunma, karşı teklif
+- grey-area | B2 | deep | Müdür maaşı artıramayacağını ama hisse senedi opsiyonu verebileceğini söyler | normal | profesyonel | en-US
+- difficult-person | C1 | deep | Müdür teklifin "final" olduğunu ve 24 saat içinde cevap beklediğini söyler | fast | baskıcı | en-US
+- vague-answer | C1 | deep | Müdür performans primini "typically around fifteen percent" diye anlatır ama yazıya dökmekten kaçınır | normal | kaçamak | en-GB
+= Ekip üyesine olumsuz geri bildirim vermek | Ekip lideri | Performansı düşen ekip üyesi | Performans sorunlarını yapıcı şekilde konuş ve iyileştirme planı yap | geri bildirim, empati, planlama
+- emotion | B2 | deep | Ekip üyesi kendini savunurken ağlamaya başlar | slow | kırılgan | en-GB
+- difficult-person | C1 | deep | Ekip üyesi seni adaletsiz olmakla ve onu hedef almakla suçlar | fast | öfkeli | en-US
+- topic-drift | C1 | deep | Ekip üyesi sürekli diğer ekip üyelerinin hatalarını gündeme getirir | normal | savunmacı | en-AU
+= İşten çıkarılma haberini sorgulamak | Çalışan | İnsan kaynakları müdürü | İşten çıkarılma kararının gerekçesini ve tazminat haklarını öğren | soru sorma, haklarını savunma, netleştirme
+- vague-answer | B2 | deep | Müdür "restructuring" der ama neden senin pozisyonunun seçildiğini açıklamaz | normal | kurumsal | en-GB
+- grey-area | C1 | deep | Müdür bir gizlilik sözleşmesi imzalarsan ek tazminat teklif eder; ne anlama geldiğini sorgulaman gerekir | normal | resmi | en-US
+- emotion | C1 | deep | Şokta olmana rağmen önemli soruları sormalısın; müdür toplantıyı çabucak bitirmek istiyor | fast | soğuk | en-US
